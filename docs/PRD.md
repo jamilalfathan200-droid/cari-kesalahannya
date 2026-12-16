@@ -1,0 +1,250 @@
+# PRD: Cari Kesalahannya
+
+Versi dokumen: 1.0 · 16 Desember 2026 · Sumber: rencana fitur @emong + jawaban "ikut saran semua"
+
+## 1. Ringkasan
+
+Cari Kesalahannya adalah web app belajar untuk HP, bagi siswa SMP dan SMA (kelas 7–12) sesuai Kurikulum Merdeka. Aplikasi menampilkan pembahasan soal yang sengaja diberi satu kesalahan. Siswa mencari bagian yang salah, memperbaikinya, lalu menyelesaikan soal. Kalau keliru, siswa mendapat petunjuk bertahap, bukan langsung jawabannya. Siswa juga bisa memotret PR-nya sendiri, lalu AI menemukan kesalahan pertama dan menuntunnya. Versi pertama mencakup 10 mapel dan ditujukan untuk siswa yang belajar sendiri.
+
+## 2. Masalah & tujuan
+
+**Masalah**
+- Siswa terbiasa menghafal cara, tapi tidak terlatih memeriksa pekerjaannya sendiri. Kesalahan yang sama terus terulang.
+- Kalau minta bantuan AI biasa, siswa langsung dapat jawaban, jadi tidak ikut berpikir.
+
+**Tujuan terukur untuk uji coba (8 minggu setelah mulai dibangun, 10–20 siswa)**
+- Setiap siswa uji coba menyelesaikan minimal 10 soal per minggu.
+- Minimal 60% soal bank selesai tanpa membuka petunjuk ketiga.
+- Minimal 80% hasil bacaan foto disetujui siswa tanpa diedit atau hanya dengan sedikit edit.
+- Biaya AI di bawah Rp 300.000 per bulan.
+- Bank soal berisi minimal 5 soal yang sudah disetujui per mapel per jenjang (±95 soal) saat uji coba, lalu naik ke 20.
+
+## 3. Pengguna & peran
+
+| Peran | Kebutuhan | Boleh melakukan |
+| --- | --- | --- |
+| Siswa SMP (kelas 7–9, umur ±12–15) | Latihan mandiri, bantuan PR | Mengatur profilnya, latihan, foto PR, melihat riwayat dan profil kesalahan sendiri, menghapus datanya |
+| Siswa SMA (kelas 10–12, umur ±15–18) | Sama seperti SMP, ditambah mapel pilihan | Sama seperti siswa SMP. Kelas 11–12 hanya melihat mapel wajib dan mapel pilihannya |
+| Admin (Anda + 1–2 guru) | Mengisi dan menjaga mutu soal | Membuat, mengedit, menyetujui, dan menolak soal; membuat draf soal dengan AI; membaca laporan kesalahan AI. Tidak bisa melihat foto siswa |
+| Orang tua (tanpa akun) | Tahu anaknya memakai app, bisa menghapus data | Menerima email pemberitahuan, menghapus data anak lewat link di email |
+
+## 4. Alur utama
+
+**Siswa, pertama kali**
+1. Buka app → halaman Masuk → masuk lewat link email atau akun Google.
+2. Isi data awal: nama panggilan, jenjang, kelas. Kelas 11–12 memilih mapel pilihannya.
+3. Isi email orang tua dan centang "Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini." Orang tua langsung menerima email pemberitahuan.
+4. Masuk ke Beranda.
+
+**Siswa, latihan dari bank soal**
+1. Beranda → pilih mapel. Untuk SMP, IPA dan IPS tampil sebagai satu kotak yang berisi bab dari beberapa disiplin.
+2. Pilih bab → soal tampil dari mudah ke sulit.
+3. Ketuk bagian yang salah, atau susun urutan, atau pilih jawaban.
+4. Salah ketuk → petunjuk 1 → petunjuk 2 → bagian yang salah ditandai dan dijelaskan.
+5. Benar → perbaiki bagian itu: pilih dari 3 pilihan atau ketik sendiri.
+6. Kalau soal punya jawaban akhir, siswa mengisinya.
+7. Ringkasan: nama jenis kesalahan, aturannya, dan pembahasan → soal berikutnya.
+8. Kalau salah ketuk 3 kali, muncul tawaran "Naik tangga pelan-pelan" (soal batu loncatan).
+
+**Siswa, foto PR**
+1. Beranda → "Foto PR-ku" → pilih mapel → foto soal dan jawaban.
+2. AI menuliskan ulang isi foto → siswa memeriksa dan membetulkan → "Benar, periksa".
+3. AI menemukan bagian pertama yang salah. Kalau semua benar, app memberi selamat.
+4. Petunjuk 1 (menunjuk bagian) → siswa mencoba → petunjuk 2 (pertanyaan pancingan) → petunjuk 3 (aturan dengan contoh lain).
+5. Siswa mengetik perbaikan → AI memeriksa.
+6. Kalau masih belum paham atau salah 2 kali setelah petunjuk 3 → soal batu loncatan → kembali ke soal awal.
+
+**Siswa, latihan kelemahan**
+1. Beranda → kartu "Kesalahan yang sering kamu lewatkan" → "Latih ini" → 5 soal dengan jenis kesalahan itu.
+
+**Admin**
+1. Masuk → menu Admin → Antrean soal (status draf).
+2. Buka soal → lihat pratinjau seperti yang dilihat siswa → Setujui / Edit / Tolak.
+3. "Buat draf dengan AI": pilih mapel, bab, jenis soal, jumlah → draf masuk antrean.
+4. Laporan AI: baca laporan siswa, perbaiki atau tolak soal terkait.
+
+**Orang tua**
+1. Menerima email: anak mendaftar, data apa yang disimpan, link kebijakan privasi, link hapus data.
+2. Klik link hapus → konfirmasi → semua data anak terhapus.
+
+## 5. Fitur
+
+| ID | Fitur | Deskripsi | Prioritas |
+| --- | --- | --- | --- |
+| F-01 | Akun & login | Masuk lewat link email atau Google | MVP |
+| F-02 | Data awal & izin | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), email orang tua, centang izin | MVP |
+| F-03 | Pilih mapel & bab | Mapel sesuai jenjang/kelas/pilihan; IPA dan IPS digabung untuk SMP; hanya bab yang sudah punya soal yang tampil | MVP |
+| F-04 | Latihan bank soal | 5 jenis soal (langkah salah, kalimat salah, urutan salah, kode salah, pilihan ganda), 4 cara cek otomatis, petunjuk bertingkat, mudah ke sulit | MVP |
+| F-05 | Foto PR + tutor AI | Foto → AI menulis ulang → siswa konfirmasi → AI cari kesalahan pertama → 3 petunjuk → siswa memperbaiki | MVP |
+| F-06 | Soal batu loncatan | AI membuat 2–4 soal lebih mudah (boleh dari materi kelas sebelumnya) yang mengantar kembali ke soal awal | MVP |
+| F-07 | Profil kesalahan + "Latih ini" | 3 jenis kesalahan tersering per mapel (30 hari terakhir) dan latihan 5 soal untuk tiap jenis | MVP |
+| F-08 | Riwayat & buku kesalahan | Total dan akurasi per mapel; semua soal yang pernah salah beserta pembahasannya, bisa disaring | MVP |
+| F-09 | Halaman admin | Antrean persetujuan, form soal dengan pratinjau, draf soal dengan AI, daftar laporan AI | MVP |
+| F-10 | Pengaman | Batas harian AI, tombol lapor kesalahan AI, foto terhapus otomatis setelah 7 hari, "Hapus semua dataku", halaman privasi, email orang tua | MVP |
+| F-11 | Rangkuman & soal dari link YouTube atau foto halaman buku | — | v2 |
+| F-12 | Latihan kelemahan otomatis & ulangan berkala (1, 3, 7, 14 hari) | — | v2 |
+| F-13 | Mode kelas untuk guru & kuis kelas | — | v2 |
+| F-14 | Gamifikasi: poin, level, lencana "Detektif", runtunan harian (tanpa papan peringkat umum) | — | v2 |
+| F-15 | Paket persiapan ujian | — | v2 |
+| F-16 | Upload file video sendiri | — | Nanti |
+| F-17 | Mode offline & aplikasi Android | — | Nanti |
+| F-18 | Jenjang SD & SMK, Sejarah (urutan & sebab-akibat) | — | Nanti |
+
+**Mapel versi pertama:** Matematika, Fisika, Kimia, Biologi, Ekonomi (termasuk akuntansi), Geografi, Sosiologi (SMA saja), Bahasa Indonesia, Bahasa Inggris, Informatika. Di SMP, Fisika/Kimia/Biologi tampil sebagai **IPA** dan Ekonomi/Geografi sebagai **IPS**.
+**Tidak dimasukkan:** Seni Budaya, PJOK, Pendidikan Agama, PPKn, Sejarah.
+
+## 6. Kriteria diterima
+
+**F-01 Akun & login**
+- Bisa masuk dengan link dari email dan dengan akun Google.
+- Bisa keluar, lalu masuk lagi dan riwayat tetap ada.
+- Tidak bisa membuka halaman apa pun selain Masuk, Privasi, dan Hapus Data tanpa login.
+
+**F-02 Data awal & izin**
+- Bisa memilih jenjang SMP (kelas 7–9) atau SMA (kelas 10–12).
+- Siswa kelas 11–12 wajib memilih minimal 1 mapel pilihan.
+- Tidak bisa lanjut tanpa email orang tua yang valid dan centang izin.
+- Orang tua menerima email dalam 5 menit, berisi link privasi dan link hapus data.
+- Tidak menanyakan nomor HP, alamat, atau nama sekolah.
+
+**F-03 Pilih mapel & bab**
+- Siswa SMP melihat 6 kotak: Matematika, IPA, IPS, Bahasa Indonesia, Bahasa Inggris, Informatika.
+- Siswa SMA kelas 10 melihat 10 mapel.
+- Siswa SMA kelas 11 dengan pilihan Fisika dan Ekonomi hanya melihat Matematika, Bahasa Indonesia, Bahasa Inggris, Fisika, dan Ekonomi.
+- Bab tanpa soal yang disetujui tidak tampil. Mapel tanpa bab berisi menampilkan "Soal sedang disiapkan."
+- Setiap bab menampilkan progres, misalnya "3 dari 8 soal".
+
+**F-04 Latihan bank soal**
+- Kelima jenis soal bisa dimainkan sampai selesai di layar 360px.
+- Kartu urutan bisa diseret dengan jari di HP.
+- Untuk soal yang jawabannya 8, "13 - 5", "13−5", dan "8" semuanya diterima.
+- "72 km/jam", "72 km/h", dan "20 m/s" dianggap sama.
+- "2,5" dibaca sebagai 2.5, dan "100.000" dibaca sebagai seratus ribu.
+- "Ke Pasar" dan "ke  pasar" diterima untuk jawaban "ke pasar".
+- Salah ketuk pertama → petunjuk 1, kedua → petunjuk 2, ketiga → jawaban ditandai dan dijelaskan, serta tawaran soal batu loncatan.
+- Soal draf tidak pernah tampil ke siswa.
+- Setiap soal yang selesai tersimpan di riwayat.
+
+**F-05 Foto PR + tutor AI**
+- Foto "2x + 5 = 13, 2x = 18, x = 9" → langkah 1 ditandai sebagai "lupa ganti tanda", dan angka 4 tidak muncul sebelum siswa mencoba.
+- "She go to school every day" → kata "go" ditandai dengan petunjuk tentang subject-verb agreement.
+- Foto kode dengan `range(1, 10)` untuk mencetak 0–9 → baris itu ditandai.
+- Jawaban biologi dengan urutan pencernaan tertukar → bagian yang tertukar ditandai.
+- Siswa selalu bisa membetulkan hasil bacaan sebelum diperiksa.
+- Kalau AI ragu (keyakinan < 0,7) atau hitungannya berbeda dengan hitungan komputer, muncul "Aku kurang yakin dengan pemeriksaan ini. Coba tanya gurumu juga."
+- Foto bukan pekerjaan sekolah ditolak dengan sopan.
+- Foto ke-6 dalam sehari ditolak dengan pesan "Jatah foto hari ini sudah habis. Coba latihan dari bank soal dulu, ya!"
+- Kunci API AI tidak pernah muncul di browser.
+
+**F-06 Soal batu loncatan**
+- Untuk 2x + 5 = 13: anak tangga pertama berupa cerita sehari-hari tanpa huruf x, dan yang terakhir mirip soal asli (misalnya 3x + 4 = 19).
+- Untuk "She go": anak tangga melatih he/she/it + kata kerja berakhiran -s.
+- Setelah anak tangga terakhir, siswa selalu kembali ke soal awal.
+- Setiap anak tangga berlabel "Dibuat oleh AI" dan bisa dilaporkan.
+- Maksimal 3 set batu loncatan per siswa per hari.
+
+**F-07 Profil kesalahan**
+- Setelah 3 kesalahan konversi satuan di Fisika, "Lupa konversi satuan" berada di urutan teratas kartu Fisika.
+- "Latih ini" memberi sampai 5 soal yang disetujui dengan jenis kesalahan itu. Kalau soalnya belum ada, muncul pesan yang jelas.
+- Siswa baru melihat keadaan kosong yang ramah, bukan kartu rusak.
+
+**F-08 Riwayat & buku kesalahan**
+- Halaman Profil menampilkan total soal dan akurasi per mapel.
+- Buku kesalahan memuat soal yang salah dari bank, foto, dan batu loncatan, dan bisa disaring per mapel, bab, dan jenis kesalahan.
+- Siswa tidak bisa melihat data siswa lain.
+
+**F-09 Halaman admin**
+- Bukan admin tidak bisa membuka halaman admin, baik lewat menu maupun dengan mengetik alamatnya.
+- Admin bisa membuat soal untuk kelima jenis soal dan melihat pratinjaunya.
+- Draf dari AI tersimpan sebagai draf dan tidak tampil sebelum disetujui.
+- Admin melihat semua laporan kesalahan AI.
+
+**F-10 Pengaman**
+- Foto lebih dari 7 hari terhapus otomatis. Teks hasil bacaan tetap ada.
+- "Hapus semua dataku" menghapus akun, riwayat, sesi foto, dan foto.
+- Link hapus di email orang tua melakukan hal yang sama setelah dikonfirmasi.
+- Kalau batas biaya AI bulanan tercapai, fitur AI berhenti dengan pesan yang ramah. Latihan bank soal tetap jalan.
+- Halaman privasi bisa dibuka tanpa login.
+
+## 7. Halaman/layar
+
+| Halaman | Isi utama |
+| --- | --- |
+| Masuk | Logo, tombol Google, kolom email untuk link masuk, link Privasi |
+| Data awal | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), email orang tua, centang izin |
+| Beranda | Sapaan, kotak mapel berwarna, tombol "Foto PR-ku", kartu "Kesalahan yang sering kamu lewatkan" |
+| Mapel | Daftar bab untuk kelas siswa, dengan progres. Untuk IPA/IPS SMP, bab diberi label disiplin |
+| Latihan | Satu soal per layar, petunjuk, perbaikan, jawaban akhir, ringkasan |
+| Latih ini | Latihan 5 soal untuk satu jenis kesalahan |
+| Foto PR | Pilih mapel, kamera/unggah, hasil bacaan yang bisa diedit, alur petunjuk, tombol lapor |
+| Tangga (batu loncatan) | Bar anak tangga, soal per anak tangga, kembali ke soal awal |
+| Buku kesalahan | Daftar soal yang salah beserta saringan |
+| Profil | Nama, jenjang, kelas, total dan akurasi per mapel, link Pengaturan |
+| Pengaturan | Ubah nama/kelas/mapel pilihan, keluar, "Hapus semua dataku" |
+| Privasi | Data yang disimpan, alasannya, lamanya, hak orang tua (UU PDP) |
+| Hapus data (dari email orang tua) | Konfirmasi lalu hapus |
+| Admin: Antrean | Daftar soal draf dengan saringan, tombol Setujui/Edit/Tolak |
+| Admin: Form soal | Isian soal per jenis + pratinjau langsung + "Buat draf dengan AI" |
+| Admin: Laporan AI | Daftar laporan siswa |
+
+## 8. Data
+
+- **Siswa**: nama panggilan, jenjang, kelas, mapel pilihan, email orang tua, waktu persetujuan, peran (siswa/admin).
+- **Mapel**: nama, jenjang tempat diajarkan, grup SMP (IPA/IPS), mapel pilihan atau wajib di kelas 11–12, warna, ikon.
+- **Bab**: mapel, kelas, judul, urutan.
+- **Jenis kesalahan**: per mapel, misalnya "Lupa konversi satuan", beserta aturan singkatnya.
+- **Soal**: bab, jenis soal, cara cek, tingkat kesulitan, isi, bagian yang salah, jawaban benar, pilihan, petunjuk, pembahasan, status (draf/disetujui/ditolak), pembuat (manusia/AI).
+- **Percobaan**: siapa, soal apa, dari mana (bank/foto/batu loncatan), benar atau salah, jenis kesalahan.
+- **Sesi foto**: foto (dihapus setelah 7 hari), hasil bacaan, hasil AI, tingkat petunjuk.
+- **Set batu loncatan**: anak tangga dari AI dan posisi siswa sekarang.
+- **Pemakaian AI**: siapa, fungsi apa, kapan. Dipakai untuk batas harian dan bulanan.
+- **Laporan AI**: dari siapa, tentang apa, catatan.
+
+## 9. Di luar cakupan versi pertama
+
+- Rangkuman dan soal dari video atau foto halaman buku (v2).
+- Mode kelas guru, poin, level, lencana, papan peringkat (v2). Papan peringkat umum tidak akan dibuat.
+- Ulangan berkala otomatis (v2).
+- Pembayaran atau langganan.
+- Aplikasi Android/iOS dan mode offline.
+- SD, SMK, Sejarah, Seni, PJOK, Agama, PPKn.
+- Admin melihat foto siswa atau data pribadi siswa.
+- Domain sendiri untuk alamat web. App memakai alamat gratis Vercel; domain murah hanya untuk mengirim email (lihat Asumsi).
+
+## 10. Risiko & pengaman
+
+| Risiko | Cara mengurangi |
+| --- | --- |
+| Bank soal kosong atau terlalu sedikit | Bab tanpa soal disembunyikan. Draf AI dari admin. Target 5 soal per mapel per jenjang dulu, mulai dari bab yang paling sering diujikan |
+| AI salah menilai foto, terutama hitungan panjang SMA | Siswa mengonfirmasi hasil bacaan; hitungan dicek ulang komputer; pesan "kurang yakin" kalau ragu; tombol lapor |
+| AI salah membaca tulisan tangan (pecahan bertumpuk, pangkat, subskrip kimia) | Hasil bacaan bisa diedit; tips memotret dengan terang dan tegak |
+| Soal batu loncatan dari AI tidak diperiksa manusia | Dicek ulang komputer untuk hitungan; label "Dibuat oleh AI"; tombol lapor; batas 3 set per hari |
+| Menyontek (AI langsung memberi jawaban) | AI dilarang memberi jawaban akhir sebelum siswa mencoba setelah petunjuk 3 |
+| Biaya AI membengkak | Batas 5 foto dan 3 set batu loncatan per siswa per hari; maksimal 10 pemeriksaan per sesi foto; batas panggilan bulanan; tombol darurat untuk mematikan AI; batas biaya di akun Google |
+| Data pribadi anak (UU PDP) | Data minimal; email orang tua + link hapus; foto dihapus setelah 7 hari; ulang-encode foto di browser sehingga data lokasi (EXIF) hilang; admin tidak bisa melihat foto; halaman privasi |
+| Topik sensitif (SARA) | AI hanya membahas pelajaran; aturan larangan di semua prompt; soal AI selalu melewati admin |
+| Siswa bisa melihat kunci jawaban lewat alat pengembang browser | Diterima untuk versi pertama karena latihan mandiri tidak dinilai. Kalau nanti ada kuis guru (v2), pemeriksaan dipindah ke server |
+| Email tidak terkirim (link masuk, email orang tua) | Layanan email sendiri (Resend) dengan domain terverifikasi; login Google sebagai cadangan |
+| Kebijakan Kurikulum Merdeka berubah (misalnya penjurusan SMA) | Daftar mapel pilihan disimpan sebagai data, bukan ditulis mati di kode |
+
+## 11. Asumsi
+
+Dipakai karena Anda memilih "ikut saran semua":
+1. Target pertama siswa yang belajar sendiri. Mode kelas di v2.
+2. Izin orang tua: centang + email orang tua. Orang tua mendapat email pemberitahuan dan link hapus data.
+3. Login lewat link email dan Google.
+4. Admin: Anda + 1–2 guru. Target awal 5 soal disetujui per mapel per jenjang (±95), lalu naik ke 20 (±400).
+5. Daftar bab disusun Claude Code dari Capaian Pembelajaran Kurikulum Merdeka di `docs/BAB.md`, lalu diperiksa Anda atau guru.
+6. Dibangun dengan Claude Code di repo GitHub `cari-kesalahannya`.
+7. AI: Google Gemini versi Flash, lewat kunci API Anda sendiri.
+8. Biaya: maksimal Rp 300.000/bulan untuk AI. Supabase dan Vercel paket gratis. Batas 5 foto dan 3 set batu loncatan per siswa per hari.
+9. Alamat web: `cari-kesalahannya.vercel.app` (atau nama mirip kalau sudah dipakai orang). **Tambahan:** untuk mengirim email ke alamat siapa pun (link masuk dan email orang tua), layanan email butuh domain yang terverifikasi. Saran: beli domain murah (misalnya `.my.id`, sekitar Rp 15.000–30.000/tahun) khusus untuk email. Alamat web tetap gratis.
+10. Uji coba ke 10–20 siswa dalam 8 minggu. Anda yang merawat, dibantu Claude Code.
+11. Foto dihapus 7 hari setelah diunggah (bukan 30 hari).
+12. Paket gratis Supabase tidak punya cadangan harian yang bisa diunduh. Cadangan mingguan dibuat lewat GitHub Actions dan disimpan 14 hari di repo privat.
+
+## 12. Pertanyaan terbuka
+
+1. Siapa 1–2 guru yang menjadi admin, dan mapel apa yang mereka pegang? Ini menentukan mapel mana yang soalnya paling cepat siap.
+2. Kebijakan penjurusan SMA bisa berubah. Kalau sekolah siswa uji coba memakai paket jurusan (IPA/IPS/Bahasa), apakah pilihan mapel kelas 11–12 perlu diganti menjadi pilihan jurusan?
+3. Apakah nanti ada versi berbayar? Kalau ya, batas harian gratis menjadi dasar pembeda paket.

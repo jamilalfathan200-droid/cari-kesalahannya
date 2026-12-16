@@ -1,0 +1,352 @@
+# Tech Plan: Cari Kesalahannya
+
+Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indonesian; code, comments, DB names are English.
+
+## 1. Stack
+
+| Layer | Choice | Why |
+| --- | --- | --- |
+| Frontend | React 18+ + TypeScript + Vite | Chosen in the original plan; simple SPA, fast dev server |
+| Routing | react-router (data router) | Standard for Vite SPAs |
+| Styling/UI | Tailwind CSS + shadcn/ui | Accessible components, mobile-first, no design system to build |
+| Drag to order | dnd-kit (`@dnd-kit/core`, `@dnd-kit/sortable`) with TouchSensor + PointerSensor | Works with touch on cheap phones |
+| Formulas | KaTeX (lazy-loaded) | Fast math rendering incl. chemistry like `H_2O` |
+| Answer checking | mathjs (lazy-loaded) | Numeric and unit equivalence without AI |
+| Validation | zod | Same schemas for forms and AI output |
+| Backend | Supabase: Postgres + Row Level Security, Auth (magic link + Google), Storage, Edge Functions (Deno), Cron | One managed service, free tier, RLS protects children's data |
+| AI | Google Gemini Flash (model id in `AI_MODEL`), REST, called only from Edge Functions | Cheap, vision-capable, JSON output mode |
+| Email | Resend (SMTP for Supabase Auth + API for parent emails) | Supabase's built-in SMTP only reaches project team addresses |
+| Hosting | Vercel (static SPA) | Free, deploys on every push |
+| Tests | Vitest (unit), Playwright (e2e, mobile viewport 360x740) | Vitest fits Vite; Playwright is pre-installed in Claude Code cloud |
+| Backups | GitHub Actions weekly `supabase db dump` → private artifact, 14-day retention | Free tier has no downloadable backups |
+
+## 2. Domain rules (read before writing any logic)
+
+### 2.1 Subjects and visibility
+
+10 disciplines stored in `subjects`. Display rules:
+
+| slug | name | levels | smp_group | is_sma_elective |
+| --- | --- | --- | --- | --- |
+| matematika | Matematika | SMP, SMA | null | false |
+| fisika | Fisika | SMP, SMA | IPA | true |
+| kimia | Kimia | SMP, SMA | IPA | true |
+| biologi | Biologi | SMP, SMA | IPA | true |
+| ekonomi | Ekonomi | SMP, SMA | IPS | true |
+| geografi | Geografi | SMP, SMA | IPS | true |
+| sosiologi | Sosiologi | SMA | null | true |
+| bahasa-indonesia | Bahasa Indonesia | SMP, SMA | null | false |
+| bahasa-inggris | Bahasa Inggris | SMP, SMA | null | false |
+| informatika | Informatika | SMP, SMA | null | true |
+
+- SMP (grade 7-9): show tiles Matematika, IPA, IPS, Bahasa Indonesia, Bahasa Inggris, Informatika. IPA tile lists chapters of fisika+kimia+biologi for the grade, each labeled with its discipline. Same for IPS (ekonomi+geografi).
+- SMA grade 10: all 10 subjects.
+- SMA grade 11-12: subjects where `is_sma_elective = false` plus those in `profiles.elective_subject_ids`.
+- A chapter is visible only if it has at least 1 item with `status = 'approved'`. A subject tile with no visible chapter shows "Soal sedang disiapkan." and is not clickable.
+- Implement once in `src/lib/visibility.ts` (`visibleSubjectTiles(profile, subjects)`) with unit tests.
+
+### 2.2 Item types and check methods
+
+| item_type | Student sees | Fix check |
+| --- | --- | --- |
+| step_error | `segments` as tappable cards; `wrong_index` is the wrong one | `check_method` (`math` or `accepted_list` or `choice`) |
+| sentence_error | same, text | `accepted_list` or `choice` |
+| code_error | same, monospace | `accepted_list` or `choice` |
+| order_error | `segments` in stored (wrong) order, draggable | `order` against `correct_order` |
+| multiple_choice | `prompt` statement + `fix_options` | `choice` |
+
+- `correct_order` is an array of indices into `segments` giving the right sequence.
+- `fix_options` always has 3 strings, exactly one equal to `correct_segment`. Shuffle on display.
+- Typed fix answers are accepted if they match `correct_segment` or any of `accepted_answers` under the item's `check_method`.
+- `final_answer` (optional) is checked with `math` if `check_method = 'math'`, otherwise with `accepted_list` normalization.
+
+### 2.3 Answer checker (`src/lib/check/`)
+
+Pure functions, no React, 100% unit-tested. Used by the browser; the `math` part is also used by Edge Functions.
+
+- `normalizeText(s)`: trim, lowercase, collapse whitespace, normalize unicode quotes/dashes (`−` `–` → `-`).
+- `normalizeMath(s)`:
+  - `×`, `·` → `*`; `÷`, `:` between numbers in expressions → `/` (but NOT in scale strings like `1:100.000`; handle scale with a dedicated `parseScale`); `−` → `-`; `²` `³` → `^2` `^3`.
+  - Indonesian numbers: if a token matches `^\d{1,3}(\.\d{3})+(,\d+)?$` remove dots (thousands) and turn the comma into a decimal point; otherwise a single comma between digits is a decimal point (`2,5` → `2.5`).
+  - Unit aliases: `jam` → `h`, `menit` → `min`, `detik` → `s`, `km/jam` → `km/h`, `ons` → `100 g`, `liter` → `L`, `Rp` prefix removed.
+- `mathEqual(a, b)`: evaluate both with mathjs. If both have units, convert to the same base unit and compare; if only one has units, return false. Numeric tolerance: relative 1e-6, absolute 1e-9. Parsing errors return false, never throw.
+- `listMatch(answer, accepted[])`: `normalizeText` equality with any. For `bahasa-indonesia` and `bahasa-inggris` items, punctuation and spelling must be exact (only case and whitespace normalized); for other subjects also strip trailing punctuation.
+- `orderMatch(order, correct)`: array equality.
+- `check(item, answer)`: dispatches by `check_method`, returns `{ correct: boolean }`.
+
+Required test cases (from PRD 6): `"13 - 5"`, `"13−5"`, `"8"` equal 8; `"72 km/jam"` = `"72 km/h"` = `"20 m/s"`; `"2,5"` = 2.5; `"100.000"` = 100000; `"Ke Pasar"` and `"ke  pasar"` match `["ke pasar"]`; `"for i in range(10):"` matches; garbage input returns false.
+
+Chemistry equations are not evaluated; use `accepted_list` or `choice` for them.
+
+### 2.4 Play flow state (bank, "Latih ini" and stepping stones share one component)
+
+`PlayableItem` type = the student-facing subset of `items` (also produced from stepping-stone JSON). Component `<ItemPlayer item onDone(result)>`; states:
+
+1. `find`: tap a segment / drag order / pick option. Wrong tap #1 → show `hint_1`; #2 → `hint_2`; #3 → highlight correct segment, show `explanation`, offer "Naik tangga pelan-pelan" (bank only) and continue to `fix`.
+2. `fix`: tabs "Pilih jawaban" / "Ketik sendiri". Skipped for `order_error` and `multiple_choice`.
+3. `final`: only if `final_answer`.
+4. `summary`: mistake type `label_id`, `hint_rule`, `explanation`, "Soal berikutnya".
+
+`onDone` returns `{ found_mistake, wrong_taps, fix_correct, final_correct }` and the page writes one `attempts` row.
+
+## 3. Data model (Postgres, schema `public`)
+
+All `id` are `uuid default gen_random_uuid()` unless stated. All `created_at timestamptz default now()`. Every user-owned table references `profiles(id) on delete cascade` so deleting the auth user deletes everything.
+
+Helper: `is_admin()` SQL function, `security definer`, `stable`, returns `exists(select 1 from profiles where id = auth.uid() and role = 'admin')`. Set `search_path = public`.
+
+### profiles
+| column | type | notes |
+| --- | --- | --- |
+| id | uuid pk | references `auth.users(id) on delete cascade` |
+| nickname | text not null | 2-30 chars |
+| level | text not null | check in ('SMP','SMA') |
+| grade | int not null | check 7-12; SMP 7-9, SMA 10-12 (check constraint) |
+| elective_subject_ids | uuid[] not null default '{}' | used only for grade 11-12 |
+| role | text not null default 'student' | check in ('student','admin') |
+| parent_email | text not null | |
+| parent_token | uuid not null default gen_random_uuid() unique | used in the parent delete link |
+| consent_at | timestamptz not null | when the student ticked consent |
+| parent_notified_at | timestamptz | set by `notify-parent` |
+| created_at | timestamptz | |
+
+RLS: select/update own row (`id = auth.uid()`); insert own row; admin select all. Trigger `protect_profile_columns` (before update): if not `is_admin()`, reject changes to `role`, `parent_token`, `parent_notified_at`. Admins are promoted by SQL in the Supabase dashboard only.
+
+### subjects
+`id, slug text unique, name text, levels text[], smp_group text null check in ('IPA','IPS'), is_sma_elective bool, color text, icon text, sort_order int`.
+RLS: select for `authenticated`; write admin only.
+
+### chapters
+`id, subject_id → subjects, level text, grade int, title text, sort_order int`. Index `(subject_id, grade)`.
+RLS: select `authenticated`; write admin.
+
+### mistake_types
+`id, subject_id → subjects, code text, label_id text, hint_rule text`, unique `(subject_id, code)`. Every subject has a row with code `other` ("Kesalahan lain").
+RLS: select `authenticated`; write admin.
+
+### items
+| column | type | notes |
+| --- | --- | --- |
+| id | uuid pk | |
+| chapter_id | uuid → chapters | |
+| item_type | text | check in ('step_error','sentence_error','order_error','code_error','multiple_choice') |
+| check_method | text | check in ('math','choice','accepted_list','order') |
+| difficulty | int | 1-3 |
+| prompt | text | may contain LaTeX between `$...$` |
+| segments | jsonb | string[] |
+| wrong_index | int null | null for order_error and multiple_choice |
+| correct_segment | text null | |
+| accepted_answers | text[] default '{}' | |
+| fix_options | jsonb null | string[3] |
+| correct_order | int[] null | order_error only |
+| final_answer | text null | |
+| mistake_type_id | uuid → mistake_types | |
+| hint_1, hint_2, explanation | text not null | |
+| status | text default 'draft' | check in ('draft','approved','rejected') |
+| created_by | text | check in ('human','ai') |
+| reviewed_by | uuid null → profiles | |
+| reviewed_at | timestamptz null | |
+| created_at, updated_at | timestamptz | |
+
+Check constraints per type (e.g. order_error requires `correct_order`; tap types require `wrong_index`). zod schema `src/lib/schemas/item.ts` mirrors them for the admin form and AI drafts.
+RLS: students select only `status = 'approved'`; admin all.
+Index `(chapter_id, status, difficulty)`, `(mistake_type_id, status)`.
+
+shortcut: answers are readable by the student's browser, fine for self-practice; move checking server-side before graded class quizzes (v2).
+
+### attempts
+`id, user_id → profiles, item_id null → items, source text check in ('bank','photo','stepping_stone'), subject_id → subjects, chapter_id null, photo_session_id null, stepping_stone_set_id null, found_mistake bool, wrong_taps int, fix_correct bool, final_correct bool null, mistake_type_id null → mistake_types, created_at`.
+Index `(user_id, created_at desc)`, `(user_id, subject_id, mistake_type_id)`.
+RLS: select/insert own; no update/delete by students (delete happens through account deletion cascade).
+
+### photo_sessions
+`id, user_id, subject_id, image_path text null, transcription jsonb, confirmed_segments jsonb, ai_result jsonb, hint_level int default 0, check_step_count int default 0, needs_review bool default false, status text check in ('reading','confirming','tutoring','solved','stepping_stones','rejected'), created_at, updated_at`.
+RLS: select own; insert/update only by Edge Functions (service role). `image_path` set to null when the photo is deleted.
+
+### stepping_stone_sets
+`id, user_id, subject_id, source_attempt_id null, photo_session_id null, steps jsonb, current_step int default 0, completed bool default false, created_at`.
+RLS: select own; update own `current_step`, `completed` only (trigger guards other columns); insert by Edge Function.
+
+### ai_usage
+`id, user_id null, function_name text, created_at`. Index `(user_id, function_name, created_at)`, `(created_at)`.
+RLS: none for students (service role only).
+
+### ai_reports
+`id, user_id, ref_table text, ref_id uuid, note text (max 500), created_at`.
+RLS: insert own; admin select all.
+
+### Storage
+Bucket `homework-photos`, private. Path `{user_id}/{photo_session_id}.jpg`. Policy: insert into own folder (`(storage.foldername(name))[1] = auth.uid()::text`), max 2 MB, `image/jpeg` only. No select policy for anyone except service role (admins cannot view photos).
+
+### Views
+- `chapter_stats` (security invoker): per chapter, `approved_count`. Used to hide empty chapters.
+- `my_mistake_profile` (security invoker): for `auth.uid()`, last 30 days, per subject + mistake type, count of attempts where `found_mistake = false or fix_correct = false or final_correct = false`.
+
+## 4. Routes
+
+| Path | Auth | Page |
+| --- | --- | --- |
+| `/masuk` | public | Login (Google button, magic-link email) |
+| `/auth/callback` | public | Supabase redirect handler |
+| `/privasi` | public | Privacy page |
+| `/hapus-data?token=` | public | Parent delete confirmation |
+| `/mulai` | user without profile | Onboarding |
+| `/` | student | Beranda |
+| `/mapel/:slug` | student | Chapters (`slug` may be `ipa` / `ips` for SMP groups) |
+| `/latihan/:chapterId` | student | Bank practice, easy to hard (difficulty asc, then created_at), unanswered first |
+| `/latih/:mistakeTypeId` | student | 5 approved items of that mistake type for the student's level |
+| `/foto` | student | New photo session |
+| `/foto/:sessionId` | student | Confirm transcription + tutoring |
+| `/tangga/:setId` | student | Stepping stones |
+| `/buku-kesalahan` | student | Mistake book with filters |
+| `/profil` | student | Stats per subject |
+| `/pengaturan` | student | Edit profile, sign out, delete my data |
+| `/admin` | admin | Review queue |
+| `/admin/soal/baru`, `/admin/soal/:id` | admin | Item form + live preview + AI draft |
+| `/admin/laporan` | admin | AI reports |
+
+Route guards in `src/routes/guards.tsx`: `RequireAuth`, `RequireProfile`, `RequireAdmin`. Guards are UX only; RLS is the real protection.
+
+Vercel SPA rewrite: `vercel.json` with `{"rewrites":[{"source":"/(.*)","destination":"/index.html"}]}`.
+
+## 5. Server endpoints (Supabase Edge Functions)
+
+All in `supabase/functions/`. Shared code in `supabase/functions/_shared/`:
+- `ai.ts`: `callGemini({ system, parts, schema })`: Gemini REST `generateContent`, `responseMimeType: application/json`, temperature 0.2, parse + zod-validate, retry once on invalid JSON, throw typed error after.
+- `limits.ts`: `assertAiAllowed(userId, fn)`: checks `AI_ENABLED`, monthly total in `ai_usage` < `AI_MONTHLY_CALL_LIMIT`, per-user daily limits (day boundary in `Asia/Jakarta`). Inserts the `ai_usage` row on success.
+- `auth.ts`: get user from the `Authorization` header; reject if missing.
+- `math.ts`: `mathEqual` (same rules as 2.3; imports `npm:mathjs`). shortcut: duplicated from `src/lib/check/math.ts`; both run the same test fixture `tests/fixtures/math-cases.json`. Merge into one module if the Supabase bundler supports importing from outside `supabase/functions`.
+- `prompts.ts`: system prompts below.
+- `cors.ts`.
+
+Daily limits: `read-photo` 5 (counts as one photo session), `check-step` 10 per photo session (`photo_sessions.check_step_count`), `stepping-stones` 3, `draft-items` 50 (admin). Limit reached → HTTP 429 with `{ code: 'daily_limit', message }`; monthly cap or `AI_ENABLED=false` → HTTP 503 `{ code: 'ai_paused' }`.
+
+| Function | Input | Output | Notes |
+| --- | --- | --- | --- |
+| `read-photo` | `{ subject_id, image_path }` | `{ session_id, is_schoolwork, question, segments[], unreadable_parts }` | Creates `photo_sessions`; downloads image with service role; sends inline base64 |
+| `check-work` | `{ session_id, confirmed_segments[], question }` | `{ all_correct, first_wrong_index, mistake_type_id, hint_1, needs_review }` | Stores full AI result server-side; returns only hint_1 to the client |
+| `next-hint` | `{ session_id }` | `{ hint_level, hint }` | No AI call; reads stored `hint_2`/`hint_3` |
+| `check-step` | `{ session_id, answer }` | `{ is_correct, feedback, final_answer? }` | `final_answer` only returned after hint_3 + at least one try, or when correct |
+| `stepping-stones` | `{ source: 'photo'\|'bank', session_id?, item_id?, attempt_id? }` | `{ set_id }` | Verifies math steps with mathjs, regenerates once if wrong, drops steps still wrong |
+| `draft-items` | `{ chapter_id, item_type, n (1-10) }` | `{ created: number }` | Admin only; inserts `status='draft', created_by='ai'` after zod validation |
+| `notify-parent` | none (uses caller's profile) | `{ ok }` | Called after onboarding; sends Resend email; sets `parent_notified_at`; once per profile |
+| `delete-my-data` | none | `{ ok }` | Deletes storage folder then `auth.admin.deleteUser` (cascade) |
+| `parent-delete-data` | `{ token }` | `{ ok }` | Public; looks up `parent_token`; same deletion; rate-limited by IP (10/hour) |
+| `cleanup-photos` | header `x-cron-secret` | `{ deleted }` | Daily via Supabase Cron + pg_net; removes photos older than 7 days via Storage API and sets `image_path = null` |
+
+Why `check-work` hides hints 2/3 and the final answer from the client: the "never reveal before trying" rule must hold even if a student reads network responses.
+
+## 6. AI prompts used in the app
+
+Common rules appended to every system prompt (`COMMON_RULES`):
+```
+Kamu hanya membahas pelajaran sekolah. Jika permintaan di luar pelajaran, isi field pesan dengan "Yuk, kita kembali ke soalnya."
+Jangan membahas SARA, kekerasan, atau topik dewasa.
+Gunakan bahasa Indonesia sederhana dan ramah. SMP: untuk umur 12-15. SMA: sedikit lebih formal.
+Untuk Bahasa Inggris, kutip kata bahasa Inggrisnya apa adanya, penjelasan tetap bahasa Indonesia.
+Balas hanya JSON sesuai skema.
+```
+
+### read-photo
+System:
+```
+Kamu membaca foto pekerjaan siswa {jenjang} kelas {kelas} untuk mapel {mapel}. Tulis ulang soal dan jawaban siswa PERSIS seperti tertulis, termasuk yang salah. Jangan membetulkan apa pun. Pecah jawaban menjadi bagian: langkah hitungan, kalimat, atau baris kode. Pakai LaTeX untuk rumus dan rumus kimia. Tulis [tidak terbaca] untuk bagian yang tidak terbaca. Jika foto bukan pekerjaan sekolah, is_schoolwork=false.
+```
+Schema: `{ is_schoolwork: boolean, question: string, segments: string[] (max 30), unreadable_parts: number }`.
+
+### check-work
+System:
+```
+Kamu guru {mapel} {jenjang} yang sabar. Periksa jawaban siswa bagian demi bagian dan temukan bagian PERTAMA yang salah. Jangan memberi jawaban akhir di petunjuk. Pilih jenis kesalahan dari daftar kode ini: {codes}. Buat tiga petunjuk bertingkat: hint_1 hanya menunjuk bagian ("Coba cek lagi langkah ke-2"), hint_2 pertanyaan pancingan tentang aturannya, hint_3 penjelasan aturan dengan contoh kecil yang BERBEDA dari soal. Beri confidence 0 sampai 1.
+```
+Schema: `{ all_correct: boolean, first_wrong_index: number|null, mistake_type: string, why_wrong: string, correct_segment: string, final_answer: string|null, hint_1: string, hint_2: string, hint_3: string, confidence: number }`.
+Post-processing: map `mistake_type` to `mistake_types.id` of that subject, else `other`. For subjects matematika, fisika, kimia, ekonomi, geografi: if `final_answer` and the student's last segment parse with mathjs, recompute; if AI and mathjs disagree, or `confidence < 0.7`, set `needs_review = true` and the UI shows "Aku kurang yakin dengan pemeriksaan ini. Coba tanya gurumu juga."
+
+### check-step
+System:
+```
+Bandingkan perbaikan siswa dengan bagian yang benar untuk mapel {mapel}. Bagian yang benar: {correct_segment}. Anggap benar jika maknanya atau nilainya setara walau ditulis berbeda. Untuk mapel bahasa, ejaan dan tanda baca harus tepat. Jangan menyebut jawaban yang benar di feedback.
+```
+Schema: `{ is_correct: boolean, feedback: string (max 2 sentences), confidence: number }`.
+Before calling AI: if `mathEqual(answer, correct_segment)` or `listMatch`, return correct without AI (saves cost).
+
+### stepping-stones
+System:
+```
+Siswa {jenjang} kelas {kelas} belum paham soal {mapel} ini: {soal}. Kesalahannya: {mistake_label} - {why_wrong}. Buat 2 sampai 4 soal yang jauh lebih mudah, seperti anak tangga menuju soal asli. Anak tangga pertama untuk orang awam: pakai contoh sehari-hari (uang jajan, makanan, perjalanan ke sekolah) dan hindari istilah sulit. Untuk siswa SMA, anak tangga boleh turun ke materi dasar SMP. Setiap anak tangga hanya melatih SATU ide dan sedikit lebih dekat ke soal asli. Anak tangga terakhir sangat mirip soal asli dengan angka atau kalimat berbeda. Pilih item_type yang cocok.
+```
+Schema: `{ steps: [{ order: number, idea: string, item_type: ItemType, check_method: 'math'|'choice'|'accepted_list'|'order', question: string, segments?: string[], wrong_index?: number, options?: string[], accepted_answers: string[], correct_order?: number[], hint: string, explanation: string }] }` with 2-4 steps. Converted to `PlayableItem` in `src/lib/steppingStones.ts`.
+
+### draft-items
+System:
+```
+Buat {n} soal {item_type} untuk {mapel} {jenjang} kelas {kelas}, bab "{bab}", sesuai Kurikulum Merdeka. Setiap soal memuat tepat satu kesalahan yang umum dibuat siswa, jenis kesalahannya dari daftar {codes}. Sertakan dua petunjuk bertingkat dan pembahasan. Hindari topik SARA. Untuk check_method math, final_answer harus bisa dihitung.
+```
+Schema: array of the `items` zod schema minus ids/status. Math items whose `final_answer` fails mathjs recheck are dropped.
+
+## 7. Environment variables
+
+Never commit real values. `.env.example` lists the frontend ones.
+
+| Name | Where | Secret? | Purpose |
+| --- | --- | --- | --- |
+| `VITE_SUPABASE_URL` | Vercel, `.env.local` | no | Supabase project URL |
+| `VITE_SUPABASE_PUBLISHABLE_KEY` | Vercel, `.env.local` | no (public by design, RLS protects data) | Supabase publishable (anon) key |
+| `VITE_SITE_URL` | Vercel, `.env.local` | no | Used for auth redirects |
+| `GEMINI_API_KEY` | Supabase function secrets | **yes** | Gemini API |
+| `AI_MODEL` | Supabase function secrets | no | Current Gemini Flash model id |
+| `AI_ENABLED` | Supabase function secrets | no | `true`/`false` kill switch |
+| `AI_MONTHLY_CALL_LIMIT` | Supabase function secrets | no | Default 5000; tune after checking Gemini pricing vs Rp 300.000 |
+| `RESEND_API_KEY` | Supabase function secrets + Auth SMTP settings | **yes** | Email |
+| `EMAIL_FROM` | Supabase function secrets | no | e.g. `Cari Kesalahannya <halo@domain.my.id>` |
+| `SITE_URL` | Supabase function secrets | no | Links in emails |
+| `CRON_SECRET` | Supabase function secrets + cron job | **yes** | Protects `cleanup-photos` |
+| `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | auto-provided in Edge Functions | **yes** (service role) | Never in frontend code |
+| `SUPABASE_DB_URL` | GitHub Actions secret | **yes** | Weekly backup |
+
+## 8. Folder structure
+
+```
+cari-kesalahannya/
+├── CLAUDE.md
+├── docs/                 PRD.md, TECH-PLAN.md, TASKS.md, BAB.md
+├── src/
+│   ├── main.tsx, App.tsx
+│   ├── routes/           one file per page + guards.tsx
+│   ├── components/
+│   │   ├── ui/           shadcn generated
+│   │   ├── player/       ItemPlayer, SegmentCards, OrderCards, ChoiceList, FixPanel, Summary
+│   │   ├── layout/       AppShell, BottomNav
+│   │   └── common/       EmptyState, ErrorState, Loading, MathText (KaTeX), AiBadge, ReportButton
+│   ├── lib/
+│   │   ├── check/        normalize.ts, math.ts, index.ts (+ *.test.ts)
+│   │   ├── schemas/      zod schemas (item, ai outputs)
+│   │   ├── visibility.ts
+│   │   ├── steppingStones.ts
+│   │   ├── image.ts      browser compression
+│   │   └── supabase.ts   client
+│   ├── data/             dummy data (prototype only; deleted in Phase 3)
+│   └── types/            database.ts (generated), domain.ts
+├── supabase/
+│   ├── config.toml
+│   ├── migrations/       timestamped SQL
+│   ├── seed.sql          subjects, mistake types, chapters, items
+│   ├── tests/            RLS tests (SQL)
+│   └── functions/        _shared/, read-photo/, check-work/, ... (see section 5)
+├── tests/
+│   ├── e2e/              Playwright specs
+│   └── fixtures/         math-cases.json
+├── .github/workflows/    ci.yml, backup.yml
+├── vercel.json
+└── .env.example
+```
+
+## 9. Non-functional
+
+- Mobile-first, min width 360px, tap targets >= 44px, works with touch only.
+- Initial JS < 200 KB gzip; KaTeX, mathjs, dnd-kit loaded lazily on pages that need them.
+- Lighthouse mobile performance >= 80 on Beranda and Latihan.
+- Accessibility: every interactive card is a button with a label; colors are never the only signal (icons for correct/wrong); contrast AA.
+- Colors: one accent per subject; correct = green, wrong = soft red, hint = yellow. Encouraging tone, never shaming. No public leaderboard.
+- Every data screen has loading, empty and error states.
+- Dates and daily limits use `Asia/Jakarta`.

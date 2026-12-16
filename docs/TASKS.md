@@ -1,0 +1,445 @@
+# Tasks: Cari Kesalahannya (versi pertama)
+
+How to use: send Claude Code one task per message, e.g. `Kerjakan T-02 dari docs/TASKS.md`. Tasks marked **Owner: user** are done by you (Claude Code can guide you). Tick `[x]` when done. Never renumber finished tasks; new tasks get new IDs at the end of their phase.
+
+Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integration · 5 Testing & polish · 6 Deploy
+
+---
+
+## Phase 0 Setup
+
+### T-01 Siapkan akun GitHub dan Vercel
+- [ ] status
+- Phase: 0 Setup · Depends on: — · Feature: — · **Owner: user**
+- Goal: Have the repo and a Vercel account ready.
+- Do (Indonesian, click by click):
+  1. Pastikan repo GitHub `cari-kesalahannya` sudah ada dan berisi folder `docs/` dan `CLAUDE.md`.
+  2. Buka https://vercel.com → **Sign Up** → **Continue with GitHub** → izinkan.
+  3. Di Vercel, pilih paket **Hobby** (gratis).
+- Done when: repo exists with docs; Vercel account linked to GitHub.
+- How to check (for the user): Anda bisa membuka repo di GitHub dan masuk ke dashboard Vercel.
+
+### T-02 Buat kerangka proyek
+- [ ] status
+- Phase: 0 Setup · Depends on: T-01 · Feature: —
+- Goal: Empty Vite + React + TS app with tooling, runnable and buildable.
+- Do:
+  1. Scaffold Vite React-TS in the repo root (keep `docs/`, `CLAUDE.md`).
+  2. Add Tailwind CSS, shadcn/ui (init + `button`, `card`, `input`, `tabs`, `dialog`, `badge`, `progress`, `checkbox`, `select`, `toast`), react-router, zod.
+  3. ESLint + Prettier, `npm run lint`, `npm run typecheck`, Vitest with one sample test, `npm test`.
+  4. Path alias `@/` → `src/`.
+  5. `vercel.json` SPA rewrite (TECH-PLAN §4). `.env.example` with the three `VITE_` vars. `.gitignore` includes `.env*` except `.env.example`.
+  6. Placeholder page "Cari Kesalahannya — segera hadir" with Indonesian `<html lang="id">`, viewport meta, app title.
+  7. GitHub Actions `ci.yml`: install, lint, typecheck, test, build on every push.
+  8. Fill the Commands section of `CLAUDE.md` if any differ.
+- Done when: `npm run dev`, `npm run build`, `npm test`, `npm run lint` all succeed; CI green.
+- How to check (for the user): di tab **Actions** di GitHub, tanda centang hijau muncul.
+
+### T-03 Deploy pertama ke Vercel
+- [ ] status
+- Phase: 0 Setup · Depends on: T-02 · Feature: — · **Owner: user**
+- Goal: The empty app is live, so deploy problems show up early.
+- Do (click by click):
+  1. Vercel → **Add New… → Project** → pilih repo `cari-kesalahannya` → **Import**.
+  2. Framework terdeteksi **Vite**. Biarkan pengaturan lain → **Deploy**.
+  3. Setelah selesai, buka **Settings → Domains**, ubah alamat menjadi `cari-kesalahannya.vercel.app` (atau nama mirip yang tersedia). Catat alamatnya.
+- Done when: the placeholder page opens at the Vercel URL on a phone.
+- How to check (for the user): buka alamat Vercel di HP, terlihat tulisan "segera hadir".
+
+---
+
+## Phase 1 Prototype (dummy data, no backend)
+
+### T-04 Kerangka tampilan dan data contoh
+- [ ] status
+- Phase: 1 Prototype · Depends on: T-02 · Feature: F-03, F-04
+- Goal: App shell with navigation and realistic dummy data for every page.
+- Do:
+  1. `AppShell` with top bar + bottom nav (Beranda, Buku Kesalahan, Profil), max-width 480px centered on desktop.
+  2. Create all routes from TECH-PLAN §4 as placeholder pages with Indonesian titles; admin routes reachable via a temporary dev toggle.
+  3. `src/types/domain.ts`: types for Subject, Chapter, MistakeType, Item, PlayableItem, Attempt, Profile matching TECH-PLAN §3.
+  4. `src/data/`: 10 subjects (with colors/icons), 2 chapters per subject per level, mistake types, and the 10 example items from the original plan (TECH-PLAN §2.2 rules), plus a dummy profile switchable between SMP 8, SMA 10, SMA 11 (Fisika + Ekonomi).
+  5. Subject accent colors as Tailwind theme tokens; success/error/hint colors.
+- Done when: every route renders; build passes.
+- How to check (for the user): buka app, tekan semua menu bawah; tidak ada halaman kosong atau error.
+
+### T-05 Prototipe masuk, data awal, beranda, mapel
+- [ ] status
+- Phase: 1 Prototype · Depends on: T-04 · Feature: F-01, F-02, F-03
+- Goal: Clickable login, onboarding, home and chapter list using dummy data.
+- Do:
+  1. `/masuk`: Google button + email field (fake success → `/mulai`).
+  2. `/mulai`: nickname, level, grade (filtered by level), elective picker for grade 11-12 (min 1), parent email (zod email), consent checkbox; validation messages in Indonesian. Save to localStorage.
+  3. `src/lib/visibility.ts` + unit tests implementing TECH-PLAN §2.1 (SMP groups IPA/IPS, SMA 10 all, SMA 11-12 required + electives, empty-subject rule).
+  4. `/` Beranda: greeting, subject tiles, "Foto PR-ku" button, mistake card with empty state "Belum ada data. Yuk mulai latihan!".
+  5. `/mapel/:slug`: chapters for the grade with progress bar; discipline label for IPA/IPS.
+- Done when: PRD 6 criteria for F-03 hold with dummy data; visibility tests pass.
+- How to check (for the user): isi data awal sebagai siswa SMP kelas 8, lihat 6 kotak mapel. Ulangi sebagai SMA kelas 11 dengan pilihan Fisika dan Ekonomi, lihat hanya 5 mapel.
+
+### T-06 Pemeriksa jawaban otomatis
+- [ ] status
+- Phase: 1 Prototype · Depends on: T-04 · Feature: F-04
+- Goal: Pure, tested answer-checking library.
+- Do:
+  1. Install mathjs. Implement `src/lib/check/` exactly as TECH-PLAN §2.3.
+  2. `tests/fixtures/math-cases.json` with all required cases + 20 more (fractions, negative numbers, units of speed/mass/length, percent, Indonesian decimals, garbage input).
+  3. Vitest tests for every function; `check()` dispatch test per check method.
+- Done when: all tests pass; no function throws on bad input.
+- How to check (for the user): Claude Code menunjukkan daftar tes yang lulus, termasuk "13−5 = 8", "72 km/jam = 20 m/s", dan "ke  pasar".
+
+### T-07 Layar latihan: soal ketuk bagian yang salah
+- [ ] status
+- Phase: 1 Prototype · Depends on: T-06 · Feature: F-04
+- Goal: `ItemPlayer` works for step_error, sentence_error, code_error.
+- Do:
+  1. `src/components/player/` per TECH-PLAN §2.4: SegmentCards (monospace for code), hint flow (hint_1, hint_2, reveal + explanation), FixPanel tabs ("Pilih jawaban" shuffled 3 options / "Ketik sendiri" checked with `check()`), final answer step, Summary.
+  2. `MathText` component rendering `$...$` with lazy KaTeX.
+  3. `/latihan/:chapterId` plays dummy items easy→hard; "Soal berikutnya"; end screen "Bab selesai!".
+  4. After the 3rd wrong tap show the button "Naik tangga pelan-pelan" (links to dummy `/tangga/demo`).
+- Done when: the 3 tap types can be completed on a 360px viewport; `onDone` returns the result object.
+- How to check (for the user): buka Matematika → bab pertama. Ketuk bagian yang salah, perbaiki dengan mengetik "2x = 13 - 5", isi jawaban 4, lihat ringkasan. Coba juga soal Bahasa Indonesia "kepasar".
+
+### T-08 Layar latihan: soal urutan dan pilihan ganda
+- [ ] status
+- Phase: 1 Prototype · Depends on: T-07 · Feature: F-04
+- Goal: `ItemPlayer` supports order_error and multiple_choice.
+- Do:
+  1. Install dnd-kit; `OrderCards` with touch + pointer sensors, plus up/down buttons for accessibility; "Periksa urutan" button.
+  2. `ChoiceList` for multiple_choice.
+  3. Same hint flow as T-07 (wrong check counts as wrong tap).
+- Done when: all 5 item types finish end to end on 360px, including drag with a finger (Playwright touch emulation or manual).
+- How to check (for the user): di HP, buka Biologi (SMP lewat IPA) dan seret kartu "usus halus" ke atas "usus besar". Coba soal Sosiologi pilihan ganda sebagai siswa SMA.
+
+### T-09 Prototipe foto PR dan batu loncatan
+- [ ] status
+- Phase: 1 Prototype · Depends on: T-08 · Feature: F-05, F-06
+- Goal: Clickable photo flow and staircase with fake AI responses.
+- Do:
+  1. `/foto`: subject picker (allowed subjects only), photo tip text, `<input type="file" accept="image/*" capture="environment">`, preview.
+  2. `src/lib/image.ts`: compress to max 1600px JPEG 0.8 via canvas (also strips EXIF); unit-test the size math.
+  3. `/foto/:sessionId` with fake data: editable segment list "Ini yang aku baca dari fotomu. Sudah benar?", "Benar, periksa", then hint flow with answer box, "Minta petunjuk lagi", "Aku belum paham", "Aku kurang yakin" banner variant, `AiBadge` + `ReportButton` (fake).
+  4. `/tangga/:setId`: staircase progress (Anak tangga 1, 2, 3 … Soal asli) reusing `ItemPlayer`; wrong twice → explanation + retry; end → "Sekarang coba lagi soal awalmu!".
+- Done when: the whole flow can be clicked through with fake data.
+- How to check (for the user): tekan "Foto PR-ku", pilih Matematika, ambil foto apa saja, lalu ikuti petunjuk sampai tangga dan kembali ke soal awal.
+
+### T-10 Prototipe profil, buku kesalahan, pengaturan, privasi, admin
+- [ ] status
+- Phase: 1 Prototype · Depends on: T-08 · Feature: F-07, F-08, F-09, F-10
+- Goal: Remaining MVP pages clickable with dummy data.
+- Do:
+  1. `/profil`: totals and accuracy per subject.
+  2. Beranda mistake card with dummy top-3 per subject + "Latih ini" → `/latih/:mistakeTypeId`.
+  3. `/buku-kesalahan` with filters (subject, chapter, mistake type) and empty state.
+  4. `/pengaturan`: edit fields, sign out, "Hapus semua dataku" with confirm dialog (type "HAPUS").
+  5. `/privasi`: draft Indonesian privacy text (what is stored, why, how long: photos 7 days; parent rights; contact email placeholder).
+  6. `/hapus-data`: parent confirmation page.
+  7. Admin: queue table with filters, item form for every item_type with live `ItemPlayer` preview, "Buat draf dengan AI" button (disabled), reports list.
+- Done when: all pages render with loading/empty/error variants (toggle in dev).
+- How to check (for the user): buka Profil, Buku Kesalahan, Pengaturan, dan halaman Admin; buat soal contoh di form admin dan lihat pratinjaunya.
+
+### T-11 Coba prototipe di HP dan setujui
+- [ ] status
+- Phase: 1 Prototype · Depends on: T-05, T-07, T-08, T-09, T-10 · Feature: — · **Owner: user**
+- Goal: You approve the look and flow before backend work.
+- Do:
+  1. Push sudah otomatis ter-deploy ke Vercel. Buka alamatnya di HP murah (kalau ada).
+  2. Coba satu soal dari setiap mapel sebagai SMP dan sebagai SMA.
+  3. Tulis daftar perubahan, satu masalah per baris, lalu kirim ke Claude Code satu per pesan.
+- Done when: you say "prototipe disetujui".
+- How to check (for the user): semua halaman sudah Anda coba dan perubahannya sudah dikerjakan.
+
+---
+
+## Phase 2 Backend
+
+### T-12 Buat project Supabase
+- [ ] status
+- Phase: 2 Backend · Depends on: T-11 · Feature: — · **Owner: user**
+- Goal: A Supabase project exists and the app knows its address.
+- Do (click by click):
+  1. Buka https://supabase.com → **Start your project** → masuk dengan GitHub.
+  2. **New project**: nama `cari-kesalahannya`, region **Southeast Asia (Singapore)**, buat kata sandi database yang kuat dan simpan di pengelola kata sandi.
+  3. Tunggu selesai. Buka **Project Settings → API**. Salin **Project URL** dan **publishable key** (atau **anon key**).
+  4. Di Vercel → project → **Settings → Environment Variables**: tambahkan `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`, `VITE_SITE_URL` (alamat Vercel Anda).
+  5. Kirim **Project URL** dan **project ref** (bagian acak di URL) ke Claude Code. Jangan kirim kata sandi database atau service role key di chat.
+- Done when: env vars set in Vercel; Claude Code has the URL and project ref.
+- How to check (for the user): dashboard Supabase menampilkan project berstatus hijau.
+
+### T-13 Skema database
+- [ ] status
+- Phase: 2 Backend · Depends on: T-12 · Feature: F-01–F-10
+- Goal: All tables, constraints, indexes and views from TECH-PLAN §3 as migrations.
+- Do:
+  1. Add Supabase CLI (`supabase init`), link to the project ref.
+  2. Migration `..._schema.sql`: tables profiles, subjects, chapters, mistake_types, items, attempts, photo_sessions, stepping_stone_sets, ai_usage, ai_reports, with all checks, FKs (`on delete cascade` to profiles), indexes, `updated_at` triggers.
+  3. Views `chapter_stats`, `my_mistake_profile` (security invoker).
+  4. Generate `src/types/database.ts`.
+  5. Apply to the remote project (`supabase db push`); ask the user to run it if the CLI cannot log in from this environment.
+- Done when: migrations apply cleanly to a fresh local DB and to the project; types generated.
+- How to check (for the user): di Supabase → **Table Editor**, tabel-tabel baru terlihat.
+
+### T-14 Aturan akses data (RLS) dan admin
+- [ ] status
+- Phase: 2 Backend · Depends on: T-13 · Feature: F-08, F-09, F-10
+- Goal: Students only reach their own data; admins manage content; nobody can promote themselves.
+- Do:
+  1. Migration: `is_admin()`, RLS enabled on every table, policies per TECH-PLAN §3, `protect_profile_columns` trigger, stepping_stone_sets column guard.
+  2. Storage bucket `homework-photos` (private, 2 MB, image/jpeg) + insert policy for own folder only.
+  3. `supabase/tests/rls.sql` (pgTAP or plain SQL with `set local role` + `request.jwt.claims`): student A cannot read B's attempts/photo_sessions; student cannot read draft items; student cannot update own role; non-admin cannot insert items; anon reads nothing.
+  4. Add RLS test run to CI if a local Supabase can run there; otherwise document the manual command.
+- Done when: all RLS tests pass.
+- How to check (for the user): Claude Code menunjukkan hasil tes "siswa A tidak bisa melihat data siswa B" lulus.
+
+### T-15 Daftar bab dan jenis kesalahan
+- [ ] status
+- Phase: 2 Backend · Depends on: T-13 · Feature: F-03, F-07
+- Goal: Seed subjects, mistake types and chapters, and give the user a readable chapter list to review.
+- Do:
+  1. `docs/BAB.md`: for each subject and grade (7-12), chapters based on Kurikulum Merdeka Capaian Pembelajaran (Fase D for SMP, Fase E for grade 10, Fase F for 11-12). Mark 3 "prioritas" chapters per subject per level (most often tested). Write in Indonesian, as a table.
+  2. Mistake types per subject (from the original plan table) with `label_id` and one-sentence `hint_rule`, plus `other`.
+  3. `supabase/seed.sql`: subjects (TECH-PLAN §2.1), mistake types, chapters from BAB.md.
+- Done when: seed runs on a fresh DB; BAB.md readable.
+- How to check (for the user): buka `docs/BAB.md` di GitHub, periksa judul bab bersama guru, kirim koreksi ke Claude Code.
+
+### T-16 Soal awal di bank soal
+- [ ] status
+- Phase: 2 Backend · Depends on: T-15 · Feature: F-04
+- Goal: Starter items so the app is not empty.
+- Do:
+  1. Add to seed the 10 example items from the original plan as `status='approved', created_by='human'`.
+  2. Add ~85 more items (5 per subject per level total, every item_type covered, priority chapters first) as `status='draft', created_by='ai'` — they need admin approval (T-22).
+  3. Validate every seeded item with the zod item schema and the checker (math items: `final_answer` must pass `mathEqual` against a recomputation where possible) in a Vitest test that parses seed data from a shared JSON file `supabase/seed/items.json`.
+- Done when: seed runs; validation test passes.
+- How to check (for the user): di Supabase **Table Editor → items**, ada 10 soal "approved" dan sisanya "draft".
+
+### T-17 Siapkan login Google
+- [ ] status
+- Phase: 2 Backend · Depends on: T-12 · Feature: F-01 · **Owner: user**
+- Goal: Google sign-in is configured.
+- Do (click by click; Claude Code can walk you through each screen):
+  1. Buka https://console.cloud.google.com → buat project `cari-kesalahannya`.
+  2. **APIs & Services → OAuth consent screen**: tipe **External**, nama app, email Anda, simpan.
+  3. **Credentials → Create credentials → OAuth client ID** → **Web application**. Di **Authorized redirect URIs** tempel alamat callback dari Supabase (**Authentication → Sign In / Providers → Google**, ada tulisan *Callback URL*).
+  4. Salin **Client ID** dan **Client secret** ke Supabase **Authentication → Providers → Google** → aktifkan → simpan.
+  5. Supabase **Authentication → URL Configuration**: Site URL = alamat Vercel; tambahkan `http://localhost:5173/**` dan alamat Vercel + `/**` ke Redirect URLs.
+- Done when: Google provider enabled in Supabase.
+- How to check (for the user): di Supabase, Google berstatus **Enabled**.
+
+### T-18 Login sungguhan dan data awal tersimpan
+- [ ] status
+- Phase: 2 Backend · Depends on: T-14, T-17 · Feature: F-01, F-02
+- Goal: Real auth, profile saved, guards active.
+- Do:
+  1. `src/lib/supabase.ts` client; auth context with session listener.
+  2. `/masuk`: Google OAuth + magic link (`signInWithOtp`, redirect `/auth/callback`). Note: until T-27, magic-link email only reaches Supabase team member addresses.
+  3. `/mulai` inserts the `profiles` row (`consent_at = now()`); redirects to `/`.
+  4. Guards `RequireAuth`, `RequireProfile`, `RequireAdmin` (reads `role`). Remove the dev admin toggle.
+  5. Sign out in `/pengaturan`.
+- Done when: PRD 6 F-01 and F-02 criteria (except parent email delivery) pass.
+- How to check (for the user): masuk dengan Google di HP, isi data awal, keluar, masuk lagi → langsung ke Beranda.
+
+### T-19 Jadikan Anda admin
+- [ ] status
+- Phase: 2 Backend · Depends on: T-18 · Feature: F-09 · **Owner: user**
+- Goal: Your account (and later 1-2 teachers) has the admin role.
+- Do:
+  1. Masuk ke app sekali dengan akun Anda dan isi data awal.
+  2. Supabase → **SQL Editor** → jalankan (ganti email): `update profiles set role = 'admin' where id = (select id from auth.users where email = 'email-anda@contoh.com');`
+  3. Ulangi untuk guru setelah mereka mendaftar.
+- Done when: your profile row shows `admin`.
+- How to check (for the user): menu Admin muncul di app.
+
+---
+
+## Phase 3 Frontend wiring
+
+### T-20 Beranda dan mapel dari database
+- [ ] status
+- Phase: 3 Frontend wiring · Depends on: T-16, T-18 · Feature: F-03
+- Goal: Subjects and chapters come from Supabase.
+- Do:
+  1. Data hooks (`useSubjects`, `useChapters`) with loading/empty/error states.
+  2. Use `visibility.ts` + `chapter_stats` to hide empty chapters and show "Soal sedang disiapkan."
+  3. Chapter progress = distinct approved items with an attempt by this user / approved count.
+- Done when: F-03 criteria pass with real data.
+- How to check (for the user): sebagai siswa SMP, buka Matematika: hanya bab yang punya soal disetujui yang muncul.
+
+### T-21 Latihan bank soal tersimpan ke riwayat
+- [ ] status
+- Phase: 3 Frontend wiring · Depends on: T-20 · Feature: F-04, F-08
+- Goal: Practice uses real items and saves attempts.
+- Do:
+  1. `/latihan/:chapterId`: load approved items, unanswered first, then difficulty asc.
+  2. Insert one `attempts` row per finished item (`source='bank'`, mistake type from the item).
+  3. Error state if saving fails, with "Coba lagi" (do not lose the result: retry from memory).
+- Done when: attempts appear in the table after playing; F-04 criteria pass.
+- How to check (for the user): kerjakan 3 soal, lalu buka Supabase **Table Editor → attempts**: ada 3 baris baru.
+
+### T-22 Halaman admin sungguhan
+- [ ] status
+- Phase: 3 Frontend wiring · Depends on: T-19, T-16 · Feature: F-09
+- Goal: Admins can approve, edit, reject and create items.
+- Do:
+  1. Queue: drafts with filters (subject, level, item_type, created_by); Approve sets `status, reviewed_by, reviewed_at`; Reject sets `rejected`.
+  2. Form: create/edit with the zod item schema; live `ItemPlayer` preview; mistake type dropdown filtered by subject.
+  3. Reports list (`ai_reports`) with link to the related item/session id.
+- Done when: F-09 criteria pass (AI draft button comes in T-26).
+- How to check (for the user): setujui 3 soal draf di Admin, lalu sebagai siswa soal itu muncul di babnya.
+
+### T-23 Profil, buku kesalahan, dan "Latih ini"
+- [ ] status
+- Phase: 3 Frontend wiring · Depends on: T-21 · Feature: F-07, F-08
+- Goal: Stats, mistake book and weakness practice from real data.
+- Do:
+  1. `/profil`: totals + accuracy per subject from attempts.
+  2. Beranda card from `my_mistake_profile`: top 3 per subject (subjects with data only), "Latih ini".
+  3. `/latih/:mistakeTypeId`: up to 5 approved items with that mistake type for the student's level; message "Belum ada soal untuk jenis kesalahan ini." if none.
+  4. `/buku-kesalahan`: wrong attempts (all sources) with question, wrong part, correct part, explanation; filters.
+  5. Delete `src/data/` dummy data that is no longer used.
+- Done when: F-07 and F-08 criteria pass.
+- How to check (for the user): salah 3 kali di soal konversi satuan Fisika, lalu lihat "Lupa konversi satuan" di urutan teratas kartu Beranda.
+
+---
+
+## Phase 4 Integration
+
+### T-24 Kunci API Gemini
+- [ ] status
+- Phase: 4 Integration · Depends on: T-12 · Feature: F-05, F-06, F-09 · **Owner: user**
+- Goal: The app can call Gemini, with a spending cap.
+- Do (click by click):
+  1. Buka https://aistudio.google.com → masuk → **Get API key** → **Create API key** → pilih project `cari-kesalahannya`.
+  2. Aktifkan penagihan (billing) di Google Cloud untuk project itu, lalu buat **Budget alert** sebesar Rp 300.000/bulan (**Billing → Budgets & alerts**).
+  3. Di halaman harga Gemini, catat nama model Flash terbaru dan harganya. Kirim nama model ke Claude Code.
+  4. Supabase → **Edge Functions → Secrets**: tambahkan `GEMINI_API_KEY` (kunci tadi), `AI_MODEL` (nama model), `AI_ENABLED` = `true`, `AI_MONTHLY_CALL_LIMIT` = `5000`.
+  5. Jangan tempel kunci API di chat.
+- Done when: secrets set in Supabase.
+- How to check (for the user): di Supabase **Edge Functions → Secrets**, keempat nama itu terlihat.
+
+### T-25 Foto PR: baca foto dan konfirmasi
+- [ ] status
+- Phase: 4 Integration · Depends on: T-24, T-21 · Feature: F-05, F-10
+- Goal: Real photo upload and AI transcription with daily limit.
+- Do:
+  1. `_shared/` modules: `ai.ts`, `limits.ts`, `auth.ts`, `cors.ts`, `prompts.ts` (TECH-PLAN §5-6), with Deno unit tests for `limits.ts` (mock DB) and JSON validation/retry.
+  2. Edge Function `read-photo`; upload compressed photo to `homework-photos/{user_id}/{session_id}.jpg` from the browser, then call the function.
+  3. Wire `/foto` and `/foto/:sessionId` confirm step; non-schoolwork → polite refusal; daily limit and `ai_paused` messages.
+  4. `ReportButton` writes to `ai_reports`.
+- Done when: a real photo is transcribed and editable; 6th photo of the day blocked; no API key in browser network traffic.
+- How to check (for the user): foto PR matematika sungguhan, lihat hasil bacaannya, betulkan satu angka. Coba foto benda lain: muncul penolakan sopan.
+
+### T-26 Foto PR: periksa dan petunjuk bertingkat
+- [ ] status
+- Phase: 4 Integration · Depends on: T-25 · Feature: F-05
+- Goal: AI finds the first mistake and tutors without revealing the answer.
+- Do:
+  1. Edge Functions `check-work`, `next-hint`, `check-step` per TECH-PLAN §5-6 (hints 2-3 and final answer stay server-side; local `mathEqual`/`listMatch` before AI in `check-step`; 10 checks per session).
+  2. `_shared/math.ts` + run `tests/fixtures/math-cases.json` in a Deno test.
+  3. `needs_review` banner. Save `attempts` with `source='photo'`.
+  4. Also wire the admin "Buat draf dengan AI" button to a new `draft-items` function (same shared code).
+- Done when: PRD 6 F-05 criteria (math, English, biology, informatics examples) pass using real photos or typed transcriptions; admin AI drafts land as drafts.
+- How to check (for the user): foto "2x + 5 = 13, 2x = 18, x = 9" tulisan tangan. App menunjuk langkah 1 dan tidak menyebut angka 4 sebelum Anda mencoba.
+
+### T-27 Email: domain dan Resend
+- [ ] status
+- Phase: 4 Integration · Depends on: T-18 · Feature: F-01, F-02, F-10 · **Owner: user**
+- Goal: The app can email anyone (magic links, parent notices).
+- Do (click by click):
+  1. Beli domain murah, misalnya `.my.id` (sekitar Rp 15.000–30.000/tahun) di registrar Indonesia mana pun.
+  2. Buka https://resend.com → daftar → **Domains → Add Domain** → masukkan domain → salin catatan DNS yang diberikan ke pengaturan DNS di registrar → tunggu status **Verified**.
+  3. Resend → **API Keys → Create** → salin.
+  4. Supabase **Authentication → Emails → SMTP Settings** → aktifkan custom SMTP: host `smtp.resend.com`, port `465`, user `resend`, password = API key, sender `halo@domain-anda`.
+  5. Supabase **Edge Functions → Secrets**: `RESEND_API_KEY`, `EMAIL_FROM` (`Cari Kesalahannya <halo@domain-anda>`), `SITE_URL` (alamat Vercel).
+- Done when: domain verified; SMTP saved; secrets set.
+- How to check (for the user): masuk ke app dengan link email memakai alamat email lain (misalnya email keluarga): emailnya sampai.
+
+### T-28 Email orang tua, hapus data, dan hapus foto otomatis
+- [ ] status
+- Phase: 4 Integration · Depends on: T-27, T-25 · Feature: F-02, F-10
+- Goal: Parent notice, both deletion paths, and the 7-day photo cleanup.
+- Do:
+  1. `notify-parent`: Indonesian email (who signed up by nickname, what data is stored, link `/privasi`, link `/hapus-data?token=...`); called once after onboarding; failure shows a retry banner on Beranda, does not block the student.
+  2. `delete-my-data` and `parent-delete-data` (TECH-PLAN §5), wired to `/pengaturan` and `/hapus-data`.
+  3. `cleanup-photos` + Supabase Cron daily at 03:00 WIB via pg_net with `x-cron-secret`; ask the user to add `CRON_SECRET` in Secrets.
+  4. Finalize `/privasi` text with the real contact email and the 7-day photo rule.
+- Done when: F-02 parent email and F-10 deletion/cleanup criteria pass (cleanup tested by temporarily back-dating a session).
+- How to check (for the user): daftar akun uji dengan email orang tua = email Anda; email masuk; klik link hapus; akun uji hilang dan tidak bisa masuk lagi dengan riwayat lama.
+
+### T-29 Soal batu loncatan dari AI
+- [ ] status
+- Phase: 4 Integration · Depends on: T-26 · Feature: F-06
+- Goal: Real stepping-stone sets from photo and bank flows.
+- Do:
+  1. Edge Function `stepping-stones` (TECH-PLAN §5-6): mathjs verification, regenerate once, drop still-wrong steps; if fewer than 2 valid steps remain, return an error and the UI shows the explanation instead.
+  2. `src/lib/steppingStones.ts` converts steps to `PlayableItem` (unit-tested).
+  3. Triggers: photo flow after hint_3 + "Aku belum paham" or 2 failed fixes; bank after 3rd wrong tap.
+  4. `/tangga/:setId` persists `current_step`/`completed`; attempts with `source='stepping_stone'`; return to the original item or photo session at the end. `AiBadge` + `ReportButton` on every step.
+- Done when: PRD 6 F-06 criteria pass; 4th set in a day blocked.
+- How to check (for the user): di soal 2x + 5 = 13, salah 3 kali, tekan "Naik tangga pelan-pelan": anak tangga pertama berupa cerita sehari-hari, dan di akhir Anda kembali ke soal awal.
+
+---
+
+## Phase 5 Testing & polish
+
+### T-30 Tes otomatis kriteria diterima
+- [ ] status
+- Phase: 5 Testing & polish · Depends on: T-29, T-28, T-23, T-22 · Feature: all MVP
+- Goal: Playwright covers PRD section 6 for non-AI flows; AI flows have mocked tests.
+- Do:
+  1. Playwright config: mobile viewport 360x740, `--trace off` default.
+  2. Test users created via a test-only seed script against a local Supabase (never production).
+  3. Specs: onboarding variants (SMP 8, SMA 10, SMA 11 electives), each item type, checker equivalences in the UI, drafts hidden, admin guard, mistake card, mistake book filters, delete my data.
+  4. AI functions: tests with a mocked Gemini response (env flag in `_shared/ai.ts` honored only when `AI_MOCK=true` locally).
+  5. Fix bugs found; list any unfixed bug as a new task.
+- Done when: all specs pass in CI or locally with a documented command.
+- How to check (for the user): Claude Code menunjukkan ringkasan tes yang lulus; centang hijau di GitHub Actions.
+
+### T-31 Aksesibilitas dan kecepatan di HP murah
+- [ ] status
+- Phase: 5 Testing & polish · Depends on: T-30 · Feature: all MVP
+- Goal: Meets TECH-PLAN §9.
+- Do:
+  1. Lighthouse mobile on Beranda and Latihan (>= 80 performance, >= 90 accessibility); fix top issues.
+  2. Check initial JS bundle < 200 KB gzip; lazy-load KaTeX, mathjs, dnd-kit, admin pages.
+  3. Keyboard and screen-reader labels on cards; color + icon for correct/wrong; contrast AA.
+  4. Test on a slow 3G profile: every page shows loading state within 1 s.
+- Done when: scores and bundle size recorded in the task notes.
+- How to check (for the user): buka app di HP murah dengan data seluler; halaman terbuka tanpa terasa macet.
+
+### T-32 Isi bank soal dan uji foto sungguhan
+- [ ] status
+- Phase: 5 Testing & polish · Depends on: T-26, T-22 · Feature: F-04, F-05 · **Owner: user**
+- Goal: Enough approved items and real-world photo accuracy data.
+- Do:
+  1. Bersama 1–2 guru, setujui atau buat soal sampai minimal 5 soal disetujui per mapel per jenjang (±95). Pakai "Buat draf dengan AI", lalu periksa satu per satu.
+  2. Foto 15 PR sungguhan: 5 hitungan (Matematika/Fisika), 5 karangan/kalimat (Bahasa), 5 kode atau esai singkat. Catat berapa yang hasil bacaannya benar tanpa banyak diedit, dan berapa kesalahan yang ditemukan dengan benar.
+  3. Laporkan masalah ke Claude Code satu per pesan.
+- Done when: ≥95 approved items; accuracy notes written in `docs/UJI-FOTO.md` (Claude Code can create the file from your notes).
+- How to check (for the user): setiap mapel di Beranda bisa dibuka sebagai SMP dan SMA.
+
+---
+
+## Phase 6 Deploy
+
+### T-33 Produksi: pengaturan akhir, cadangan, pemantauan
+- [ ] status
+- Phase: 6 Deploy · Depends on: T-30 · Feature: F-10
+- Goal: Production is configured, backed up and observable.
+- Do:
+  1. Verify Vercel env vars, Supabase Site URL/redirects, Google OAuth redirect, all Edge Function secrets present (script that lists missing names without printing values).
+  2. `.github/workflows/backup.yml`: weekly `supabase db dump` with `SUPABASE_DB_URL` secret, uploaded as a private artifact with 14-day retention; manual trigger enabled. Ask the user to add the secret (Supabase **Project Settings → Database → Connection string**) in GitHub **Settings → Secrets and variables → Actions**.
+  3. `docs/OPERASIONAL.md` (Indonesian): how to see errors (Supabase **Edge Functions → Logs**, Vercel **Logs**), SQL to check AI usage this month, how to set `AI_ENABLED=false` in an emergency, how to restore a backup.
+  4. Add a weekly AI-usage SQL snippet to the doc.
+- Done when: backup workflow runs once successfully; doc written.
+- How to check (for the user): di GitHub **Actions → backup**, jalankan manual, lihat centang hijau.
+
+### T-34 Pemeriksaan akhir dan uji coba ke siswa
+- [ ] status
+- Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**
+- Goal: Launch the trial with 10-20 students.
+- Do:
+  1. Jalankan daftar cek akhir bersama Claude Code (`Bantu saya cek akhir sebelum uji coba`): halaman privasi, email orang tua, hapus data, batas harian, bab kosong tersembunyi.
+  2. Bagikan alamat app ke 10–20 siswa SMP dan SMA beserta orang tuanya.
+  3. Setelah 2 minggu, periksa tujuan di PRD bagian 2 (10 soal/minggu, akurasi foto, biaya). Tulis hasilnya untuk memutuskan fitur v2.
+- Done when: trial running; results noted.
+- How to check (for the user): siswa uji coba bisa masuk dan mengerjakan soal, dan tagihan Gemini di bawah batas.
