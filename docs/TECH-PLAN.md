@@ -124,6 +124,8 @@ Prototype (T-09): `src/data/fake-ai.ts` stands in for `read-photo`, `check-work`
 
 All `id` are `uuid default gen_random_uuid()` unless stated. All `created_at timestamptz default now()`. Every user-owned table references `profiles(id) on delete cascade` so deleting the auth user deletes everything.
 
+Migrations live in `supabase/migrations/` and reach the project through the `Database` GitHub Actions workflow (`supabase db push`). The schema migration turns RLS on for every table with no policies; the policies below arrive in the RLS migration (T-14). Checks in the database mirror the structural rules of §2.2 (shape per `item_type`, `fix_options` contains `correct_segment`), the grade per level, and "grade 11-12 has at least one elective"; `src/lib/schemas/` keeps the friendlier messages.
+
 Helper: `is_admin()` SQL function, `security definer`, `stable`, returns `exists(select 1 from profiles where id = auth.uid() and role = 'admin')`. Set `search_path = public`.
 
 ### profiles

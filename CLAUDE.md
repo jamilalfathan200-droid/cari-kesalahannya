@@ -13,7 +13,8 @@ React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/
 - `npm run lint` (oxlint) / `npm run typecheck` / `npm run format` (Prettier)
 - `npm run build`: production build
 - `npx playwright test --trace off`: e2e (mobile viewport)
-- `supabase db push`: apply migrations · `supabase gen types typescript --linked > src/types/database.ts`
+- `npx supabase db start` / `npx supabase db reset --local`: local Postgres with the migrations (needs Docker) · `psql "postgresql://postgres:postgres@127.0.0.1:54322/postgres" -v ON_ERROR_STOP=1 -f supabase/tests/schema.sql`: schema checks
+- Remote migrations: the `Database` GitHub Actions workflow runs `supabase db push` (secrets `SUPABASE_ACCESS_TOKEN`, `SUPABASE_DB_PASSWORD`, `SUPABASE_PROJECT_REF`) · types: `npx supabase gen types typescript --local > src/types/database.ts`
 
 ## Layout
 - `docs/`: PRD.md (what), TECH-PLAN.md (how), TASKS.md (order), DESIGN.md (look), BAB.md (chapter list)

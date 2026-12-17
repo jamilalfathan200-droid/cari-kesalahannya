@@ -222,7 +222,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 
 
 ### T-11 Coba prototipe di HP dan setujui
-- [ ] status
+- [x] status
 - Phase: 1 Prototype · Depends on: T-05, T-07, T-08, T-09, T-10 · Feature: - · **Owner: user**
 - Goal: You approve the look and flow before backend work.
 - Do:
@@ -232,6 +232,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   4. (Opsional) Ganti alamat ke `carikes.vercel.app`: Vercel → project → **Settings → Domains** → ketik `carikes.vercel.app` → **Add**. Kalau sudah dipakai orang lain, Vercel akan menolak; pakai nama mirip atau tetap `cari-kesalahannya.vercel.app`. Lakukan sebelum fase 2, supaya alamat di Supabase dan Google cukup diisi sekali.
 - Done when: you say "prototipe disetujui".
 - How to check (for the user): semua halaman sudah Anda coba dan perubahannya sudah dikerjakan.
+- Notes (done 2026-12-17): the owner approved the prototype ("prototype di setujui").
 
 ---
 
@@ -247,7 +248,10 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   3. Tunggu selesai. Buka **Project Settings → API**. Salin **Project URL** dan **publishable key** (atau **anon key**).
   4. Di Vercel → project → **Settings → Environment Variables**: tambahkan `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`, `VITE_SITE_URL` (alamat Vercel Anda).
   5. Kirim **Project URL** dan **project ref** (bagian acak di URL) ke Claude Code. Jangan kirim kata sandi database atau service role key di chat.
-- Done when: env vars set in Vercel; Claude Code has the URL and project ref.
+  6. (Ditambahkan di T-13, supaya database diisi otomatis tanpa terminal.) Supabase → klik foto profil kanan atas → **Account preferences → Access Tokens → Generate new token**, nama `github-carikes`, salin token-nya.
+  7. GitHub → repo `cari-kesalahannya` → **Settings → Secrets and variables → Actions → New repository secret**, buat tiga secret: `SUPABASE_ACCESS_TOKEN` (token dari langkah 6), `SUPABASE_DB_PASSWORD` (kata sandi database dari langkah 2), `SUPABASE_PROJECT_REF` (project ref). Nilainya hanya diketik di GitHub, tidak pernah di chat.
+  8. GitHub → **Actions → Database → Run workflow**. Tunggu centang hijau.
+- Done when: env vars set in Vercel; the three GitHub secrets exist; the Database workflow is green.
 - How to check (for the user): dashboard Supabase menampilkan project berstatus hijau.
 
 ### T-13 Skema database
@@ -262,6 +266,12 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   5. Apply to the remote project (`supabase db push`); ask the user to run it if the CLI cannot log in from this environment.
 - Done when: migrations apply cleanly to a fresh local DB and to the project; types generated.
 - How to check (for the user): di Supabase → **Table Editor**, tabel-tabel baru terlihat.
+- Notes (2026-12-17, waiting on T-12 steps 6-8 for the remote push):
+  - `supabase/migrations/20261217000000_schema.sql`: the 10 tables, checks (item shape per type, grade per level, grade 11-12 needs an elective, one chapter number per subject and grade), indexes, `updated_at` triggers and both views. RLS is already on for every table with no policies, so the Data API returns nothing until T-14.
+  - Verified on a fresh local Supabase Postgres 17 (`supabase db start` + `db reset`): `supabase/tests/schema.sql` passes (bad items, profiles and chapters are rejected; views; deleting the auth user deletes the data) and fails when a check is broken. All 267 chapters and the 15 example items load.
+  - `src/types/database.ts` generated with `supabase gen types typescript --local`.
+  - The remote push runs from GitHub Actions (`.github/workflows/db.yml`), because this environment has no Supabase login. It skips quietly until the three secrets exist, and runs on every push that changes `supabase/migrations/`.
+  - Open point for T-15: the prototype uses readable ids (`ch-matematika-8-3`); the database uses uuids. The seed needs a stable mapping (e.g. `md5(id)::uuid`) so links keep working.
 
 ### T-14 Aturan akses data (RLS) dan admin
 - [ ] status
