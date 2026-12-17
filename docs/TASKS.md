@@ -69,7 +69,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Phase: 1 Prototype · Depends on: T-04 · Feature: F-01, F-02, F-03
 - Goal: Clickable login, onboarding, home and chapter list using dummy data.
 - Do:
-  1. `/masuk`: Google button + email field (fake success → `/mulai`).
+  1. `/masuk`: logo (`LogoMark`), Google button + email field (fake success → `/mulai`), footer credit "Dibuat oleh alfadev" (DESIGN.md full-color intro).
   2. `/mulai`: nickname, level, grade (filtered by level), elective picker for grade 11-12 (min 1), parent email (zod email), consent checkbox; validation messages in Indonesian. Save to localStorage.
   3. `src/lib/visibility.ts` + unit tests implementing TECH-PLAN §2.1 (SMP groups IPA/IPS, SMA 10 all, SMA 11-12 required + electives, empty-subject rule).
   4. `/` Beranda: greeting, subject tiles, "Foto PR-ku" button, mistake card with empty state "Belum ada data. Yuk mulai latihan!".

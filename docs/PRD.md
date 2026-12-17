@@ -1,6 +1,6 @@
 # PRD: Cari Kesalahannya
 
-Versi dokumen: 1.0 · 16 Desember 2026 · Sumber: rencana fitur @emong + jawaban "ikut saran semua"
+Versi dokumen: 1.1 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fitur @emong + jawaban "ikut saran semua"
 
 ## 1. Ringkasan
 
@@ -170,7 +170,7 @@ Cari Kesalahannya adalah web app belajar untuk HP, bagi siswa SMP dan SMA (kelas
 
 | Halaman | Isi utama |
 | --- | --- |
-| Masuk | Logo, tombol Google, kolom email untuk link masuk, link Privasi |
+| Masuk | Logo, tombol Google, kolom email untuk link masuk, link Privasi, tulisan "Dibuat oleh alfadev" di bagian bawah |
 | Data awal | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), email orang tua, centang izin |
 | Beranda | Sapaan, kotak mapel berwarna, tombol "Foto PR-ku", kartu "Kesalahan yang sering kamu lewatkan" |
 | Mapel | Daftar bab untuk kelas siswa, dengan progres. Untuk IPA/IPS SMP, bab diberi label disiplin |

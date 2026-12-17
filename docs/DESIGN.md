@@ -58,14 +58,14 @@ On `primary`, secondary text is white at 80% opacity or more (5.48:1). On `prima
 | Icons | **Phosphor** (`@phosphor-icons/react`), regular weight; fill weight for the active bottom-nav item | One set with matching regular and fill weights gives a clear active state, as in the reference (R-04). No emoji in UI |
 | Arrow | Only the main forward button carries the white circle arrow ("Mulai latihan", "Soal berikutnya") | The arrow means "go to the next step"; on any other button it is noise (R-08) |
 | Theme | Light only for version 1 | Owner's direction is light and `ui-ux-pro-max` marks dark mode "avoid" for this product; one theme keeps every contrast check honest (R-21, R-34). Revisit if students ask |
-| Logo | **[LOGO] placeholder**: the magnifier ring glyph in `public/favicon.svg` and the word "Cari Kesalahannya" in Poppins bold | Not confirmed by the owner yet (R-23); replace when the owner decides |
+| Logo | **Logo C** (chosen by the owner, 17 Dec 2026): an open ring that is both the letter C (Cari) and a lens, with an amber dot in the gap for the mistake found. Files in `docs/brand/`; in code use `<LogoMark tone="onPrimary" \| "onLight" />`. Wordmark: "Cari Kesalahannya" in Poppins bold | It carries the identity motif (the ring) and stays readable at 16px. Dot is `brand-amber` `#F5B400` on indigo and `hint` `#B07800` on light backgrounds |
 | People | No photos. Avatars are the nickname's first letter in a circle | No real student photos (privacy) and no invented people (R-18, R-23) |
 
 ## Patterns (reference to this app)
 
 | Pattern | Look | Where |
 | --- | --- | --- |
-| Full-color intro | Whole screen `primary`, large white title, faint rings in two corners, one specific action at the bottom | `/masuk` intro |
+| Full-color intro | Whole screen `primary`, logo mark, large white title, faint rings in two corners, one specific action at the bottom, and the creator credit "Dibuat oleh **alfadev**" in the footer | `/masuk` intro (and the current placeholder page). The credit is the owner's request and stays on the first screen |
 | Header card | `primary` card: initial avatar + nickname + "SMP · Kelas 8", round icon buttons, a row of 3 real numbers with labels: **Dikerjakan / Ketemu / Akurasi** | Beranda top. Numbers come from the student's own attempts; a new student sees 0 and a one-line nudge, never invented numbers (R-17) |
 | Section title | Bold 18-20px, up to 2 lines ("Ayo cari kesalahannya") | Beranda, Mapel |
 | Filter tabs | Horizontal scroll; selected = `primary` pill with white text, others `muted` pill; 44px tall | Beranda subject filter, Buku Kesalahan, Admin queue |
