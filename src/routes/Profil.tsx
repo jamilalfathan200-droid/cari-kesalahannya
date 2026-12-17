@@ -2,6 +2,7 @@ import {
   ArrowCounterClockwiseIcon,
   ChartBarIcon,
   GearSixIcon,
+  ShieldCheckIcon,
   SignOutIcon,
 } from '@phosphor-icons/react'
 import { Link, useNavigate } from 'react-router'
@@ -29,10 +30,11 @@ import { gradeLabel } from '@/lib/labels'
 import {
   retryPrototype,
   setPrototype,
-  useProfile,
   usePrototype,
   type DataView,
 } from '@/lib/prototype'
+import { useProfile, useSession } from '@/lib/session'
+import { live } from '@/lib/supabase'
 import { statsBySubject, summarizeAttempts } from '@/lib/stats'
 
 // Every route, so the owner can open each page while it is still a placeholder.
@@ -135,7 +137,8 @@ function SubjectStats() {
 }
 
 export default function Profil() {
-  const { admin, view } = usePrototype()
+  const { view } = usePrototype()
+  const { admin } = useSession()
   const profile = useProfile()
   const navigate = useNavigate()
 
@@ -170,105 +173,118 @@ export default function Profil() {
         <SubjectStats />
       </section>
 
-      <section
-        aria-labelledby="mode-prototipe"
-        className="border-input mt-8 rounded-[20px] border border-dashed p-4"
-      >
-        <h2 id="mode-prototipe" className="text-lg font-semibold">
-          Mode prototipe (sementara)
-        </h2>
-        <p className="text-muted-foreground mt-1 text-sm">
-          Hanya untuk mencoba tampilan. Bagian ini hilang setelah login
-          sungguhan dibuat.
-        </p>
-
-        <fieldset className="mt-5">
-          <legend className="font-medium">Coba sebagai</legend>
-          <div className="mt-2 flex flex-wrap gap-2">
-            {(Object.keys(dummyProfileLabels) as DummyProfileKey[]).map((k) => (
-              <Button
-                key={k}
-                size="sm"
-                variant={
-                  profile.id === dummyProfiles[k].id ? 'default' : 'outline'
-                }
-                aria-pressed={profile.id === dummyProfiles[k].id}
-                onClick={() => setPrototype({ profile: dummyProfiles[k] })}
-              >
-                {dummyProfileLabels[k]}
-              </Button>
-            ))}
-          </div>
-        </fieldset>
-        <Button
-          variant="outline"
-          className="mt-3"
-          onClick={() => {
-            setPrototype({ profile: null })
-            navigate('/mulai')
-          }}
-        >
-          <ArrowCounterClockwiseIcon className="size-5" />
-          Isi ulang data awal
+      {live && admin && (
+        <Button asChild variant="outline" className="mt-6 w-full">
+          <Link to="/admin">
+            <ShieldCheckIcon className="size-5" />
+            Halaman admin
+          </Link>
         </Button>
+      )}
 
-        <div className="mt-5">
-          <ChoiceGroup<DataView>
-            name="data-view"
-            legend="Tampilan data"
-            hint="Untuk melihat keadaan kosong, memuat, dan gagal di halaman yang memuat data."
-            type="radio"
-            options={(Object.keys(viewLabels) as DataView[]).map((v) => ({
-              value: v,
-              label: viewLabels[v],
-            }))}
-            value={[view]}
-            onChange={([v]) => setPrototype({ view: v })}
-          />
-        </div>
+      {!live && (
+        <section
+          aria-labelledby="mode-prototipe"
+          className="border-input mt-8 rounded-[20px] border border-dashed p-4"
+        >
+          <h2 id="mode-prototipe" className="text-lg font-semibold">
+            Mode prototipe (sementara)
+          </h2>
+          <p className="text-muted-foreground mt-1 text-sm">
+            Hanya untuk mencoba tampilan. Bagian ini hilang setelah login
+            sungguhan dibuat.
+          </p>
 
-        <div className="mt-5 flex min-h-11 items-center gap-3">
-          <Checkbox
-            id="admin-menu"
-            checked={admin}
-            onCheckedChange={(v) => setPrototype({ admin: v === true })}
-          />
-          <Label htmlFor="admin-menu" className="text-base">
-            Tampilkan menu admin
-          </Label>
-        </div>
-        {admin && (
-          <Button asChild variant="outline" className="mt-2">
-            <Link to="/admin">Buka halaman admin</Link>
+          <fieldset className="mt-5">
+            <legend className="font-medium">Coba sebagai</legend>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {(Object.keys(dummyProfileLabels) as DummyProfileKey[]).map(
+                (k) => (
+                  <Button
+                    key={k}
+                    size="sm"
+                    variant={
+                      profile.id === dummyProfiles[k].id ? 'default' : 'outline'
+                    }
+                    aria-pressed={profile.id === dummyProfiles[k].id}
+                    onClick={() => setPrototype({ profile: dummyProfiles[k] })}
+                  >
+                    {dummyProfileLabels[k]}
+                  </Button>
+                ),
+              )}
+            </div>
+          </fieldset>
+          <Button
+            variant="outline"
+            className="mt-3"
+            onClick={() => {
+              setPrototype({ profile: null })
+              navigate('/mulai')
+            }}
+          >
+            <ArrowCounterClockwiseIcon className="size-5" />
+            Isi ulang data awal
           </Button>
-        )}
 
-        <h3 className="mt-6 font-medium">Semua halaman</h3>
-        <ul className="mt-1">
-          {pages.map(([to, label]) => (
-            <li key={to}>
-              <Link
-                to={to}
-                className="text-primary focus-visible:ring-ring flex min-h-11 items-center rounded-md underline underline-offset-4 outline-none focus-visible:ring-[3px]"
-              >
-                {label}
-              </Link>
-            </li>
-          ))}
-        </ul>
+          <div className="mt-5">
+            <ChoiceGroup<DataView>
+              name="data-view"
+              legend="Tampilan data"
+              hint="Untuk melihat keadaan kosong, memuat, dan gagal di halaman yang memuat data."
+              type="radio"
+              options={(Object.keys(viewLabels) as DataView[]).map((v) => ({
+                value: v,
+                label: viewLabels[v],
+              }))}
+              value={[view]}
+              onChange={([v]) => setPrototype({ view: v })}
+            />
+          </div>
 
-        <Button
-          variant="outline"
-          className="mt-5 w-full"
-          onClick={() => {
-            setPrototype({ entered: false })
-            navigate('/masuk')
-          }}
-        >
-          <SignOutIcon className="size-5" />
-          Kembali ke layar pembuka
-        </Button>
-      </section>
+          <div className="mt-5 flex min-h-11 items-center gap-3">
+            <Checkbox
+              id="admin-menu"
+              checked={admin}
+              onCheckedChange={(v) => setPrototype({ admin: v === true })}
+            />
+            <Label htmlFor="admin-menu" className="text-base">
+              Tampilkan menu admin
+            </Label>
+          </div>
+          {admin && (
+            <Button asChild variant="outline" className="mt-2">
+              <Link to="/admin">Buka halaman admin</Link>
+            </Button>
+          )}
+
+          <h3 className="mt-6 font-medium">Semua halaman</h3>
+          <ul className="mt-1">
+            {pages.map(([to, label]) => (
+              <li key={to}>
+                <Link
+                  to={to}
+                  className="text-primary focus-visible:ring-ring flex min-h-11 items-center rounded-md underline underline-offset-4 outline-none focus-visible:ring-[3px]"
+                >
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+
+          <Button
+            variant="outline"
+            className="mt-5 w-full"
+            onClick={() => {
+              setPrototype({ entered: false })
+              navigate('/masuk')
+            }}
+          >
+            <SignOutIcon className="size-5" />
+            Kembali ke layar pembuka
+          </Button>
+        </section>
+      )}
     </>
   )
 }

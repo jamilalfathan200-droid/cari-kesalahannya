@@ -111,6 +111,12 @@ Stepping stones pass `maxWrong={2}`: they carry one hint, so the 2nd wrong tap s
 - `src/lib/schemas/item.ts`: `validateItem` holds the §2.2 rules for the admin form (and the AI drafts in T-26), tested against every example item. The form edits `fix_options` as "correct + 2 wrong", so exactly one option equals `correct_segment` by construction.
 - "Hapus semua dataku" and `/hapus-data` only clear this browser's data or show the done state; T-28 calls `delete-my-data` and `parent-delete-data`.
 
+### 2.4.2 Live mode and ids (T-18)
+
+- `live` (`src/lib/supabase.ts`) is true when the build has `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`. Without them the app is the prototype on sample data, so a deploy without keys keeps working. supabase-js is imported lazily.
+- Subjects, chapters and mistake types are shipped with the app from `src/data` (the same files generate `supabase/seed.sql`), so pages need no request for them. The app uses the readable ids; the database stores `md5(readable id)::uuid`. `src/lib/ids.ts` converts at the boundary (`dbId`, `appId`). Items, attempts and sessions keep their database uuids.
+- `src/lib/session.ts` is the only place that talks to Supabase Auth and `profiles`.
+
 ### 2.5 Photo tutoring flow (`/foto/:sessionId`)
 
 1. Confirm: the student edits the reading (question + lines, add/remove lines) and presses "Benar, periksa".
@@ -325,7 +331,6 @@ Never commit real values. `.env.example` lists the frontend ones.
 | --- | --- | --- | --- |
 | `VITE_SUPABASE_URL` | Vercel, `.env.local` | no | Supabase project URL |
 | `VITE_SUPABASE_PUBLISHABLE_KEY` | Vercel, `.env.local` | no (public by design, RLS protects data) | Supabase publishable (anon) key |
-| `VITE_SITE_URL` | Vercel, `.env.local` | no | Used for auth redirects |
 | `GEMINI_API_KEY` | Supabase function secrets | **yes** | Gemini API |
 | `AI_MODEL` | Supabase function secrets | no | Current Gemini Flash model id |
 | `AI_ENABLED` | Supabase function secrets | no | `true`/`false` kill switch |

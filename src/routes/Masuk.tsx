@@ -4,44 +4,51 @@ import {
   GoogleLogoIcon,
 } from '@phosphor-icons/react'
 import { useEffect, useState, type FormEvent } from 'react'
-import { Link, Navigate, useLocation, useNavigate } from 'react-router'
+import { Link, Navigate } from 'react-router'
 import * as z from 'zod/mini'
 import { LogoMark } from '@/components/brand/LogoMark'
 import { FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
-import {
-  clearDeletedNotice,
-  readDeletedNotice,
-  setPrototype,
-  usePrototype,
-} from '@/lib/prototype'
+import { LoadingState } from '@/components/patterns/states'
+import { clearDeletedNotice, readDeletedNotice } from '@/lib/prototype'
+import { sendMagicLink, signInWithGoogle, useSession } from '@/lib/session'
+import { live } from '@/lib/supabase'
 
 const emailSchema = z.email('Email belum benar. Contoh: nama@gmail.com')
 
 // Indigo brand top + white sheet with the sign-in form, so errors can use the
-// normal red on white (DESIGN.md "Full-color intro"). Sign-in is simulated
-// until T-18 connects Supabase Auth.
+// normal red on white (DESIGN.md "Full-color intro"). Without Supabase keys
+// the sign-in is simulated (prototype).
 export default function Masuk() {
-  const { entered, profile } = usePrototype()
-  const navigate = useNavigate()
-  const { state } = useLocation()
-  const from = (state as { from?: string } | null)?.from ?? '/'
+  const { ready, entered, profile } = useSession()
   const [email, setEmail] = useState('')
   const [error, setError] = useState<string | null>(null)
   const [sentTo, setSentTo] = useState<string | null>(null)
+  const [sending, setSending] = useState(false)
+  const [googleError, setGoogleError] = useState<string | null>(null)
   const [deleted] = useState(readDeletedNotice)
   useEffect(clearDeletedNotice, [])
 
+  if (!ready) return <LoadingState />
   if (entered) return <Navigate to={profile ? '/' : '/mulai'} replace />
 
-  function signIn() {
-    setPrototype({ entered: true })
-    navigate(profile ? from : '/mulai', { replace: true })
+  async function google() {
+    setGoogleError(null)
+    try {
+      // Live: the page leaves for Google. Prototype: the redirect above takes over.
+      await signInWithGoogle()
+    } catch (err) {
+      setGoogleError(
+        err instanceof Error && err.message === 'google_disabled'
+          ? 'Masuk dengan Google belum aktif. Pakai link email dulu, ya.'
+          : 'Google belum bisa dibuka. Periksa internetmu, lalu coba lagi.',
+      )
+    }
   }
 
-  function sendLink(e: FormEvent) {
+  async function sendLink(e: FormEvent) {
     e.preventDefault()
     const r = z.safeParse(emailSchema, email.trim())
     if (!r.success) {
@@ -49,7 +56,19 @@ export default function Masuk() {
       return
     }
     setError(null)
-    setSentTo(r.data)
+    setSending(true)
+    try {
+      await sendMagicLink(r.data)
+      setSentTo(r.data)
+    } catch (err) {
+      setError(
+        (err as { status?: number }).status === 429
+          ? 'Terlalu sering meminta link. Tunggu beberapa menit, lalu coba lagi.'
+          : 'Link belum bisa dikirim. Periksa internetmu, lalu coba lagi.',
+      )
+    } finally {
+      setSending(false)
+    }
   }
 
   return (
@@ -85,13 +104,25 @@ export default function Masuk() {
               <span className="text-foreground font-semibold">{sentTo}</span>.
               Buka link itu di HP ini.
             </p>
-            <p className="text-muted-foreground mt-3 text-sm">
-              Prototipe: belum ada email yang benar-benar dikirim. Tombol di
-              bawah berlaku seperti link di email.
-            </p>
-            <Button size="lg" className="mt-5 w-full" onClick={signIn}>
-              Buka link masuk
-            </Button>
+            {live ? (
+              <p className="text-muted-foreground mt-3 text-sm">
+                Belum masuk ke kotak masuk? Cek folder Spam atau Promosi.
+              </p>
+            ) : (
+              <>
+                <p className="text-muted-foreground mt-3 text-sm">
+                  Prototipe: belum ada email yang benar-benar dikirim. Tombol di
+                  bawah berlaku seperti link di email.
+                </p>
+                <Button
+                  size="lg"
+                  className="mt-5 w-full"
+                  onClick={() => void google()}
+                >
+                  Buka link masuk
+                </Button>
+              </>
+            )}
             <Button
               variant="ghost"
               className="mt-2 w-full"
@@ -120,11 +151,15 @@ export default function Masuk() {
               variant="outline"
               size="lg"
               className="mt-4 w-full"
-              onClick={signIn}
+              onClick={() => void google()}
+              aria-describedby={googleError ? 'google-error' : undefined}
             >
               <GoogleLogoIcon className="size-5" weight="bold" />
               Masuk dengan Google
             </Button>
+            {googleError && (
+              <FieldError id="google-error">{googleError}</FieldError>
+            )}
 
             <div
               aria-hidden="true"
@@ -152,8 +187,13 @@ export default function Masuk() {
                 aria-describedby={error ? 'email-error' : undefined}
               />
               {error && <FieldError id="email-error">{error}</FieldError>}
-              <Button type="submit" size="lg" className="mt-4 w-full">
-                Kirim link masuk
+              <Button
+                type="submit"
+                size="lg"
+                className="mt-4 w-full"
+                disabled={sending}
+              >
+                {sending ? 'Mengirim...' : 'Kirim link masuk'}
               </Button>
             </form>
 
@@ -165,8 +205,9 @@ export default function Masuk() {
               >
                 kebijakan privasi
               </Link>
-              . Prototipe: tombol di atas belum memakai akun Google atau email
-              sungguhan.
+              .
+              {!live &&
+                ' Prototipe: tombol di atas belum memakai akun Google atau email sungguhan.'}
             </p>
           </>
         )}

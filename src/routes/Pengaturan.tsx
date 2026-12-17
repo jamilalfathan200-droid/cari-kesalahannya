@@ -18,7 +18,8 @@ import {
 } from '@/components/ui/dialog'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
-import { setPrototype, useProfile, wipePrototype } from '@/lib/prototype'
+import { deleteMyData, signOut, updateProfile, useProfile } from '@/lib/session'
+import { live } from '@/lib/supabase'
 import { play, setSoundOn, soundOn } from '@/lib/sound'
 import {
   validateOnboarding,
@@ -50,10 +51,13 @@ export default function Pengaturan() {
     Partial<Record<OnboardingField, string>>
   >({})
   const [saved, setSaved] = useState(false)
+  const [saving, setSaving] = useState(false)
+  const [saveFailed, setSaveFailed] = useState(false)
 
   const set = (patch: Partial<OnboardingValues>) => {
     setValues((v) => ({ ...v, ...patch }))
     setSaved(false)
+    setSaveFailed(false)
     setErrors((e) => {
       const next = { ...e }
       for (const k of Object.keys(patch)) delete next[k as OnboardingField]
@@ -61,7 +65,7 @@ export default function Pengaturan() {
     })
   }
 
-  function submit(e: FormEvent) {
+  async function submit(e: FormEvent) {
     e.preventDefault()
     const r = validateOnboarding(values)
     if (!r.ok) {
@@ -70,9 +74,15 @@ export default function Pengaturan() {
       document.getElementById(`field-${first}`)?.focus()
       return
     }
-    // shortcut: saved in this browser only; T-18 writes it to Supabase.
-    setPrototype({ profile: { ...profile, ...r.data } })
-    setSaved(true)
+    setSaving(true)
+    try {
+      await updateProfile(profile, r.data)
+      setSaved(true)
+    } catch {
+      setSaveFailed(true)
+    } finally {
+      setSaving(false)
+    }
   }
 
   return (
@@ -103,8 +113,8 @@ export default function Pengaturan() {
           </div>
 
           <div>
-            <Button type="submit" className="w-full">
-              Simpan perubahan
+            <Button type="submit" className="w-full" disabled={saving}>
+              {saving ? 'Menyimpan...' : 'Simpan perubahan'}
             </Button>
             <p role="status" className="mt-2 min-h-6 text-sm">
               {saved && (
@@ -114,7 +124,14 @@ export default function Pengaturan() {
                     className="size-4"
                     weight="bold"
                   />
-                  Perubahan tersimpan. Prototipe: hanya di HP ini.
+                  {live
+                    ? 'Perubahan tersimpan.'
+                    : 'Perubahan tersimpan. Prototipe: hanya di HP ini.'}
+                </span>
+              )}
+              {saveFailed && (
+                <span className="text-destructive font-medium">
+                  Belum tersimpan. Periksa internetmu, lalu coba lagi.
                 </span>
               )}
             </p>
@@ -134,7 +151,7 @@ export default function Pengaturan() {
         <Button
           variant="outline"
           className="mt-3 w-full"
-          onClick={() => setPrototype({ entered: false })}
+          onClick={() => void signOut()}
         >
           <SignOutIcon className="size-5" />
           Keluar
@@ -161,8 +178,10 @@ function DeleteDialog() {
   const [open, setOpen] = useState(false)
   const [typed, setTyped] = useState('')
   const [error, setError] = useState(false)
+  const [deleting, setDeleting] = useState(false)
+  const [failed, setFailed] = useState(false)
 
-  function confirm(e: FormEvent) {
+  async function confirm(e: FormEvent) {
     e.preventDefault()
     // Phone keyboards capitalize the first letter, so case does not matter.
     if (typed.trim().toUpperCase() !== 'HAPUS') {
@@ -170,7 +189,14 @@ function DeleteDialog() {
       document.getElementById(id)?.focus()
       return
     }
-    wipePrototype()
+    setDeleting(true)
+    setFailed(false)
+    try {
+      await deleteMyData()
+    } catch {
+      setFailed(true)
+      setDeleting(false)
+    }
   }
 
   return (
@@ -213,16 +239,30 @@ function DeleteDialog() {
                 setError(false)
               }}
               aria-invalid={error ? true : undefined}
-              aria-describedby={`${id}-note${error ? ` ${id}-error` : ''}`}
+              aria-describedby={
+                [!live && `${id}-note`, error && `${id}-error`]
+                  .filter(Boolean)
+                  .join(' ') || undefined
+              }
             />
             {error && (
               <FieldError id={`${id}-error`}>
                 Ketik HAPUS dulu, persis seperti itu.
               </FieldError>
             )}
-            <p id={`${id}-note`} className="text-muted-foreground mt-1 text-sm">
-              Prototipe: yang terhapus hanya data di HP ini.
-            </p>
+            {!live && (
+              <p
+                id={`${id}-note`}
+                className="text-muted-foreground mt-1 text-sm"
+              >
+                Prototipe: yang terhapus hanya data di HP ini.
+              </p>
+            )}
+            {failed && (
+              <FieldError id={`${id}-failed`}>
+                Data belum terhapus. Periksa internetmu, lalu coba lagi.
+              </FieldError>
+            )}
           </div>
           <DialogFooter>
             <DialogClose asChild>
@@ -230,8 +270,8 @@ function DeleteDialog() {
                 Batal
               </Button>
             </DialogClose>
-            <Button type="submit" variant="destructive">
-              Hapus semuanya
+            <Button type="submit" variant="destructive" disabled={deleting}>
+              {deleting ? 'Menghapus...' : 'Hapus semuanya'}
             </Button>
           </DialogFooter>
         </form>

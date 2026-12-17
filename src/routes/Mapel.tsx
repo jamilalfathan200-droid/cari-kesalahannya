@@ -9,7 +9,7 @@ import { Progress } from '@/components/ui/progress'
 import { chapters } from '@/data/chapters'
 import { items } from '@/data/items'
 import { subjects } from '@/data/subjects'
-import { useProfile } from '@/lib/prototype'
+import { useProfile } from '@/lib/session'
 import { doneItemsInChapter } from '@/lib/stats'
 import { countApproved, visibleSubjectTiles } from '@/lib/visibility'
 

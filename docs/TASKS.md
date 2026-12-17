@@ -246,12 +246,12 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   1. Buka https://supabase.com → **Start your project** → masuk dengan GitHub.
   2. **New project**: nama `cari-kesalahannya`, region **Southeast Asia (Singapore)**, buat kata sandi database yang kuat dan simpan di pengelola kata sandi.
   3. Tunggu selesai. Buka **Project Settings → API**. Salin **Project URL** dan **publishable key** (atau **anon key**).
-  4. Di Vercel → project → **Settings → Environment Variables**: tambahkan `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`, `VITE_SITE_URL` (alamat Vercel Anda).
+  4. Simpan **Project URL** dan **publishable key** di catatan Anda. Belum dipasang di Vercel: itu langkah terakhir T-17, supaya app contoh tetap bisa dicoba sampai login Google siap.
   5. Kirim **Project URL** dan **project ref** (bagian acak di URL) ke Claude Code. Jangan kirim kata sandi database atau service role key di chat.
   6. (Ditambahkan di T-13, supaya database diisi otomatis tanpa terminal.) Supabase → klik foto profil kanan atas → **Account preferences → Access Tokens → Generate new token**, nama `github-carikes`, salin token-nya.
   7. GitHub → repo `cari-kesalahannya` → **Settings → Secrets and variables → Actions → New repository secret**, buat tiga secret: `SUPABASE_ACCESS_TOKEN` (token dari langkah 6), `SUPABASE_DB_PASSWORD` (kata sandi database dari langkah 2), `SUPABASE_PROJECT_REF` (project ref). Nilainya hanya diketik di GitHub, tidak pernah di chat.
   8. GitHub → **Actions → Database → Run workflow**. Tunggu centang hijau.
-- Done when: env vars set in Vercel; the three GitHub secrets exist; the Database workflow is green.
+- Done when: the three GitHub secrets exist; the Database workflow is green.
 - How to check (for the user): dashboard Supabase menampilkan project berstatus hijau.
 
 ### T-13 Skema database
@@ -323,11 +323,12 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   3. **Credentials → Create credentials → OAuth client ID** → **Web application**. Di **Authorized redirect URIs** tempel alamat callback dari Supabase (**Authentication → Sign In / Providers → Google**, ada tulisan *Callback URL*).
   4. Salin **Client ID** dan **Client secret** ke Supabase **Authentication → Providers → Google** → aktifkan → simpan.
   5. Supabase **Authentication → URL Configuration**: Site URL = alamat Vercel; tambahkan `http://localhost:5173/**` dan alamat Vercel + `/**` ke Redirect URLs.
-- Done when: Google provider enabled in Supabase.
-- How to check (for the user): di Supabase, Google berstatus **Enabled**.
+  6. Vercel → project → **Settings → Environment Variables**: tambahkan `VITE_SUPABASE_URL` (Project URL) dan `VITE_SUPABASE_PUBLISHABLE_KEY` (publishable key) dari T-12 langkah 4. Lalu **Deployments** → titik tiga di deploy teratas → **Redeploy**. Mulai saat itu app memakai login sungguhan; tanpa dua isian ini app tetap berjalan sebagai prototipe.
+- Done when: Google provider enabled in Supabase; the two env vars are set in Vercel and redeployed.
+- How to check (for the user): di Supabase, Google berstatus **Enabled**; di HP, buka app → **Masuk dengan Google** membuka layar pilih akun Google.
 
 ### T-18 Login sungguhan dan data awal tersimpan
-- [ ] status
+- [x] status
 - Phase: 2 Backend · Depends on: T-14, T-17 · Feature: F-01, F-02
 - Goal: Real auth, profile saved, guards active.
 - Do:
@@ -337,6 +338,13 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   4. Guards `RequireAuth`, `RequireProfile`, `RequireAdmin` (reads `role`). Remove the dev admin toggle.
   5. Sign out in `/pengaturan`.
 - Done when: PRD 6 F-01 and F-02 criteria (except parent email delivery) pass.
+- Notes (done 2026-12-17):
+  - `src/lib/supabase.ts` exports `live` (true when both `VITE_SUPABASE_*` vars exist) and a lazily imported client, so the prototype never downloads supabase-js (first download 175 KB gzip). `src/lib/session.ts` is the one API for pages and guards: `useSession`, `useProfile`, `signInWithGoogle`, `sendMagicLink`, `createProfile`, `updateProfile`, `signOut`, `deleteMyData`; without keys it reads the prototype store.
+  - The app keeps the readable ids of `src/data`; `src/lib/ids.ts` converts them to the seed's `md5()::uuid` and back (tested against Postgres values).
+  - Before redirecting to Google, the app checks `/auth/v1/settings`; while Google is off (T-17) it says so instead of opening a raw error page. Redirects use the page's own origin, so `VITE_SITE_URL` was dropped.
+  - The prototype section of Profil (dummy students, admin toggle, data views) shows only without keys; with keys an admin sees a "Halaman admin" button.
+  - Checked in a browser against local Supabase (Auth + Mailpit): magic link → /mulai → profile row → reload stays signed in → Pengaturan edit (electives round-trip as uuids) → admin blocked, then open after the T-19 SQL → sign out → reused link shows "Link masuk sudah tidak berlaku" → second sign-in goes straight to Beranda. Google itself needs the owner's T-17 setup to test.
+  - "Hapus semua dataku" calls the `delete-my-data` Edge Function (added with the functions in T-25).
 - How to check (for the user): masuk dengan Google di HP, isi data awal, keluar, masuk lagi → langsung ke Beranda.
 
 ### T-19 Jadikan Anda admin

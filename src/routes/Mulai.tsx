@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button'
 import { Checkbox } from '@/components/ui/checkbox'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
-import { setPrototype, usePrototype } from '@/lib/prototype'
+import { createProfile, useSession } from '@/lib/session'
 import {
   validateOnboarding,
   type OnboardingField,
@@ -35,12 +35,14 @@ const empty: OnboardingValues = {
 
 // PRD F-02. Asks only what the app needs: no phone, address or school.
 export default function Mulai() {
-  const { profile } = usePrototype()
+  const { profile } = useSession()
   const navigate = useNavigate()
   const [values, setValues] = useState(empty)
   const [errors, setErrors] = useState<
     Partial<Record<OnboardingField, string>>
   >({})
+  const [saving, setSaving] = useState(false)
+  const [saveFailed, setSaveFailed] = useState(false)
 
   if (profile) return <Navigate to="/" replace />
 
@@ -53,7 +55,7 @@ export default function Mulai() {
       return next
     })
   }
-  function submit(e: FormEvent) {
+  async function submit(e: FormEvent) {
     e.preventDefault()
     const r = validateOnboarding(values)
     if (!r.ok) {
@@ -62,20 +64,15 @@ export default function Mulai() {
       document.getElementById(`field-${first}`)?.focus()
       return
     }
-    const now = new Date().toISOString()
-    // shortcut: saved in this browser only; T-18 writes it to Supabase.
-    setPrototype({
-      profile: {
-        ...r.data,
-        id: 'user-prototype',
-        role: 'student',
-        parent_token: '00000000-0000-0000-0000-000000000000',
-        consent_at: now,
-        parent_notified_at: null,
-        created_at: now,
-      },
-    })
-    navigate('/', { replace: true })
+    setSaving(true)
+    setSaveFailed(false)
+    try {
+      await createProfile(r.data)
+      navigate('/', { replace: true })
+    } catch {
+      setSaveFailed(true)
+      setSaving(false)
+    }
   }
 
   const describe = (field: OnboardingField, hint?: string) =>
@@ -99,7 +96,7 @@ export default function Mulai() {
           </Label>
           <p id="parent_email-hint" className="text-muted-foreground text-sm">
             Orang tua menerima email pemberitahuan dan link untuk menghapus
-            data. Prototipe: belum ada email yang dikirim.
+            data. Untuk sementara belum ada email yang dikirim.
           </p>
           <Input
             id="field-parent_email"
@@ -145,9 +142,16 @@ export default function Mulai() {
           </Link>
         </div>
 
-        <Button type="submit" size="lg" className="w-full">
-          Simpan dan mulai
-        </Button>
+        <div>
+          <Button type="submit" size="lg" className="w-full" disabled={saving}>
+            {saving ? 'Menyimpan...' : 'Simpan dan mulai'}
+          </Button>
+          {saveFailed && (
+            <FieldError id="save-error">
+              Data belum tersimpan. Periksa internetmu, lalu coba lagi.
+            </FieldError>
+          )}
+        </div>
       </form>
     </>
   )

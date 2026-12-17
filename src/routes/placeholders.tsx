@@ -1,38 +1,17 @@
-import {
-  EnvelopeSimpleIcon,
-  MagnifyingGlassIcon,
-  type Icon,
-} from '@phosphor-icons/react'
-import type { ReactNode } from 'react'
-import { Link } from 'react-router'
+import { MagnifyingGlassIcon } from '@phosphor-icons/react'
+import { Link, Navigate } from 'react-router'
 import { PageHeader } from '@/components/layout/PageHeader'
 import { PlainLayout } from '@/components/layout/shells'
-import { EmptyState, ErrorState } from '@/components/patterns/states'
+import {
+  EmptyState,
+  ErrorState,
+  LoadingState,
+} from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
+import { useSession } from '@/lib/session'
+import { live } from '@/lib/supabase'
 
-// Honest placeholders: each page says what it will hold and which task builds
-// it. A task that builds a page moves it out of this file.
-
-function Planned({
-  title,
-  task,
-  icon,
-  children,
-  action,
-}: {
-  title: string
-  task: string
-  icon: Icon
-  children: ReactNode
-  action?: ReactNode
-}) {
-  return (
-    <EmptyState title={title} icon={icon} action={action}>
-      {children}
-      <span className="mt-2 block text-sm">Dikerjakan di {task}.</span>
-    </EmptyState>
-  )
-}
+// Small pages: the auth callback, not found and the route error screen.
 
 const toBeranda = (
   <Button asChild variant="outline">
@@ -40,23 +19,29 @@ const toBeranda = (
   </Button>
 )
 
+/** Where Google and the email link come back. supabase-js reads the tokens from the URL by itself. */
 export function AuthCallback() {
+  const { ready, entered } = useSession()
+  const params = new URLSearchParams(
+    window.location.hash.slice(1) || window.location.search,
+  )
+  if (!live) return <Navigate to="/masuk" replace />
+  if (!params.has('error') && !ready) return <LoadingState label="Masuk..." />
+  if (!params.has('error') && entered) return <Navigate to="/" replace />
   return (
     <>
-      <PageHeader title="Proses masuk" />
-      <Planned
-        title="Halaman ini dipakai saat masuk lewat email"
-        icon={EnvelopeSimpleIcon}
-        task="T-18"
+      <PageHeader title="Belum berhasil masuk" />
+      <ErrorState
+        title="Link masuk sudah tidak berlaku"
         action={
-          <Button asChild variant="outline">
-            <Link to="/masuk">Ke layar pembuka</Link>
+          <Button asChild>
+            <Link to="/masuk">Minta link baru</Link>
           </Button>
         }
       >
-        Setelah login sungguhan aktif, link di email membawamu ke sini lalu
-        langsung ke Beranda.
-      </Planned>
+        Link hanya bisa dipakai sekali dan berlaku sebentar. Minta link baru,
+        lalu buka di HP yang sama.
+      </ErrorState>
     </>
   )
 }

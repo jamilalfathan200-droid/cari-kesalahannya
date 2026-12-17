@@ -79,15 +79,6 @@ export function usePrototype() {
   return useSyncExternalStore(subscribe, () => state)
 }
 
-/** For pages under RequireProfile, where a profile always exists. */
-export function useProfile() {
-  const { profile } = usePrototype()
-  if (!profile) {
-    throw new Error('useProfile is only for pages under RequireProfile')
-  }
-  return profile
-}
-
 /** sessionStorage key of a prototype photo session's progress (T-25 moves it to photo_sessions). */
 export const photoSessionKey = (id: string) => `carikes.foto.${id}`
 
@@ -96,8 +87,14 @@ export const retryPrototype = () => setPrototype({ view: 'sample' })
 
 const DELETED_KEY = 'carikes.dihapus'
 
-/** "Hapus semua dataku" in the prototype: forget what this browser holds. shortcut: local only; T-28 calls delete-my-data. */
+/** "Hapus semua dataku" in the prototype: forget what this browser holds. */
 export function wipePrototype() {
+  forgetLocalData()
+  setPrototype(initial)
+}
+
+/** Clears this browser's carikes session data and leaves a notice for Masuk. */
+export function forgetLocalData() {
   try {
     for (const k of Object.keys(sessionStorage)) {
       if (k.startsWith('carikes.')) sessionStorage.removeItem(k)
@@ -107,7 +104,6 @@ export function wipePrototype() {
   } catch {
     // Storage blocked: nothing was saved there anyway.
   }
-  setPrototype(initial)
 }
 
 /** True once after wipePrototype, so Masuk can say the data is gone. */

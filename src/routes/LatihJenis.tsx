@@ -12,7 +12,8 @@ import { chapters } from '@/data/chapters'
 import { items } from '@/data/items'
 import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
-import { retryPrototype, useProfile, usePrototype } from '@/lib/prototype'
+import { retryPrototype, usePrototype } from '@/lib/prototype'
+import { useProfile } from '@/lib/session'
 
 const toBeranda = (
   <Button asChild variant="outline">

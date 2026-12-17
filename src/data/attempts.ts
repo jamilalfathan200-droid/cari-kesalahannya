@@ -1,4 +1,5 @@
-import { useProfile, usePrototype } from '@/lib/prototype'
+import { usePrototype } from '@/lib/prototype'
+import { useProfile } from '@/lib/session'
 import { allowedSubjects } from '@/lib/visibility'
 import type { Attempt, Profile, SubjectSlug } from '@/types/domain'
 import { chapters } from './chapters'
