@@ -90,7 +90,15 @@ Supaya siswa bisa menekan **Masuk dengan Google** di app.
 3. **Audience**: pilih **External** → **Next**.
 4. **Contact information**: ketik email Anda → **Next**.
 5. Centang persetujuan → **Continue** → **Create**.
-6. Buka https://console.cloud.google.com/auth/audience → tekan **Publish app** → **Confirm**. Status berubah menjadi **In production**. Kalau dilewati, hanya akun yang Anda daftarkan sendiri yang bisa masuk.
+6. Lengkapi halaman Branding (kalau tidak, tombol **Publish app** abu-abu dan tidak bisa ditekan). Buka https://console.cloud.google.com/auth/branding, isi:
+   - **App logo**: biarkan kosong. Kalau diisi, Google harus memeriksa app dulu selama beberapa hari.
+   - **Application home page**: `https://cari-kesalahannya.vercel.app`
+   - **Application privacy policy link**: `https://cari-kesalahannya.vercel.app/privasi`
+   - **Application terms of service link**: biarkan kosong.
+   - **Authorized domains** → **Add domain** → `cari-kesalahannya.vercel.app`. Tekan **Add domain** lagi → `REF.supabase.co` (ganti `REF` dengan project ref dari 1B).
+   - **Developer contact information**: email Anda.
+   - Tekan **Save** di paling bawah.
+7. Buka https://console.cloud.google.com/auth/audience → tekan **Publish app** → **Confirm**. Status berubah menjadi **In production**. Kalau dilewati, hanya akun yang Anda daftarkan sendiri yang bisa masuk.
 
 ### 2C. Ambil alamat callback dari Supabase
 
