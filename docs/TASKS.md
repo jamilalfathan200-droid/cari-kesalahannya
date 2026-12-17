@@ -1,6 +1,6 @@
 # Tasks: carikes (versi pertama)
 
-How to use: send Claude Code one task per message, e.g. `Kerjakan T-02 dari docs/TASKS.md`. Tasks marked **Owner: user** are done by you (Claude Code can guide you). Tick `[x]` when done. Never renumber finished tasks; new tasks get new IDs at the end of their phase.
+How to use: send Claude Code one task per message, e.g. `Kerjakan T-02 dari docs/TASKS.md`. Tasks marked **Owner: user** are done by you (Claude Code can guide you). Tick `[x]` when done. The owner tasks (T-12, T-24, T-27, T-17, T-19) are collected in the order to do them in `docs/LANGKAH-PEMILIK.md`. Never renumber finished tasks; new tasks get new IDs at the end of their phase.
 
 Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integration · 5 Testing & polish · 6 Deploy
 
@@ -247,7 +247,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   2. **New project**: nama `cari-kesalahannya`, region **Southeast Asia (Singapore)**, buat kata sandi database yang kuat dan simpan di pengelola kata sandi.
   3. Tunggu selesai. Buka **Project Settings → API**. Salin **Project URL** dan **publishable key** (atau **anon key**).
   4. Simpan **Project URL** dan **publishable key** di catatan Anda. Belum dipasang di Vercel: itu langkah terakhir T-17, supaya app contoh tetap bisa dicoba sampai login Google siap.
-  5. Kirim **Project URL** dan **project ref** (bagian acak di URL) ke Claude Code. Jangan kirim kata sandi database atau service role key di chat.
+  5. Catat **project ref** (bagian acak di URL) untuk langkah 7. Tidak perlu dikirim ke Claude Code. Jangan kirim kata sandi database atau service role key di chat.
   6. (Ditambahkan di T-13, supaya database diisi otomatis tanpa terminal.) Supabase → klik foto profil kanan atas → **Account preferences → Access Tokens → Generate new token**, nama `github-carikes`, salin token-nya.
   7. GitHub → repo `cari-kesalahannya` → **Settings → Secrets and variables → Actions → New repository secret**, buat tiga secret: `SUPABASE_ACCESS_TOKEN` (token dari langkah 6), `SUPABASE_DB_PASSWORD` (kata sandi database dari langkah 2), `SUPABASE_PROJECT_REF` (project ref). Nilainya hanya diketik di GitHub, tidak pernah di chat.
   8. GitHub → **Actions → Database → Run workflow**. Tunggu centang hijau.
@@ -467,6 +467,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   5. Supabase **Edge Functions → Secrets**: `RESEND_API_KEY`, `EMAIL_FROM` (`carikes <halo@domain-anda>`), `SITE_URL` (alamat Vercel).
 - Done when: domain verified; SMTP saved; secrets set.
 - How to check (for the user): masuk ke app dengan link email memakai alamat email lain (misalnya email keluarga): emailnya sampai.
+- Notes: no code is needed for this task; `docs/LANGKAH-PEMILIK.md` step 3 has the clicks and puts it before the Vercel switch in T-17 step 6, because without custom SMTP Supabase only emails the project's team. `RESEND_API_KEY`, `EMAIL_FROM` and `SITE_URL` are read by T-28.
 
 ### T-28 Email orang tua, hapus data, dan hapus foto otomatis
 - [ ] status
