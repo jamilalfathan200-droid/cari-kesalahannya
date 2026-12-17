@@ -18,7 +18,7 @@ Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indones
 | Email | Resend (SMTP for Supabase Auth + API for parent emails) | Supabase's built-in SMTP only reaches project team addresses |
 | Hosting | Vercel (static SPA) | Free, deploys on every push |
 | Tests | Vitest (unit), Playwright (e2e, mobile viewport 360x740) | Vitest fits Vite; Playwright is pre-installed in Claude Code cloud |
-| Backups | GitHub Actions weekly `supabase db dump` → private artifact, 14-day retention | Free tier has no downloadable backups |
+| Backups | GitHub Actions weekly `supabase db dump` → encrypted with `age` → artifact, 14-day retention | Free tier has no downloadable backups; repo is public, so dumps must be encrypted |
 
 ## 2. Domain rules (read before writing any logic)
 
@@ -303,6 +303,7 @@ Never commit real values. `.env.example` lists the frontend ones.
 | `CRON_SECRET` | Supabase function secrets + cron job | **yes** | Protects `cleanup-photos` |
 | `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | auto-provided in Edge Functions | **yes** (service role) | Never in frontend code |
 | `SUPABASE_DB_URL` | GitHub Actions secret | **yes** | Weekly backup |
+| `BACKUP_AGE_RECIPIENT` | GitHub Actions secret | no (public key) | Encrypts backups; private key kept offline by the owner |
 
 ## 8. Folder structure
 

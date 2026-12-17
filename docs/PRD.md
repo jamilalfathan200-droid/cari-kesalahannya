@@ -241,7 +241,7 @@ Dipakai karena Anda memilih "ikut saran semua":
 9. Alamat web: `cari-kesalahannya.vercel.app` (atau nama mirip kalau sudah dipakai orang). **Tambahan:** untuk mengirim email ke alamat siapa pun (link masuk dan email orang tua), layanan email butuh domain yang terverifikasi. Saran: beli domain murah (misalnya `.my.id`, sekitar Rp 15.000–30.000/tahun) khusus untuk email. Alamat web tetap gratis.
 10. Uji coba ke 10–20 siswa dalam 8 minggu. Anda yang merawat, dibantu Claude Code.
 11. Foto dihapus 7 hari setelah diunggah (bukan 30 hari).
-12. Paket gratis Supabase tidak punya cadangan harian yang bisa diunduh. Cadangan mingguan dibuat lewat GitHub Actions dan disimpan 14 hari di repo privat.
+12. Paket gratis Supabase tidak punya cadangan harian yang bisa diunduh. Cadangan mingguan dibuat lewat GitHub Actions, dienkripsi (dikunci dengan kunci rahasia yang hanya Anda pegang), dan disimpan 14 hari. Ini wajib karena repo-nya publik.
 
 ## 12. Pertanyaan terbuka
 

@@ -427,7 +427,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Goal: Production is configured, backed up and observable.
 - Do:
   1. Verify Vercel env vars, Supabase Site URL/redirects, Google OAuth redirect, all Edge Function secrets present (script that lists missing names without printing values).
-  2. `.github/workflows/backup.yml`: weekly `supabase db dump` with `SUPABASE_DB_URL` secret, uploaded as a private artifact with 14-day retention; manual trigger enabled. Ask the user to add the secret (Supabase **Project Settings → Database → Connection string**) in GitHub **Settings → Secrets and variables → Actions**.
+  2. `.github/workflows/backup.yml`: weekly `supabase db dump` with `SUPABASE_DB_URL` secret, encrypted with `age` to the public key in secret `BACKUP_AGE_RECIPIENT` before upload, uploaded as an artifact with 14-day retention; manual trigger enabled. The repo is public, so artifacts are downloadable by any GitHub user: never upload an unencrypted dump. Guide the user to generate the age key pair on their own computer (or a password manager), keep the private key offline, and add both secrets (DB URL from Supabase **Project Settings → Database → Connection string**) in GitHub **Settings → Secrets and variables → Actions**.
   3. `docs/OPERASIONAL.md` (Indonesian): how to see errors (Supabase **Edge Functions → Logs**, Vercel **Logs**), SQL to check AI usage this month, how to set `AI_ENABLED=false` in an emergency, how to restore a backup.
   4. Add a weekly AI-usage SQL snippet to the doc.
 - Done when: backup workflow runs once successfully; doc written.
