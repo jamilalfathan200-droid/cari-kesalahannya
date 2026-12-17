@@ -133,12 +133,12 @@ Supaya siswa bisa menekan **Masuk dengan Google** di app.
 Langkah ini menyambungkan app ke database dari langkah 1. Setelah ini app tidak lagi memakai data contoh.
 
 1. Buka https://vercel.com/dashboard → masuk → tekan project **cari-kesalahannya**.
-2. Tekan tab **Settings** di bar atas → di menu kiri tekan **Environment Variables**.
+2. Buka https://vercel.com/alfadev/cari-kesalahannya/settings/environment-variables (atau: di menu kiri, gulir ke bawah sampai **Settings** → **Environment Variables**).
 3. Isi kolom **Key** dan **Value**, lalu tekan **Save**. Ulangi untuk tiap baris:
    - Key `VITE_SUPABASE_URL` · Value: Project URL dari 1B
    - Key `VITE_SUPABASE_PUBLISHABLE_KEY` · Value: publishable key dari 1B
    - Key `VITE_CONTACT_EMAIL` · Value: email yang boleh dihubungi orang tua, tampil di halaman Privasi. Sebaiknya bukan email pribadi. Kalau belum punya, isi dulu email Anda dan ganti nanti setelah langkah 6.
-4. Tekan tab **Deployments** di bar atas. Di baris paling atas, tekan titik tiga **⋯** di ujung kanan → **Redeploy** → **Redeploy**.
+4. Di menu kiri, tekan **Deployments**. Di baris paling atas, tekan titik tiga **⋯** di ujung kanan → **Redeploy** → **Redeploy**.
 5. Tunggu sampai status baris itu **Ready** (sekitar 1–2 menit).
 
 **Cek di HP:** buka https://cari-kesalahannya.vercel.app → tekan **Masuk dengan Google** → muncul layar pilih akun Google → pilih akun → isi data awal → masuk ke Beranda. Kerjakan satu soal Matematika, lalu buka **Profil**: angka soal dikerjakan bertambah.
