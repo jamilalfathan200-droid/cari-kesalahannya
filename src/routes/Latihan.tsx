@@ -140,7 +140,7 @@ export default function Latihan() {
         item={item}
         subject={subject.slug}
         mistake={mistake}
-        stairsTo="/tangga/demo"
+        stairsTo={`/tangga/contoh-${subject.slug}?kembali=${encodeURIComponent(`/latihan/${chapter.id}`)}`}
         nextLabel={
           index + 1 < list.length ? 'Soal berikutnya' : 'Selesai bab ini'
         }

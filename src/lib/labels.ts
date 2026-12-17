@@ -8,6 +8,14 @@ export const itemTypeLabels: Record<Item['item_type'], string> = {
   multiple_choice: 'Pilih pernyataan yang benar',
 }
 
+/** Name of one segment card, read before its text ("Langkah 2: ..."). */
+export const segmentUnitLabels: Partial<Record<Item['item_type'], string>> = {
+  step_error: 'Langkah',
+  sentence_error: 'Kalimat',
+  code_error: 'Baris',
+  multiple_choice: 'Pilihan',
+}
+
 export const difficultyLabels: Record<Item['difficulty'], string> = {
   1: 'Mudah',
   2: 'Sedang',

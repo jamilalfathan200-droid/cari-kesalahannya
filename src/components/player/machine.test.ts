@@ -167,3 +167,13 @@ describe('ItemPlayer flow: order and multiple choice', () => {
     ).toBe(initialState)
   })
 })
+
+describe('ItemPlayer flow: stepping stones', () => {
+  it('shows the answer after 2 wrong taps when maxWrong is 2', () => {
+    const ctx = { item: math, subject: 'matematika' as const, maxWrong: 2 }
+    const once = reducer(ctx, initialState, { type: 'tap', index: 1 })
+    expect(once.phase).toBe('find')
+    const twice = reducer(ctx, once, { type: 'tap', index: 2 })
+    expect(twice).toMatchObject({ phase: 'fix', found: false, wrongTaps: 2 })
+  })
+})

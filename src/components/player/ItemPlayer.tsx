@@ -27,6 +27,8 @@ type ItemPlayerProps = {
   mistake?: MistakeInfo
   /** Bank items offer the staircase after the 3rd wrong tap (PRD flow step 8). */
   stairsTo?: string
+  /** Wrong taps before the answer is shown (default 3; stepping stones use 2). */
+  maxWrong?: number
   /** Label of the summary's forward button, e.g. "Soal berikutnya". */
   nextLabel: string
   /** Called once, when the summary opens; the page saves the attempt. */
@@ -40,12 +42,14 @@ export function ItemPlayer({
   subject,
   mistake,
   stairsTo,
+  maxWrong,
   nextLabel,
   onDone,
   onNext,
 }: ItemPlayerProps) {
   const [state, dispatch] = useReducer(
-    (s: PlayerState, a: PlayerAction) => reducer({ item, subject }, s, a),
+    (s: PlayerState, a: PlayerAction) =>
+      reducer({ item, subject, maxWrong }, s, a),
     initialState,
   )
   const id = useId()

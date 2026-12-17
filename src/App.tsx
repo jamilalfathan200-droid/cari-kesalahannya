@@ -3,6 +3,7 @@ import { AppShell, PlainLayout, Root } from '@/components/layout/shells'
 import { LoadingState } from '@/components/patterns/states'
 import AdminLayout from '@/routes/admin/AdminLayout'
 import Beranda from '@/routes/Beranda'
+import Foto from '@/routes/Foto'
 import { RequireAdmin, RequireAuth, RequireProfile } from '@/routes/guards'
 import Mapel from '@/routes/Mapel'
 import Masuk from '@/routes/Masuk'
@@ -14,15 +15,12 @@ import {
   AdminSoalBaru,
   AuthCallback,
   BukuKesalahan,
-  Foto,
-  FotoSesi,
   HapusData,
   LatihJenis,
   NotFound,
   Pengaturan,
   Privasi,
   RouteError,
-  Tangga,
 } from '@/routes/placeholders'
 import Profil from '@/routes/Profil'
 
@@ -73,8 +71,21 @@ const router = createBrowserRouter([
                   })),
               },
               { path: 'latih/:mistakeTypeId', element: <LatihJenis /> },
-              { path: 'foto/:sessionId', element: <FotoSesi /> },
-              { path: 'tangga/:setId', element: <Tangga /> },
+              // Lazy too: both use the answer checker.
+              {
+                path: 'foto/:sessionId',
+                lazy: () =>
+                  import('@/routes/FotoSesi').then((m) => ({
+                    Component: m.default,
+                  })),
+              },
+              {
+                path: 'tangga/:setId',
+                lazy: () =>
+                  import('@/routes/Tangga').then((m) => ({
+                    Component: m.default,
+                  })),
+              },
               {
                 path: 'admin',
                 element: <RequireAdmin />,

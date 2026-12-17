@@ -2,7 +2,11 @@ import { describe, expect, it } from 'vitest'
 import { chapters } from '@/data/chapters'
 import { items } from '@/data/items'
 import { subjects } from '@/data/subjects'
-import { countApproved, visibleSubjectTiles } from './visibility'
+import {
+  allowedSubjects,
+  countApproved,
+  visibleSubjectTiles,
+} from './visibility'
 
 const approved = countApproved(items)
 const tiles = (level: 'SMP' | 'SMA', grade: number, electives: string[] = []) =>
@@ -72,5 +76,33 @@ describe('countApproved', () => {
     ])
     expect(counts.get('a')).toBe(1)
     expect(counts.has('b')).toBe(false)
+  })
+})
+
+describe('allowedSubjects', () => {
+  const slugs = (
+    level: 'SMP' | 'SMA',
+    grade: number,
+    electives: string[] = [],
+  ) =>
+    allowedSubjects(
+      { level, grade, elective_subject_ids: electives },
+      subjects,
+    ).map((s) => s.slug)
+
+  it('lists SMP disciplines one by one, without Sosiologi', () => {
+    const smp = slugs('SMP', 7)
+    expect(smp).toHaveLength(9)
+    expect(smp).toContain('biologi')
+    expect(smp).not.toContain('sosiologi')
+  })
+
+  it('limits SMA grade 11-12 to required subjects plus electives', () => {
+    expect(slugs('SMA', 11, ['sub-sosiologi'])).toEqual([
+      'matematika',
+      'sosiologi',
+      'bahasa-indonesia',
+      'bahasa-inggris',
+    ])
   })
 })

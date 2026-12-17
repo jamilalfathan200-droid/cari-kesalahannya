@@ -4,15 +4,9 @@ import {
   XCircleIcon,
 } from '@phosphor-icons/react'
 import type { ItemType } from '@/types/domain'
+import { segmentUnitLabels } from '@/lib/labels'
 import { cn } from '@/lib/utils'
 import { MathText } from './MathText'
-
-const unitLabel: Partial<Record<ItemType, string>> = {
-  step_error: 'Langkah',
-  sentence_error: 'Kalimat',
-  code_error: 'Baris',
-  multiple_choice: 'Pilihan',
-}
 
 type SegmentCardsProps = {
   itemType: ItemType
@@ -33,7 +27,7 @@ export function SegmentCards({
   marked,
   found,
 }: SegmentCardsProps) {
-  const unit = unitLabel[itemType] ?? 'Bagian'
+  const unit = segmentUnitLabels[itemType] ?? 'Bagian'
   const isChoice = itemType === 'multiple_choice'
   const isCode = itemType === 'code_error'
   const last = tapped[tapped.length - 1]

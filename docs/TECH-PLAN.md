@@ -97,6 +97,17 @@ Chemistry equations are not evaluated; use `accepted_list` or `choice` for them.
 
 `onDone` returns `{ found_mistake, wrong_taps, fix_correct, final_correct }` and the page writes one `attempts` row.
 
+Stepping stones pass `maxWrong={2}`: they carry one hint, so the 2nd wrong tap shows the answer and explanation. If the step was not found alone, the summary's button is "Coba lagi anak tangga ini" and the same step starts again; otherwise it climbs to the next step. After the last step: "Sekarang coba lagi soal awalmu!" and a button back to the original item or photo session.
+
+### 2.5 Photo tutoring flow (`/foto/:sessionId`)
+
+1. Confirm: the student edits the reading (question + lines, add/remove lines) and presses "Benar, periksa".
+2. Check: the first wrong line gets the ring, hint 1 shows. "Minta petunjuk lagi" opens hint 2, then hint 3. The fix box checks the typed line; a wrong fix says only "Belum tepat".
+3. After hint 3: "Aku belum paham" goes to the staircase; two wrong fixes after hint 3 also offer it. The final answer is shown only once the fix is right.
+4. All correct (or fixed): a done screen with "Foto PR lain".
+
+Prototype (T-09): `src/data/fake-ai.ts` stands in for `read-photo`, `check-work`, `check-step` and `stepping-stones`. The reading is the subject's example item; ids are `contoh` or `contoh-<subject>`; progress lives in `sessionStorage`; `?kembali=` (in-app paths only) says where the staircase returns. T-25, T-26 and T-29 replace these with the Edge Functions and the `photo_sessions` / `stepping_stone_sets` rows.
+
 ## 3. Data model (Postgres, schema `public`)
 
 All `id` are `uuid default gen_random_uuid()` unless stated. All `created_at timestamptz default now()`. Every user-owned table references `profiles(id) on delete cascade` so deleting the auth user deletes everything.

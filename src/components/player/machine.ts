@@ -45,7 +45,12 @@ export const initialState: PlayerState = {
   final: null,
 }
 
-type Ctx = { item: PlayableItem; subject: SubjectSlug }
+type Ctx = {
+  item: PlayableItem
+  subject: SubjectSlug
+  /** Wrong taps before the answer is shown; stepping stones use 2 (one hint). */
+  maxWrong?: number
+}
 
 const afterFix = (item: PlayableItem): Phase =>
   item.final_answer ? 'final' : 'summary'
@@ -57,7 +62,7 @@ export const hasFixStep = (item: Pick<PlayableItem, 'item_type'>) =>
   item.item_type === 'code_error'
 
 function attempt(
-  item: PlayableItem,
+  { item, maxWrong = MAX_WRONG_TAPS }: Ctx,
   state: PlayerState,
   correct: boolean,
   mark?: number,
@@ -69,20 +74,21 @@ function attempt(
     ...state,
     wrongTaps,
     tapped: mark === undefined ? state.tapped : [...state.tapped, mark],
-    ...(wrongTaps >= MAX_WRONG_TAPS && { found: false, phase: next }),
+    ...(wrongTaps >= maxWrong && { found: false, phase: next }),
   }
 }
 
 export function reducer(
-  { item, subject }: Ctx,
+  ctx: Ctx,
   state: PlayerState,
   action: PlayerAction,
 ): PlayerState {
+  const { item, subject } = ctx
   switch (action.type) {
     case 'tap':
       if (state.phase !== 'find' || !hasFixStep(item)) return state
       return attempt(
-        item,
+        ctx,
         state,
         action.index === item.wrong_index,
         action.index,
@@ -91,7 +97,7 @@ export function reducer(
       if (state.phase !== 'find' || item.item_type !== 'multiple_choice')
         return state
       return attempt(
-        item,
+        ctx,
         state,
         check(item, action.option, subject).correct,
         action.index,
@@ -99,7 +105,7 @@ export function reducer(
     case 'order':
       if (state.phase !== 'find' || item.item_type !== 'order_error')
         return state
-      return attempt(item, state, check(item, action.order, subject).correct)
+      return attempt(ctx, state, check(item, action.order, subject).correct)
     case 'checkFix': {
       if (state.phase !== 'fix' || state.fix || !action.answer.trim())
         return state

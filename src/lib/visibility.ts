@@ -40,6 +40,23 @@ export function countApproved(items: Pick<Item, 'chapter_id' | 'status'>[]) {
   return counts
 }
 
+/** Disciplines the student may use, in display order; SMP IPA/IPS members stay separate (photo subject picker). */
+export function allowedSubjects(
+  profile: Pick<Profile, 'level' | 'grade' | 'elective_subject_ids'>,
+  subjects: Subject[],
+) {
+  return [...subjects]
+    .sort((a, b) => a.sort_order - b.sort_order)
+    .filter((s) => s.levels.includes(profile.level))
+    .filter(
+      (s) =>
+        profile.level === 'SMP' ||
+        profile.grade < 11 ||
+        !s.is_sma_elective ||
+        profile.elective_subject_ids.includes(s.id),
+    )
+}
+
 export function visibleSubjectTiles(
   profile: Pick<Profile, 'level' | 'grade' | 'elective_subject_ids'>,
   subjects: Subject[],
@@ -61,19 +78,8 @@ export function visibleSubjectTiles(
         approvedCount: approved.get(chapter.id) ?? 0,
       }))
 
-  const shown = [...subjects]
-    .sort((a, b) => a.sort_order - b.sort_order)
-    .filter((s) => s.levels.includes(profile.level))
-    .filter(
-      (s) =>
-        profile.level === 'SMP' ||
-        profile.grade < 11 ||
-        !s.is_sma_elective ||
-        profile.elective_subject_ids.includes(s.id),
-    )
-
   const tiles: SubjectTile[] = []
-  for (const s of shown) {
+  for (const s of allowedSubjects(profile, subjects)) {
     const group = profile.level === 'SMP' ? s.smp_group : null
     if (!group) {
       tiles.push({

@@ -143,7 +143,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   - All 5 item types now play end to end; the "belum bisa dimainkan" notice from T-07 is gone.
 
 ### T-09 Prototipe foto PR dan batu loncatan
-- [ ] status
+- [x] status
 - Phase: 1 Prototype · Depends on: T-08 · Feature: F-05, F-06
 - Goal: Clickable photo flow and staircase with fake AI responses.
 - Do:
@@ -153,6 +153,13 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   4. `/tangga/:setId`: staircase progress (Anak tangga 1, 2, 3 … Soal asli) reusing `ItemPlayer`; wrong twice → explanation + retry; end → "Sekarang coba lagi soal awalmu!".
 - Done when: the whole flow can be clicked through with fake data.
 - How to check (for the user): tekan "Foto PR-ku", pilih Matematika, ambil foto apa saja, lalu ikuti petunjuk sampai tangga dan kembali ke soal awal.
+- Notes (done 2026-12-17):
+  - `/foto`: subject pills from `allowedSubjects()` (new in `visibility.ts`, tested), camera and gallery buttons, `compressImage` in `src/lib/image.ts` (long side 1600px, JPEG 0.8, EXIF dropped; checked in the browser: a 3000x4000 photo became 1200x1600 without EXIF).
+  - Fake AI in `src/data/fake-ai.ts` (tested): the "reading" is the subject's example item, so every subject can be clicked through. Fixing the planted line while confirming gives the "all correct" screen. Fisika shows the "Aku kurang yakin" notice.
+  - Stepping-stone samples exist for Matematika (3 steps, PRD F-06) and Bahasa Inggris (2 steps); other subjects borrow the Matematika set and say so on screen.
+  - `ItemPlayer` got `maxWrong` (stepping stones: 2). New patterns `AiBadge` and `ReportButton` in `src/components/patterns/ai.tsx`; reports are not sent yet (T-25).
+  - Not in the prototype: polite refusal of non-schoolwork photos and the daily photo limit (T-25), saving progress to the database (T-25, T-29).
+  - `/foto/:sessionId` and `/tangga/:setId` are lazy routes. First download 168 KB gzip (was 165; `/foto` is in it), answer checker chunk 99 KB gzip.
 
 ### T-10 Prototipe profil, buku kesalahan, pengaturan, privasi, admin
 - [ ] status

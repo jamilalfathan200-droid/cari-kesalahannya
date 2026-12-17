@@ -1,5 +1,4 @@
 import {
-  CameraIcon,
   ChatCircleTextIcon,
   EnvelopeSimpleIcon,
   FilePlusIcon,
@@ -8,7 +7,6 @@ import {
   MagnifyingGlassIcon,
   NotebookIcon,
   ShieldCheckIcon,
-  StepsIcon,
   type Icon,
 } from '@phosphor-icons/react'
 import type { ReactNode } from 'react'
@@ -52,39 +50,6 @@ const toBeranda = (
     <Link to="/">Ke Beranda</Link>
   </Button>
 )
-
-export function Foto() {
-  return (
-    <>
-      <PageHeader title="Foto PR" />
-      <Planned title="Foto PR sedang dibuat" icon={CameraIcon} task="T-09">
-        Nanti kamu memotret PR-mu, lalu mendapat petunjuk bertahap tanpa
-        langsung diberi jawaban.
-      </Planned>
-    </>
-  )
-}
-
-export function FotoSesi() {
-  return (
-    <DetailLayout title="Sesi foto" back="/foto">
-      <Planned title="Sesi foto sedang dibuat" icon={CameraIcon} task="T-09">
-        Di sini kamu memeriksa hasil bacaan fotomu, lalu mendapat petunjuk satu
-        per satu.
-      </Planned>
-    </DetailLayout>
-  )
-}
-
-export function Tangga() {
-  return (
-    <DetailLayout title="Batu loncatan">
-      <Planned title="Batu loncatan sedang dibuat" icon={StepsIcon} task="T-09">
-        Soal-soal kecil yang menuntunmu pelan-pelan kembali ke soal awal.
-      </Planned>
-    </DetailLayout>
-  )
-}
 
 export function LatihJenis() {
   const { mistakeTypeId } = useParams()

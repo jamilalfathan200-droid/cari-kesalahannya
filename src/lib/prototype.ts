@@ -70,3 +70,6 @@ export function useProfile() {
   }
   return profile
 }
+
+/** sessionStorage key of a prototype photo session's progress (T-25 moves it to photo_sessions). */
+export const photoSessionKey = (id: string) => `carikes.foto.${id}`
