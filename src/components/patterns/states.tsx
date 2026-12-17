@@ -5,6 +5,7 @@ import {
   type Icon,
 } from '@phosphor-icons/react'
 import type { ReactNode } from 'react'
+import { Button } from '@/components/ui/button'
 
 type StateProps = {
   title: string
@@ -66,5 +67,23 @@ export function LoadingState({ label = 'Memuat...' }: { label?: string }) {
       <HourglassMediumIcon aria-hidden="true" className="size-6" />
       <span>{label}</span>
     </div>
+  )
+}
+
+/** A data view that failed to load, with one retry. */
+export function LoadFailed({
+  title,
+  onRetry,
+}: {
+  title: string
+  onRetry: () => void
+}) {
+  return (
+    <ErrorState
+      title={title}
+      action={<Button onClick={onRetry}>Coba lagi</Button>}
+    >
+      Periksa internetmu, lalu coba lagi.
+    </ErrorState>
   )
 }

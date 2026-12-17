@@ -1,0 +1,132 @@
+import {
+  ArrowCounterClockwiseIcon,
+  FlagCheckeredIcon,
+} from '@phosphor-icons/react'
+import { useState } from 'react'
+import { useLocation } from 'react-router'
+import { DetailLayout } from '@/components/layout/DetailLayout'
+import { NextButton } from '@/components/patterns/NextButton'
+import { Badge } from '@/components/ui/badge'
+import { Button } from '@/components/ui/button'
+import { Progress } from '@/components/ui/progress'
+import { mistakeTypes } from '@/data/mistake-types'
+import { difficultyLabels, itemTypeLabels } from '@/lib/labels'
+import type { Item, Subject } from '@/types/domain'
+import { ItemPlayer } from './ItemPlayer'
+import type { PlayResult } from './machine'
+
+type PracticeProps = {
+  title: string
+  back: string
+  /** Forward button on the end screen, e.g. "Pilih bab lain". */
+  backLabel: string
+  /** "bab" or "latihan": used in "Selesai bab ini", "Ulangi latihan ini". */
+  name: string
+  list: Item[]
+  subject: Subject
+}
+
+// shortcut: results live only in this component's state; T-21 saves each one as an attempts row.
+
+/** A run of bank items, one per screen, then an end screen. Latihan (one chapter) and "Latih ini" (one mistake type). */
+export function Practice({
+  title,
+  back,
+  backLabel,
+  name,
+  list,
+  subject,
+}: PracticeProps) {
+  const { pathname } = useLocation()
+  const [index, setIndex] = useState(0)
+  const [results, setResults] = useState<PlayResult[]>([])
+
+  if (index >= list.length) {
+    const found = results.filter((r) => r.found_mistake).length
+    const fixed = results.filter((r) => r.fix_correct).length
+    const Name = name.charAt(0).toUpperCase() + name.slice(1)
+    return (
+      <DetailLayout title={title} back={back} reserveFooter>
+        <div className="flex flex-col items-center pt-4 text-center">
+          <span
+            aria-hidden="true"
+            className="bg-primary/10 text-primary grid size-12 place-items-center rounded-full"
+          >
+            <FlagCheckeredIcon className="size-6" />
+          </span>
+          <h2 className="mt-4 text-xl font-bold">{Name} selesai!</h2>
+          <p className="text-muted-foreground mt-1">
+            Kamu sudah mengerjakan {results.length} soal di {name} ini.
+          </p>
+          <dl className="mt-5 grid w-full grid-cols-2 gap-2.5">
+            {[
+              ['Ketemu sendiri', found],
+              ['Perbaikan betul', fixed],
+            ].map(([label, n]) => (
+              <div
+                key={label}
+                className="border-border flex flex-col-reverse rounded-[20px] border p-4"
+              >
+                <dt className="text-muted-foreground text-sm">{label}</dt>
+                <dd className="text-xl font-bold">
+                  {n} dari {results.length}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <p className="text-muted-foreground mt-5 text-sm">
+            Prototipe: hasil ini belum disimpan ke riwayatmu.
+          </p>
+          <Button
+            variant="outline"
+            className="mt-4 w-full"
+            onClick={() => {
+              setIndex(0)
+              setResults([])
+            }}
+          >
+            <ArrowCounterClockwiseIcon aria-hidden="true" />
+            Ulangi {name} ini
+          </Button>
+        </div>
+        <NextButton to={back}>{backLabel}</NextButton>
+      </DetailLayout>
+    )
+  }
+
+  const item = list[index]
+  const mistake = mistakeTypes.find((m) => m.id === item.mistake_type_id)
+  return (
+    <DetailLayout title={title} back={back} reserveFooter>
+      <div className="mb-5">
+        <div className="flex flex-wrap items-center gap-1.5">
+          <p className="mr-auto text-sm font-semibold">
+            Soal {index + 1} dari {list.length}
+          </p>
+          <Badge variant="muted">{itemTypeLabels[item.item_type]}</Badge>
+          <Badge variant="muted">{difficultyLabels[item.difficulty]}</Badge>
+        </div>
+        <Progress
+          aria-hidden="true"
+          value={(index / list.length) * 100}
+          className="mt-2"
+        />
+      </div>
+      <ItemPlayer
+        key={`${item.id}-${index}`}
+        item={item}
+        subject={subject.slug}
+        mistake={mistake}
+        stairsTo={`/tangga/contoh-${subject.slug}?kembali=${encodeURIComponent(pathname)}`}
+        nextLabel={
+          index + 1 < list.length ? 'Soal berikutnya' : `Selesai ${name} ini`
+        }
+        onDone={(r) => setResults((rs) => [...rs, r])}
+        onNext={() => {
+          setIndex((i) => i + 1)
+          window.scrollTo(0, 0)
+        }}
+      />
+    </DetailLayout>
+  )
+}

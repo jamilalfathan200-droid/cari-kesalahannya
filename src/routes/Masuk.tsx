@@ -1,5 +1,9 @@
-import { EnvelopeSimpleIcon, GoogleLogoIcon } from '@phosphor-icons/react'
-import { useState, type FormEvent } from 'react'
+import {
+  CheckCircleIcon,
+  EnvelopeSimpleIcon,
+  GoogleLogoIcon,
+} from '@phosphor-icons/react'
+import { useEffect, useState, type FormEvent } from 'react'
 import { Link, Navigate, useLocation, useNavigate } from 'react-router'
 import * as z from 'zod/mini'
 import { LogoMark } from '@/components/brand/LogoMark'
@@ -7,7 +11,12 @@ import { FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
-import { setPrototype, usePrototype } from '@/lib/prototype'
+import {
+  clearDeletedNotice,
+  readDeletedNotice,
+  setPrototype,
+  usePrototype,
+} from '@/lib/prototype'
 
 const emailSchema = z.email('Email belum benar. Contoh: nama@gmail.com')
 
@@ -22,6 +31,8 @@ export default function Masuk() {
   const [email, setEmail] = useState('')
   const [error, setError] = useState<string | null>(null)
   const [sentTo, setSentTo] = useState<string | null>(null)
+  const [deleted] = useState(readDeletedNotice)
+  useEffect(clearDeletedNotice, [])
 
   if (entered) return <Navigate to={profile ? '/' : '/mulai'} replace />
 
@@ -91,6 +102,19 @@ export default function Masuk() {
           </section>
         ) : (
           <>
+            {deleted && (
+              <p
+                role="status"
+                className="bg-success-soft text-success mb-5 flex gap-2 rounded-[14px] p-3 text-sm font-medium"
+              >
+                <CheckCircleIcon
+                  aria-hidden="true"
+                  className="size-5 shrink-0"
+                  weight="fill"
+                />
+                Semua datamu sudah dihapus dari carikes.
+              </p>
+            )}
             <h2 className="text-xl font-bold">Masuk</h2>
             <Button
               variant="outline"

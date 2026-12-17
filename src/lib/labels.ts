@@ -16,6 +16,12 @@ export const segmentUnitLabels: Partial<Record<Item['item_type'], string>> = {
   multiple_choice: 'Pilihan',
 }
 
+export const itemStatusLabels: Record<Item['status'], string> = {
+  draft: 'Draf',
+  approved: 'Disetujui',
+  rejected: 'Ditolak',
+}
+
 export const difficultyLabels: Record<Item['difficulty'], string> = {
   1: 'Mudah',
   2: 'Sedang',

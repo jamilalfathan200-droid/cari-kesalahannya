@@ -8,20 +8,9 @@ import { RequireAdmin, RequireAuth, RequireProfile } from '@/routes/guards'
 import Mapel from '@/routes/Mapel'
 import Masuk from '@/routes/Masuk'
 import Mulai from '@/routes/Mulai'
-import {
-  AdminAntrean,
-  AdminLaporan,
-  AdminSoal,
-  AdminSoalBaru,
-  AuthCallback,
-  BukuKesalahan,
-  HapusData,
-  LatihJenis,
-  NotFound,
-  Pengaturan,
-  Privasi,
-  RouteError,
-} from '@/routes/placeholders'
+import HapusData from '@/routes/HapusData'
+import { AuthCallback, NotFound, RouteError } from '@/routes/placeholders'
+import Privasi from '@/routes/Privasi'
 import Profil from '@/routes/Profil'
 
 // Routes from docs/TECH-PLAN.md §4.
@@ -57,9 +46,23 @@ const router = createBrowserRouter([
                   { index: true, element: <Beranda /> },
                   { path: 'mapel/:slug', element: <Mapel /> },
                   { path: 'foto', element: <Foto /> },
-                  { path: 'buku-kesalahan', element: <BukuKesalahan /> },
+                  // Lazy: the filters bring the select menu.
+                  {
+                    path: 'buku-kesalahan',
+                    lazy: () =>
+                      import('@/routes/BukuKesalahan').then((m) => ({
+                        Component: m.default,
+                      })),
+                  },
                   { path: 'profil', element: <Profil /> },
-                  { path: 'pengaturan', element: <Pengaturan /> },
+                  // Lazy: the delete dialog stays out of the first download.
+                  {
+                    path: 'pengaturan',
+                    lazy: () =>
+                      import('@/routes/Pengaturan').then((m) => ({
+                        Component: m.default,
+                      })),
+                  },
                 ],
               },
               // Lazy: the answer checker (mathjs) stays out of the first download.
@@ -70,7 +73,13 @@ const router = createBrowserRouter([
                     Component: m.default,
                   })),
               },
-              { path: 'latih/:mistakeTypeId', element: <LatihJenis /> },
+              {
+                path: 'latih/:mistakeTypeId',
+                lazy: () =>
+                  import('@/routes/LatihJenis').then((m) => ({
+                    Component: m.default,
+                  })),
+              },
               // Lazy too: both use the answer checker.
               {
                 path: 'foto/:sessionId',
@@ -93,10 +102,35 @@ const router = createBrowserRouter([
                   {
                     element: <AdminLayout />,
                     children: [
-                      { index: true, element: <AdminAntrean /> },
-                      { path: 'soal/baru', element: <AdminSoalBaru /> },
-                      { path: 'soal/:id', element: <AdminSoal /> },
-                      { path: 'laporan', element: <AdminLaporan /> },
+                      {
+                        index: true,
+                        lazy: () =>
+                          import('@/routes/admin/AdminAntrean').then((m) => ({
+                            Component: m.default,
+                          })),
+                      },
+                      // Lazy: the item form previews with the ItemPlayer and checker.
+                      {
+                        path: 'soal/baru',
+                        lazy: () =>
+                          import('@/routes/admin/AdminSoal').then((m) => ({
+                            Component: m.AdminSoalBaru,
+                          })),
+                      },
+                      {
+                        path: 'soal/:id',
+                        lazy: () =>
+                          import('@/routes/admin/AdminSoal').then((m) => ({
+                            Component: m.default,
+                          })),
+                      },
+                      {
+                        path: 'laporan',
+                        lazy: () =>
+                          import('@/routes/admin/AdminLaporan').then((m) => ({
+                            Component: m.default,
+                          })),
+                      },
                     ],
                   },
                 ],

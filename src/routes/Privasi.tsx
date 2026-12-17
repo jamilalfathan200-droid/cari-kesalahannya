@@ -1,0 +1,157 @@
+import type { ReactNode } from 'react'
+import { PageHeader } from '@/components/layout/PageHeader'
+import { Badge } from '@/components/ui/badge'
+
+// Draft text for PRD F-10. The owner fills in the contact email and has it
+// checked before launch (T-28, T-34). Plain words: students and parents both read it.
+
+function Part({
+  id,
+  title,
+  children,
+}: {
+  id: string
+  title: string
+  children: ReactNode
+}) {
+  return (
+    <section aria-labelledby={id} className="mt-7">
+      <h2 id={id} className="text-lg font-semibold">
+        {title}
+      </h2>
+      <div className="mt-2 space-y-2 [&_li]:mt-1.5 [&_ul]:list-disc [&_ul]:pl-5">
+        {children}
+      </div>
+    </section>
+  )
+}
+
+const contact = '[email kontak belum diisi]'
+
+export default function Privasi() {
+  return (
+    <>
+      <PageHeader title="Kebijakan privasi" back="/" />
+      <div className="mt-3 flex flex-wrap items-center gap-2">
+        <Badge variant="muted">Draf</Badge>
+        <p className="text-muted-foreground text-sm">
+          Terakhir diubah 17 Desember 2026
+        </p>
+      </div>
+      <p className="mt-4">
+        carikes (Cari Kesalahannya) dipakai siswa SMP dan SMA, jadi kami hanya
+        menyimpan data yang benar-benar perlu. Halaman ini menjelaskan data apa
+        saja, untuk apa, berapa lama, dan apa hak orang tua.
+      </p>
+
+      <Part id="disimpan" title="Data yang kami simpan">
+        <ul>
+          <li>
+            Email untuk masuk, atau akun Google kalau masuk dengan Google.
+          </li>
+          <li>Nama panggilan, jenjang, kelas, dan mapel pilihan.</li>
+          <li>Email orang tua atau wali, dan kapan izin diberikan.</li>
+          <li>
+            Riwayat latihan: soal yang dikerjakan, benar atau salah, dan jenis
+            kesalahannya.
+          </li>
+          <li>Foto PR, teks yang terbaca dari foto, dan petunjuk dari AI.</li>
+          <li>Laporan yang kamu kirim lewat tombol Laporkan.</li>
+        </ul>
+      </Part>
+
+      <Part id="tidak-diminta" title="Yang tidak kami minta">
+        <p>
+          Nomor HP, alamat, nama sekolah, dan foto wajah. Data lokasi di dalam
+          foto dihapus di HP-mu sebelum foto dikirim. Fotolah kertas PR saja.
+        </p>
+      </Part>
+
+      <Part id="untuk-apa" title="Untuk apa">
+        <ul>
+          <li>Supaya kamu bisa masuk dan progresmu tidak hilang.</li>
+          <li>Supaya soal yang muncul sesuai jenjang dan kelasmu.</li>
+          <li>
+            Supaya kamu bisa melihat hasil dan kesalahan yang paling sering
+            muncul.
+          </li>
+          <li>Supaya AI bisa membaca foto PR dan memberi petunjuk.</li>
+          <li>Supaya orang tua tahu kamu memakai carikes.</li>
+        </ul>
+        <p>Data tidak dijual dan tidak dipakai untuk iklan.</p>
+      </Part>
+
+      <Part id="berapa-lama" title="Berapa lama disimpan">
+        <ul>
+          <li>Foto PR: dihapus otomatis 7 hari setelah dikirim.</li>
+          <li>
+            Teks dari foto, riwayat latihan, dan data akun: sampai akun dihapus.
+          </li>
+        </ul>
+        <p>
+          Kalau akun dihapus, semua data di atas ikut dihapus, termasuk foto
+          yang belum 7 hari.
+        </p>
+      </Part>
+
+      <Part id="siapa" title="Siapa yang bisa melihat">
+        <ul>
+          <li>Kamu sendiri, setelah masuk.</li>
+          <li>
+            Tim carikes bisa melihat soal dan laporan, tetapi tidak bisa melihat
+            foto PR.
+          </li>
+        </ul>
+        <p>Layanan yang kami pakai untuk menjalankan carikes:</p>
+        <ul>
+          <li>Supabase: menyimpan data dan mengurus login.</li>
+          <li>
+            Google Gemini: membaca foto PR dan menyusun petunjuk. Yang dikirim
+            hanya foto dan teks soal, tanpa nama atau email.
+          </li>
+          <li>Vercel: tempat aplikasi ini berjalan.</li>
+          <li>Resend: mengirim email masuk dan email ke orang tua.</li>
+        </ul>
+      </Part>
+
+      <Part id="hak-orang-tua" title="Hak orang tua atau wali">
+        <p>
+          Sesuai UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, data
+          anak diproses dengan izin orang tua atau wali. Orang tua berhak:
+        </p>
+        <ul>
+          <li>tahu data apa yang disimpan dan meminta salinannya;</li>
+          <li>meminta data diperbaiki, termasuk mengganti email orang tua;</li>
+          <li>menarik izin dan meminta semua data anak dihapus.</li>
+        </ul>
+        <p>
+          Cara paling cepat untuk menghapus: buka link hapus data di email
+          pemberitahuan dari carikes. Untuk permintaan lain, kirim email ke{' '}
+          <span className="font-semibold">{contact}</span> dari alamat email
+          orang tua yang terdaftar.
+        </p>
+      </Part>
+
+      <Part id="hak-siswa" title="Hakmu sebagai siswa">
+        <p>
+          Ubah nama panggilan, kelas, dan mapel pilihan di Pengaturan. Hapus
+          semua datamu kapan saja lewat Pengaturan, lalu Hapus semua dataku.
+        </p>
+      </Part>
+
+      <Part id="perubahan" title="Kalau kebijakan ini berubah">
+        <p>
+          Kami memberi tahu lewat aplikasi dan email ke orang tua sebelum
+          perubahan berlaku.
+        </p>
+      </Part>
+
+      <Part id="kontak" title="Kontak">
+        <p>
+          Pertanyaan tentang data:{' '}
+          <span className="font-semibold">{contact}</span>
+        </p>
+      </Part>
+    </>
+  )
+}

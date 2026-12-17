@@ -97,7 +97,17 @@ Chemistry equations are not evaluated; use `accepted_list` or `choice` for them.
 
 `onDone` returns `{ found_mistake, wrong_taps, fix_correct, final_correct }` and the page writes one `attempts` row.
 
+Bank runs (Latihan, one chapter; "Latih ini", one mistake type, up to 5 approved items of the student's level, easiest first) share `<Practice>` in `src/components/player/Practice.tsx`: one item per screen, then an end screen with the score. The admin item form renders `ItemPlayer` as its live preview.
+
 Stepping stones pass `maxWrong={2}`: they carry one hint, so the 2nd wrong tap shows the answer and explanation. If the step was not found alone, the summary's button is "Coba lagi anak tangga ini" and the same step starts again; otherwise it climbs to the next step. After the last step: "Sekarang coba lagi soal awalmu!" and a button back to the original item or photo session.
+
+### 2.4.1 Prototype data (until T-20 to T-23)
+
+- `src/data/attempts.ts`: a sample history filtered to the profile's subjects and level; `useHistory()` feeds Beranda, Profil and Buku Kesalahan. `src/lib/stats.ts` turns attempts into totals, per-subject accuracy (`statsBySubject`) and the 30-day top-3 mistakes per subject (`mistakeProfile`), all tested. T-23 swaps the sample for `attempts` rows and the `mistake_profile` view.
+- `src/data/admin.ts`: sample drafts and reports with `useAdminItems()` / `useReports()`; review decisions last until reload. T-22 reads `items` and `ai_reports`.
+- The prototype store (`src/lib/prototype.ts`) has `view`: `sample`, `empty`, `loading` or `error`, switched under Profil > Mode prototipe ("Tampilan data"), so every data page can show its empty, loading and error states. "Coba lagi" switches back to `sample`.
+- `src/lib/schemas/item.ts`: `validateItem` holds the §2.2 rules for the admin form (and the AI drafts in T-26), tested against every example item. The form edits `fix_options` as "correct + 2 wrong", so exactly one option equals `correct_segment` by construction.
+- "Hapus semua dataku" and `/hapus-data` only clear this browser's data or show the done state; T-28 calls `delete-my-data` and `parent-delete-data`.
 
 ### 2.5 Photo tutoring flow (`/foto/:sessionId`)
 

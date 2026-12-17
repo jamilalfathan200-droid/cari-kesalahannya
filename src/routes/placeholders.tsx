@@ -1,25 +1,14 @@
 import {
-  ChatCircleTextIcon,
   EnvelopeSimpleIcon,
-  FilePlusIcon,
-  GearSixIcon,
-  ListChecksIcon,
   MagnifyingGlassIcon,
-  NotebookIcon,
-  ShieldCheckIcon,
   type Icon,
 } from '@phosphor-icons/react'
 import type { ReactNode } from 'react'
-import { Link, useParams } from 'react-router'
-import { DetailLayout } from '@/components/layout/DetailLayout'
+import { Link } from 'react-router'
 import { PageHeader } from '@/components/layout/PageHeader'
 import { PlainLayout } from '@/components/layout/shells'
 import { EmptyState, ErrorState } from '@/components/patterns/states'
-import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import { items } from '@/data/items'
-import { mistakeTypes } from '@/data/mistake-types'
-import { itemTypeLabels } from '@/lib/labels'
 
 // Honest placeholders: each page says what it will hold and which task builds
 // it. A task that builds a page moves it out of this file.
@@ -50,96 +39,6 @@ const toBeranda = (
     <Link to="/">Ke Beranda</Link>
   </Button>
 )
-
-export function LatihJenis() {
-  const { mistakeTypeId } = useParams()
-  const mistake = mistakeTypes.find((m) => m.id === mistakeTypeId)
-  if (!mistake) {
-    return (
-      <DetailLayout title="Latih ini">
-        <EmptyState
-          title="Jenis kesalahan tidak ditemukan"
-          icon={MagnifyingGlassIcon}
-          action={toBeranda}
-        >
-          Alamat ini tidak cocok dengan jenis kesalahan mana pun.
-        </EmptyState>
-      </DetailLayout>
-    )
-  }
-  return (
-    <DetailLayout title={mistake.label_id}>
-      <Planned
-        title="Latihan sejenis sedang dibuat"
-        icon={ListChecksIcon}
-        task="T-10"
-      >
-        Lima soal dengan jenis kesalahan yang sama, supaya kamu tidak
-        mengulanginya.
-      </Planned>
-    </DetailLayout>
-  )
-}
-
-export function BukuKesalahan() {
-  return (
-    <>
-      <PageHeader title="Buku Kesalahan" />
-      <Planned
-        title="Belum ada kesalahan tercatat"
-        icon={NotebookIcon}
-        task="T-10"
-        action={toBeranda}
-      >
-        Kesalahan dari latihanmu akan terkumpul di sini, bisa disaring per mapel
-        dan bab.
-      </Planned>
-    </>
-  )
-}
-
-export function Pengaturan() {
-  return (
-    <>
-      <PageHeader title="Pengaturan" back="/profil" />
-      <Planned title="Pengaturan sedang dibuat" icon={GearSixIcon} task="T-10">
-        Nanti kamu bisa mengubah data, keluar, dan menghapus semua datamu di
-        sini.
-      </Planned>
-    </>
-  )
-}
-
-export function Privasi() {
-  return (
-    <>
-      <PageHeader title="Privasi" back="/" />
-      <Planned
-        title="Kebijakan privasi sedang ditulis"
-        icon={ShieldCheckIcon}
-        task="T-10"
-      >
-        Data apa yang disimpan, untuk apa, berapa lama, dan hak orang tua.
-      </Planned>
-    </>
-  )
-}
-
-export function HapusData() {
-  return (
-    <>
-      <PageHeader title="Hapus data anak" />
-      <Planned
-        title="Halaman untuk orang tua sedang dibuat"
-        icon={ShieldCheckIcon}
-        task="T-10"
-      >
-        Orang tua membuka halaman ini dari link di email, lalu menghapus semua
-        data anaknya.
-      </Planned>
-    </>
-  )
-}
 
 export function AuthCallback() {
   return (
@@ -197,87 +96,5 @@ export function RouteError() {
         lagi dari Beranda.
       </ErrorState>
     </PlainLayout>
-  )
-}
-
-export function AdminAntrean() {
-  return (
-    <>
-      <h2 className="sr-only">Antrean soal</h2>
-      <Planned
-        title="Antrean soal sedang dibuat"
-        icon={ListChecksIcon}
-        task="T-10"
-        action={
-          <Button asChild variant="outline">
-            <Link to={`/admin/soal/${items[0].id}`}>Buka contoh soal</Link>
-          </Button>
-        }
-      >
-        Daftar soal draf untuk disetujui, dengan saringan mapel dan status.
-      </Planned>
-    </>
-  )
-}
-
-export function AdminSoalBaru() {
-  return (
-    <>
-      <h2 className="sr-only">Soal baru</h2>
-      <Planned
-        title="Formulir soal sedang dibuat"
-        icon={FilePlusIcon}
-        task="T-10"
-      >
-        Formulir untuk semua jenis soal, dengan pratinjau langsung seperti yang
-        dilihat siswa.
-      </Planned>
-    </>
-  )
-}
-
-export function AdminSoal() {
-  const { id } = useParams()
-  const item = items.find((i) => i.id === id)
-  if (!item) {
-    return (
-      <EmptyState title="Soal tidak ditemukan" icon={MagnifyingGlassIcon}>
-        Alamat ini tidak cocok dengan soal mana pun.
-      </EmptyState>
-    )
-  }
-  return (
-    <>
-      <h2 className="text-lg font-semibold">Ubah soal</h2>
-      <p className="mt-2">{item.prompt}</p>
-      <div className="mt-3 flex flex-wrap gap-1.5">
-        <Badge variant="muted">{itemTypeLabels[item.item_type]}</Badge>
-        <Badge variant="muted">
-          {item.status === 'approved' ? 'Disetujui' : 'Draf'}
-        </Badge>
-      </div>
-      <Planned
-        title="Formulir ubah soal sedang dibuat"
-        icon={FilePlusIcon}
-        task="T-10"
-      >
-        Semua isian soal bisa diubah di sini, lalu disetujui atau ditolak.
-      </Planned>
-    </>
-  )
-}
-
-export function AdminLaporan() {
-  return (
-    <>
-      <h2 className="sr-only">Laporan</h2>
-      <Planned
-        title="Laporan sedang dibuat"
-        icon={ChatCircleTextIcon}
-        task="T-10"
-      >
-        Laporan dari siswa saat jawaban atau petunjuk AI terasa keliru.
-      </Planned>
-    </>
   )
 }

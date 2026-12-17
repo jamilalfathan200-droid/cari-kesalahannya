@@ -162,7 +162,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   - `/foto/:sessionId` and `/tangga/:setId` are lazy routes. First download 168 KB gzip (was 165; `/foto` is in it), answer checker chunk 99 KB gzip.
 
 ### T-10 Prototipe profil, buku kesalahan, pengaturan, privasi, admin
-- [ ] status
+- [x] status
 - Phase: 1 Prototype · Depends on: T-08 · Feature: F-07, F-08, F-09, F-10
 - Goal: Remaining MVP pages clickable with dummy data.
 - Do:
@@ -175,6 +175,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   7. Admin: queue table with filters, item form for every item_type with live `ItemPlayer` preview, "Buat draf dengan AI" button (disabled), reports list.
 - Done when: all pages render with loading/empty/error variants (toggle in dev).
 - How to check (for the user): buka Profil, Buku Kesalahan, Pengaturan, dan halaman Admin; buat soal contoh di form admin dan lihat pratinjaunya.
+- Notes (done 2026-12-17):
+  - Data views: Profil > Mode prototipe > "Tampilan data" switches every data page (Beranda, Profil, Buku Kesalahan, Latih ini, admin queue and reports) between sample history, empty, loading and error. Checked in the browser at 360px in all four views.
+  - Sample history in `src/data/attempts.ts` (tested), stats in `src/lib/stats.ts` (tested). Fisika is the top mistake subject, as in PRD F-07; for SMP 8 its "Latih ini" honestly says the items are not ready yet, because the only Fisika example item is SMA 11.
+  - "Latih ini" (`/latih/:mistakeTypeId`) and Latihan share the new `Practice` component.
+  - Pengaturan reuses the onboarding fields (`ProfileFields`) and rules. The parent email is shown but not editable by the student; the privacy page says how parents change it. "Keluar" keeps the profile; "Hapus semua dataku" clears this browser and Masuk confirms it once.
+  - Privasi is a draft with the placeholder "[email kontak belum diisi]"; T-28 fills it in. Open point for T-24/T-28: the free Gemini API tier may use what is sent to improve Google's products, so for children's photos plan on the paid tier (or check Google's current terms) before real students use it.
+  - Admin: queue with status tabs (with counts) and a subject filter; approve or reject only on the item page, after the preview. The item form covers all 5 item types with `validateItem` (`src/lib/schemas/item.ts`, tested on every example item and the sample drafts) and a live ItemPlayer preview. Admin pages are lazy.
+  - First download 170 KB gzip (was 168).
+
 
 ### T-11 Coba prototipe di HP dan setujui
 - [ ] status

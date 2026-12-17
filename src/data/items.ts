@@ -20,7 +20,8 @@ type ItemFields = Pick<
 
 const CREATED = '2026-12-17T00:00:00+07:00'
 
-function item(fields: ItemFields): Item {
+/** Fills the fields most items leave empty. Also used by the admin sample drafts. */
+export function item(fields: ItemFields): Item {
   return {
     wrong_index: null,
     correct_segment: null,

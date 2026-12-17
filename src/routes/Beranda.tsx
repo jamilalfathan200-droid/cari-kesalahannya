@@ -1,23 +1,29 @@
 import { CameraIcon, GearSixIcon } from '@phosphor-icons/react'
 import { Link } from 'react-router'
+import type { Attempt } from '@/types/domain'
 import { Banner } from '@/components/patterns/Banner'
 import { HeaderCard } from '@/components/patterns/HeaderCard'
 import { SubjectTile } from '@/components/patterns/SubjectTile'
+import { LoadFailed, LoadingState } from '@/components/patterns/states'
+import { Button } from '@/components/ui/button'
+import { useHistory } from '@/data/attempts'
 import { chapters } from '@/data/chapters'
 import { items } from '@/data/items'
+import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
 import { greeting } from '@/lib/greeting'
 import { gradeLabel } from '@/lib/labels'
-import { useProfile } from '@/lib/prototype'
-import { summarizeAttempts } from '@/lib/stats'
+import { retryPrototype, useProfile } from '@/lib/prototype'
+import { mistakeProfile, summarizeAttempts } from '@/lib/stats'
 import { countApproved, visibleSubjectTiles } from '@/lib/visibility'
 
 const approved = countApproved(items)
 
 export default function Beranda() {
   const profile = useProfile()
-  // shortcut: no attempts are saved before T-21, so the card shows a new student.
-  const stats = summarizeAttempts([])
+  const history = useHistory()
+  const attempts = history.state === 'ready' ? history.attempts : []
+  const stats = summarizeAttempts(attempts)
   const tiles = visibleSubjectTiles(profile, subjects, chapters, approved)
 
   return (
@@ -61,7 +67,6 @@ export default function Beranda() {
         />
       </div>
 
-      {/* T-10 fills this with the top 3 mistake types per subject. */}
       <section
         aria-labelledby="kesalahan"
         className="bg-card mt-6 rounded-[20px] border p-5"
@@ -69,10 +74,81 @@ export default function Beranda() {
         <h2 id="kesalahan" className="text-lg leading-snug font-semibold">
           Kesalahan yang sering kamu lewatkan
         </h2>
-        <p className="text-muted-foreground mt-1">
-          Belum ada data. Yuk mulai latihan!
-        </p>
+        {history.state === 'loading' ? (
+          <LoadingState />
+        ) : history.state === 'error' ? (
+          <LoadFailed
+            title="Daftar ini belum bisa dimuat"
+            onRetry={retryPrototype}
+          />
+        ) : (
+          <MistakeList attempts={attempts} />
+        )}
       </section>
+    </>
+  )
+}
+
+/** PRD F-07: per subject, the 3 mistake types missed most in the last 30 days, each with "Latih ini". */
+function MistakeList({ attempts }: { attempts: Attempt[] }) {
+  const groups = mistakeProfile(attempts)
+  if (groups.length === 0) {
+    return (
+      <p className="text-muted-foreground mt-1">
+        Belum ada data. Yuk mulai latihan!
+      </p>
+    )
+  }
+  return (
+    <>
+      <p className="text-muted-foreground mt-1 text-sm">
+        Dari 30 hari terakhir. Prototipe: dari riwayat contoh.
+      </p>
+      {groups.map((g) => {
+        const subject = subjects.find((x) => x.id === g.subject_id)
+        return (
+          <div key={g.subject_id} className="mt-4">
+            <h3 className="flex items-center gap-2 font-semibold">
+              <span
+                aria-hidden="true"
+                className="size-1.5 rounded-full"
+                style={{ backgroundColor: `var(--${subject?.color})` }}
+              />
+              {subject?.name}
+            </h3>
+            <ul className="mt-1 divide-y">
+              {g.top.map((t) => (
+                <li
+                  key={t.mistake_type_id}
+                  className="flex items-center gap-3 py-2.5"
+                >
+                  <div className="min-w-0 flex-1">
+                    <p className="leading-snug">
+                      {mistakeTypes.find((m) => m.id === t.mistake_type_id)
+                        ?.label_id ?? 'Kesalahan lain'}
+                    </p>
+                    <p className="text-muted-foreground text-sm">
+                      {t.count} kali
+                    </p>
+                  </div>
+                  <Button asChild size="sm">
+                    <Link to={`/latih/${t.mistake_type_id}`}>
+                      Latih ini
+                      <span className="sr-only">
+                        :{' '}
+                        {
+                          mistakeTypes.find((m) => m.id === t.mistake_type_id)
+                            ?.label_id
+                        }
+                      </span>
+                    </Link>
+                  </Button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      })}
     </>
   )
 }
