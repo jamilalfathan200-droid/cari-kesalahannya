@@ -17,6 +17,12 @@ export function harness() {
 
   /** DESIGN.md basics on the current screen: one h1 and main, no sideways scroll, 44px targets, named controls. */
   async function audit(page: Page, label: string) {
+    // Pages load lazily; judge the screen once its heading is there.
+    await page
+      .locator('h1')
+      .first()
+      .waitFor({ timeout: 10_000 })
+      .catch(() => {})
     const r = await page.evaluate(() => {
       const vis = (el: Element) => {
         const b = el.getBoundingClientRect()

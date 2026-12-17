@@ -67,5 +67,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: npx supabase start -x studio,postgres-meta,logflare,vector,imgproxy,supavisor
+      - uses: supabase/setup-cli@v1
+        with:
+          version: 3.6.0
+      - run: supabase start -x studio,postgres-meta,logflare,vector,imgproxy,supavisor --debug
       - run: npm run e2e:live
