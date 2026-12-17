@@ -127,6 +127,9 @@ export function useProfile(): Profile {
   return profile
 }
 
+/** The signed-in user's id (live) for rows that store it; null in the prototype. */
+export const currentUserId = () => (live ? state.userId : null)
+
 /** "Coba lagi" after a failed profile load. */
 export function retrySession() {
   if (live) void loadProfile(state.userId)

@@ -12,7 +12,6 @@ import {
 } from '@/components/patterns/states'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import { statusOf, useAdminItems } from '@/data/admin'
 import { chapters } from '@/data/chapters'
 import { subjects } from '@/data/subjects'
 import {
@@ -20,7 +19,8 @@ import {
   itemStatusLabels,
   itemTypeLabels,
 } from '@/lib/labels'
-import { retryPrototype } from '@/lib/prototype'
+import { useAdminItems } from '@/lib/queries'
+import { live } from '@/lib/supabase'
 import type { Item } from '@/types/domain'
 
 type Status = Item['status']
@@ -51,8 +51,8 @@ export default function AdminAntrean() {
       {data.state === 'loading' ? (
         <LoadingState label="Memuat antrean..." />
       ) : data.state === 'error' ? (
-        <LoadFailed title="Antrean gagal dimuat" onRetry={retryPrototype} />
-      ) : data.rows.length === 0 ? (
+        <LoadFailed title="Antrean gagal dimuat" onRetry={data.retry} />
+      ) : data.data.length === 0 ? (
         <EmptyState
           title="Belum ada soal"
           icon={ListChecksIcon}
@@ -62,7 +62,7 @@ export default function AdminAntrean() {
           setelah AI tersambung.
         </EmptyState>
       ) : (
-        <Queue rows={data.rows} />
+        <Queue rows={data.data} />
       )}
     </>
   )
@@ -78,11 +78,11 @@ function Queue({ rows }: { rows: Item[] }) {
   const [subject, setSubject] = useState(ALL)
 
   const shown = rows
-    .filter((i) => status === 'all' || statusOf(i) === status)
+    .filter((i) => status === 'all' || i.status === status)
     .filter((i) => subject === ALL || subjectOf(i) === subject)
     .sort((a, b) => b.created_at.localeCompare(a.created_at))
   const counts = (s: StatusFilter) =>
-    rows.filter((i) => s === 'all' || statusOf(i) === s).length
+    rows.filter((i) => s === 'all' || i.status === s).length
 
   return (
     <div>
@@ -111,7 +111,7 @@ function Queue({ rows }: { rows: Item[] }) {
       <p role="status" className="mt-4 text-sm">
         {message || (
           <span className="text-muted-foreground">
-            {shown.length} soal. Prototipe: dari soal contoh.
+            {shown.length} soal.{!live && ' Prototipe: dari soal contoh.'}
           </span>
         )}
       </p>
@@ -143,7 +143,7 @@ function Queue({ rows }: { rows: Item[] }) {
       ) : (
         <ul className="mt-3 flex flex-col gap-3">
           {shown.map((i) => (
-            <QueueCard key={i.id} item={i} status={statusOf(i)} />
+            <QueueCard key={i.id} item={i} status={i.status} />
           ))}
         </ul>
       )}

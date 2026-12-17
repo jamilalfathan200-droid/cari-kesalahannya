@@ -9,7 +9,11 @@ import { useState, type FormEvent, type ReactNode } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
 import { AiBadge } from '@/components/patterns/ai'
 import { ChoiceGroup, FieldError } from '@/components/patterns/form'
-import { EmptyState } from '@/components/patterns/states'
+import {
+  EmptyState,
+  LoadFailed,
+  LoadingState,
+} from '@/components/patterns/states'
 import { ItemPlayer } from '@/components/player/ItemPlayer'
 import { OrderCards } from '@/components/player/OrderCards'
 import { Badge } from '@/components/ui/badge'
@@ -24,10 +28,12 @@ import {
   SelectValue,
 } from '@/components/ui/select'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { adminItems, decide, statusOf } from '@/data/admin'
 import { chapters } from '@/data/chapters'
 import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
+import { reviewItem, saveItem, useAdminItems } from '@/lib/queries'
+import { useProfile } from '@/lib/session'
+import { live } from '@/lib/supabase'
 import {
   difficultyLabels,
   itemStatusLabels,
@@ -128,7 +134,11 @@ export function AdminSoalBaru() {
 
 export default function AdminSoal() {
   const { id } = useParams()
-  const item = adminItems.find((i) => i.id === id)
+  const data = useAdminItems()
+  if (data.state === 'loading') return <LoadingState />
+  if (data.state === 'error')
+    return <LoadFailed title="Soal belum bisa dimuat" onRetry={data.retry} />
+  const item = data.data.find((i) => i.id === id)
   if (!item) {
     return (
       <EmptyState
@@ -144,7 +154,7 @@ export default function AdminSoal() {
       </EmptyState>
     )
   }
-  const status = statusOf(item)
+  const status = item.status
   return (
     <>
       <h2 className="text-lg font-semibold">
@@ -173,7 +183,10 @@ export default function AdminSoal() {
 
 function ItemForm({ initial, item }: { initial: ItemDraft; item?: Item }) {
   const navigate = useNavigate()
+  const profile = useProfile()
   const [draft, setDraft] = useState(initial)
+  const [busy, setBusy] = useState(false)
+  const [failed, setFailed] = useState(false)
   const [subjectId, setSubjectId] = useState(
     () => chapters.find((c) => c.id === initial.chapter_id)?.subject_id ?? '',
   )
@@ -184,6 +197,7 @@ function ItemForm({ initial, item }: { initial: ItemDraft; item?: Item }) {
   const set = (patch: Partial<ItemDraft>) => {
     setDraft((d) => ({ ...d, ...patch }))
     setSaved('')
+    setFailed(false)
     setErrors((e) => {
       const next = { ...e }
       for (const k of Object.keys(patch)) delete next[k as ItemField]
@@ -210,26 +224,56 @@ function ItemForm({ initial, item }: { initial: ItemDraft; item?: Item }) {
     return null
   }
 
+  /** Runs a database write; on failure the form says so and keeps the draft. */
+  async function run(write: () => Promise<void>) {
+    setBusy(true)
+    setFailed(false)
+    try {
+      await write()
+    } catch {
+      setFailed(true)
+    } finally {
+      setBusy(false)
+    }
+  }
+
   function save(e: FormEvent) {
     e.preventDefault()
-    if (!check()) return
-    // shortcut: nothing is stored yet; T-22 inserts or updates the items row.
-    setSaved(
-      item
-        ? 'Perubahan tersimpan. Prototipe: belum benar-benar disimpan.'
-        : 'Tersimpan sebagai draf. Prototipe: belum benar-benar disimpan.',
-    )
+    const r = check()
+    if (!r) return
+    void run(async () => {
+      await saveItem(r.data, item?.id)
+      if (!live) {
+        setSaved(
+          item
+            ? 'Perubahan tersimpan. Prototipe: belum benar-benar disimpan.'
+            : 'Tersimpan sebagai draf. Prototipe: belum benar-benar disimpan.',
+        )
+      } else if (item) {
+        setSaved('Perubahan tersimpan.')
+      } else {
+        // A new draft leaves the form, so a second tap cannot save it twice.
+        navigate('/admin', {
+          state: { message: 'Soal baru tersimpan sebagai draf.' },
+        })
+      }
+    })
   }
 
   function review(next: 'approved' | 'rejected') {
     // A rejected item may stay broken; an approved one must pass every rule.
-    if (next === 'approved' && !check()) return
+    const r = next === 'approved' ? check() : null
+    if (next === 'approved' && !r) return
     if (!item) return
-    decide(item.id, next)
-    navigate('/admin', {
-      state: {
-        message: `Soal ${next === 'approved' ? 'disetujui' : 'ditolak'}. Prototipe: belum tersimpan.`,
-      },
+    void run(async () => {
+      // Approving also keeps the edits made on this page.
+      if (r) await saveItem(r.data, item.id)
+      await reviewItem(item, next, profile)
+      navigate('/admin', {
+        state: {
+          message: `Soal ${next === 'approved' ? 'disetujui' : 'ditolak'}.${live ? '' : ' Prototipe: belum tersimpan.'}`,
+        },
+      })
     })
   }
 
@@ -377,6 +421,11 @@ function ItemForm({ initial, item }: { initial: ItemDraft; item?: Item }) {
                   />
                   {saved}
                 </span>
+              ) : failed ? (
+                <span className="text-destructive flex items-center gap-1.5">
+                  <WarningCircleIcon aria-hidden="true" className="size-4" />
+                  Belum tersimpan. Periksa internetmu, lalu coba lagi.
+                </span>
               ) : Object.keys(errors).length > 0 ? (
                 <span className="text-destructive flex items-center gap-1.5">
                   <WarningCircleIcon aria-hidden="true" className="size-4" />
@@ -385,18 +434,27 @@ function ItemForm({ initial, item }: { initial: ItemDraft; item?: Item }) {
               ) : null}
             </p>
             <div className="mt-2 flex flex-col gap-2">
-              <Button type="submit" variant={item ? 'outline' : 'default'}>
+              <Button
+                type="submit"
+                variant={item ? 'outline' : 'default'}
+                disabled={busy}
+              >
                 {item ? 'Simpan perubahan' : 'Simpan sebagai draf'}
               </Button>
-              {item && statusOf(item) === 'draft' && (
+              {item && item.status === 'draft' && (
                 <>
-                  <Button type="button" onClick={() => review('approved')}>
+                  <Button
+                    type="button"
+                    onClick={() => review('approved')}
+                    disabled={busy}
+                  >
                     Setujui
                   </Button>
                   <Button
                     type="button"
                     variant="ghost"
                     onClick={() => review('rejected')}
+                    disabled={busy}
                   >
                     Tolak
                   </Button>

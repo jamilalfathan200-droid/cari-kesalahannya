@@ -1,5 +1,3 @@
-import { usePrototype } from '@/lib/prototype'
-import { useProfile } from '@/lib/session'
 import { allowedSubjects } from '@/lib/visibility'
 import type { Attempt, Profile, SubjectSlug } from '@/types/domain'
 import { chapters } from './chapters'
@@ -8,7 +6,7 @@ import { subjects } from './subjects'
 
 // A sample practice history for the prototype, so Profil, Beranda and the
 // mistake book have something to show. Not a real student's data.
-// shortcut: replaced by the student's own attempts rows in T-21 / T-23.
+// With Supabase keys the pages read the student's own attempts instead (src/lib/queries.ts).
 
 const DAY = 86_400_000
 
@@ -95,19 +93,4 @@ export function sampleAttempts(profile: Profile, now = Date.now()) {
       const chapter = chapters.find((c) => c.id === a.chapter_id)
       return !chapter || chapter.level === profile.level
     })
-}
-
-/** The student's history as a data page sees it, following the prototype's data toggle. */
-export function useHistory():
-  | { state: 'loading' }
-  | { state: 'error' }
-  | { state: 'ready'; attempts: Attempt[] } {
-  const { view } = usePrototype()
-  const profile = useProfile()
-  if (view === 'loading') return { state: 'loading' }
-  if (view === 'error') return { state: 'error' }
-  return {
-    state: 'ready',
-    attempts: view === 'empty' ? [] : sampleAttempts(profile),
-  }
 }

@@ -5,9 +5,10 @@ import {
   LoadFailed,
   LoadingState,
 } from '@/components/patterns/states'
-import { useReports, type AiReport } from '@/data/admin'
+import type { AiReport } from '@/data/admin'
 import { subjects } from '@/data/subjects'
-import { retryPrototype } from '@/lib/prototype'
+import { useReports } from '@/lib/queries'
+import { live } from '@/lib/supabase'
 
 const timeLabel = (iso: string) =>
   new Date(iso).toLocaleString('id-ID', {
@@ -26,8 +27,8 @@ export default function AdminLaporan() {
       {data.state === 'loading' ? (
         <LoadingState label="Memuat laporan..." />
       ) : data.state === 'error' ? (
-        <LoadFailed title="Laporan gagal dimuat" onRetry={retryPrototype} />
-      ) : data.rows.length === 0 ? (
+        <LoadFailed title="Laporan gagal dimuat" onRetry={data.retry} />
+      ) : data.data.length === 0 ? (
         <EmptyState title="Belum ada laporan" icon={ChatCircleTextIcon}>
           Laporan muncul di sini saat siswa menekan Laporkan pada petunjuk atau
           soal dari AI.
@@ -35,10 +36,10 @@ export default function AdminLaporan() {
       ) : (
         <>
           <p className="text-muted-foreground text-sm">
-            {data.rows.length} laporan. Prototipe: laporan contoh.
+            {data.data.length} laporan.{!live && ' Prototipe: laporan contoh.'}
           </p>
           <ul className="mt-3 flex flex-col gap-3">
-            {[...data.rows]
+            {[...data.data]
               .sort((a, b) => b.created_at.localeCompare(a.created_at))
               .map((r) => (
                 <Report key={r.id} report={r} />

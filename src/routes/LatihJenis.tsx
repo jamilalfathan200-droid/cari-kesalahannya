@@ -8,11 +8,9 @@ import {
   LoadingState,
 } from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
-import { chapters } from '@/data/chapters'
-import { items } from '@/data/items'
 import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
-import { retryPrototype, usePrototype } from '@/lib/prototype'
+import { useMistakeItems } from '@/lib/queries'
 import { useProfile } from '@/lib/session'
 
 const toBeranda = (
@@ -25,9 +23,9 @@ const toBeranda = (
 export default function LatihJenis() {
   const { mistakeTypeId } = useParams()
   const profile = useProfile()
-  const { view } = usePrototype()
   const mistake = mistakeTypes.find((m) => m.id === mistakeTypeId)
   const subject = subjects.find((s) => s.id === mistake?.subject_id)
+  const items = useMistakeItems(mistake?.id ?? '', profile.level)
 
   if (!mistake || !subject) {
     return (
@@ -43,32 +41,20 @@ export default function LatihJenis() {
     )
   }
 
-  if (view === 'loading' || view === 'error') {
+  if (items.state !== 'ready') {
     return (
       <DetailLayout title={mistake.label_id}>
-        {view === 'loading' ? (
+        {items.state === 'loading' ? (
           <LoadingState />
         ) : (
-          <LoadFailed title="Soal belum bisa dimuat" onRetry={retryPrototype} />
+          <LoadFailed title="Soal belum bisa dimuat" onRetry={items.retry} />
         )}
       </DetailLayout>
     )
   }
 
-  const levelChapters = new Set(
-    chapters.filter((c) => c.level === profile.level).map((c) => c.id),
-  )
-  const list = items
-    .filter(
-      (i) =>
-        i.mistake_type_id === mistake.id &&
-        i.status === 'approved' &&
-        levelChapters.has(i.chapter_id),
-    )
-    .sort((a, b) => a.difficulty - b.difficulty)
-    .slice(0, 5)
-
-  if (list.length === 0 || view === 'empty') {
+  const list = items.data
+  if (list.length === 0) {
     return (
       <DetailLayout title={mistake.label_id}>
         <EmptyState

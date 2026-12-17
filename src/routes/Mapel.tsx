@@ -3,17 +3,19 @@ import { Link, useParams } from 'react-router'
 import { PageHeader } from '@/components/layout/PageHeader'
 import { ListCard } from '@/components/patterns/ListCard'
 import { SubjectIcon } from '@/components/patterns/SubjectIcon'
-import { EmptyState } from '@/components/patterns/states'
+import {
+  EmptyState,
+  LoadFailed,
+  LoadingState,
+} from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
 import { Progress } from '@/components/ui/progress'
 import { chapters } from '@/data/chapters'
-import { items } from '@/data/items'
 import { subjects } from '@/data/subjects'
+import { useApprovedCounts, useHistory } from '@/lib/queries'
 import { useProfile } from '@/lib/session'
 import { doneItemsInChapter } from '@/lib/stats'
-import { countApproved, visibleSubjectTiles } from '@/lib/visibility'
-
-const approved = countApproved(items)
+import { visibleSubjectTiles } from '@/lib/visibility'
 
 const toBeranda = (
   <Button asChild variant="outline">
@@ -24,9 +26,29 @@ const toBeranda = (
 export default function Mapel() {
   const { slug } = useParams()
   const profile = useProfile()
-  const tile = visibleSubjectTiles(profile, subjects, chapters, approved).find(
-    (t) => t.key === slug,
-  )
+  const counts = useApprovedCounts()
+  const history = useHistory()
+
+  if (counts.state !== 'ready') {
+    return (
+      <>
+        <PageHeader title="Mapel" back="/" />
+        {counts.state === 'loading' ? (
+          <LoadingState />
+        ) : (
+          <LoadFailed title="Bab belum bisa dimuat" onRetry={counts.retry} />
+        )}
+      </>
+    )
+  }
+  // Progress waits for the history quietly; the chapters show right away.
+  const attempts = history.state === 'ready' ? history.data : []
+  const tile = visibleSubjectTiles(
+    profile,
+    subjects,
+    chapters,
+    counts.data,
+  ).find((t) => t.key === slug)
 
   if (!tile) {
     return (
@@ -81,8 +103,10 @@ export default function Mapel() {
                 </li>
               )
             }
-            // shortcut: no attempts are saved before T-21, so progress starts at 0.
-            const done = doneItemsInChapter([], chapter.id)
+            const done = Math.min(
+              doneItemsInChapter(attempts, chapter.id),
+              approvedCount,
+            )
             return (
               <li key={chapter.id}>
                 <ListCard

@@ -18,7 +18,6 @@ import { Button } from '@/components/ui/button'
 import { Checkbox } from '@/components/ui/checkbox'
 import { Label } from '@/components/ui/label'
 import { Progress } from '@/components/ui/progress'
-import { useHistory } from '@/data/attempts'
 import { items } from '@/data/items'
 import {
   dummyProfileLabels,
@@ -27,12 +26,8 @@ import {
 } from '@/data/profiles'
 import { subjects } from '@/data/subjects'
 import { gradeLabel } from '@/lib/labels'
-import {
-  retryPrototype,
-  setPrototype,
-  usePrototype,
-  type DataView,
-} from '@/lib/prototype'
+import { setPrototype, usePrototype, type DataView } from '@/lib/prototype'
+import { useHistory } from '@/lib/queries'
 import { useProfile, useSession } from '@/lib/session'
 import { live } from '@/lib/supabase'
 import { statsBySubject, summarizeAttempts } from '@/lib/stats'
@@ -67,10 +62,10 @@ function SubjectStats() {
   if (history.state === 'loading') return <LoadingState />
   if (history.state === 'error') {
     return (
-      <LoadFailed title="Hasil belum bisa dimuat" onRetry={retryPrototype} />
+      <LoadFailed title="Hasil belum bisa dimuat" onRetry={history.retry} />
     )
   }
-  const rows = statsBySubject(history.attempts)
+  const rows = statsBySubject(history.data)
   if (rows.length === 0) {
     return (
       <EmptyState
@@ -86,7 +81,7 @@ function SubjectStats() {
       </EmptyState>
     )
   }
-  const total = summarizeAttempts(history.attempts)
+  const total = summarizeAttempts(history.data)
   const sorted = rows
     .map((r) => ({
       ...r,
@@ -129,9 +124,11 @@ function SubjectStats() {
           </li>
         ))}
       </ul>
-      <p className="text-muted-foreground mt-3 text-sm">
-        Prototipe: ini riwayat contoh, bukan hasil latihanmu.
-      </p>
+      {!live && (
+        <p className="text-muted-foreground mt-3 text-sm">
+          Prototipe: ini riwayat contoh, bukan hasil latihanmu.
+        </p>
+      )}
     </>
   )
 }

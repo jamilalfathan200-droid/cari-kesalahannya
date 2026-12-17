@@ -7,26 +7,23 @@ import { HeaderCard } from '@/components/patterns/HeaderCard'
 import { SubjectTile } from '@/components/patterns/SubjectTile'
 import { LoadFailed, LoadingState } from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
-import { useHistory } from '@/data/attempts'
 import { chapters } from '@/data/chapters'
-import { items } from '@/data/items'
 import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
 import { greeting } from '@/lib/greeting'
 import { gradeLabel } from '@/lib/labels'
-import { retryPrototype } from '@/lib/prototype'
+import { useApprovedCounts, useHistory } from '@/lib/queries'
 import { useProfile } from '@/lib/session'
 import { mistakeProfile, summarizeAttempts } from '@/lib/stats'
-import { countApproved, visibleSubjectTiles } from '@/lib/visibility'
-
-const approved = countApproved(items)
+import { live } from '@/lib/supabase'
+import { visibleSubjectTiles } from '@/lib/visibility'
 
 export default function Beranda() {
   const profile = useProfile()
   const history = useHistory()
-  const attempts = history.state === 'ready' ? history.attempts : []
+  const counts = useApprovedCounts()
+  const attempts = history.state === 'ready' ? history.data : []
   const stats = summarizeAttempts(attempts)
-  const tiles = visibleSubjectTiles(profile, subjects, chapters, approved)
 
   return (
     <>
@@ -51,13 +48,21 @@ export default function Beranda() {
         <h2 id="mapel" className="text-xl leading-snug font-bold">
           Ayo cari <CoretanUnderline>kesalahannya</CoretanUnderline>
         </h2>
-        <ul className="mt-4 grid grid-cols-2 gap-3">
-          {tiles.map((t) => (
-            <li key={t.key}>
-              <SubjectTile tile={t} />
-            </li>
-          ))}
-        </ul>
+        {counts.state === 'loading' ? (
+          <LoadingState />
+        ) : counts.state === 'error' ? (
+          <LoadFailed title="Mapel belum bisa dimuat" onRetry={counts.retry} />
+        ) : (
+          <ul className="mt-4 grid grid-cols-2 gap-3">
+            {visibleSubjectTiles(profile, subjects, chapters, counts.data).map(
+              (t) => (
+                <li key={t.key}>
+                  <SubjectTile tile={t} />
+                </li>
+              ),
+            )}
+          </ul>
+        )}
       </section>
 
       <div className="mt-6">
@@ -81,7 +86,7 @@ export default function Beranda() {
         ) : history.state === 'error' ? (
           <LoadFailed
             title="Daftar ini belum bisa dimuat"
-            onRetry={retryPrototype}
+            onRetry={history.retry}
           />
         ) : (
           <MistakeList attempts={attempts} />
@@ -104,7 +109,7 @@ function MistakeList({ attempts }: { attempts: Attempt[] }) {
   return (
     <>
       <p className="text-muted-foreground mt-1 text-sm">
-        Dari 30 hari terakhir. Prototipe: dari riwayat contoh.
+        Dari 30 hari terakhir.{!live && ' Prototipe: dari riwayat contoh.'}
       </p>
       {groups.map((g) => {
         const subject = subjects.find((x) => x.id === g.subject_id)

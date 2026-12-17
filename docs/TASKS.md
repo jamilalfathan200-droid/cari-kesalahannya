@@ -363,7 +363,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 ## Phase 3 Frontend wiring
 
 ### T-20 Beranda dan mapel dari database
-- [ ] status
+- [x] status
 - Phase: 3 Frontend wiring · Depends on: T-16, T-18 · Feature: F-03
 - Goal: Subjects and chapters come from Supabase.
 - Do:
@@ -372,9 +372,10 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   3. Chapter progress = distinct approved items with an attempt by this user / approved count.
 - Done when: F-03 criteria pass with real data.
 - How to check (for the user): sebagai siswa SMP, buka Matematika: semua bab tampil, dan hanya bab yang punya soal disetujui yang bisa dibuka.
+- Notes: subjects and chapters ship in the app bundle (`src/data`, the same rows `npm run seed` writes), so only `chapter_stats` is fetched (`useApprovedCounts` in `src/lib/queries.ts`). Without Supabase keys the app keeps the prototype sample data.
 
 ### T-21 Latihan bank soal tersimpan ke riwayat
-- [ ] status
+- [x] status
 - Phase: 3 Frontend wiring · Depends on: T-20 · Feature: F-04, F-08
 - Goal: Practice uses real items and saves attempts.
 - Do:
@@ -383,9 +384,10 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   3. Error state if saving fails, with "Coba lagi" (do not lose the result: retry from memory).
 - Done when: attempts appear in the table after playing; F-04 criteria pass.
 - How to check (for the user): kerjakan 3 soal, lalu buka Supabase **Table Editor → attempts**: ada 3 baris baru.
+- Notes: items are frozen when the session starts; a failed save keeps the result in memory and the end screen shows "N hasil belum tersimpan" with "Coba simpan lagi". Checked end to end against local Supabase (save blocked, then retried, row verified).
 
 ### T-22 Halaman admin sungguhan
-- [ ] status
+- [x] status
 - Phase: 3 Frontend wiring · Depends on: T-19, T-16 · Feature: F-09
 - Goal: Admins can approve, edit, reject and create items.
 - Do:
@@ -394,9 +396,10 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   3. Reports list (`ai_reports`) with link to the related item/session id.
 - Done when: F-09 criteria pass (AI draft button comes in T-26).
 - How to check (for the user): setujui 3 soal draf di Admin, lalu sebagai siswa soal itu muncul di babnya.
+- Notes: queue filters are status and subject (level and creator can be added if the queue grows). Approving saves the form's edits first. Reports list is wired; it stays empty until the AI tasks write `ai_reports`.
 
 ### T-23 Profil, buku kesalahan, dan "Latih ini"
-- [ ] status
+- [x] status
 - Phase: 3 Frontend wiring · Depends on: T-21 · Feature: F-07, F-08
 - Goal: Stats, mistake book and weakness practice from real data.
 - Do:
@@ -407,6 +410,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   5. Delete `src/data/` dummy data that is no longer used.
 - Done when: F-07 and F-08 criteria pass.
 - How to check (for the user): salah 3 kali di soal konversi satuan Fisika, lalu lihat "Lupa konversi satuan" di urutan teratas kartu Beranda.
+- Notes: the Beranda card and the Profil stats are computed in the browser from the student's own attempts (`src/lib/stats.ts`, same rules as the `my_mistake_profile` view), so prototype and live share one code path. Sample data in `src/data/` is kept for the prototype mode, not deleted.
 
 ---
 

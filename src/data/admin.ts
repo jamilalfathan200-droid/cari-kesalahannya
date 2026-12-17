@@ -1,9 +1,9 @@
 import { item, items } from '@/data/items'
-import { usePrototype } from '@/lib/prototype'
 import type { Item } from '@/types/domain'
 
 // Prototype admin data: a few drafts for the review queue and some student
-// reports. T-22 reads items and ai_reports from the database instead.
+// reports. With Supabase keys the admin pages read items and ai_reports instead
+// (src/lib/queries.ts).
 
 export const draftItems: Item[] = [
   item({
@@ -173,7 +173,7 @@ export const sampleReports: AiReport[] = [
 /** All items an admin sees: the approved bank plus drafts and rejected ones. */
 export const adminItems: Item[] = [...draftItems, ...items]
 
-// shortcut: review decisions last until reload; T-22 saves status and reviewed_by.
+// Prototype review decisions last until reload.
 const decisions = new Map<string, Item['status']>()
 
 export const statusOf = (i: Item) => decisions.get(i.id) ?? i.status
@@ -181,17 +181,3 @@ export const statusOf = (i: Item) => decisions.get(i.id) ?? i.status
 export function decide(id: string, status: Item['status']) {
   decisions.set(id, status)
 }
-
-type Loaded<T> =
-  { state: 'loading' } | { state: 'error' } | { state: 'ready'; rows: T[] }
-
-/** Follows the prototype "Tampilan data" switch, like useHistory. */
-function useSample<T>(rows: T[]): Loaded<T> {
-  const { view } = usePrototype()
-  if (view === 'loading') return { state: 'loading' }
-  if (view === 'error') return { state: 'error' }
-  return { state: 'ready', rows: view === 'empty' ? [] : rows }
-}
-
-export const useAdminItems = () => useSample(adminItems)
-export const useReports = () => useSample(sampleReports)

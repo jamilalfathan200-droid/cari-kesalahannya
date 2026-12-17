@@ -12,12 +12,11 @@ import {
 } from '@/components/patterns/states'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import { useHistory } from '@/data/attempts'
 import { chapters } from '@/data/chapters'
-import { items } from '@/data/items'
 import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
-import { retryPrototype } from '@/lib/prototype'
+import { useHistory, type HistoryAttempt } from '@/lib/queries'
+import { live } from '@/lib/supabase'
 import { isMistake } from '@/lib/stats'
 import type { Attempt } from '@/types/domain'
 
@@ -49,16 +48,16 @@ export default function BukuKesalahan() {
       ) : history.state === 'error' ? (
         <LoadFailed
           title="Buku kesalahan belum bisa dimuat"
-          onRetry={retryPrototype}
+          onRetry={history.retry}
         />
       ) : (
-        <Book attempts={history.attempts} />
+        <Book attempts={history.data} />
       )}
     </>
   )
 }
 
-function Book({ attempts }: { attempts: Attempt[] }) {
+function Book({ attempts }: { attempts: HistoryAttempt[] }) {
   const [subject, setSubject] = useState(ALL)
   const [chapter, setChapter] = useState(ALL)
   const [mistake, setMistake] = useState(ALL)
@@ -141,8 +140,8 @@ function Book({ attempts }: { attempts: Attempt[] }) {
       )}
 
       <p role="status" className="text-muted-foreground mt-4 text-sm">
-        {shown.length} dari {entries.length} soal. Prototipe: dari riwayat
-        contoh.
+        {shown.length} dari {entries.length} soal.
+        {!live && ' Prototipe: dari riwayat contoh.'}
       </p>
 
       {shown.length === 0 ? (
@@ -168,13 +167,12 @@ function Book({ attempts }: { attempts: Attempt[] }) {
   )
 }
 
-function Entry({ attempt: a }: { attempt: Attempt }) {
+function Entry({ attempt: a }: { attempt: HistoryAttempt }) {
   const subject = subjects.find((s) => s.id === a.subject_id)
-  const item = items.find((i) => i.id === a.item_id)
   const chapter = chapters.find((c) => c.id === a.chapter_id)
   const mistake = mistakeTypes.find((m) => m.id === a.mistake_type_id)
   const title =
-    item?.prompt ?? `${sourceLabels[a.source]} ${subject?.name ?? ''}`.trim()
+    a.prompt ?? `${sourceLabels[a.source]} ${subject?.name ?? ''}`.trim()
   return (
     <li className="bg-card rounded-[20px] border p-4">
       <div className="flex gap-3">
