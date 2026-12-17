@@ -14,7 +14,9 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "seed": "node scripts/seed.ts",
-    "test:functions": "cd supabase/functions && npx -y deno@2 check */index.ts _shared/*.ts && npx -y deno@2 test --allow-env --allow-read"
+    "test:functions": "cd supabase/functions && npx -y deno@2 check */index.ts _shared/*.ts && npx -y deno@2 test --allow-env --allow-read",
+    "e2e": "playwright test",
+    "e2e:live": "E2E_LIVE=1 playwright test"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
@@ -36,6 +38,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@playwright/test": "^1.63.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",

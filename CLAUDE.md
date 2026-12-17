@@ -12,7 +12,7 @@ React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/
 - `npm test`: Vitest unit tests
 - `npm run lint` (oxlint) / `npm run typecheck` / `npm run format` (Prettier)
 - `npm run build`: production build
-- `npx playwright test --trace off`: e2e (mobile viewport)
+- `npm run e2e`: Playwright on the prototype build · `npm run e2e:live`: Playwright against the local Supabase stack with a fake Gemini and Resend (run `npx supabase start` first). Mobile viewport, traces off; details in TECH-PLAN §9.1
 - `npx supabase db start` / `npx supabase db reset --local`: local Postgres with the migrations (needs Docker) · `psql "postgresql://postgres:postgres@127.0.0.1:54322/postgres" -v ON_ERROR_STOP=1 -f supabase/tests/schema.sql`: schema checks
 - `npm run test:functions`: Deno type check + tests for `supabase/functions` · local functions: `npx supabase functions serve --env-file supabase/functions/.local/fn.env` (gitignored; for a fake Gemini set `GEMINI_BASE_URL`)
 - `npm run seed`: regenerate `supabase/seed.sql` from `src/data` and `supabase/seed/items.json` (a test fails when it is stale)

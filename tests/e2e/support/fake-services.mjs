@@ -1,0 +1,203 @@
+// Stand-in for Gemini (generateContent) and Resend (/emails) in the live e2e
+// specs. The Edge Functions reach it through GEMINI_BASE_URL and
+// RESEND_BASE_URL (tests/e2e/functions.env). Replies are picked by the start of
+// the system prompt. Test controls: POST /mode {mode: 'school'|'cat'} for
+// read-photo, POST /stones {mode: 'good'|'onebad'|'bad'}, POST /email-fail
+// {fail}, GET /emails, GET /calls.
+import http from 'node:http'
+let mode = 'school'
+const calls = []
+const emails = []
+let emailFail = false
+let stonesMode = 'good'
+let stonesCalls = 0
+const S1 = {
+  idea: 'Uang bertambah lalu dikurangi lagi',
+  item_type: 'multiple_choice',
+  check_method: 'choice',
+  question:
+    'TANGGA-1: Uang jajan Dina ditambah Rp5.000, sekarang Rp13.000. Dina menulis: "Uang mula-mula 13.000 + 5.000." Mana yang benar?',
+  segments: ['Uang mula-mula 13.000 + 5.000.'],
+  wrong_index: null,
+  correct_segment: 'Rp8.000, dari 13.000 - 5.000',
+  wrong_options: [
+    'Rp18.000, dari 13.000 + 5.000',
+    'Rp5.000, karena itu tambahannya',
+  ],
+  accepted_answers: [],
+  correct_order: [],
+  final_answer: null,
+  mistake_type: 'sign_change',
+  hint: 'Uangnya bertambah 5.000. Untuk kembali, 5.000 diapakan?',
+  explanation: '13.000 - 5.000 = 8.000.',
+}
+const S2 = {
+  idea: 'Pindah ruas',
+  item_type: 'step_error',
+  check_method: 'math',
+  question: 'TANGGA-2: Tentukan nilai x dari x + 5 = 13.',
+  segments: ['x = 13 + 5', 'x = 18'],
+  wrong_index: 0,
+  correct_segment: 'x = 13 - 5',
+  wrong_options: ['x = 5 - 13', 'x = 13 : 5'],
+  accepted_answers: ['x = 8'],
+  correct_order: [],
+  final_answer: '8',
+  mistake_type: 'sign_change',
+  hint: '+5 pindah ruas jadi apa?',
+  explanation: 'x = 13 - 5 = 8.',
+}
+const S3 = {
+  ...S2,
+  idea: 'Mirip soal asli',
+  question: 'TANGGA-3: Tentukan nilai x dari 3x + 4 = 19.',
+  segments: ['3x = 19 + 4', '3x = 23', 'x = 23 : 3'],
+  correct_segment: '3x = 19 - 4',
+  wrong_options: ['3x = 4 - 19', 'x = 19 - 4'],
+  accepted_answers: ['3x = 15'],
+  final_answer: '5',
+  explanation: '3x = 15, x = 5.',
+}
+const reply = (res, obj) => {
+  res.writeHead(200, { 'Content-Type': 'application/json' })
+  res.end(
+    JSON.stringify({
+      candidates: [{ content: { parts: [{ text: JSON.stringify(obj) }] } }],
+    }),
+  )
+}
+http
+  .createServer((req, res) => {
+    let body = ''
+    req.on('data', (c) => (body += c))
+    req.on('end', () => {
+      if (req.url === '/health') {
+        res.end('ok')
+        return
+      }
+      if (req.url === '/mode') {
+        mode = JSON.parse(body).mode
+        res.end('ok')
+        return
+      }
+      if (req.url === '/emails') {
+        if (req.method === 'GET') {
+          res.end(JSON.stringify(emails))
+          return
+        }
+        if (emailFail) {
+          res.writeHead(500)
+          res.end('{"message":"down"}')
+          return
+        }
+        emails.push({ auth: req.headers.authorization, ...JSON.parse(body) })
+        res.end('{"id":"e1"}')
+        return
+      }
+      if (req.url === '/email-fail') {
+        emailFail = JSON.parse(body).fail
+        res.end('ok')
+        return
+      }
+      if (req.url === '/stones') {
+        stonesMode = JSON.parse(body).mode
+        stonesCalls = 0
+        res.end('ok')
+        return
+      }
+      if (req.url === '/calls') {
+        res.end(JSON.stringify(calls))
+        return
+      }
+      const b = JSON.parse(body || '{}')
+      const system = b.systemInstruction?.parts?.[0]?.text ?? ''
+      const user = (b.contents?.[0]?.parts ?? [])
+        .map((p) => p.text ?? '[image]')
+        .join('\n')
+      calls.push({
+        url: req.url,
+        key: req.headers['x-goog-api-key'],
+        system: system.slice(0, 40),
+        user: user.slice(0, 80),
+      })
+      if (system.startsWith('Kamu membaca foto')) {
+        return reply(
+          res,
+          mode === 'school'
+            ? {
+                is_schoolwork: true,
+                question: 'Tentukan nilai x dari 2x + 5 = 13.',
+                segments: ['2x = 13 + 5', '2x = 18', 'x = 9'],
+                unreadable_parts: 0,
+              }
+            : {
+                is_schoolwork: false,
+                question: '',
+                segments: [],
+                unreadable_parts: 0,
+              },
+        )
+      }
+      if (system.startsWith('Kamu guru')) {
+        return reply(res, {
+          all_correct: false,
+          first_wrong_index: 0,
+          mistake_type: 'sign_change',
+          why_wrong: '+5 pindah ruas tetap +5',
+          correct_segment: '2x = 13 - 5',
+          final_answer: 'x = 4',
+          hint_1: 'Coba cek lagi langkah ke-1.',
+          hint_2: 'RAHASIA-H2: kalau +5 pindah ruas, tandanya jadi apa?',
+          hint_3: 'RAHASIA-H3: contoh lain, y + 2 = 7 menjadi y = 7 - 2.',
+          confidence: 0.92,
+        })
+      }
+      if (system.startsWith('Bandingkan perbaikan')) {
+        return reply(res, {
+          is_correct: false,
+          feedback: 'Belum.',
+          confidence: 0.9,
+        })
+      }
+      if (system.startsWith('Siswa ')) {
+        stonesCalls++
+        const bad = { ...S3, final_answer: '6' }
+        if (stonesMode === 'bad') return reply(res, { steps: [S1, bad, bad] })
+        if (stonesMode === 'onebad' && stonesCalls === 1)
+          return reply(res, { steps: [S1, S2, bad] })
+        return reply(res, { steps: [S1, S2, S3] })
+      }
+      if (system.startsWith('Buat ')) {
+        const ok = {
+          check_method: 'math',
+          difficulty: 1,
+          prompt: 'AI-DRAF: Tentukan x dari x + 3 = 10.',
+          segments: ['x = 10 + 3', 'x = 13'],
+          wrong_index: 0,
+          correct_segment: 'x = 10 - 3',
+          wrong_options: ['x = 3 - 10', 'x = 10 : 3'],
+          accepted_answers: ['x = 7'],
+          correct_order: [],
+          final_answer: '7',
+          mistake_type: 'sign_change',
+          hint_1: 'Cek langkah 1.',
+          hint_2: '+3 pindah ruas jadi apa?',
+          explanation: 'x = 10 - 3 = 7.',
+        }
+        return reply(res, {
+          items: [
+            ok,
+            { ...ok, prompt: 'AI-DRAF rusak', wrong_options: [] },
+            {
+              ...ok,
+              prompt: 'AI-DRAF tanpa jawaban',
+              final_answer: 'tujuh ((',
+            },
+          ],
+        })
+      }
+      res.writeHead(400)
+      res.end('{}')
+    })
+  })
+  .listen(8787, '0.0.0.0', () => console.log('fake gemini on 8787'))

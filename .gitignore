@@ -35,3 +35,8 @@ coverage
 
 # Local Edge Function env and proxy CA (never commit)
 supabase/functions/.local/
+
+# e2e
+/dist-e2e
+/test-results
+/playwright-report

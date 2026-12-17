@@ -44,3 +44,28 @@ jobs:
           version: 3.6.0
       - run: supabase db start
       - run: for f in supabase/tests/*.sql; do psql "$DB" -v ON_ERROR_STOP=1 -q -f "$f"; done
+
+  e2e-prototype:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
+
+  e2e-live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx supabase start -x studio,postgres-meta,logflare,vector,imgproxy,supavisor
+      - run: npm run e2e:live

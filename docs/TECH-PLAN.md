@@ -402,3 +402,13 @@ cari-kesalahannya/
 - Visual style, colors, font and components follow `docs/DESIGN.md` (indigo primary, white rounded cards, pill chips, floating pill bottom nav, Poppins). Subject colors are small accents only; correct = green, wrong = soft red, hint = yellow. Encouraging tone, never shaming. No public leaderboard.
 - Every data screen has loading, empty and error states.
 - Dates and daily limits use `Asia/Jakarta`.
+
+### 9.1 End-to-end tests (T-30)
+
+`playwright.config.ts` has two projects, each with its own build (the app reads its keys at build time):
+
+- `prototype` (`npm run e2e`): built with empty Supabase keys, served on port 4173. Onboarding (SMP 8, SMA 10, SMA 11 electives), every item type, checker equivalences in the UI, the sample photo flow and staircase, profile, mistake book filters, settings, delete, admin screens, decoration and sounds.
+- `live` (`npm run e2e:live`, after `npx supabase start`): built against the local stack, served on 4174, one worker because specs share the database. Magic link via Mailpit, onboarding, admin guard, drafts hidden from students, practice saving attempts, mistake book, "Latih ini", admin review, photo tutoring, limits, AI drafts, stepping stones, parent email, both deletion paths, photo cleanup.
+- AI and email are mocked without a production code path: `tests/e2e/functions.env` points `GEMINI_BASE_URL` and `RESEND_BASE_URL` at `tests/e2e/support/fake-services.mjs` (reached from the edge runtime as `host.docker.internal`). This replaces the `AI_MOCK` flag first planned in T-30. Machine-only settings for `functions serve` (a proxy CA) go in the gitignored `supabase/functions/.local/extra.env`.
+- Users are created through the real sign-in (Mailpit) with unique emails; admin rights and test rows are set with `psql` on the local database only. Keys come from `npx supabase status`, never from a hosted project.
+- Each spec gathers problems (including the `audit` checks: one h1 and main, no sideways scroll, 44px targets, named controls, no em dash) and fails once at the end with the full list. CI runs both projects (`e2e-prototype`, `e2e-live`).

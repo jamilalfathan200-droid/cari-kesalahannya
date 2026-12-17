@@ -500,7 +500,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Note (17 Dec 2026): built and tested locally against a fake Gemini: bank (3rd wrong tap) and photo (after hint 3) both open an AI staircase; a step with a wrong answer is regenerated; progress survives a reload; each step saves an attempt; the end returns to the same problem; reports land in `ai_reports`; the 4th set in a day is refused; when the AI keeps writing wrong steps the student is sent back to the explanation. The step schema in TECH-PLAN §6 gained `correct_segment` and `wrong_options` (the fix step needs them). Real Gemini output is untested until the owner's step 2.
 
 ### T-30 Tes otomatis kriteria diterima
-- [ ] status
+- [x] status
 - Phase: 5 Testing & polish · Depends on: T-29, T-28, T-23, T-22 · Feature: all MVP
 - Goal: Playwright covers PRD section 6 for non-AI flows; AI flows have mocked tests.
 - Do:
@@ -511,6 +511,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   5. Fix bugs found; list any unfixed bug as a new task.
 - Done when: all specs pass in CI or locally with a documented command.
 - How to check (for the user): Claude Code menunjukkan ringkasan tes yang lulus; centang hijau di GitHub Actions.
+- Note (17 Dec 2026): 11 specs in `tests/e2e/` (6 prototype, 5 live), all passing locally and run in CI (`e2e-prototype`, `e2e-live`). Instead of an `AI_MOCK` flag in `_shared/ai.ts`, the live specs point `GEMINI_BASE_URL`/`RESEND_BASE_URL` at a fake server, so production code has no test switch. No new bugs found while porting; the one found during T-29 (mathjs in the first bundle) was fixed there.
 
 ### T-31 Aksesibilitas dan kecepatan di HP murah
 - [ ] status
