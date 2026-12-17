@@ -1,4 +1,6 @@
-# Cari Kesalahannya
+# carikes (Cari Kesalahannya)
+
+Display name is **carikes** (lowercase); "Cari Kesalahannya" is the full name shown under the logo. Repo and package names stay `cari-kesalahannya`.
 
 Mobile-first web app for Indonesian SMP/SMA students (grades 7-12, Kurikulum Merdeka). Students find and fix one planted mistake in a worked answer; they can also photograph their own work and get AI hints that never reveal the answer first.
 

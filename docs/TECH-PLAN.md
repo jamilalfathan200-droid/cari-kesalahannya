@@ -1,4 +1,6 @@
-# Tech Plan: Cari Kesalahannya
+# Tech Plan: carikes (Cari Kesalahannya)
+
+Display name in the UI, browser tab and emails: **carikes** (lowercase). Full name "Cari Kesalahannya" appears under the logo. Repo, package and project identifiers stay `cari-kesalahannya`.
 
 Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indonesian; code, comments, DB names are English.
 
@@ -298,7 +300,7 @@ Never commit real values. `.env.example` lists the frontend ones.
 | `AI_ENABLED` | Supabase function secrets | no | `true`/`false` kill switch |
 | `AI_MONTHLY_CALL_LIMIT` | Supabase function secrets | no | Default 5000; tune after checking Gemini pricing vs Rp 300.000 |
 | `RESEND_API_KEY` | Supabase function secrets + Auth SMTP settings | **yes** | Email |
-| `EMAIL_FROM` | Supabase function secrets | no | e.g. `Cari Kesalahannya <halo@domain.my.id>` |
+| `EMAIL_FROM` | Supabase function secrets | no | e.g. `carikes <halo@domain.my.id>` |
 | `SITE_URL` | Supabase function secrets | no | Links in emails |
 | `CRON_SECRET` | Supabase function secrets + cron job | **yes** | Protects `cleanup-photos` |
 | `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | auto-provided in Edge Functions | **yes** (service role) | Never in frontend code |

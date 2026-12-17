@@ -34,6 +34,17 @@
   --border: #e6e4f5;
   --input: #85839d;
   --ring: #3b2fe3;
+  /* Subject colors: small icon chips only, white icon on top (docs/DESIGN.md). */
+  --subject-matematika: #1d4ed8;
+  --subject-fisika: #0e7490;
+  --subject-kimia: #7e22ce;
+  --subject-biologi: #4d7c0f;
+  --subject-ekonomi: #c2410c;
+  --subject-geografi: #0f766e;
+  --subject-sosiologi: #be185d;
+  --subject-bahasa-indonesia: #b91c1c;
+  --subject-bahasa-inggris: #854d0e;
+  --subject-informatika: #334155;
 }
 
 @theme inline {

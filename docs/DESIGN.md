@@ -45,7 +45,24 @@ All text pairs checked with `.claude/skills/antislop-human/contrast-check.py` (W
 
 On `primary`, secondary text is white at 80% opacity or more (5.48:1). On `primary-soft`, use full white only (80% white drops to 3.96:1). Never put `muted-foreground` on `primary`.
 
-**Subject colors** are a small, defined system (R-29): one color per subject, used only as a small icon chip on the subject tile and a 6px dot in lists, always next to the subject name. Reason: students recognize their subject at a glance in a grid of up to 10. They never color a background, button or text.
+On the header card's stat tiles (`primary-foreground` at 10% over `primary`), labels at white 80% measure 4.68:1 and numbers in full white 6.36:1.
+
+**Subject colors** are a small, defined system (R-29): one color per subject, used only as a small icon chip (white Phosphor icon on the color, 44px circle) on subject tiles and list cards, and a 6px dot in lists, always next to the subject name. Reason: students recognize their subject at a glance in a grid of up to 10. They never color a background, button or text. Tokens are `--subject-<slug>` in `src/index.css`; the `subjects.color` column stores the token name (e.g. `subject-matematika`), never a hex value.
+
+| Subject | Token value | White icon on it |
+| --- | --- | --- |
+| Matematika | `#1D4ED8` | 6.70:1 |
+| Fisika | `#0E7490` | 5.36:1 |
+| Kimia | `#7E22CE` | 6.98:1 |
+| Biologi | `#4D7C0F` | 4.99:1 |
+| Ekonomi | `#C2410C` | 5.18:1 |
+| Geografi | `#0F766E` | 5.47:1 |
+| Sosiologi | `#BE185D` | 6.04:1 |
+| Bahasa Indonesia | `#B91C1C` | 6.47:1 |
+| Bahasa Inggris | `#854D0E` | 6.85:1 |
+| Informatika | `#334155` | 10.35:1 |
+
+The SMP tiles IPA and IPS borrow the color of one member (IPA = Fisika, IPS = Ekonomi), so the palette stays at 10 colors; their icons are Microscope and MapTrifold.
 
 ## Type, shape, elevation, icons
 
@@ -58,19 +75,20 @@ On `primary`, secondary text is white at 80% opacity or more (5.48:1). On `prima
 | Icons | **Phosphor** (`@phosphor-icons/react`), regular weight; fill weight for the active bottom-nav item | One set with matching regular and fill weights gives a clear active state, as in the reference (R-04). No emoji in UI |
 | Arrow | Only the main forward button carries the white circle arrow ("Mulai latihan", "Soal berikutnya") | The arrow means "go to the next step"; on any other button it is noise (R-08) |
 | Theme | Light only for version 1 | Owner's direction is light and `ui-ux-pro-max` marks dark mode "avoid" for this product; one theme keeps every contrast check honest (R-21, R-34). Revisit if students ask |
-| Logo | **Logo C** (chosen by the owner, 17 Dec 2026): an open ring that is both the letter C (Cari) and a lens, with an amber dot in the gap for the mistake found. Files in `docs/brand/`; in code use `<LogoMark tone="onPrimary" \| "onLight" />`. Wordmark: "Cari Kesalahannya" in Poppins bold | It carries the identity motif (the ring) and stays readable at 16px. Dot is `brand-amber` `#F5B400` on indigo and `hint` `#B07800` on light backgrounds |
+| Logo | **Logo C** (chosen by the owner, 17 Dec 2026): an open ring that is both the letter C (Cari) and a lens, with an amber dot in the gap for the mistake found. Files in `docs/brand/`; in code use `<LogoMark tone="onPrimary" \| "onLight" />`. Wordmark: **carikes** in lowercase Poppins bold (owner's choice, 17 Dec 2026); the full name "Cari Kesalahannya" sits under it in semibold where there is room (intro, lockups). Lowercase keeps the "c" the same shape as the open ring | It carries the identity motif (the ring) and stays readable at 16px. Dot is `brand-amber` `#F5B400` on indigo and `hint` `#B07800` on light backgrounds |
 | People | No photos. Avatars are the nickname's first letter in a circle | No real student photos (privacy) and no invented people (R-18, R-23) |
 
 ## Patterns (reference to this app)
 
 | Pattern | Look | Where |
 | --- | --- | --- |
-| Full-color intro | Whole screen `primary`, logo mark, large white title, faint rings in two corners, one specific action at the bottom, and the creator credit "Dibuat oleh **alfadev**" in the footer | `/masuk` intro (and the current placeholder page). The credit is the owner's request and stays on the first screen |
-| Header card | `primary` card: initial avatar + nickname + "SMP · Kelas 8", round icon buttons, a row of 3 real numbers with labels: **Dikerjakan / Ketemu / Akurasi** | Beranda top. Numbers come from the student's own attempts; a new student sees 0 and a one-line nudge, never invented numbers (R-17) |
+| Full-color intro | Whole screen `primary`, logo mark, "carikes" wordmark (48px bold) with "Cari Kesalahannya" under it, faint rings in two corners, one specific action at the bottom (a white pill button), and the creator credit "Dibuat oleh **alfadev**" in the footer | `/masuk`, the first screen every visitor sees. The credit is the owner's request and stays on the first screen |
+| Header card | `primary` card: initial avatar + nickname + "SMP · Kelas 8", round icon buttons, a row of 3 real numbers with labels in soft tiles: **Dikerjakan / Ketemu / Akurasi** | Beranda top. Numbers come from the student's own attempts; a new student sees 0, Akurasi shows "-" (read as "belum ada"), plus a one-line nudge, never invented numbers (R-17) |
 | Section title | Bold 18-20px, up to 2 lines ("Ayo cari kesalahannya") | Beranda, Mapel |
 | Filter tabs | Horizontal scroll; selected = `primary` pill with white text, others `muted` pill; 44px tall | Beranda subject filter, Buku Kesalahan, Admin queue |
 | Banner | `primary-soft` card, white title + one line, a Phosphor icon in a soft circle on the right (no stock illustration, R-22) | "Foto PR-ku" on Beranda |
-| List card | White card, subject icon chip, bold title, muted subtitle, small chips with real data (kelas, jumlah soal, progres), meta row at the bottom | Chapter cards, mistake-book entries |
+| List card | White card, subject icon chip, semibold 18px title, muted subtitle, small chips with real data (kelas, jumlah soal, progres), a caret on the right because the whole card is one link | Chapter cards, mistake-book entries |
+| Empty, loading, error | No card: a 48px circle (`primary` at 10% for empty, `destructive-soft` for error) with a Phosphor icon that names the page's job (camera for Foto, magnifier for "not found"), a semibold title, one plain sentence, at most one action. Loading shows a static hourglass icon and "Memuat..." (no spinner: nothing loops) | Every data view; prototype placeholders also say which task builds the page |
 | Detail with sheet | `primary` top with back button + centered title, white sheet with 20px top radius overlapping it | Latihan, Foto session, Tangga |
 | Dashed divider | Dashed `border` line | Between the question and the explanation in the summary |
 | Checklist | Filled circle check icon + text | Summary "Yang kamu pelajari", onboarding steps |
@@ -81,7 +99,7 @@ On `primary`, secondary text is white at 80% opacity or more (5.48:1). On `prima
 ## Rules
 
 - Mobile-first, 360px minimum; content max-width 480px centered on wider screens over `background`.
-- Tap targets at least 44 x 44px with 8px between them; a small-looking chip gets padding to reach 44px.
+- Tap targets at least 44 x 44px with 8px between them; a small-looking chip gets padding to reach 44px. The checkbox looks 24px but an invisible `::after` makes its tap area 44px.
 - Pages with the bottom nav reserve its height plus `env(safe-area-inset-bottom)` as bottom padding, so the last item is never hidden.
 - Focus: 3px `primary` ring with a 2px `background` offset on every control. Never remove an outline without this replacement.
 - Correct, wrong and hint states always pair color with an icon and a word ("Betul!", "Belum tepat", "Petunjuk").

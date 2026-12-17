@@ -1,4 +1,4 @@
-# Tasks: Cari Kesalahannya (versi pertama)
+# Tasks: carikes (versi pertama)
 
 How to use: send Claude Code one task per message, e.g. `Kerjakan T-02 dari docs/TASKS.md`. Tasks marked **Owner: user** are done by you (Claude Code can guide you). Tick `[x]` when done. Never renumber finished tasks; new tasks get new IDs at the end of their phase.
 
@@ -53,7 +53,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 ## Phase 1 Prototype (dummy data, no backend)
 
 ### T-04 Kerangka tampilan dan data contoh
-- [ ] status
+- [x] status
 - Phase: 1 Prototype · Depends on: T-02 · Feature: F-03, F-04
 - Goal: App shell with navigation and realistic dummy data for every page.
 - Do:
@@ -64,6 +64,12 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   5. Theme tokens, Poppins font, and the patterns from `docs/DESIGN.md` (floating pill bottom nav, header card, pill chips, list card, detail-with-sheet, floating CTA) as reusable components; subject accent colors as small-accent tokens.
 - Done when: every route renders; build passes.
 - How to check (for the user): buka app, tekan semua menu bawah; tidak ada halaman kosong atau error.
+- Notes (done 2026-12-17):
+  - Bottom nav has 4 items (Beranda, Foto, Buku, Profil) as in `docs/DESIGN.md`, which came after this task was written. The top bar is `PageHeader`; Beranda uses the header card instead.
+  - Prototype state (`src/lib/prototype.ts`, localStorage): intro passed, dummy profile, admin toggle. `src/routes/guards.tsx` reads it until T-18 swaps in Supabase. Switch profile and admin menu in **Profil > Mode prototipe**, which also links every route.
+  - Placeholder pages live in `src/routes/placeholders.tsx`; each says which task builds it. A task that builds a page moves it into its own file.
+  - Beranda lists every subject of the profile's level for now; T-05 replaces it with tiles that follow the visibility rules.
+  - Bundle: 154 KB gzip of the 200 KB budget (TECH-PLAN §9). Full zod adds about 50 KB gzip, so the prototype store checks by hand; T-05 should consider `zod/mini` for forms and lazy-load the admin pages before Supabase arrives.
 
 ### T-05 Prototipe masuk, data awal, beranda, mapel
 - [ ] status
@@ -147,6 +153,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   1. Push sudah otomatis ter-deploy ke Vercel. Buka alamatnya di HP murah (kalau ada).
   2. Coba satu soal dari setiap mapel sebagai SMP dan sebagai SMA.
   3. Tulis daftar perubahan, satu masalah per baris, lalu kirim ke Claude Code satu per pesan.
+  4. (Opsional) Ganti alamat ke `carikes.vercel.app`: Vercel → project → **Settings → Domains** → ketik `carikes.vercel.app` → **Add**. Kalau sudah dipakai orang lain, Vercel akan menolak; pakai nama mirip atau tetap `cari-kesalahannya.vercel.app`. Lakukan sebelum fase 2, supaya alamat di Supabase dan Google cukup diisi sekali.
 - Done when: you say "prototipe disetujui".
 - How to check (for the user): semua halaman sudah Anda coba dan perubahannya sudah dikerjakan.
 
@@ -351,7 +358,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   2. Buka https://resend.com → daftar → **Domains → Add Domain** → masukkan domain → salin catatan DNS yang diberikan ke pengaturan DNS di registrar → tunggu status **Verified**.
   3. Resend → **API Keys → Create** → salin.
   4. Supabase **Authentication → Emails → SMTP Settings** → aktifkan custom SMTP: host `smtp.resend.com`, port `465`, user `resend`, password = API key, sender `halo@domain-anda`.
-  5. Supabase **Edge Functions → Secrets**: `RESEND_API_KEY`, `EMAIL_FROM` (`Cari Kesalahannya <halo@domain-anda>`), `SITE_URL` (alamat Vercel).
+  5. Supabase **Edge Functions → Secrets**: `RESEND_API_KEY`, `EMAIL_FROM` (`carikes <halo@domain-anda>`), `SITE_URL` (alamat Vercel).
 - Done when: domain verified; SMTP saved; secrets set.
 - How to check (for the user): masuk ke app dengan link email memakai alamat email lain (misalnya email keluarga): emailnya sampai.
 

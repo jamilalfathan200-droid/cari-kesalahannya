@@ -1,10 +1,10 @@
-# PRD: Cari Kesalahannya
+# PRD: carikes (Cari Kesalahannya)
 
-Versi dokumen: 1.1 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fitur @emong + jawaban "ikut saran semua"
+Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fitur @emong + jawaban "ikut saran semua"
 
 ## 1. Ringkasan
 
-Cari Kesalahannya adalah web app belajar untuk HP, bagi siswa SMP dan SMA (kelas 7–12) sesuai Kurikulum Merdeka. Aplikasi menampilkan pembahasan soal yang sengaja diberi satu kesalahan. Siswa mencari bagian yang salah, memperbaikinya, lalu menyelesaikan soal. Kalau keliru, siswa mendapat petunjuk bertahap, bukan langsung jawabannya. Siswa juga bisa memotret PR-nya sendiri, lalu AI menemukan kesalahan pertama dan menuntunnya. Versi pertama mencakup 10 mapel dan ditujukan untuk siswa yang belajar sendiri.
+**carikes** (nama lengkap: Cari Kesalahannya) adalah web app belajar untuk HP, bagi siswa SMP dan SMA (kelas 7–12) sesuai Kurikulum Merdeka. Aplikasi menampilkan pembahasan soal yang sengaja diberi satu kesalahan. Siswa mencari bagian yang salah, memperbaikinya, lalu menyelesaikan soal. Kalau keliru, siswa mendapat petunjuk bertahap, bukan langsung jawabannya. Siswa juga bisa memotret PR-nya sendiri, lalu AI menemukan kesalahan pertama dan menuntunnya. Versi pertama mencakup 10 mapel dan ditujukan untuk siswa yang belajar sendiri.
 
 ## 2. Masalah & tujuan
 
@@ -170,7 +170,7 @@ Cari Kesalahannya adalah web app belajar untuk HP, bagi siswa SMP dan SMA (kelas
 
 | Halaman | Isi utama |
 | --- | --- |
-| Masuk | Logo, tombol Google, kolom email untuk link masuk, link Privasi, tulisan "Dibuat oleh alfadev" di bagian bawah |
+| Masuk | Logo dan nama "carikes" dengan nama lengkap "Cari Kesalahannya" di bawahnya, tombol Google, kolom email untuk link masuk, link Privasi, tulisan "Dibuat oleh alfadev" di bagian bawah |
 | Data awal | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), email orang tua, centang izin |
 | Beranda | Sapaan, kotak mapel berwarna, tombol "Foto PR-ku", kartu "Kesalahan yang sering kamu lewatkan" |
 | Mapel | Daftar bab untuk kelas siswa, dengan progres. Untuk IPA/IPS SMP, bab diberi label disiplin |
@@ -242,6 +242,7 @@ Dipakai karena Anda memilih "ikut saran semua":
 10. Uji coba ke 10–20 siswa dalam 8 minggu. Anda yang merawat, dibantu Claude Code.
 11. Foto dihapus 7 hari setelah diunggah (bukan 30 hari).
 12. Paket gratis Supabase tidak punya cadangan harian yang bisa diunduh. Cadangan mingguan dibuat lewat GitHub Actions, dienkripsi (dikunci dengan kunci rahasia yang hanya Anda pegang), dan disimpan 14 hari. Ini wajib karena repo-nya publik.
+13. Nama yang tampil di app, tab browser, dan email adalah **carikes** (huruf kecil). "Cari Kesalahannya" tetap nama lengkap, ditulis di bawah logo. Nama repo dan proyek teknis tetap `cari-kesalahannya`. Alamat web boleh diganti ke `carikes.vercel.app` kalau masih tersedia (langkah opsional di T-11).
 
 ## 12. Pertanyaan terbuka
 
