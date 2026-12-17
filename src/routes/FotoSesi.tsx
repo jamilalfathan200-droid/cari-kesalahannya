@@ -29,6 +29,8 @@ import {
 import { subjects } from '@/data/subjects'
 import { segmentUnitLabels } from '@/lib/labels'
 import { photoSessionKey } from '@/lib/prototype'
+import { CoretanCheer } from '@/components/patterns/Coretan'
+import { Sound } from '@/components/patterns/Sound'
 import type { SubjectSlug } from '@/types/domain'
 
 // Mirrors photo_sessions (TECH-PLAN §3): what the student confirmed and how far the hints went.
@@ -462,12 +464,15 @@ function Done({ title, text }: { title: string; text?: string }) {
       tabIndex={-1}
       className="flex scroll-mt-4 flex-col items-center pt-4 text-center outline-none"
     >
-      <span
-        aria-hidden="true"
-        className="bg-success-soft text-success grid size-12 place-items-center rounded-full"
-      >
-        <CheckCircleIcon weight="fill" className="size-6" />
-      </span>
+      <Sound cue="done" />
+      <CoretanCheer>
+        <span
+          aria-hidden="true"
+          className="bg-success-soft text-success grid size-12 place-items-center rounded-full"
+        >
+          <CheckCircleIcon weight="fill" className="size-6" />
+        </span>
+      </CoretanCheer>
       <h2 className="mt-4 text-xl font-bold">{title}</h2>
       {text && <p className="text-muted-foreground mt-1">{text}</p>}
       <div className="mt-5 flex w-full flex-col gap-3">

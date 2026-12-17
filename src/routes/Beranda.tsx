@@ -2,6 +2,7 @@ import { CameraIcon, GearSixIcon } from '@phosphor-icons/react'
 import { Link } from 'react-router'
 import type { Attempt } from '@/types/domain'
 import { Banner } from '@/components/patterns/Banner'
+import { CoretanUnderline } from '@/components/patterns/Coretan'
 import { HeaderCard } from '@/components/patterns/HeaderCard'
 import { SubjectTile } from '@/components/patterns/SubjectTile'
 import { LoadFailed, LoadingState } from '@/components/patterns/states'
@@ -47,7 +48,7 @@ export default function Beranda() {
 
       <section aria-labelledby="mapel" className="mt-8">
         <h2 id="mapel" className="text-xl leading-snug font-bold">
-          Ayo cari kesalahannya
+          Ayo cari <CoretanUnderline>kesalahannya</CoretanUnderline>
         </h2>
         <ul className="mt-4 grid grid-cols-2 gap-3">
           {tiles.map((t) => (

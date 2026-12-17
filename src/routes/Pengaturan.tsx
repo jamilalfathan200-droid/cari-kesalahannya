@@ -5,6 +5,7 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { FieldError } from '@/components/patterns/form'
 import { ProfileFields } from '@/components/patterns/ProfileFields'
 import { Button } from '@/components/ui/button'
+import { Checkbox } from '@/components/ui/checkbox'
 import {
   Dialog,
   DialogClose,
@@ -18,6 +19,7 @@ import {
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { setPrototype, useProfile, wipePrototype } from '@/lib/prototype'
+import { play, setSoundOn, soundOn } from '@/lib/sound'
 import {
   validateOnboarding,
   type OnboardingField,
@@ -119,6 +121,8 @@ export default function Pengaturan() {
           </div>
         </form>
       </section>
+
+      <SoundSetting />
 
       <section aria-labelledby="akun" className="mt-6 border-t pt-6">
         <h2 id="akun" className="text-lg font-semibold">
@@ -233,5 +237,30 @@ function DeleteDialog() {
         </form>
       </DialogContent>
     </Dialog>
+  )
+}
+
+function SoundSetting() {
+  const [on, setOn] = useState(soundOn)
+  return (
+    <section aria-labelledby="suara" className="mt-6 border-t pt-6">
+      <h2 id="suara" className="text-lg font-semibold">
+        Suara
+      </h2>
+      <div className="mt-3 flex min-h-11 items-center gap-3">
+        <Checkbox
+          id="field-sound"
+          checked={on}
+          onCheckedChange={(v) => {
+            setSoundOn(v === true)
+            setOn(v === true)
+            if (v === true) play('correct')
+          }}
+        />
+        <Label htmlFor="field-sound" className="text-base leading-snug">
+          Efek suara saat menjawab dan pindah halaman
+        </Label>
+      </div>
+    </section>
   )
 }

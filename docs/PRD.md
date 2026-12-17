@@ -81,6 +81,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | F-08 | Riwayat & buku kesalahan | Total dan akurasi per mapel; semua soal yang pernah salah beserta pembahasannya, bisa disaring | MVP |
 | F-09 | Halaman admin | Antrean persetujuan, form soal dengan pratinjau, draf soal dengan AI, daftar laporan AI | MVP |
 | F-10 | Pengaman | Batas harian AI, tombol lapor kesalahan AI, foto terhapus otomatis setelah 7 hari, "Hapus semua dataku", halaman privasi, email orang tua | MVP |
+| F-19 | Efek suara & hiasan | Suara lembut saat pindah menu, menekan Lanjut, jawaban benar/salah, dan bab selesai; bisa dimatikan di Pengaturan. Hiasan coretan tangan yang tidak menutupi teks | MVP |
 | F-11 | Rangkuman & soal dari link YouTube atau foto halaman buku | - | v2 |
 | F-12 | Latihan kelemahan otomatis & ulangan berkala (1, 3, 7, 14 hari) | - | v2 |
 | F-13 | Mode kelas untuk guru & kuis kelas | - | v2 |
@@ -167,6 +168,12 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Link hapus di email orang tua melakukan hal yang sama setelah dikonfirmasi.
 - Kalau batas biaya AI bulanan tercapai, fitur AI berhenti dengan pesan yang ramah. Latihan bank soal tetap jalan.
 - Halaman privasi bisa dibuka tanpa login.
+
+**F-19 Efek suara & hiasan**
+- Suara hanya di 5 momen: pindah menu bawah, tombol Lanjut, Betul!, Belum tepat, dan layar selesai. Tidak ada suara saat mengetik, menggulir, atau membuka kartu.
+- Satu suara pada satu waktu; suara "selesai" memotong suara tombol sebelumnya.
+- "Efek suara" di Pengaturan mematikan semua suara di HP itu. Bawaan: menyala.
+- Hiasan coretan (garis bawah, lingkaran, centang) tidak pernah menutupi teks dan tidak bergerak.
 
 ## 7. Halaman/layar
 

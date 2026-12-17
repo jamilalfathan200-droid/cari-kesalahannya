@@ -6,6 +6,7 @@ import {
   type Icon,
 } from '@phosphor-icons/react'
 import { Link, useLocation } from 'react-router'
+import { play } from '@/lib/sound'
 import { cn } from '@/lib/utils'
 
 type NavItem = {
@@ -59,6 +60,7 @@ export function BottomNav() {
               <Link
                 to={to}
                 aria-current={current ? 'page' : undefined}
+                onClick={() => !current && play('tap')}
                 className={cn(
                   'focus-visible:ring-primary-foreground flex h-14 flex-col items-center justify-center gap-0.5 rounded-full text-xs outline-none focus-visible:ring-[3px]',
                   current

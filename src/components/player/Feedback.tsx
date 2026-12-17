@@ -4,6 +4,7 @@ import {
   XCircleIcon,
 } from '@phosphor-icons/react'
 import type { ReactNode } from 'react'
+import { Sound } from '@/components/patterns/Sound'
 import { MathText } from './MathText'
 
 /** Amber hint box: the app's one accent, used only for hints and the found-mistake ring (DESIGN.md). */
@@ -42,6 +43,7 @@ export function ResultNote({
           : 'bg-destructive-soft text-destructive flex gap-3 rounded-[20px] p-4'
       }
     >
+      <Sound cue={correct ? 'correct' : 'wrong'} />
       <Icon
         aria-hidden="true"
         weight="fill"

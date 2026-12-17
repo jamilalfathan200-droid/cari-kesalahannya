@@ -204,6 +204,23 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   - First download 173 KB gzip (was 170): the chapter list adds about 3 KB.
 
 
+### T-36 Hiasan coretan dan efek suara
+- [x] status
+- Phase: 1 Prototype · Depends on: T-10 · Feature: F-19
+- Goal: The app is less plain: a few hand-drawn marks and soft sounds at the moments that matter, without clutter.
+- Do:
+  1. Install the canvas-design, real-sfx and openverse-audio skills in `.claude/skills/`.
+  2. canvas-design: philosophy `docs/brand/coretan-teliti.md` + canvas `docs/brand/coretan-teliti.png`; app marks in `src/components/patterns/Coretan.tsx` on the Beranda heading, empty states and end screens.
+  3. real-sfx/uisfx: five CC0 sounds in `public/sounds/`, `src/lib/sound.ts` (+ test), `<Sound>`; wired into BottomNav, NextButton, ResultNote and the three end screens; "Efek suara" switch in Pengaturan.
+  4. DESIGN.md "Hiasan" and "Suara", PRD F-19.
+- Done when: each of the five sounds plays once at its moment and never when switched off; marks never cover text at 360px.
+- How to check (for the user): nyalakan suara HP. Ketuk menu bawah (bunyi pelan), kerjakan satu soal (bunyi benar atau salah), selesaikan bab (bunyi selesai). Matikan di Profil > Pengaturan > Suara, lalu coba lagi: tidak ada bunyi.
+- Notes (done 2026-12-17):
+  - Sounds checked by measurement (length, loudness) and by a browser test that records which file plays when; nobody has listened yet. If one sounds wrong on a real phone, say which and it can be swapped for another uisfx pack (e.g. "organic", "glass").
+  - The Openverse zip's SKILL.md is a copy of another skill (cartoon-audio-short); only its README has the Openverse API examples. Openverse was not used: it needs a token and api.openverse.org is not allowed here.
+  - First download 174 KB gzip (was 173).
+
+
 ### T-11 Coba prototipe di HP dan setujui
 - [ ] status
 - Phase: 1 Prototype · Depends on: T-05, T-07, T-08, T-09, T-10 · Feature: - · **Owner: user**

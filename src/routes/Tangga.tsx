@@ -9,6 +9,8 @@ import { ItemPlayer } from '@/components/player/ItemPlayer'
 import type { PlayResult } from '@/components/player/machine'
 import { Button } from '@/components/ui/button'
 import { fakeStairs } from '@/data/fake-ai'
+import { CoretanCheer } from '@/components/patterns/Coretan'
+import { Sound } from '@/components/patterns/Sound'
 import { cn } from '@/lib/utils'
 
 /** Only paths inside the app, so the link cannot send students elsewhere. */
@@ -82,12 +84,15 @@ export default function Tangga() {
     return (
       <DetailLayout title="Batu loncatan" back={back} reserveFooter>
         <div className="flex flex-col items-center pt-4 text-center">
-          <span
-            aria-hidden="true"
-            className="bg-primary/10 text-primary grid size-12 place-items-center rounded-full"
-          >
-            <FlagCheckeredIcon className="size-6" />
-          </span>
+          <Sound cue="done" />
+          <CoretanCheer>
+            <span
+              aria-hidden="true"
+              className="bg-primary/10 text-primary grid size-12 place-items-center rounded-full"
+            >
+              <FlagCheckeredIcon className="size-6" />
+            </span>
+          </CoretanCheer>
           <p className="text-muted-foreground mt-4">
             Kamu sudah naik semua anak tangga.
           </p>

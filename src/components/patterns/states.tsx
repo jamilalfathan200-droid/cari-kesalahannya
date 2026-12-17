@@ -6,6 +6,7 @@ import {
 } from '@phosphor-icons/react'
 import type { ReactNode } from 'react'
 import { Button } from '@/components/ui/button'
+import { CoretanLoop } from './Coretan'
 
 type StateProps = {
   title: string
@@ -21,15 +22,19 @@ function StateBox({
   action,
   icon: Glyph,
   tone,
-}: StateProps & { icon: Icon; tone: string }) {
+  marked,
+}: StateProps & { icon: Icon; tone: string; marked?: boolean }) {
+  const circle = (
+    <span
+      aria-hidden="true"
+      className={`grid size-12 place-items-center rounded-full ${tone}`}
+    >
+      <Glyph className="size-6" />
+    </span>
+  )
   return (
     <div className="flex flex-col items-center px-4 py-10 text-center">
-      <span
-        aria-hidden="true"
-        className={`grid size-12 place-items-center rounded-full ${tone}`}
-      >
-        <Glyph className="size-6" />
-      </span>
+      {marked ? <CoretanLoop>{circle}</CoretanLoop> : circle}
       <p className="mt-4 text-lg font-semibold">{title}</p>
       {children && <div className="text-muted-foreground mt-1">{children}</div>}
       {action && <div className="mt-5">{action}</div>}
@@ -40,7 +45,12 @@ function StateBox({
 /** Nothing to show yet. Say why and what to do next. */
 export function EmptyState(props: StateProps) {
   return (
-    <StateBox icon={TrayIcon} tone="bg-primary/10 text-primary" {...props} />
+    <StateBox
+      icon={TrayIcon}
+      tone="bg-primary/10 text-primary"
+      marked
+      {...props}
+    />
   )
 }
 

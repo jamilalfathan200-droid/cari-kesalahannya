@@ -11,6 +11,8 @@ import { Button } from '@/components/ui/button'
 import { Progress } from '@/components/ui/progress'
 import { mistakeTypes } from '@/data/mistake-types'
 import { difficultyLabels, itemTypeLabels } from '@/lib/labels'
+import { CoretanCheer } from '@/components/patterns/Coretan'
+import { Sound } from '@/components/patterns/Sound'
 import type { Item, Subject } from '@/types/domain'
 import { ItemPlayer } from './ItemPlayer'
 import type { PlayResult } from './machine'
@@ -48,12 +50,15 @@ export function Practice({
     return (
       <DetailLayout title={title} back={back} reserveFooter>
         <div className="flex flex-col items-center pt-4 text-center">
-          <span
-            aria-hidden="true"
-            className="bg-primary/10 text-primary grid size-12 place-items-center rounded-full"
-          >
-            <FlagCheckeredIcon className="size-6" />
-          </span>
+          <Sound cue="done" />
+          <CoretanCheer>
+            <span
+              aria-hidden="true"
+              className="bg-primary/10 text-primary grid size-12 place-items-center rounded-full"
+            >
+              <FlagCheckeredIcon className="size-6" />
+            </span>
+          </CoretanCheer>
           <h2 className="mt-4 text-xl font-bold">{Name} selesai!</h2>
           <p className="text-muted-foreground mt-1">
             Kamu sudah mengerjakan {results.length} soal di {name} ini.

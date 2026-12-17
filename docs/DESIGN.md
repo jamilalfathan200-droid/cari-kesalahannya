@@ -15,6 +15,7 @@ Checked with the two design skills in `.claude/skills/`:
 | ENERGY | 2 | Bold indigo headers and banners say hello; content areas (questions, answers) stay calm and white so reading is easy |
 | RHYTHM | 2 | Consistent cards and lists, with deliberate breaks: the full-color header card, the photo banner, the detail sheet |
 | MOTION | 2 | Motion only for feedback and place: correct/wrong feedback, sheet slide-in, tab change. Nothing loops, nothing decorates |
+| SOUND | 1 | Soft sounds only at five moments (see "Suara"); off with one switch in Pengaturan |
 
 **Identity motif: the ring.** A thick ring is a magnifying-glass lens: "cari kesalahannya" means "find the mistake". It appears as the faint decorative rings on indigo headers, as the ring drawn around a mistake once the student finds it, and in the placeholder logo. Use it in those places, not as random decoration.
 
@@ -117,6 +118,32 @@ The SMP tiles IPA and IPS borrow the color of one member (IPA = Fisika, IPS = Ek
 | Destructive confirm | A plain section (heading, one sentence on what goes and that it cannot be undone) with a full-width `destructive` button + trash icon (white on red 5.82:1). Students: a dialog asks to type HAPUS (case ignored, phone keyboards capitalize); a wrong word shows a field error on submit instead of a disabled button. Parents: a checkbox "Saya orang tua atau wali..." with the same error-on-submit. Afterwards a `success-soft` note with a filled check says the data is gone | Pengaturan, `/hapus-data`, Masuk after deletion |
 | Admin item form | Two tabs: "Isian" and "Pratinjau". Isian groups fields under semibold headings with a bottom border (Tempat soal, Bentuk soal, Isi soal, Bantuan untuk siswa); choice pills for type, check method (its rule shown as the hint) and difficulty; the card editor reuses the Reading check rows; the wrong card is a pill radio; the right order uses Order cards. Pratinjau shows the real ItemPlayer in a dashed frame, restarting whenever the content changes; when rules fail it lists the missing fields with "Lengkapi isian". "Buat draf dengan AI" stays a disabled outline button with the reason under it until T-26. Approving happens here, after the preview | `/admin/soal/baru`, `/admin/soal/:id` |
 | Floating bottom nav | Pill-shaped `primary` bar inset from the screen edges, 4 items with icon + label: Beranda, Foto, Buku, Profil. Active = fill icon + white label; others = regular icon + white 80% label | Student pages. Admin uses top tabs |
+
+## Hiasan: coretan teliti
+
+Owner's request (17 Dec 2026): "tambahkan visual menarik yang tidak berlebihan, hanya sebagai penghias". Made with the canvas-design skill: philosophy `docs/brand/coretan-teliti.md`, canvas study `docs/brand/coretan-teliti.png` (a field of ticks and one circled cross). Reason (R-22): the marks a careful reader leaves on a page are what the app teaches, so they decorate without being generic illustration. They complement the ring; they never replace it on the indigo headers.
+
+| Mark | Where | Rule |
+| --- | --- | --- |
+| Hand-drawn underline (`CoretanUnderline`) | "kesalahannya" in the Beranda heading | `primary` at 40%, under the word, never through it |
+| Hand-drawn loop (`CoretanLoop`) | Around the icon of every `EmptyState` (not errors) | `primary` at 30%, 2px |
+| Three small ticks (`CoretanCheer`) | End screens: Latihan "selesai", Tangga done, Foto PR done | `primary` at 40%, beside the icon circle |
+
+All marks are `aria-hidden` SVG in `currentColor`, round caps, no motion, never on top of text. Do not add them elsewhere without a written reason here.
+
+## Suara
+
+Owner's request (17 Dec 2026): sounds for moving between pages, correct, wrong and finishing. Files: `public/sounds/*.mp3`, from the uisfx "soft" pack (CC0, "rounded felt, warm and reassuring"), via the real-sfx skill, mono 64 kbps, 31 KB in all. Levels are baked into the files (iOS ignores `audio.volume`): taps quiet, outcomes clearer.
+
+| Cue | File (uisfx soft) | Level | Plays when |
+| --- | --- | --- | --- |
+| `tap` | select | -30 LUFS | A bottom-nav item that is not the current page |
+| `next` | forward | -27 LUFS | The fixed `NextButton` |
+| `correct` | success | -23 LUFS | A "Betul!" `ResultNote` appears (also when "Efek suara" is turned on) |
+| `wrong` | error | -25 LUFS | A "Belum tepat" `ResultNote` appears |
+| `done` | complete | -23 LUFS | An end screen appears (cuts the `next` tap that opened it) |
+
+`src/lib/sound.ts` plays one sound at a time and stays silent when blocked; `<Sound cue>` plays on appear. "Efek suara" in Pengaturan (`carikes.suara` in localStorage) turns all sounds off. Sound never carries meaning alone: every cue sits next to an icon and words.
 
 ## Rules
 

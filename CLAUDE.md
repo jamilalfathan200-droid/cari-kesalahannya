@@ -38,6 +38,7 @@ React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/
 
 ## Design skills (installed in `.claude/skills/`)
 - `ui-ux-pro-max`: design and UX data. For a new page or component, query it first, e.g. `python3 .claude/skills/ui-ux-pro-max/scripts/search.py "bottom navigation mobile" --domain ux` or `--stack react`. Treat results as advice: `docs/DESIGN.md` wins when they conflict. Do not run `--persist`; `docs/DESIGN.md` is the single design source.
+- `canvas-design`: decoration art and its philosophy (`docs/brand/coretan-teliti.md`); `real-sfx` (with the CC0 uisfx pack in `vendor/`): UI sounds. Follow `docs/DESIGN.md` "Hiasan" and "Suara" before adding either. `openverse-audio` holds Openverse API curl examples (its SKILL.md is mispackaged; the API needs a token and the host is not allowed in this environment).
 - Contrast checks: `python3 .claude/skills/antislop-human/contrast-check.py "#FFFFFF" "#3B2FE3"`. Check every new color pair and add the ratio to `docs/DESIGN.md`.
 
 <!-- antislop:start -->
