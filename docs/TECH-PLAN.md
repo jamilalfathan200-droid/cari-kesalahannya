@@ -64,17 +64,22 @@ Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indones
 
 ### 2.3 Answer checker (`src/lib/check/`)
 
-Pure functions, no React, 100% unit-tested. Used by the browser; the `math` part is also used by Edge Functions.
+Pure functions, no React, 100% unit-tested. Used by the browser; the `math` part is also used by Edge Functions, so `math.ts` imports only `mathjs` (no `@/` paths). It builds a small mathjs instance (arithmetic + units only), so typed answers cannot call matrix, range or import functions. That instance is still about 95 KB gzip: load the checker lazily (the Latihan page, Buku Kesalahan "Latih ini" and Tangga), never in the initial bundle.
 
 - `normalizeText(s)`: trim, lowercase, collapse whitespace, normalize unicode quotes/dashes (`−` `–` → `-`).
 - `normalizeMath(s)`:
   - `×`, `·` → `*`; `÷`, `:` between numbers in expressions → `/` (but NOT in scale strings like `1:100.000`; handle scale with a dedicated `parseScale`); `−` → `-`; `²` `³` → `^2` `^3`.
   - Indonesian numbers: if a token matches `^\d{1,3}(\.\d{3})+(,\d+)?$` remove dots (thousands) and turn the comma into a decimal point; otherwise a single comma between digits is a decimal point (`2,5` → `2.5`).
-  - Unit aliases: `jam` → `h`, `menit` → `min`, `detik` → `s`, `km/jam` → `km/h`, `ons` → `100 g`, `liter` → `L`, `Rp` prefix removed.
-- `mathEqual(a, b)`: evaluate both with mathjs. If both have units, convert to the same base unit and compare; if only one has units, return false. Numeric tolerance: relative 1e-6, absolute 1e-9. Parsing errors return false, never throw.
-- `listMatch(answer, accepted[])`: `normalizeText` equality with any. For `bahasa-indonesia` and `bahasa-inggris` items, punctuation and spelling must be exact (only case and whitespace normalized); for other subjects also strip trailing punctuation.
+  - Unit aliases: `jam` → `h`, `menit` → `min`, `detik` and `sekon` → `s`, `km/jam` → `km/h`, `ons` → `100 g`, `liter` → `L`, `Rp` prefix removed.
+  - A letter `x` between two numbers with spaces (`6 x 7`) means times; `2x` stays a variable. `%` after a number is percent (`25%` = 0.25).
+- `mathEqual(a, b)`: evaluate both with mathjs. If both have units, convert to the same base unit and compare; if only one has units, return false. Numeric tolerance: relative 1e-6, absolute 1e-9. Parsing errors return false, never throw. Inputs over 200 characters return false.
+  - Steps are often equations or chains (`2x = 13 - 5`, `a = 20 / 4 = 5 m/s²`, `= 5 km`). Split on `=`; a leading `=` (a continued line) is dropped. The last parts must be equal, and the first parts too when both answers have a left side. So `2x = 8` matches `2x = 13 - 5`, `x = 13 - 5` does not, and `x = 4` matches the final answer `4`.
+  - Free symbols that are not unit names (`x`, `a`) are variables: both sides are compared at 3 fixed points. Unit names (`m`, `s`, `t` = tonne) stay units.
+  - A map scale `1:N` counts as the number 1/N; `parseScale(s)` returns N or null.
+- `listMatch(answer, accepted[], subject)`: `normalizeText` equality with any. For `bahasa-indonesia`, `bahasa-inggris` and `informatika` items, punctuation and spelling must be exact (only case and whitespace normalized; in code, punctuation is syntax); for other subjects also strip trailing punctuation.
 - `orderMatch(order, correct)`: array equality.
-- `check(item, answer)`: dispatches by `check_method`, returns `{ correct: boolean }`.
+- `check(item, answer, subject)`: dispatches by `check_method`, returns `{ correct: boolean }`. `math` also accepts an answer that matches as text. `choice` compares with `correct_segment` keeping letter case (spaces and curly quotes tidied), so an item whose mistake is a capital letter must use `choice`, not `accepted_list`.
+- `checkFinal(item, answer, subject)`: the `final_answer` rule from 2.2; false when the item has none.
 
 Required test cases (from PRD 6): `"13 - 5"`, `"13−5"`, `"8"` equal 8; `"72 km/jam"` = `"72 km/h"` = `"20 m/s"`; `"2,5"` = 2.5; `"100.000"` = 100000; `"Ke Pasar"` and `"ke  pasar"` match `["ke pasar"]`; `"for i in range(10):"` matches; garbage input returns false.
 

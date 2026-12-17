@@ -1,0 +1,125 @@
+{
+  "required": [
+    { "a": "13 - 5", "b": "8", "equal": true },
+    { "a": "13−5", "b": "8", "equal": true },
+    { "a": "8", "b": "8", "equal": true },
+    { "a": "72 km/jam", "b": "72 km/h", "equal": true },
+    { "a": "72 km/h", "b": "20 m/s", "equal": true },
+    { "a": "72 km/jam", "b": "20 m/s", "equal": true },
+    { "a": "2,5", "b": "2.5", "equal": true },
+    { "a": "100.000", "b": "100000", "equal": true },
+    { "a": "abc!!", "b": "8", "equal": false, "note": "garbage" }
+  ],
+  "more": [
+    { "a": "1/2", "b": "0,5", "equal": true, "note": "fraction" },
+    { "a": "2/4", "b": "1/2", "equal": true, "note": "fraction" },
+    { "a": "3/4", "b": "0,7", "equal": false, "note": "fraction" },
+    { "a": "-3 + 5", "b": "2", "equal": true, "note": "negative" },
+    { "a": "−7", "b": "-7", "equal": true, "note": "negative, unicode minus" },
+    { "a": "5 - 8", "b": "3", "equal": false, "note": "negative sign matters" },
+    { "a": "90 km/jam", "b": "25 m/s", "equal": true, "note": "speed" },
+    { "a": "36 km/h", "b": "36 m/s", "equal": false, "note": "speed" },
+    { "a": "1,5 kg", "b": "1500 g", "equal": true, "note": "mass" },
+    { "a": "2 ons", "b": "200 g", "equal": true, "note": "mass" },
+    {
+      "a": "5 kg",
+      "b": "5 m",
+      "equal": false,
+      "note": "different kind of unit"
+    },
+    { "a": "5.000 m", "b": "5 km", "equal": true, "note": "length" },
+    { "a": "120 cm", "b": "1,2 m", "equal": true, "note": "length" },
+    { "a": "5 km", "b": "5", "equal": false, "note": "unit on one side only" },
+    { "a": "1 jam", "b": "60 menit", "equal": true, "note": "time" },
+    { "a": "30 detik", "b": "0,5 menit", "equal": true, "note": "time" },
+    { "a": "2 liter", "b": "2000 mL", "equal": true, "note": "volume" },
+    { "a": "25%", "b": "0,25", "equal": true, "note": "percent" },
+    { "a": "50 %", "b": "1/2", "equal": true, "note": "percent" },
+    {
+      "a": "1.250.000",
+      "b": "1250000",
+      "equal": true,
+      "note": "Indonesian thousands"
+    },
+    {
+      "a": "1.234,5",
+      "b": "1234.5",
+      "equal": true,
+      "note": "Indonesian decimal"
+    },
+    { "a": "Rp 15.000", "b": "15000", "equal": true, "note": "rupiah" },
+    { "a": "2,5", "b": "25", "equal": false, "note": "decimal comma" },
+    { "a": "6 × 7", "b": "42", "equal": true, "note": "times sign" },
+    { "a": "6 x 7", "b": "42", "equal": true, "note": "letter x as times" },
+    { "a": "12 ÷ 4", "b": "3", "equal": true, "note": "division sign" },
+    { "a": "12 : 4", "b": "3", "equal": true, "note": "colon as division" },
+    { "a": "3²", "b": "9", "equal": true, "note": "superscript" },
+    { "a": "1:100.000", "b": "1 : 100000", "equal": true, "note": "map scale" },
+    { "a": "1:100.000", "b": "1:10.000", "equal": false, "note": "map scale" },
+    { "a": "2x = 8", "b": "2x = 13 - 5", "equal": true, "note": "equation" },
+    {
+      "a": "x = 13 - 5",
+      "b": "2x = 13 - 5",
+      "equal": false,
+      "note": "equation, left side differs"
+    },
+    {
+      "a": "2x = 5 - 13",
+      "b": "2x = 13 - 5",
+      "equal": false,
+      "note": "equation, right side differs"
+    },
+    {
+      "a": "a = 5 m/s^2",
+      "b": "a = 20 / 4 = 5 m/s²",
+      "equal": true,
+      "note": "chain"
+    },
+    {
+      "a": "a = 72 / 3,6 = 20 m/s²",
+      "b": "a = 20 / 4 = 5 m/s²",
+      "equal": false,
+      "note": "chain"
+    },
+    { "a": "5.000 m", "b": "= 5 km", "equal": true, "note": "continued line" },
+    {
+      "a": "x = 4",
+      "b": "4",
+      "equal": true,
+      "note": "final answer with a variable name"
+    },
+    { "a": "", "b": "0", "equal": false, "note": "garbage: empty" },
+    { "a": "8 +", "b": "8", "equal": false, "note": "garbage: unfinished" },
+    {
+      "a": "((",
+      "b": "((",
+      "equal": false,
+      "note": "garbage: both unreadable"
+    },
+    {
+      "a": "2x =",
+      "b": "2x = 8",
+      "equal": false,
+      "note": "garbage: empty right side"
+    },
+    {
+      "a": "1:2:3",
+      "b": "1/6",
+      "equal": true,
+      "note": "colon chain is division"
+    },
+    {
+      "a": "range(1, 1000000000)",
+      "b": "1",
+      "equal": false,
+      "note": "garbage: functions are not available"
+    },
+    {
+      "a": "[1, 2, 3]",
+      "b": "[1, 2, 3]",
+      "equal": false,
+      "note": "garbage: lists are not answers"
+    },
+    { "a": "9^9^9", "b": "1e400", "equal": false, "note": "garbage: infinity" }
+  ]
+}

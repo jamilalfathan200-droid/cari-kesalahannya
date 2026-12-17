@@ -91,7 +91,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   - Bundle: 165 KB gzip of the 200 KB budget. T-10 builds the admin prototype: lazy-load the admin pages there.
 
 ### T-06 Pemeriksa jawaban otomatis
-- [ ] status
+- [x] status
 - Phase: 1 Prototype · Depends on: T-04 · Feature: F-04
 - Goal: Pure, tested answer-checking library.
 - Do:
@@ -100,6 +100,11 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   3. Vitest tests for every function; `check()` dispatch test per check method.
 - Done when: all tests pass; no function throws on bad input.
 - How to check (for the user): Claude Code menunjukkan daftar tes yang lulus, termasuk "13−5 = 8", "72 km/jam = 20 m/s", dan "ke  pasar".
+- Notes (done 2026-12-17):
+  - Files: `src/lib/check/` (`math.ts`, `text.ts`, `index.ts`) with tests next to them; `tests/fixtures/math-cases.json` has the 9 required cases and 45 more.
+  - TECH-PLAN §2.3 now also covers rules the example items needed: steps written as equations or chains (`a = 20 / 4 = 5 m/s²`), variables like `2x`, percent, `sekon`, "6 x 7", a third `subject` argument for `check`, exact punctuation for Informatika, case-sensitive `choice` (capital-letter mistakes) and `checkFinal`.
+  - A test plays every example item: its right answers pass and exactly one of its 3 options is right.
+  - Even the small mathjs instance is about 95 KB gzip. Nothing imports the checker yet, so the initial bundle is unchanged; T-07 must load it lazily (TECH-PLAN §9).
 
 ### T-07 Layar latihan: soal ketuk bagian yang salah
 - [ ] status
