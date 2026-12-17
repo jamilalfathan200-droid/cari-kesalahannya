@@ -291,9 +291,9 @@ export type AttemptInput = Pick<
   | 'wrong_taps'
   | 'fix_correct'
   | 'final_correct'
->
+> & { stepping_stone_set_id?: string }
 
-/** Saves one finished bank item (T-21). The prototype keeps nothing. */
+/** Saves one finished bank item (T-21) or stepping stone (T-29). The prototype keeps nothing. */
 export async function saveAttempt(a: AttemptInput) {
   if (!live) return
   const userId = currentUserId()
@@ -302,7 +302,7 @@ export async function saveAttempt(a: AttemptInput) {
   const { error } = await db.from('attempts').insert({
     ...a,
     user_id: userId,
-    source: 'bank',
+    source: a.stepping_stone_set_id ? 'stepping_stone' : 'bank',
     subject_id: dbId(a.subject_id),
     chapter_id: a.chapter_id && dbId(a.chapter_id),
     mistake_type_id: a.mistake_type_id && dbId(a.mistake_type_id),

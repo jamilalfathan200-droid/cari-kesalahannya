@@ -116,6 +116,7 @@ Ini langkah terakhir. Setelah ini app memakai database, login, dan AI sungguhan.
 - Kerjakan satu soal Matematika, lalu buka **Profil**: angka soal dikerjakan bertambah.
 - **Foto PR**: foto PR matematika sungguhan. Hasil bacaannya muncul dan bisa dibetulkan. Setelah "Benar, periksa", muncul petunjuk 1 tanpa jawaban akhir.
 - Foto benda lain (misalnya gelas): muncul "Ini sepertinya bukan PR".
+- Batu loncatan: buka **Latihan** → Matematika → bab persamaan linear (kelas 8). Tekan baris yang benar 3 kali sampai pembahasan muncul → **Naik tangga pelan-pelan**. Tunggu beberapa detik: muncul "Anak tangga 1 dari 3" (bisa 2-4) dengan label "Dibuat oleh AI". Anak tangga pertama berupa cerita sehari-hari. Selesaikan semuanya → **Kembali ke soal awal** membuka soal yang tadi.
 - Buat akun uji dengan link email, dan isi **Email orang tua atau wali** dengan email Anda sendiri. Email "Anak Anda mendaftar di carikes" masuk ke kotak masuk Anda (cek juga folder Spam). Klik **hapus data** di email itu → centang → **Hapus semua data** → muncul "Data sudah dihapus". Masuk lagi dengan email akun uji: app meminta data awal dari nol, riwayat lama tidak ada.
 - Kalau email orang tua gagal terkirim, Beranda siswa menampilkan kotak "Email ke orang tuamu belum terkirim" dengan tombol **Kirim lagi**. Biasanya artinya secret di langkah 3.7 belum lengkap.
 
@@ -125,4 +126,5 @@ Lalu kerjakan langkah 5 (admin).
 
 ## Belum ada di versi ini
 
-- **Soal batu loncatan** ("Aku belum paham") dibuat di T-29. Di app sungguhan tombol itu disembunyikan sampai saat itu.
+Semua fitur sudah dibuat. Yang tersisa adalah pemeriksaan dan persiapan rilis: tes otomatis (T-30), aksesibilitas dan kecepatan di HP murah (T-31), mengisi bank soal dan uji foto sungguhan (T-32), pengaturan produksi dan cadangan (T-33), lalu pemeriksaan akhir bersama siswa (T-34).
+

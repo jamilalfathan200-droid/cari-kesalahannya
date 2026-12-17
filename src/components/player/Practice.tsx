@@ -3,7 +3,7 @@ import {
   FlagCheckeredIcon,
 } from '@phosphor-icons/react'
 import { useState } from 'react'
-import { useLocation } from 'react-router'
+import { useLocation, useSearchParams } from 'react-router'
 import { DetailLayout } from '@/components/layout/DetailLayout'
 import { NextButton } from '@/components/patterns/NextButton'
 import { Badge } from '@/components/ui/badge'
@@ -30,6 +30,13 @@ type PracticeProps = {
   subject: Subject
 }
 
+function stairsFor(item: Item, subject: Subject, back: string) {
+  const kembali = `kembali=${encodeURIComponent(back)}`
+  return live
+    ? `/tangga/baru?soal=${item.id}&${kembali}`
+    : `/tangga/contoh-${subject.slug}?${kembali}`
+}
+
 /** A run of bank items, one per screen, then an end screen. Latihan (one chapter) and "Latih ini" (one mistake type). */
 export function Practice({
   title,
@@ -42,7 +49,14 @@ export function Practice({
   const { pathname } = useLocation()
   // Frozen at the start: saving refreshes the history, which must not reorder a run.
   const [list] = useState(initialList)
-  const [index, setIndex] = useState(0)
+  const [params] = useSearchParams()
+  // Back from the staircase: ?soal= opens the item the student climbed from.
+  const [index, setIndex] = useState(() =>
+    Math.max(
+      list.findIndex((i) => i.id === params.get('soal')),
+      0,
+    ),
+  )
   const [results, setResults] = useState<PlayResult[]>([])
   // Results that failed to save, kept in memory for "Coba simpan lagi" (T-21).
   const [unsaved, setUnsaved] = useState<AttemptInput[]>([])
@@ -176,7 +190,7 @@ export function Practice({
         item={item}
         subject={subject.slug}
         mistake={mistake}
-        stairsTo={`/tangga/contoh-${subject.slug}?kembali=${encodeURIComponent(pathname)}`}
+        stairsTo={stairsFor(item, subject, `${pathname}?soal=${item.id}`)}
         nextLabel={
           index + 1 < list.length ? 'Soal berikutnya' : `Selesai ${name} ini`
         }

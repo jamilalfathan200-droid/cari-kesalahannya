@@ -108,3 +108,42 @@ export const draftPrompt = (p: {
     `Buat ${p.n} soal ${p.itemType} untuk ${p.subject} ${p.level} kelas ${p.grade}, bab "${p.chapter}", sesuai Kurikulum Merdeka. Setiap soal memuat tepat satu kesalahan yang umum dibuat siswa, jenis kesalahannya dari daftar ${p.codes.join(', ')}. Sertakan dua petunjuk bertingkat dan pembahasan. Hindari topik SARA. Untuk check_method math, final_answer harus bisa dihitung.`,
     `{ "items": [{ "check_method": ${p.checkMethods.map((m) => `"${m}"`).join('|')}, "difficulty": 1|2|3, "prompt": string, "segments": string[] (langkah/kalimat/baris yang ditampilkan, satu di antaranya salah; untuk order_error: bagian dalam urutan salah; untuk multiple_choice: satu pernyataan salah), "wrong_index": number|null (mulai dari 0), "correct_segment": string (perbaikan yang benar), "wrong_options": [string, string] (dua pilihan perbaikan yang salah), "accepted_answers": string[], "correct_order": number[] (hanya order_error: indeks segments dalam urutan benar), "final_answer": string|null, "mistake_type": string (kode), "hint_1": string, "hint_2": string, "explanation": string }] }`,
   )
+
+// ---- stepping-stones ----
+
+export const stonesReply = z.object({
+  steps: z
+    .array(
+      z.object({
+        idea: z.string(),
+        item_type: z.string(),
+        check_method: z.string(),
+        question: z.string(),
+        segments: z.array(z.string()),
+        wrong_index: z.number().int().nullable(),
+        correct_segment: z.string(),
+        wrong_options: z.array(z.string()),
+        accepted_answers: z.array(z.string()),
+        correct_order: z.array(z.number().int()),
+        final_answer: z.string().nullable(),
+        mistake_type: z.string(),
+        hint: z.string(),
+        explanation: z.string(),
+      }),
+    )
+    .min(1)
+    .max(4),
+})
+export type StonesReply = z.infer<typeof stonesReply>
+
+export const stonesPrompt = (p: {
+  student: Student
+  subject: string
+  question: string
+  mistake: string
+  codes: string[]
+}) =>
+  withShape(
+    `Siswa ${p.student.level} kelas ${p.student.grade} belum paham soal ${p.subject} ini: ${p.question}. Kesalahannya: ${p.mistake}. Buat 2 sampai 4 soal yang jauh lebih mudah, seperti anak tangga menuju soal asli. Anak tangga pertama untuk orang awam: pakai contoh sehari-hari (uang jajan, makanan, perjalanan ke sekolah) dan hindari istilah sulit. Untuk siswa SMA, anak tangga boleh turun ke materi dasar SMP. Setiap anak tangga hanya melatih SATU ide dan sedikit lebih dekat ke soal asli. Anak tangga terakhir sangat mirip soal asli dengan angka atau kalimat berbeda. Pilih item_type yang cocok. Setiap anak tangga memuat tepat satu kesalahan untuk dicari siswa, jenisnya dari daftar ${p.codes.join(', ')}. Untuk check_method math, final_answer harus bisa dihitung.`,
+    '{ "steps": [{ "idea": string (satu ide yang dilatih), "item_type": "step_error"|"sentence_error"|"code_error"|"multiple_choice", "check_method": "math"|"accepted_list"|"choice", "question": string, "segments": string[] (langkah/kalimat/baris, satu di antaranya salah; multiple_choice: satu pernyataan salah), "wrong_index": number|null (mulai dari 0), "correct_segment": string (perbaikan yang benar), "wrong_options": [string, string] (dua pilihan perbaikan yang salah), "accepted_answers": string[], "correct_order": [], "final_answer": string|null, "mistake_type": string (kode), "hint": string (satu petunjuk tanpa jawaban), "explanation": string }] }',
+  )

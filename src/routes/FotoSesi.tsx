@@ -327,8 +327,10 @@ function LiveSteps({
       }}
       onHint={() => nextHint(row.id)}
       onFix={(answer) => checkStep(row.id, answer)}
-      // shortcut: the staircase comes with T-29 (stepping-stones); until then live mode does not offer it.
-      stairs={null}
+      stairs={{
+        to: `/tangga/baru?foto=${row.id}&kembali=${encodeURIComponent(`/foto/${row.id}`)}`,
+        onOpen: () => {},
+      }}
     />
   )
 }

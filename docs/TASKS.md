@@ -483,7 +483,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Note (17 Dec 2026): built and tested locally against a fake Resend: email sent once after onboarding (banner + "Kirim lagi" when it fails), parent link and "Hapus semua dataku" remove the account and photos, a reused link says it is no longer valid, 11th parent-link try in an hour gets 429, cleanup removes only photos older than 7 days and keeps the reading. The real email and the cron run need the owner's steps 3.7, 3.8 and `VITE_CONTACT_EMAIL` in `docs/LANGKAH-PEMILIK.md`. The privacy text itself is reviewed in T-34.
 
 ### T-29 Soal batu loncatan dari AI
-- [ ] status
+- [x] status
 - Phase: 4 Integration · Depends on: T-26 · Feature: F-06
 - Goal: Real stepping-stone sets from photo and bank flows.
 - Do:
@@ -497,6 +497,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 ---
 
 ## Phase 5 Testing & polish
+- Note (17 Dec 2026): built and tested locally against a fake Gemini: bank (3rd wrong tap) and photo (after hint 3) both open an AI staircase; a step with a wrong answer is regenerated; progress survives a reload; each step saves an attempt; the end returns to the same problem; reports land in `ai_reports`; the 4th set in a day is refused; when the AI keeps writing wrong steps the student is sent back to the explanation. The step schema in TECH-PLAN §6 gained `correct_segment` and `wrong_options` (the fix step needs them). Real Gemini output is untested until the owner's step 2.
 
 ### T-30 Tes otomatis kriteria diterima
 - [ ] status

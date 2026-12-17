@@ -1,4 +1,5 @@
-import { dbId } from './ids'
+import { appId, dbId } from './ids'
+import type { Stone } from './steppingStones'
 import { refetch, refresh, useQuery, type Loaded } from './queries'
 import { currentUserId } from './session'
 import { supabase } from './supabase'
@@ -151,4 +152,70 @@ export async function draftWithAi(chapterId: string, itemType: string, n = 3) {
   )
   refresh('admin-items')
   return out
+}
+
+// ---- Stepping stones (T-29) ----
+
+/** Asks the AI for a staircase; returns the set id. */
+export async function startStairs(
+  from: { photo: string } | { item: string },
+): Promise<string> {
+  const { set_id } = await invoke<{ set_id: string }>(
+    'stepping-stones',
+    'photo' in from
+      ? { source: 'photo', session_id: from.photo }
+      : { source: 'bank', item_id: from.item },
+  )
+  // The function reset the photo session's try counters.
+  if ('photo' in from) refresh(`photo:${from.photo}`)
+  return set_id
+}
+
+export type Stairs = {
+  id: string
+  subject_id: string
+  steps: Stone[]
+  current_step: number
+  completed: boolean
+}
+
+/** The student's set (RLS: own rows only); null when missing or unreadable. */
+export function useStairs(id: string): Loaded<Stairs | null> {
+  return useQuery(`stairs:${id}`, async () => {
+    const db = await supabase()
+    const { data, error } = await db
+      .from('stepping_stone_sets')
+      .select('id, subject_id, steps, current_step, completed')
+      .eq('id', id)
+      .maybeSingle()
+    if (error) throw error
+    // Lazy: steppingStones pulls in mathjs, which must stay out of the first bundle.
+    const { readStones } = await import('./steppingStones')
+    const steps = readStones(data?.steps)
+    if (!data || !steps) return null
+    return {
+      ...data,
+      subject_id: appId(data.subject_id) ?? data.subject_id,
+      steps: steps.map((s) => ({
+        ...s,
+        mistake_type_id: s.mistake_type_id
+          ? (appId(s.mistake_type_id) ?? null)
+          : null,
+      })),
+    }
+  })
+}
+
+/** Remembers where the student is, so a reload continues on the same step. */
+export async function saveStairsProgress(
+  id: string,
+  current_step: number,
+  completed: boolean,
+) {
+  const db = await supabase()
+  await db
+    .from('stepping_stone_sets')
+    .update({ current_step, completed })
+    .eq('id', id)
+  refresh(`stairs:${id}`)
 }
