@@ -423,14 +423,14 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Do (click by click):
   1. Buka https://aistudio.google.com → masuk → **Get API key** → **Create API key** → pilih project `cari-kesalahannya`.
   2. Aktifkan penagihan (billing) di Google Cloud untuk project itu, lalu buat **Budget alert** sebesar Rp 300.000/bulan (**Billing → Budgets & alerts**).
-  3. Di halaman harga Gemini, catat nama model Flash terbaru dan harganya. Kirim nama model ke Claude Code.
+  3. Di halaman harga Gemini (https://ai.google.dev/pricing), catat nama model Flash terbaru dan harganya. Nama itu diisi ke `AI_MODEL` di langkah 4 (kalau dikosongkan, aplikasi memakai `gemini-flash-latest`).
   4. Supabase → **Edge Functions → Secrets**: tambahkan `GEMINI_API_KEY` (kunci tadi), `AI_MODEL` (nama model), `AI_ENABLED` = `true`, `AI_MONTHLY_CALL_LIMIT` = `5000`.
   5. Jangan tempel kunci API di chat.
 - Done when: secrets set in Supabase.
 - How to check (for the user): di Supabase **Edge Functions → Secrets**, keempat nama itu terlihat.
 
 ### T-25 Foto PR: baca foto dan konfirmasi
-- [ ] status
+- [x] status
 - Phase: 4 Integration · Depends on: T-24, T-21 · Feature: F-05, F-10
 - Goal: Real photo upload and AI transcription with daily limit.
 - Do:
@@ -440,9 +440,10 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   4. `ReportButton` writes to `ai_reports`.
 - Done when: a real photo is transcribed and editable; 6th photo of the day blocked; no API key in browser network traffic.
 - How to check (for the user): foto PR matematika sungguhan, lihat hasil bacaannya, betulkan satu angka. Coba foto benda lain: muncul penolakan sopan.
+- Notes: done in code and checked end to end against local Supabase with a fake Gemini server (`GEMINI_BASE_URL`): upload to the student's own folder, reading, confirm, refusal for non-schoolwork, 6th photo blocked with the PRD text, monthly cap pauses AI, report saved, no API key in browser traffic. A real photo needs T-24's key; try it then. Functions deploy through `.github/workflows/functions.yml` once the T-13 secrets exist. Photos refused by a limit stay in storage until T-28's daily cleanup.
 
 ### T-26 Foto PR: periksa dan petunjuk bertingkat
-- [ ] status
+- [x] status
 - Phase: 4 Integration · Depends on: T-25 · Feature: F-05
 - Goal: AI finds the first mistake and tutors without revealing the answer.
 - Do:
@@ -452,6 +453,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   4. Also wire the admin "Buat draf dengan AI" button to a new `draft-items` function (same shared code).
 - Done when: PRD 6 F-05 criteria (math, English, biology, informatics examples) pass using real photos or typed transcriptions; admin AI drafts land as drafts.
 - How to check (for the user): foto "2x + 5 = 13, 2x = 18, x = 9" tulisan tangan. App menunjuk langkah 1 dan tidak menyebut angka 4 sebelum Anda mencoba.
+- Notes: checked with the fake Gemini: ring on step 1, hint 1 only, hints 2-3 and the final answer never reach the browser before they are shown (column grants hide `ai_result`), a wrong fix gets only "Belum tepat", the right fix shows the final answer and saves the photo attempt. `check-step` checks locally first (shared `src/lib/check`). Admin "Buat draf dengan AI" makes 3 drafts; invalid ones are dropped by `validateItem`. Live mode hides "Aku belum paham" until the staircase (T-29). The real F-05 examples need T-24's key.
 
 ### T-27 Email: domain dan Resend
 - [ ] status

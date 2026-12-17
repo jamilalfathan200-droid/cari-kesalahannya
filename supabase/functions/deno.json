@@ -1,0 +1,9 @@
+{
+  "imports": {
+    "mathjs": "npm:mathjs@^15.3.0",
+    "zod": "npm:zod@^4.6.7",
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@^2.120.1",
+    "@std/encoding": "jsr:@std/encoding@^1",
+    "@std/assert": "jsr:@std/assert@^1"
+  }
+}

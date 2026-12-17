@@ -10,7 +10,7 @@ import { sampleAttempts } from '@/data/attempts'
 import { chapters } from '@/data/chapters'
 import { items as sampleItems } from '@/data/items'
 import type { ItemContent } from '@/lib/schemas/item'
-import type { Tables } from '@/types/database'
+import type { Json, Tables } from '@/types/database'
 import type { Attempt, Item, Level, Profile } from '@/types/domain'
 import { appId, dbId } from './ids'
 import { retryPrototype, usePrototype } from './prototype'
@@ -32,6 +32,8 @@ type Entry = {
   failed: boolean
   fetching: boolean
   stale: boolean
+  load?: () => Promise<unknown>
+  pending?: Promise<void>
 }
 
 const cache = new Map<string, Entry>()
@@ -51,7 +53,7 @@ function subscribe(l: () => void) {
 function fetchEntry(e: Entry, load: () => Promise<unknown>) {
   e.fetching = true
   e.stale = false
-  load()
+  e.pending = load()
     .then((data) => {
       e.data = data
       e.failed = false
@@ -71,8 +73,20 @@ export function refresh(prefix: string) {
   notify()
 }
 
+/** Loads one cached query again now; resolves once the new rows are shown, so a button can stay busy until then. */
+export async function refetch(key: string) {
+  const e = cache.get(key)
+  if (!e?.load) return
+  await e.pending
+  fetchEntry(e, e.load)
+  await e.pending
+}
+
 /** Cached read; key null (the prototype) skips it. */
-function useQuery<T>(key: string | null, load: () => Promise<T>): Loaded<T> {
+export function useQuery<T>(
+  key: string | null,
+  load: () => Promise<T>,
+): Loaded<T> {
   useSyncExternalStore(subscribe, () => version)
   if (key === null) return { state: 'loading' }
   let e = cache.get(key)
@@ -80,6 +94,7 @@ function useQuery<T>(key: string | null, load: () => Promise<T>): Loaded<T> {
     e = { failed: false, fetching: false, stale: true }
     cache.set(key, e)
   }
+  e.load = load
   if (e.stale && !e.fetching) fetchEntry(e, load)
   if ('data' in e) return { state: 'ready', data: e.data as T }
   if (e.failed && !e.fetching)
@@ -134,16 +149,20 @@ export type HistoryAttempt = Attempt & {
 }
 
 function toAttempt(
-  row: Tables<'attempts'> & { items: { prompt: string } | null },
+  row: Tables<'attempts'> & {
+    items: { prompt: string } | null
+    photo_sessions?: { revealed: Json } | null
+  },
 ): HistoryAttempt {
-  const { items, ...a } = row
+  const { items, photo_sessions, ...a } = row
+  const photo = photo_sessions?.revealed as { question?: string } | null
   return {
     ...a,
     source: a.source as Attempt['source'],
     subject_id: readable(a.subject_id),
     chapter_id: a.chapter_id && readable(a.chapter_id),
     mistake_type_id: a.mistake_type_id && readable(a.mistake_type_id),
-    prompt: items?.prompt ?? null,
+    prompt: items?.prompt ?? photo?.question ?? null,
   }
 }
 
@@ -187,7 +206,7 @@ export function useHistory(): Loaded<HistoryAttempt[]> {
     const data = await rows(
       db
         .from('attempts')
-        .select('*, items(prompt)')
+        .select('*, items(prompt), photo_sessions(revealed)')
         .order('created_at', { ascending: false }),
     )
     return data.map(toAttempt)

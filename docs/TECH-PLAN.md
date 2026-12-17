@@ -65,7 +65,7 @@ Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indones
 
 ### 2.3 Answer checker (`src/lib/check/`)
 
-Pure functions, no React, 100% unit-tested. Used by the browser; the `math` part is also used by Edge Functions, so `math.ts` imports only `mathjs` (no `@/` paths). It builds a small mathjs instance (arithmetic + units only), so typed answers cannot call matrix, range or import functions. That instance is still about 95 KB gzip: load the checker lazily (the Latihan page, Buku Kesalahan "Latih ini" and Tangga), never in the initial bundle.
+Pure functions, no React, 100% unit-tested. Used by the browser and, unchanged, by the Edge Functions (T-25): `src/lib/check/*` and `src/lib/schemas/item.ts` use relative imports with `.ts` extensions (no `@/` paths), so Deno and the Supabase bundler can load them. It builds a small mathjs instance (arithmetic + units only), so typed answers cannot call matrix, range or import functions. That instance is still about 95 KB gzip: load the checker lazily (the Latihan page, Buku Kesalahan "Latih ini" and Tangga), never in the initial bundle.
 
 - `normalizeText(s)`: trim, lowercase, collapse whitespace, normalize unicode quotes/dashes (`−` `–` → `-`).
 - `normalizeMath(s)`:
@@ -124,7 +124,7 @@ Stepping stones pass `maxWrong={2}`: they carry one hint, so the 2nd wrong tap s
 3. After hint 3: "Aku belum paham" goes to the staircase; two wrong fixes after hint 3 also offer it. The final answer is shown only once the fix is right.
 4. All correct (or fixed): a done screen with "Foto PR lain".
 
-Prototype (T-09): `src/data/fake-ai.ts` stands in for `read-photo`, `check-work`, `check-step` and `stepping-stones`. The reading is the subject's example item; ids are `contoh` or `contoh-<subject>`; progress lives in `sessionStorage`; `?kembali=` (in-app paths only) says where the staircase returns. T-25, T-26 and T-29 replace these with the Edge Functions and the `photo_sessions` / `stepping_stone_sets` rows.
+Prototype (T-09): `src/data/fake-ai.ts` stands in for `read-photo`, `check-work`, `check-step` and `stepping-stones`. The reading is the subject's example item; ids are `contoh` or `contoh-<subject>`; progress lives in `sessionStorage`; `?kembali=` (in-app paths only) says where the staircase returns. T-25 and T-26 replaced these in live mode (keys set) with the Edge Functions and `photo_sessions` (the page reads the row; `revealed` holds what the student has been shown). The staircase stays prototype-only until T-29, so live mode does not offer "Aku belum paham" yet.
 
 ## 3. Data model (Postgres, schema `public`)
 
@@ -199,8 +199,9 @@ Index `(user_id, created_at desc)`, `(user_id, subject_id, mistake_type_id)`.
 RLS: select/insert own; no update/delete by students (delete happens through account deletion cascade).
 
 ### photo_sessions
-`id, user_id, subject_id, image_path text null, transcription jsonb, confirmed_segments jsonb, ai_result jsonb, hint_level int default 0, check_step_count int default 0, needs_review bool default false, status text check in ('reading','confirming','tutoring','solved','stepping_stones','rejected'), created_at, updated_at`.
-RLS: select own; insert/update only by Edge Functions (service role). `image_path` set to null when the photo is deleted.
+`id, user_id, subject_id, image_path text null, transcription jsonb, confirmed_segments jsonb, ai_result jsonb, hint_level int default 0, check_step_count int default 0, needs_review bool default false, status text check in ('reading','confirming','tutoring','solved','stepping_stones','rejected'), revealed jsonb default '{}', created_at, updated_at`.
+`revealed` (T-25): what the student has been shown: `question, wrong_index, mistake_type_id, hints[], tries, wrong_after_3, solved, final_answer`.
+RLS: select own, but only through column grants that leave out `ai_result` and `image_path` (migration `20261217000200_photo_private.sql`); insert/update only by Edge Functions (service role). `image_path` set to null when the photo is deleted.
 
 ### stepping_stone_sets
 `id, user_id, subject_id, source_attempt_id null, photo_session_id null, steps jsonb, current_step int default 0, completed bool default false, created_at`.
@@ -254,7 +255,10 @@ All in `supabase/functions/`. Shared code in `supabase/functions/_shared/`:
 - `ai.ts`: `callGemini({ system, parts, schema })`: Gemini REST `generateContent`, `responseMimeType: application/json`, temperature 0.2, parse + zod-validate, retry once on invalid JSON, throw typed error after.
 - `limits.ts`: `assertAiAllowed(userId, fn)`: checks `AI_ENABLED`, monthly total in `ai_usage` < `AI_MONTHLY_CALL_LIMIT`, per-user daily limits (day boundary in `Asia/Jakarta`). Inserts the `ai_usage` row on success.
 - `auth.ts`: get user from the `Authorization` header; reject if missing.
-- `math.ts`: `mathEqual` (same rules as 2.3; imports `npm:mathjs`). shortcut: duplicated from `src/lib/check/math.ts`; both run the same test fixture `tests/fixtures/math-cases.json`. Merge into one module if the Supabase bundler supports importing from outside `supabase/functions`.
+- `tutor.ts`: imports the app's checker from `src/lib/check` (one copy; `math.test.ts` runs `tests/fixtures/math-cases.json` under Deno): `needsReview`, `fixIsCorrect` (local check before AI), `mistakeIdFor` (unknown code → `other`). `drafts.ts`: AI draft → `ItemDraft`, then `validateItem` from `src/lib/schemas/item.ts`.
+- Gateway `verify_jwt` is off for every function (`supabase/config.jsonc`): it does not understand the new asymmetric signing keys. Each function calls `requireUser` itself.
+- `GEMINI_BASE_URL` (optional) points `ai.ts` at a fake server in local tests; never set it in production.
+- Deploy: `.github/workflows/functions.yml` (`supabase functions deploy`, same secrets as the Database workflow). Tests: `npm run test:functions` (Deno check + test); CI job `functions`.
 - `prompts.ts`: system prompts below.
 - `cors.ts`.
 
@@ -263,9 +267,9 @@ Daily limits: `read-photo` 5 (counts as one photo session), `check-step` 10 per 
 | Function | Input | Output | Notes |
 | --- | --- | --- | --- |
 | `read-photo` | `{ subject_id, image_path }` | `{ session_id, is_schoolwork, question, segments[], unreadable_parts }` | Creates `photo_sessions`; downloads image with service role; sends inline base64 |
-| `check-work` | `{ session_id, confirmed_segments[], question }` | `{ all_correct, first_wrong_index, mistake_type_id, hint_1, needs_review }` | Stores full AI result server-side; returns only hint_1 to the client |
+| `check-work` | `{ session_id, confirmed_segments[], question }` | `{ all_correct, first_wrong_index, mistake_type_id, hint_1, needs_review }` | Claims the session (`confirming` → `tutoring`) so a double tap pays once. Stores the full AI result in `ai_result` (not readable by students: column grants); returns only hint_1. Inserts the `attempts` row (`source='photo'`, `found_mistake = fix_correct = all_correct`) |
 | `next-hint` | `{ session_id }` | `{ hint_level, hint }` | No AI call; reads stored `hint_2`/`hint_3` |
-| `check-step` | `{ session_id, answer }` | `{ is_correct, feedback, final_answer? }` | `final_answer` only returned after hint_3 + at least one try, or when correct |
+| `check-step` | `{ session_id, answer }` | `{ is_correct, feedback, final_answer? }` | Local check first, AI only when it fails. A wrong fix gets only "Belum tepat."; `final_answer` only when correct (then the attempt gets `fix_correct = true`). 10 checks per session (`step_limit`) |
 | `stepping-stones` | `{ source: 'photo'\|'bank', session_id?, item_id?, attempt_id? }` | `{ set_id }` | Verifies math steps with mathjs, regenerates once if wrong, drops steps still wrong |
 | `draft-items` | `{ chapter_id, item_type, n (1-10) }` | `{ created: number }` | Admin only; inserts `status='draft', created_by='ai'` after zod validation |
 | `notify-parent` | none (uses caller's profile) | `{ ok }` | Called after onboarding; sends Resend email; sets `parent_notified_at`; once per profile |

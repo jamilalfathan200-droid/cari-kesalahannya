@@ -20,6 +20,19 @@ jobs:
       - run: npm test
       - run: npm run build
 
+  functions:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: supabase/functions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - run: deno check */index.ts _shared/*.ts
+      - run: deno test --allow-env --allow-read
+
   database:
     runs-on: ubuntu-latest
     env:

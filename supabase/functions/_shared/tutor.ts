@@ -1,0 +1,72 @@
+import { check, mathEqual } from '../../../src/lib/check/index.ts'
+import type { SubjectSlug } from '../../../src/types/domain.ts'
+import type { CheckWorkReply } from './prompts.ts'
+
+// Rules around the AI's answer that the computer can check (TECH-PLAN §6).
+
+/** Subjects whose answers are numbers, so mathjs can double-check the AI. */
+export const MATH_SUBJECTS = new Set<string>([
+  'matematika',
+  'fisika',
+  'kimia',
+  'ekonomi',
+  'geografi',
+])
+
+const parses = (s: string) => mathEqual(s, s)
+
+/** The value after the last "=", or the whole line. */
+const resultOf = (line: string) => line.split('=').pop()!.trim()
+
+/** "Aku kurang yakin": low confidence, a pointer outside the work, or mathjs disagrees about the result. */
+export function needsReview(
+  reply: CheckWorkReply,
+  segments: string[],
+  subject: string,
+): boolean {
+  if (reply.confidence < 0.7) return true
+  const i = reply.first_wrong_index
+  if (!reply.all_correct && (i === null || i < 0 || i >= segments.length)) {
+    return true
+  }
+  const last = segments.at(-1)
+  if (MATH_SUBJECTS.has(subject) && reply.final_answer && last) {
+    const student = resultOf(last)
+    const right = resultOf(reply.final_answer)
+    if (parses(student) && parses(right)) {
+      return mathEqual(student, right) !== reply.all_correct
+    }
+  }
+  return false
+}
+
+/** Local check of a typed fix; true means correct without asking the AI. */
+export function fixIsCorrect(
+  subject: string,
+  correct: string,
+  answer: string,
+): boolean {
+  return check(
+    {
+      check_method: MATH_SUBJECTS.has(subject) ? 'math' : 'accepted_list',
+      correct_segment: correct,
+      accepted_answers: [],
+      correct_order: null,
+      final_answer: null,
+    },
+    answer,
+    subject as SubjectSlug,
+  ).correct
+}
+
+/** The mistake type id for the AI's code, else the subject's "other". */
+export function mistakeIdFor(
+  code: string,
+  types: { id: string; code: string }[],
+): string | null {
+  return (
+    types.find((t) => t.code === code)?.id ??
+    types.find((t) => t.code === 'other')?.id ??
+    null
+  )
+}

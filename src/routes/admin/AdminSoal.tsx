@@ -31,6 +31,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { chapters } from '@/data/chapters'
 import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
+import { AiError, draftWithAi } from '@/lib/ai'
 import { reviewItem, saveItem, useAdminItems } from '@/lib/queries'
 import { useProfile } from '@/lib/session'
 import { live } from '@/lib/supabase'
@@ -113,20 +114,6 @@ export function AdminSoalBaru() {
   return (
     <>
       <h2 className="text-lg font-semibold">Soal baru</h2>
-      <div className="bg-muted mt-3 rounded-[20px] p-4">
-        <Button
-          type="button"
-          variant="outline"
-          disabled
-          aria-describedby="ai-note"
-        >
-          Buat draf dengan AI
-        </Button>
-        <p id="ai-note" className="text-muted-foreground mt-2 text-sm">
-          Belum bisa dipakai: AI disambungkan di T-26. Sampai saat itu, tulis
-          soalnya sendiri di bawah.
-        </p>
-      </div>
       <ItemForm initial={emptyDraft()} />
     </>
   )
@@ -366,6 +353,10 @@ function ItemForm({ initial, item }: { initial: ItemDraft; item?: Item }) {
               onChange={([d]) => set({ difficulty: d as Item['difficulty'] })}
             />
           </Group>
+
+          {!item && (
+            <AiDraft chapterId={draft.chapter_id} itemType={draft.item_type} />
+          )}
 
           <Group title="Isi soal">
             <TextField
@@ -910,6 +901,68 @@ function FormSelect({
         </SelectContent>
       </Select>
       {error && <FieldError id={`${id}-error`}>{error}</FieldError>}
+    </div>
+  )
+}
+
+/** F-09: the AI writes 3 drafts for the chosen chapter and item type; they wait in the queue for review. */
+function AiDraft({
+  chapterId,
+  itemType,
+}: {
+  chapterId: string
+  itemType: ItemType
+}) {
+  const navigate = useNavigate()
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
+
+  async function draft() {
+    if (!chapterId) {
+      setError('Pilih mapel, bab, dan jenis soal di atas dulu.')
+      return
+    }
+    setBusy(true)
+    setError('')
+    try {
+      const { created } = await draftWithAi(chapterId, itemType)
+      navigate('/admin', {
+        state: {
+          message:
+            created > 0
+              ? `${created} draf dari AI tersimpan. Periksa sebelum disetujui.`
+              : 'AI belum menghasilkan draf yang lolos aturan. Coba lagi.',
+        },
+      })
+    } catch (e) {
+      setError(
+        e instanceof AiError ? e.message : 'Ada gangguan. Coba lagi, ya.',
+      )
+      setBusy(false)
+    }
+  }
+
+  return (
+    <div className="bg-muted rounded-[20px] p-4">
+      <Button
+        type="button"
+        variant="outline"
+        disabled={!live || busy}
+        aria-describedby="ai-note"
+        onClick={() => void draft()}
+      >
+        {busy ? 'AI sedang menulis...' : 'Buat draf dengan AI'}
+      </Button>
+      <p id="ai-note" className="text-muted-foreground mt-2 text-sm">
+        {live
+          ? 'AI menulis 3 draf untuk bab dan jenis soal di atas. Draf tidak tampil ke siswa sebelum disetujui. Atau tulis soalnya sendiri di bawah.'
+          : 'Prototipe: AI belum tersambung. Tulis soalnya sendiri di bawah.'}
+      </p>
+      {error && (
+        <div role="alert">
+          <FieldError id="ai-error">{error}</FieldError>
+        </div>
+      )}
     </div>
   )
 }

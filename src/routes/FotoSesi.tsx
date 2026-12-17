@@ -1,6 +1,7 @@
 import {
   CameraIcon,
   CheckCircleIcon,
+  ImageBrokenIcon,
   MagnifyingGlassIcon,
   PlusIcon,
   StairsIcon,
@@ -12,7 +13,11 @@ import { Link, useParams } from 'react-router'
 import { DetailLayout } from '@/components/layout/DetailLayout'
 import { AiBadge, ReportButton } from '@/components/patterns/ai'
 import { FieldError } from '@/components/patterns/form'
-import { EmptyState } from '@/components/patterns/states'
+import {
+  EmptyState,
+  LoadFailed,
+  LoadingState,
+} from '@/components/patterns/states'
 import { HintBox, ResultNote } from '@/components/player/Feedback'
 import { AnswerForm } from '@/components/player/FixPanel'
 import { MathText } from '@/components/player/MathText'
@@ -26,14 +31,26 @@ import {
   fakeReadPhoto,
   sampleSubject,
 } from '@/data/fake-ai'
+import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
+import {
+  AiError,
+  checkStep,
+  checkWork,
+  nextHint,
+  usePhotoSession,
+  type PhotoSession,
+  type ReportRef,
+} from '@/lib/ai'
+import { appId } from '@/lib/ids'
 import { segmentUnitLabels } from '@/lib/labels'
 import { photoSessionKey } from '@/lib/prototype'
+import { live } from '@/lib/supabase'
 import { CoretanCheer } from '@/components/patterns/Coretan'
 import { Sound } from '@/components/patterns/Sound'
-import type { SubjectSlug } from '@/types/domain'
+import type { ItemType, SubjectSlug } from '@/types/domain'
 
-// Mirrors photo_sessions (TECH-PLAN §3): what the student confirmed and how far the hints went.
+// Prototype progress, mirroring photo_sessions (TECH-PLAN §3).
 type Progress = {
   question: string
   segments: string[]
@@ -60,7 +77,7 @@ function isProgress(x: unknown): x is Progress {
   )
 }
 
-// shortcut: progress lives in sessionStorage so the staircase can send the student back; T-25 stores it in photo_sessions.
+// shortcut: the prototype keeps progress in sessionStorage; live mode reads photo_sessions.
 function useProgress(id: string, slug: SubjectSlug) {
   const key = photoSessionKey(id)
   const [progress, setProgress] = useState<Progress>(() => {
@@ -93,48 +110,8 @@ function useProgress(id: string, slug: SubjectSlug) {
   return [progress, update] as const
 }
 
-export default function FotoSesi() {
-  const { sessionId } = useParams()
-  const slug = sampleSubject(sessionId)
-  const subject = subjects.find((s) => s.slug === slug)
-  if (!sessionId || !slug || !subject) {
-    return (
-      <DetailLayout title="Foto PR" back="/foto">
-        <EmptyState
-          title="Sesi foto tidak ditemukan"
-          icon={MagnifyingGlassIcon}
-          action={
-            <Button asChild variant="outline">
-              <Link to="/foto">Foto PR baru</Link>
-            </Button>
-          }
-        >
-          Alamat ini tidak cocok dengan sesi foto mana pun.
-        </EmptyState>
-      </DetailLayout>
-    )
-  }
-  return (
-    <DetailLayout title={`Foto PR ${subject.name}`} back="/foto">
-      <Session key={sessionId} id={sessionId} slug={slug} />
-    </DetailLayout>
-  )
-}
-
-function Session({ id, slug }: { id: string; slug: SubjectSlug }) {
-  const [progress, update] = useProgress(id, slug)
-  const itemType = fakeReadPhoto(slug).itemType
-  const unit = segmentUnitLabels[itemType] ?? 'Bagian'
-  const result = progress.confirmed
-    ? fakeCheckWork(slug, progress.segments)
-    : null
-
-  // Focus the newest heading after a step changes, not on first load.
-  const stage = !result
-    ? 'confirm'
-    : result.allCorrect || progress.solved
-      ? 'done'
-      : 'check'
+/** Focus the newest heading after a step changes, not on first load. */
+function useStageFocus(stage: string) {
   const shown = useRef(stage)
   useEffect(() => {
     if (stage === shown.current) return
@@ -143,21 +120,221 @@ function Session({ id, slug }: { id: string; slug: SubjectSlug }) {
     el?.focus({ preventScroll: true })
     el?.scrollIntoView({ block: 'start', behavior: 'smooth' })
   }, [stage])
+}
+
+const notFound = (
+  <EmptyState
+    title="Sesi foto tidak ditemukan"
+    icon={MagnifyingGlassIcon}
+    action={
+      <Button asChild variant="outline">
+        <Link to="/foto">Foto PR baru</Link>
+      </Button>
+    }
+  >
+    Alamat ini tidak cocok dengan sesi foto mana pun.
+  </EmptyState>
+)
+
+export default function FotoSesi() {
+  const { sessionId } = useParams()
+  if (live && sessionId) return <LiveSession key={sessionId} id={sessionId} />
+  const slug = sampleSubject(sessionId)
+  const subject = subjects.find((s) => s.slug === slug)
+  if (!sessionId || !slug || !subject) {
+    return (
+      <DetailLayout title="Foto PR" back="/foto">
+        {notFound}
+      </DetailLayout>
+    )
+  }
+  return (
+    <DetailLayout title={`Foto PR ${subject.name}`} back="/foto">
+      <SampleSession key={sessionId} id={sessionId} slug={slug} />
+    </DetailLayout>
+  )
+}
+
+/** Card labels for a photo: Langkah, Kalimat or Baris, by subject. */
+const photoItemType = (slug: SubjectSlug) => fakeReadPhoto(slug).itemType
+
+function SampleSession({ id, slug }: { id: string; slug: SubjectSlug }) {
+  const [progress, update] = useProgress(id, slug)
+  const itemType = photoItemType(slug)
+  const result = progress.confirmed
+    ? fakeCheckWork(slug, progress.segments)
+    : null
+  useStageFocus(
+    !result
+      ? 'confirm'
+      : result.allCorrect || progress.solved
+        ? 'done'
+        : 'check',
+  )
 
   if (!result) {
     return (
       <Confirm
-        progress={progress}
-        unit={unit}
-        mono={itemType === 'code_error'}
+        question={progress.question}
+        segments={progress.segments}
+        itemType={itemType}
         onConfirm={(question, segments) =>
           update({ question, segments, confirmed: true })
         }
       />
     )
   }
+  if (result.allCorrect) {
+    return <AllCorrect needsReview={result.needsReview} />
+  }
+  const stairsTo = `/tangga/${id}?kembali=${encodeURIComponent(`/foto/${id}`)}`
+  return (
+    <Tutor
+      itemType={itemType}
+      view={{
+        question: progress.question,
+        segments: progress.segments,
+        index: result.index,
+        hints: result.hints.slice(0, progress.hintLevel),
+        needsReview: result.needsReview,
+        tries: progress.tries,
+        wrongAfter3: progress.wrongAfter3,
+        solved: progress.solved,
+        finalAnswer: result.finalAnswer,
+        mistakeLabel: result.mistakeLabel,
+      }}
+      onHint={() =>
+        update({ hintLevel: Math.min(progress.hintLevel + 1, 3) as 2 | 3 })
+      }
+      onFix={(answer) => {
+        if (fakeCheckStep(slug, answer)) {
+          update({ solved: answer })
+          return
+        }
+        update({
+          tries: progress.tries + 1,
+          wrongAfter3:
+            progress.wrongAfter3 + (progress.hintLevel === 3 ? 1 : 0),
+        })
+      }}
+      stairs={{
+        to: stairsTo,
+        onOpen: () => update({ wrongAfter3: 0, tries: 0 }),
+      }}
+    />
+  )
+}
 
-  const review = result.needsReview && (
+function LiveSession({ id }: { id: string }) {
+  const session = usePhotoSession(id)
+  const row = session.state === 'ready' ? session.data : null
+  const subject = subjects.find((s) => row && s.id === appId(row.subject_id))
+  return (
+    <DetailLayout
+      title={subject ? `Foto PR ${subject.name}` : 'Foto PR'}
+      back="/foto"
+    >
+      {session.state === 'loading' ? (
+        <LoadingState label="Memuat sesi foto..." />
+      ) : session.state === 'error' ? (
+        <LoadFailed
+          title="Sesi foto belum bisa dimuat"
+          onRetry={session.retry}
+        />
+      ) : !row || !subject ? (
+        notFound
+      ) : (
+        <LiveSteps row={row} itemType={photoItemType(subject.slug)} />
+      )}
+    </DetailLayout>
+  )
+}
+
+/** Turns a step's refusal into the text the student reads. */
+const messageOf = (e: unknown) =>
+  e instanceof AiError ? e.message : 'Ada gangguan. Coba lagi, ya.'
+
+function LiveSteps({
+  row,
+  itemType,
+}: {
+  row: PhotoSession
+  itemType: ItemType
+}) {
+  const r = row.revealed
+  const allCorrect = row.status === 'solved' && r.wrong_index == null
+  useStageFocus(
+    row.status === 'confirming'
+      ? 'confirm'
+      : row.status === 'solved'
+        ? 'done'
+        : row.status === 'tutoring'
+          ? 'check'
+          : row.status,
+  )
+  const report: ReportRef = { table: 'photo_sessions', id: row.id }
+
+  if (row.status === 'rejected') {
+    return (
+      <EmptyState
+        title="Ini sepertinya bukan PR"
+        icon={ImageBrokenIcon}
+        action={
+          <Button asChild>
+            <Link to="/foto">
+              <CameraIcon aria-hidden="true" />
+              Foto PR lain
+            </Link>
+          </Button>
+        }
+      >
+        Aku hanya bisa membantu soal pelajaran sekolah. Coba foto soal dan
+        jawabanmu, ya.
+      </EmptyState>
+    )
+  }
+  if (row.status === 'confirming') {
+    return (
+      <Confirm
+        question={row.transcription?.question ?? ''}
+        segments={row.transcription?.segments ?? ['']}
+        itemType={itemType}
+        report={report}
+        onConfirm={(question, segments) =>
+          checkWork(row.id, question, segments)
+        }
+      />
+    )
+  }
+  if (allCorrect) return <AllCorrect needsReview={row.needs_review} />
+  return (
+    <Tutor
+      itemType={itemType}
+      report={report}
+      view={{
+        question: r.question ?? '',
+        segments: row.confirmed_segments ?? [],
+        index: r.wrong_index ?? 0,
+        hints: r.hints ?? [],
+        needsReview: row.needs_review,
+        tries: r.tries ?? 0,
+        wrongAfter3: r.wrong_after_3 ?? 0,
+        solved: row.status === 'solved' ? (r.solved ?? '') : null,
+        finalAnswer: r.final_answer ?? null,
+        mistakeLabel:
+          mistakeTypes.find((m) => m.id === appId(r.mistake_type_id ?? ''))
+            ?.label_id ?? 'Kesalahan lain',
+      }}
+      onHint={() => nextHint(row.id)}
+      onFix={(answer) => checkStep(row.id, answer)}
+      // shortcut: the staircase comes with T-29 (stepping-stones); until then live mode does not offer it.
+      stairs={null}
+    />
+  )
+}
+
+function ReviewNote() {
+  return (
     <div className="bg-muted mb-5 flex gap-3 rounded-[20px] p-4">
       <WarningCircleIcon
         aria-hidden="true"
@@ -167,43 +344,77 @@ function Session({ id, slug }: { id: string; slug: SubjectSlug }) {
       <p>Aku kurang yakin dengan pemeriksaan ini. Coba tanya gurumu juga.</p>
     </div>
   )
+}
 
-  if (result.allCorrect) {
-    return (
-      <>
-        {review}
-        <Done
-          title="Semua langkahmu sudah benar!"
-          text="Aku tidak menemukan kesalahan di jawabanmu."
-        />
-      </>
-    )
-  }
+function AllCorrect({ needsReview }: { needsReview: boolean }) {
+  return (
+    <>
+      {needsReview && <ReviewNote />}
+      <Done
+        title="Semua langkahmu sudah benar!"
+        text="Aku tidak menemukan kesalahan di jawabanmu."
+      />
+    </>
+  )
+}
 
-  const n = result.index + 1
-  const part = `${unit.toLowerCase()} ${n}`
-  const stairsTo = `/tangga/${id}?kembali=${encodeURIComponent(`/foto/${id}`)}`
-  const toStairs = () => update({ wrongAfter3: 0, tries: 0 })
+type TutorView = {
+  question: string
+  segments: string[]
+  index: number
+  /** Hints shown so far, 1 to 3. */
+  hints: string[]
+  needsReview: boolean
+  tries: number
+  wrongAfter3: number
+  solved: string | null
+  finalAnswer: string | null
+  mistakeLabel: string
+}
 
-  function tryFix(answer: string) {
-    if (fakeCheckStep(slug, answer)) {
-      update({ solved: answer })
-      return
+/** The check step: the ring on the first wrong part, hints, and the fix box. */
+function Tutor({
+  view,
+  itemType,
+  onHint,
+  onFix,
+  stairs,
+  report,
+}: {
+  view: TutorView
+  itemType: ItemType
+  onHint: () => unknown
+  onFix: (answer: string) => unknown
+  stairs: { to: string; onOpen: () => void } | null
+  report?: ReportRef
+}) {
+  const [busy, setBusy] = useState<'hint' | 'fix' | null>(null)
+  const [error, setError] = useState('')
+  const unit = segmentUnitLabels[itemType] ?? 'Bagian'
+  const part = `${unit.toLowerCase()} ${view.index + 1}`
+  const hintLevel = view.hints.length
+
+  async function run(kind: 'hint' | 'fix', step: () => unknown) {
+    if (busy) return
+    setBusy(kind)
+    setError('')
+    try {
+      await step()
+    } catch (e) {
+      setError(messageOf(e))
+    } finally {
+      setBusy(null)
     }
-    update({
-      tries: progress.tries + 1,
-      wrongAfter3: progress.wrongAfter3 + (progress.hintLevel === 3 ? 1 : 0),
-    })
   }
 
   return (
     <div className="flex flex-col gap-6">
       <section aria-labelledby="sesi-check">
-        {review}
+        {view.needsReview && <ReviewNote />}
         <div className="flex flex-wrap items-center gap-2">
           <AiBadge>Diperiksa oleh AI</AiBadge>
           <span className="ml-auto">
-            <ReportButton what="pemeriksaan ini" />
+            <ReportButton what="pemeriksaan ini" target={report} />
           </span>
         </div>
         <h2
@@ -214,31 +425,30 @@ function Session({ id, slug }: { id: string; slug: SubjectSlug }) {
           Ada bagian yang perlu dicek
         </h2>
         <p className="mt-1">
-          <MathText text={progress.question} />
+          <MathText text={view.question} />
         </p>
         <div className="mt-3">
           <SegmentCards
             itemType={itemType}
-            segments={progress.segments}
+            segments={view.segments}
             tapped={[]}
-            marked={result.index}
+            marked={view.index}
             found={false}
           />
         </div>
         <div aria-live="polite" className="flex flex-col gap-2.5 pt-3">
-          {result.hints.slice(0, progress.hintLevel).map((h, i) => (
+          {view.hints.map((h, i) => (
             <HintBox key={i} title={`Petunjuk ${i + 1}`} text={h} />
           ))}
         </div>
-        {!progress.solved && progress.hintLevel < 3 && (
+        {!view.solved && hintLevel < 3 && (
           <Button
             variant="outline"
             className="mt-3 w-full"
-            onClick={() =>
-              update({ hintLevel: (progress.hintLevel + 1) as 2 | 3 })
-            }
+            disabled={busy !== null}
+            onClick={() => void run('hint', onHint)}
           >
-            Minta petunjuk lagi
+            {busy === 'hint' ? 'Membuka petunjuk...' : 'Minta petunjuk lagi'}
           </Button>
         )}
       </section>
@@ -247,22 +457,22 @@ function Session({ id, slug }: { id: string; slug: SubjectSlug }) {
         <h2 id="sesi-fix" className="text-lg font-semibold">
           Perbaiki {part}
         </h2>
-        {progress.solved ? (
+        {view.solved !== null ? (
           <div className="mt-3 flex flex-col gap-3">
             <p>
               <span className="text-muted-foreground">Jawabanmu: </span>
-              <span className="font-semibold">{progress.solved}</span>
+              <span className="font-semibold">{view.solved}</span>
             </p>
             <ResultNote correct>
-              {result.finalAnswer && (
+              {view.finalAnswer && (
                 <>
                   Jawaban akhirnya:{' '}
-                  <span className="font-semibold">{result.finalAnswer}</span>
+                  <span className="font-semibold">{view.finalAnswer}</span>
                 </>
               )}
             </ResultNote>
             <p className="text-muted-foreground text-sm">
-              Jenis kesalahan: {result.mistakeLabel}
+              Jenis kesalahan: {view.mistakeLabel}
             </p>
           </div>
         ) : (
@@ -270,26 +480,34 @@ function Session({ id, slug }: { id: string; slug: SubjectSlug }) {
             <AnswerForm
               label={`Tulis ${part} yang benar`}
               mono={itemType === 'code_error'}
-              onSubmit={tryFix}
+              busy={busy === 'fix'}
+              onSubmit={(answer) => void run('fix', () => onFix(answer))}
             />
             <div aria-live="polite">
-              {progress.tries > 0 && (
-                <ResultNote key={progress.tries} correct={false}>
-                  {progress.hintLevel < 3
-                    ? 'Coba baca petunjuknya, atau minta petunjuk lagi.'
-                    : 'Coba baca lagi petunjuk 3, lalu tulis ulang.'}
-                </ResultNote>
+              {error ? (
+                <div role="alert">
+                  <FieldError id="sesi-error">{error}</FieldError>
+                </div>
+              ) : (
+                view.tries > 0 && (
+                  <ResultNote key={view.tries} correct={false}>
+                    {hintLevel < 3
+                      ? 'Coba baca petunjuknya, atau minta petunjuk lagi.'
+                      : 'Coba baca lagi petunjuk 3, lalu tulis ulang.'}
+                  </ResultNote>
+                )
               )}
             </div>
-            {progress.hintLevel === 3 &&
-              (progress.wrongAfter3 >= 2 ? (
+            {stairs &&
+              hintLevel === 3 &&
+              (view.wrongAfter3 >= 2 ? (
                 <div className="bg-muted rounded-[20px] p-4">
                   <p>
                     Sepertinya bagian ini masih membingungkan. Coba soal yang
                     lebih ringan dulu, satu per satu.
                   </p>
                   <Button asChild variant="outline" className="mt-3 w-full">
-                    <Link to={stairsTo} onClick={toStairs}>
+                    <Link to={stairs.to} onClick={stairs.onOpen}>
                       <StairsIcon aria-hidden="true" />
                       Naik tangga pelan-pelan
                     </Link>
@@ -297,7 +515,7 @@ function Session({ id, slug }: { id: string; slug: SubjectSlug }) {
                 </div>
               ) : (
                 <Button asChild variant="outline" className="w-full">
-                  <Link to={stairsTo} onClick={toStairs}>
+                  <Link to={stairs.to} onClick={stairs.onOpen}>
                     Aku belum paham
                   </Link>
                 </Button>
@@ -305,29 +523,38 @@ function Session({ id, slug }: { id: string; slug: SubjectSlug }) {
           </div>
         )}
       </section>
-      {progress.solved && <Done title="Soal ini beres!" />}
+      {view.solved !== null && <Done title="Soal ini beres!" />}
     </div>
   )
 }
 
 function Confirm({
-  progress,
-  unit,
-  mono,
+  question: initialQuestion,
+  segments: initialSegments,
+  itemType,
+  report,
   onConfirm,
 }: {
-  progress: Progress
-  unit: string
-  mono: boolean
-  onConfirm: (question: string, segments: string[]) => void
+  question: string
+  segments: string[]
+  itemType: ItemType
+  report?: ReportRef
+  onConfirm: (question: string, segments: string[]) => unknown
 }) {
   const id = useId()
-  const [question, setQuestion] = useState(progress.question)
-  const [segments, setSegments] = useState(progress.segments)
+  const unit = segmentUnitLabels[itemType] ?? 'Bagian'
+  const mono = itemType === 'code_error'
+  const [question, setQuestion] = useState(initialQuestion)
+  const [segments, setSegments] = useState(
+    initialSegments.length ? initialSegments : [''],
+  )
   const [error, setError] = useState<'question' | 'segments' | null>(null)
+  const [busy, setBusy] = useState(false)
+  const [failed, setFailed] = useState('')
 
-  function submit(e: FormEvent) {
+  async function submit(e: FormEvent) {
     e.preventDefault()
+    if (busy) return
     // Code keeps its indentation, so only fully blank lines are dropped.
     const kept = segments.filter((s) => s.trim() !== '')
     if (!question.trim()) {
@@ -340,7 +567,15 @@ function Confirm({
       document.getElementById(`${id}-s0`)?.focus()
       return
     }
-    onConfirm(question.trim(), kept)
+    setBusy(true)
+    setFailed('')
+    try {
+      await onConfirm(question.trim(), kept)
+    } catch (err) {
+      setFailed(messageOf(err))
+    } finally {
+      setBusy(false)
+    }
   }
 
   const setAt = (i: number, value: string) =>
@@ -351,7 +586,7 @@ function Confirm({
       <div className="flex flex-wrap items-center gap-2">
         <AiBadge>Dibaca oleh AI</AiBadge>
         <span className="ml-auto">
-          <ReportButton what="hasil bacaan ini" />
+          <ReportButton what="hasil bacaan ini" target={report} />
         </span>
       </div>
       <h2
@@ -446,11 +681,18 @@ function Confirm({
           </Button>
         </fieldset>
 
-        <p className="text-muted-foreground text-sm">
-          Prototipe: ini contoh hasil bacaan, belum dari fotomu.
-        </p>
-        <Button type="submit" size="lg">
-          Benar, periksa
+        {!live && (
+          <p className="text-muted-foreground text-sm">
+            Prototipe: ini contoh hasil bacaan, belum dari fotomu.
+          </p>
+        )}
+        {failed && (
+          <div role="alert">
+            <FieldError id={`${id}-fail`}>{failed}</FieldError>
+          </div>
+        )}
+        <Button type="submit" size="lg" disabled={busy}>
+          {busy ? 'Memeriksa...' : 'Benar, periksa'}
         </Button>
       </form>
     </section>

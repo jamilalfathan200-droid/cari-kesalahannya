@@ -10,9 +10,11 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { ChoiceGroup, FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
 import { subjects } from '@/data/subjects'
+import { AiError, startPhotoSession } from '@/lib/ai'
 import { compressImage } from '@/lib/image'
 import { photoSessionKey } from '@/lib/prototype'
 import { useProfile } from '@/lib/session'
+import { live } from '@/lib/supabase'
 import { allowedSubjects } from '@/lib/visibility'
 import type { SubjectSlug } from '@/types/domain'
 
@@ -25,7 +27,7 @@ const tips = [
 type Photo =
   | { state: 'none' }
   | { state: 'busy' }
-  | { state: 'ready'; url: string }
+  | { state: 'ready'; url: string; blob: Blob }
   | { state: 'error' }
 
 export default function Foto() {
@@ -38,6 +40,8 @@ export default function Foto() {
   const [subject, setSubject] = useState<SubjectSlug[]>([])
   const [subjectError, setSubjectError] = useState(false)
   const [photo, setPhoto] = useState<Photo>({ state: 'none' })
+  const [sending, setSending] = useState(false)
+  const [sendError, setSendError] = useState('')
   const camera = useRef<HTMLInputElement>(null)
   const gallery = useRef<HTMLInputElement>(null)
 
@@ -50,20 +54,35 @@ export default function Foto() {
     e.target.value = '' // lets the same photo be picked again
     if (!file) return
     setPhoto({ state: 'busy' })
+    setSendError('')
     try {
       const blob = await compressImage(file)
-      // shortcut: the prototype keeps the photo on this screen only; T-25 uploads the blob.
-      setPhoto({ state: 'ready', url: URL.createObjectURL(blob) })
+      setPhoto({ state: 'ready', url: URL.createObjectURL(blob), blob })
     } catch {
       setPhoto({ state: 'error' })
     }
   }
 
-  function send() {
+  async function send() {
     const slug = subject[0]
     if (!slug) {
       setSubjectError(true)
       document.getElementById('field-subject')?.focus()
+      return
+    }
+    if (live && photo.state === 'ready') {
+      setSending(true)
+      setSendError('')
+      try {
+        navigate(`/foto/${await startPhotoSession(slug, photo.blob)}`)
+      } catch (e) {
+        setSendError(
+          e instanceof AiError
+            ? e.message
+            : 'Fotonya belum terkirim. Coba lagi, ya.',
+        )
+        setSending(false)
+      }
       return
     }
     const id = `contoh-${slug}`
@@ -124,13 +143,22 @@ export default function Foto() {
                 alt="Foto PR-mu"
                 className="bg-muted max-h-80 w-full rounded-[20px] border object-contain"
               />
-              <Button variant="outline" onClick={() => camera.current?.click()}>
+              <Button
+                variant="outline"
+                disabled={sending}
+                onClick={() => camera.current?.click()}
+              >
                 <CameraIcon aria-hidden="true" />
                 Ganti foto
               </Button>
-              <Button size="lg" onClick={send}>
-                Kirim foto
+              <Button size="lg" disabled={sending} onClick={() => void send()}>
+                {sending ? 'Membaca fotomu...' : 'Kirim foto'}
               </Button>
+              {sendError && (
+                <div role="alert">
+                  <FieldError id="kirim-error">{sendError}</FieldError>
+                </div>
+              )}
             </div>
           ) : photo.state === 'busy' ? (
             <p
@@ -185,8 +213,9 @@ export default function Foto() {
       </div>
 
       <p className="text-muted-foreground mt-4 text-sm">
-        Fotomu dihapus otomatis 7 hari setelah dikirim. Prototipe: foto belum
-        dikirim ke mana pun, dan hasil bacaan berikutnya hanya contoh.
+        Fotomu dihapus otomatis 7 hari setelah dikirim.
+        {!live &&
+          ' Prototipe: foto belum dikirim ke mana pun, dan hasil bacaan berikutnya hanya contoh.'}
       </p>
     </>
   )

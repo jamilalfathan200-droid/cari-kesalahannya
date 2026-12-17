@@ -1,4 +1,4 @@
-import type { SubjectSlug } from '@/types/domain'
+import type { SubjectSlug } from '../../types/domain.ts'
 
 /** Phone keyboards insert curly quotes and long dashes; treat them as the plain ones. */
 function plainPunctuation(s: string): string {

@@ -396,6 +396,7 @@ export type Database = {
           id: string
           image_path: string | null
           needs_review: boolean
+          revealed: NonNullable<Json>
           status: string
           subject_id: string
           transcription: Json | null
@@ -412,6 +413,7 @@ export type Database = {
           id?: string
           image_path?: string | null
           needs_review?: boolean
+          revealed?: NonNullable<Json>
           status?: string
           subject_id: string
           transcription?: Json | null
@@ -427,6 +429,7 @@ export type Database = {
           id?: string
           image_path?: string | null
           needs_review?: boolean
+          revealed?: NonNullable<Json>
           status?: string
           subject_id?: string
           transcription?: Json | null
@@ -632,7 +635,7 @@ export type Database = {
       }
     }
     Functions: {
-      [_ in never]: never
+      is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
     }
     Enums: {
       [_ in never]: never

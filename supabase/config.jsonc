@@ -499,4 +499,14 @@
       // "format_options": "{\"keywordCase\":\"upper\",\"indent\":2,\"maxWidth\":180,\"commaStyle\":\"trailing\"}",
     },
   },
+  // Each function checks the caller itself (_shared/auth.ts requireUser), so
+  // the gateway's legacy JWT check is off: it does not understand the new
+  // asymmetric signing keys.
+  "functions": {
+    "read-photo": { "verify_jwt": false },
+    "check-work": { "verify_jwt": false },
+    "next-hint": { "verify_jwt": false },
+    "check-step": { "verify_jwt": false },
+    "draft-items": { "verify_jwt": false },
+  },
 }

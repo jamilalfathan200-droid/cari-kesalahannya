@@ -68,7 +68,7 @@ select pg_temp.expect((select count(*) from public.profiles) = 0, 'anon reads no
 set local role authenticated;
 select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
 select pg_temp.expect((select count(*) from public.attempts) = 0, 'student A cannot read B''s attempts');
-select pg_temp.expect((select count(*) from public.photo_sessions) = 0, 'student A cannot read B''s photo sessions');
+select pg_temp.expect((select count(id) from public.photo_sessions) = 0, 'student A cannot read B''s photo sessions');
 select pg_temp.expect((select count(*) from public.profiles) = 1, 'student A reads only own profile');
 select pg_temp.expect((select count(*) from public.items) = 1, 'student reads approved items only');
 select pg_temp.expect(not exists (select from public.items where status = 'draft'), 'student cannot read draft items');
@@ -113,6 +113,13 @@ select pg_temp.as_user('00000000-0000-0000-0000-0000000000c3');
 insert into public.profiles (id, nickname, level, grade, parent_email, consent_at)
 values ('00000000-0000-0000-0000-0000000000c3', 'Citra', 'SMA', 10, 'ortu-c@example.com', now());
 select pg_temp.expect((select role from public.profiles) = 'student', 'new user creates own student profile');
+
+-- Student B reads their photo session, but not what the AI keeps back.
+set local role authenticated;
+select pg_temp.as_user('00000000-0000-0000-0000-0000000000b2');
+select pg_temp.expect((select count(id) from public.photo_sessions where revealed = '{}') = 1, 'student reads own photo session');
+select pg_temp.denied($$select ai_result from public.photo_sessions$$, 'student cannot read hidden hints and answers');
+select pg_temp.denied($$select image_path from public.photo_sessions$$, 'student cannot read the photo path');
 
 -- Admin.
 select pg_temp.as_user('00000000-0000-0000-0000-0000000000ad');

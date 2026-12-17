@@ -1,4 +1,4 @@
-import type { CheckMethod, Item, ItemType } from '@/types/domain'
+import type { CheckMethod, Item, ItemType } from '../../types/domain.ts'
 
 // Item rules from docs/TECH-PLAN.md §2.2, for the admin form (T-10) and later
 // the AI drafts (T-26). Checked by hand: the rules are mostly about how fields

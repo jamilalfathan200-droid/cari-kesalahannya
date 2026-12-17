@@ -1,5 +1,6 @@
 import { CheckIcon, FlagIcon } from '@phosphor-icons/react'
 import { useId, useState, type FormEvent } from 'react'
+import { FieldError } from '@/components/patterns/form'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import {
@@ -13,6 +14,8 @@ import {
   DialogTrigger,
 } from '@/components/ui/dialog'
 import { Label } from '@/components/ui/label'
+import { reportAi, type ReportRef } from '@/lib/ai'
+import { live } from '@/lib/supabase'
 
 /** Plain label on everything the AI made or checked (PRD F-06). No icon: AI icons read as hype (antislop R-04). */
 export function AiBadge({
@@ -23,12 +26,21 @@ export function AiBadge({
   return <Badge variant="muted">{children}</Badge>
 }
 
-/** "Laporkan" for a wrong AI hint or step. shortcut: nothing is sent yet; T-25 writes the note to ai_reports. */
-export function ReportButton({ what }: { what: string }) {
+/** "Laporkan" for a wrong AI hint or step. Live with a target, the note goes to ai_reports for the admin. */
+export function ReportButton({
+  what,
+  target,
+}: {
+  what: string
+  target?: ReportRef
+}) {
   const id = useId()
   const [open, setOpen] = useState(false)
   const [note, setNote] = useState('')
   const [sent, setSent] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const [failed, setFailed] = useState(false)
+  const sends = live && target
 
   if (sent) {
     return (
@@ -42,8 +54,21 @@ export function ReportButton({ what }: { what: string }) {
     )
   }
 
-  function submit(e: FormEvent) {
+  async function submit(e: FormEvent) {
     e.preventDefault()
+    if (busy) return
+    if (sends) {
+      setBusy(true)
+      setFailed(false)
+      try {
+        await reportAi(target, note)
+      } catch {
+        setFailed(true)
+        return
+      } finally {
+        setBusy(false)
+      }
+    }
     setOpen(false)
     setSent(true)
   }
@@ -77,17 +102,28 @@ export function ReportButton({ what }: { what: string }) {
               rows={3}
               className="border-input bg-card placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring mt-2 w-full rounded-[14px] border px-4 py-3 text-base outline-none focus-visible:ring-[3px]"
             />
-            <p className="text-muted-foreground mt-1 text-sm">
-              Prototipe: laporan belum benar-benar dikirim.
-            </p>
+            {!sends && (
+              <p className="text-muted-foreground mt-1 text-sm">
+                Prototipe: laporan belum benar-benar dikirim.
+              </p>
+            )}
           </div>
+          {failed && (
+            <div role="alert">
+              <FieldError id={`${id}-fail`}>
+                Laporan belum terkirim. Periksa internetmu, lalu coba lagi.
+              </FieldError>
+            </div>
+          )}
           <DialogFooter>
             <DialogClose asChild>
               <Button type="button" variant="outline">
                 Batal
               </Button>
             </DialogClose>
-            <Button type="submit">Kirim laporan</Button>
+            <Button type="submit" disabled={busy}>
+              {busy ? 'Mengirim...' : 'Kirim laporan'}
+            </Button>
           </DialogFooter>
         </form>
       </DialogContent>

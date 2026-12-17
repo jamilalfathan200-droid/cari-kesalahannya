@@ -16,11 +16,19 @@ type AnswerFormProps = {
   label: string
   hint?: string
   mono?: boolean
+  /** A server check is running: the button waits and says so. */
+  busy?: boolean
   onSubmit: (answer: string) => void
 }
 
 /** One text answer with its own "Periksa jawaban" button. Used for the typed fix and the final answer. */
-export function AnswerForm({ label, hint, mono, onSubmit }: AnswerFormProps) {
+export function AnswerForm({
+  label,
+  hint,
+  mono,
+  busy = false,
+  onSubmit,
+}: AnswerFormProps) {
   const id = useId()
   const [value, setValue] = useState('')
   const [empty, setEmpty] = useState(false)
@@ -28,6 +36,7 @@ export function AnswerForm({ label, hint, mono, onSubmit }: AnswerFormProps) {
 
   function submit(e: FormEvent) {
     e.preventDefault()
+    if (busy) return
     if (!value.trim()) {
       setEmpty(true)
       input.current?.focus()
@@ -70,8 +79,8 @@ export function AnswerForm({ label, hint, mono, onSubmit }: AnswerFormProps) {
       {empty && (
         <FieldError id={`${id}-error`}>Tulis jawabanmu dulu.</FieldError>
       )}
-      <Button type="submit" className="mt-4 w-full">
-        Periksa jawaban
+      <Button type="submit" className="mt-4 w-full" disabled={busy}>
+        {busy ? 'Memeriksa...' : 'Periksa jawaban'}
       </Button>
     </form>
   )

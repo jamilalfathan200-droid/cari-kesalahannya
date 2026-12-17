@@ -32,3 +32,6 @@ dist-ssr
 playwright-report
 test-results
 coverage
+
+# Local Edge Function env and proxy CA (never commit)
+supabase/functions/.local/

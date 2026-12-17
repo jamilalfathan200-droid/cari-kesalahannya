@@ -1,0 +1,128 @@
+import { assertEquals } from '@std/assert'
+import { validateItem } from '../../../src/lib/schemas/item.ts'
+import { toDraft } from './drafts.ts'
+import type { CheckWorkReply } from './prompts.ts'
+import { fixIsCorrect, mistakeIdFor, needsReview } from './tutor.ts'
+
+const reply = (r: Partial<CheckWorkReply>): CheckWorkReply => ({
+  all_correct: false,
+  first_wrong_index: 0,
+  mistake_type: 'sign_change',
+  why_wrong: '',
+  correct_segment: '2x = 13 - 5',
+  final_answer: 'x = 4',
+  hint_1: 'h1',
+  hint_2: 'h2',
+  hint_3: 'h3',
+  confidence: 0.9,
+  ...r,
+})
+const work = ['2x = 13 + 5', '2x = 18', 'x = 9']
+
+Deno.test('PRD F-05 example: a sure, consistent check needs no review', () => {
+  assertEquals(needsReview(reply({}), work, 'matematika'), false)
+})
+
+Deno.test('low confidence asks the student to check with a teacher', () => {
+  assertEquals(
+    needsReview(reply({ confidence: 0.6 }), work, 'matematika'),
+    true,
+  )
+})
+
+Deno.test(
+  'AI says all correct but mathjs disagrees with the final value',
+  () => {
+    assertEquals(
+      needsReview(reply({ all_correct: true }), work, 'matematika'),
+      true,
+    )
+    assertEquals(
+      needsReview(
+        reply({ all_correct: true }),
+        ['2x = 8', 'x = 4'],
+        'matematika',
+      ),
+      false,
+    )
+  },
+)
+
+Deno.test('a pointer outside the work is not trusted', () => {
+  assertEquals(
+    needsReview(reply({ first_wrong_index: 7 }), work, 'matematika'),
+    true,
+  )
+  assertEquals(
+    needsReview(reply({ first_wrong_index: null }), work, 'matematika'),
+    true,
+  )
+})
+
+Deno.test('non-math subjects skip the mathjs check', () => {
+  assertEquals(
+    needsReview(
+      reply({ all_correct: true, final_answer: '5' }),
+      ['She go'],
+      'bahasa-inggris',
+    ),
+    false,
+  )
+})
+
+Deno.test('fixes checked locally: equal values and exact text', () => {
+  assertEquals(fixIsCorrect('matematika', '2x = 13 - 5', '2x = 8'), true)
+  assertEquals(fixIsCorrect('matematika', '2x = 13 - 5', '2x = 18'), false)
+  assertEquals(
+    fixIsCorrect(
+      'bahasa-inggris',
+      'She goes to school every day.',
+      'She goes to school every day.',
+    ),
+    true,
+  )
+  assertEquals(
+    fixIsCorrect(
+      'bahasa-inggris',
+      'She goes to school every day.',
+      'She go to school every day.',
+    ),
+    false,
+  )
+})
+
+Deno.test('unknown mistake codes fall back to "other"', () => {
+  const types = [
+    { id: 'a', code: 'sign_change' },
+    { id: 'o', code: 'other' },
+  ]
+  assertEquals(mistakeIdFor('sign_change', types), 'a')
+  assertEquals(mistakeIdFor('made_up', types), 'o')
+})
+
+Deno.test('an AI draft passes the admin form rules', () => {
+  const types = [{ id: 'mt', code: 'sign_change' }]
+  const draft = toDraft(
+    {
+      check_method: 'math',
+      difficulty: 1,
+      prompt: 'Tentukan x dari x + 3 = 10.',
+      segments: ['x = 10 + 3', 'x = 13'],
+      wrong_index: 0,
+      correct_segment: 'x = 10 - 3',
+      wrong_options: ['x = 3 - 10', 'x = 10 : 3'],
+      accepted_answers: ['x = 7'],
+      correct_order: [],
+      final_answer: '7',
+      mistake_type: 'sign_change',
+      hint_1: 'Cek langkah 1.',
+      hint_2: '+3 pindah ruas jadi apa?',
+      explanation: 'x = 10 - 3 = 7.',
+    },
+    { chapterId: 'ch', itemType: 'step_error', types },
+  )
+  const result = validateItem(draft)
+  assertEquals(result.ok, true)
+  // Missing wrong options are reported, not crashed on.
+  assertEquals(validateItem({ ...draft, wrong_options: ['', ''] }).ok, false)
+})

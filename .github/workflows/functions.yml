@@ -1,0 +1,46 @@
+name: Edge Functions
+
+# Deploys supabase/functions to the Supabase project. Uses the same repository
+# secrets as the Database workflow: SUPABASE_ACCESS_TOKEN, SUPABASE_DB_PASSWORD
+# and SUPABASE_PROJECT_REF. Without them the job is skipped. The AI key and
+# limits are Supabase function secrets (docs/TASKS.md T-24), never set here.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'supabase/functions/**'
+      - 'supabase/config.jsonc'
+      - 'src/lib/check/**'
+      - 'src/lib/schemas/item.ts'
+      - 'src/types/domain.ts'
+  workflow_dispatch:
+
+concurrency: functions-deploy
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+      SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+    steps:
+      - name: Check secrets
+        id: ready
+        run: |
+          if [ -n "$SUPABASE_ACCESS_TOKEN" ] && [ -n "$SUPABASE_DB_PASSWORD" ] && [ -n "$SUPABASE_PROJECT_REF" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Supabase secrets are not set yet; nothing was deployed."
+          fi
+      - if: steps.ready.outputs.ok == 'true'
+        uses: actions/checkout@v4
+      - if: steps.ready.outputs.ok == 'true'
+        uses: supabase/setup-cli@v1
+        with:
+          version: 3.6.0
+      - if: steps.ready.outputs.ok == 'true'
+        run: supabase link --project-ref "$SUPABASE_PROJECT_REF"
+      - if: steps.ready.outputs.ok == 'true'
+        run: supabase functions deploy --yes

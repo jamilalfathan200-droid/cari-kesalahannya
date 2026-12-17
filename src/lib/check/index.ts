@@ -1,9 +1,9 @@
-import type { PlayableItem, SubjectSlug } from '@/types/domain'
-import { mathEqual } from './math'
-import { listMatch, normalizeChoice } from './text'
+import type { PlayableItem, SubjectSlug } from '../../types/domain.ts'
+import { mathEqual } from './math.ts'
+import { listMatch, normalizeChoice } from './text.ts'
 
-export { mathEqual, normalizeMath, parseScale } from './math'
-export { listMatch, normalizeChoice, normalizeText } from './text'
+export { mathEqual, normalizeMath, parseScale } from './math.ts'
+export { listMatch, normalizeChoice, normalizeText } from './text.ts'
 
 export type CheckableItem = Pick<
   PlayableItem,
