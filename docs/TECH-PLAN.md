@@ -348,6 +348,6 @@ cari-kesalahannya/
 - Initial JS < 200 KB gzip; KaTeX, mathjs, dnd-kit loaded lazily on pages that need them.
 - Lighthouse mobile performance >= 80 on Beranda and Latihan.
 - Accessibility: every interactive card is a button with a label; colors are never the only signal (icons for correct/wrong); contrast AA.
-- Colors: one accent per subject; correct = green, wrong = soft red, hint = yellow. Encouraging tone, never shaming. No public leaderboard.
+- Visual style, colors, font and components follow `docs/DESIGN.md` (indigo primary, white rounded cards, pill chips, floating pill bottom nav, Poppins). Subject colors are small accents only; correct = green, wrong = soft red, hint = yellow. Encouraging tone, never shaming. No public leaderboard.
 - Every data screen has loading, empty and error states.
 - Dates and daily limits use `Asia/Jakarta`.

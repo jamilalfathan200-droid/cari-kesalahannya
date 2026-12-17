@@ -14,7 +14,7 @@ React + TypeScript + Vite, Tailwind + shadcn/ui, react-router, dnd-kit, KaTeX, m
 - `supabase db push` — apply migrations · `supabase gen types typescript --linked > src/types/database.ts`
 
 ## Layout
-- `docs/` — PRD.md (what), TECH-PLAN.md (how), TASKS.md (order), BAB.md (chapter list)
+- `docs/` — PRD.md (what), TECH-PLAN.md (how), TASKS.md (order), DESIGN.md (look), BAB.md (chapter list)
 - `src/routes/` pages · `src/components/player/` the shared ItemPlayer · `src/lib/check/` answer checker
 - `supabase/migrations/`, `supabase/seed.sql`, `supabase/functions/` (`_shared/` for AI, limits, auth, prompts)
 - `tests/e2e/`, `tests/fixtures/`
@@ -29,5 +29,6 @@ React + TypeScript + Vite, Tailwind + shadcn/ui, react-router, dnd-kit, KaTeX, m
 - AI is called only from Edge Functions, through `_shared/limits.ts` (daily + monthly limits) and `_shared/ai.ts` (zod-validated JSON).
 - AI must never reveal a final answer before the student has tried after hint 3. Hints 2-3 and final answers stay server-side.
 - Collect minimal personal data (children). Do not add fields like phone, address, school or face photos.
+- Follow `docs/DESIGN.md` for every UI change.
 - Mobile-first: test at 360px width; tap targets >= 44px; every data screen has loading, empty and error states.
 - When the user changes a feature: update PRD, then TECH-PLAN if data changes, then add tasks with new IDs. Never renumber finished tasks.

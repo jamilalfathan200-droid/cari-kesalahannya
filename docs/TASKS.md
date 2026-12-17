@@ -59,7 +59,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   2. Create all routes from TECH-PLAN §4 as placeholder pages with Indonesian titles; admin routes reachable via a temporary dev toggle.
   3. `src/types/domain.ts`: types for Subject, Chapter, MistakeType, Item, PlayableItem, Attempt, Profile matching TECH-PLAN §3.
   4. `src/data/`: 10 subjects (with colors/icons), 2 chapters per subject per level, mistake types, and the 10 example items from the original plan (TECH-PLAN §2.2 rules), plus a dummy profile switchable between SMP 8, SMA 10, SMA 11 (Fisika + Ekonomi).
-  5. Subject accent colors as Tailwind theme tokens; success/error/hint colors.
+  5. Theme tokens, Poppins font, and the patterns from `docs/DESIGN.md` (floating pill bottom nav, header card, pill chips, list card, detail-with-sheet, floating CTA) as reusable components; subject accent colors as small-accent tokens.
 - Done when: every route renders; build passes.
 - How to check (for the user): buka app, tekan semua menu bawah; tidak ada halaman kosong atau error.
 
