@@ -2,6 +2,8 @@ import type { ReactNode } from 'react'
 
 type HeaderCardProps = {
   nickname: string
+  /** e.g. "Selamat pagi"; shown before the nickname. */
+  greeting?: string
   subtitle: string
   stats: { done: number; found: number; accuracy: number | null }
   /** Round icon buttons on the right, e.g. a link to Pengaturan. */
@@ -11,6 +13,7 @@ type HeaderCardProps = {
 /** Beranda focal point (DESIGN.md "header card"). Numbers come only from the student's own attempts. */
 export function HeaderCard({
   nickname,
+  greeting,
   subtitle,
   stats,
   action,
@@ -40,7 +43,9 @@ export function HeaderCard({
           {nickname.charAt(0).toUpperCase()}
         </span>
         <div className="min-w-0 flex-1">
-          <p className="truncate text-lg font-semibold">{nickname}</p>
+          <p className="text-lg leading-snug font-semibold wrap-break-word">
+            {greeting ? `${greeting}, ${nickname}` : nickname}
+          </p>
           <p className="text-primary-foreground/80 text-sm">{subtitle}</p>
         </div>
         {action}

@@ -1,70 +1,86 @@
-import { MagnifyingGlassIcon } from '@phosphor-icons/react'
+import { HourglassMediumIcon, MagnifyingGlassIcon } from '@phosphor-icons/react'
 import { Link, useParams } from 'react-router'
 import { PageHeader } from '@/components/layout/PageHeader'
 import { ListCard } from '@/components/patterns/ListCard'
 import { SubjectIcon } from '@/components/patterns/SubjectIcon'
 import { EmptyState } from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
+import { Progress } from '@/components/ui/progress'
 import { chapters } from '@/data/chapters'
 import { items } from '@/data/items'
 import { subjects } from '@/data/subjects'
-import { usePrototype } from '@/lib/prototype'
+import { useProfile } from '@/lib/prototype'
+import { doneItemsInChapter } from '@/lib/stats'
+import { countApproved, visibleSubjectTiles } from '@/lib/visibility'
 
-// Placeholder chapter list. T-05 adds progress bars and the IPA/IPS tiles.
+const approved = countApproved(items)
+
+const toBeranda = (
+  <Button asChild variant="outline">
+    <Link to="/">Kembali ke Beranda</Link>
+  </Button>
+)
+
 export default function Mapel() {
   const { slug } = useParams()
-  const { profile } = usePrototype()
-  const subject = subjects.find((s) => s.slug === slug)
+  const profile = useProfile()
+  const tile = visibleSubjectTiles(profile, subjects, chapters, approved).find(
+    (t) => t.key === slug,
+  )
 
-  if (!subject) {
+  if (!tile) {
     return (
       <>
         <PageHeader title="Mapel" back="/" />
         <EmptyState
-          title="Mapel tidak ditemukan"
+          title="Mapel ini tidak ada di kelasmu"
           icon={MagnifyingGlassIcon}
-          action={
-            <Button asChild variant="outline">
-              <Link to="/">Kembali ke Beranda</Link>
-            </Button>
-          }
+          action={toBeranda}
         >
-          Alamat ini tidak cocok dengan mapel mana pun.
+          Pilih mapel dari Beranda. Mapel yang tampil mengikuti jenjang, kelas,
+          dan mapel pilihanmu.
         </EmptyState>
       </>
     )
   }
 
-  const list = chapters.filter(
-    (c) => c.subject_id === subject.id && c.grade === profile.grade,
-  )
-
   return (
     <>
-      <PageHeader title={subject.name} back="/" />
-      {list.length === 0 ? (
-        <EmptyState title={`Belum ada bab untuk kelas ${profile.grade}`}>
-          {subject.name} di prototipe ini belum punya bab untuk kelasmu.
+      <PageHeader title={tile.name} back="/" />
+      {tile.chapters.length === 0 ? (
+        <EmptyState
+          title="Soal sedang disiapkan."
+          icon={HourglassMediumIcon}
+          action={toBeranda}
+        >
+          Belum ada bab {tile.name} dengan soal untuk kelas {profile.grade}.
+          Coba mapel lain dulu.
         </EmptyState>
       ) : (
         <ul className="mt-5 space-y-3">
-          {list.map((c) => {
-            const count = items.filter(
-              (i) => i.chapter_id === c.id && i.status === 'approved',
-            ).length
+          {tile.chapters.map(({ chapter, subject, approvedCount }) => {
+            // shortcut: no attempts are saved before T-21, so progress starts at 0.
+            const done = doneItemsInChapter([], chapter.id)
             return (
-              <li key={c.id}>
+              <li key={chapter.id}>
                 <ListCard
-                  to={`/latihan/${c.id}`}
-                  title={c.title}
+                  to={`/latihan/${chapter.id}`}
+                  title={chapter.title}
                   leading={
                     <SubjectIcon color={subject.color} icon={subject.icon} />
                   }
-                  chips={[
-                    `Kelas ${c.grade}`,
-                    count ? `${count} soal contoh` : 'Belum ada soal',
-                  ]}
-                />
+                  // IPA/IPS chapters say which discipline they belong to (PRD page list).
+                  chips={tile.isGroup ? [subject.name] : undefined}
+                >
+                  <Progress
+                    aria-hidden="true"
+                    value={(done / approvedCount) * 100}
+                    className="mt-3"
+                  />
+                  <p className="text-muted-foreground mt-1.5 text-sm">
+                    {done} dari {approvedCount} soal
+                  </p>
+                </ListCard>
               </li>
             )
           })}

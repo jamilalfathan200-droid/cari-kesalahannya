@@ -1,4 +1,9 @@
-import { ChartBarIcon, GearSixIcon, SignOutIcon } from '@phosphor-icons/react'
+import {
+  ArrowCounterClockwiseIcon,
+  ChartBarIcon,
+  GearSixIcon,
+  SignOutIcon,
+} from '@phosphor-icons/react'
 import { Link, useNavigate } from 'react-router'
 import { PageHeader } from '@/components/layout/PageHeader'
 import { EmptyState } from '@/components/patterns/states'
@@ -6,9 +11,13 @@ import { Button } from '@/components/ui/button'
 import { Checkbox } from '@/components/ui/checkbox'
 import { Label } from '@/components/ui/label'
 import { items } from '@/data/items'
-import { dummyProfileLabels, type DummyProfileKey } from '@/data/profiles'
+import {
+  dummyProfileLabels,
+  dummyProfiles,
+  type DummyProfileKey,
+} from '@/data/profiles'
 import { gradeLabel } from '@/lib/labels'
-import { setPrototype, usePrototype } from '@/lib/prototype'
+import { setPrototype, useProfile, usePrototype } from '@/lib/prototype'
 
 // Every route, so the owner can open each page while it is still a placeholder.
 const pages: [string, string][] = [
@@ -21,16 +30,15 @@ const pages: [string, string][] = [
   ['/tangga/contoh', 'Batu loncatan'],
   ['/buku-kesalahan', 'Buku Kesalahan'],
   ['/pengaturan', 'Pengaturan'],
-  ['/mulai', 'Data awal'],
   ['/privasi', 'Privasi'],
   ['/hapus-data', 'Hapus data (untuk orang tua)'],
   ['/auth/callback', 'Proses masuk lewat email'],
-  ['/masuk', 'Layar pembuka'],
   ['/halaman-yang-tidak-ada', 'Contoh alamat salah'],
 ]
 
 export default function Profil() {
-  const { profile, profileKey, admin } = usePrototype()
+  const { admin } = usePrototype()
+  const profile = useProfile()
   const navigate = useNavigate()
 
   return (
@@ -81,15 +89,28 @@ export default function Profil() {
               <Button
                 key={k}
                 size="sm"
-                variant={k === profileKey ? 'default' : 'outline'}
-                aria-pressed={k === profileKey}
-                onClick={() => setPrototype({ profileKey: k })}
+                variant={
+                  profile.id === dummyProfiles[k].id ? 'default' : 'outline'
+                }
+                aria-pressed={profile.id === dummyProfiles[k].id}
+                onClick={() => setPrototype({ profile: dummyProfiles[k] })}
               >
                 {dummyProfileLabels[k]}
               </Button>
             ))}
           </div>
         </fieldset>
+        <Button
+          variant="outline"
+          className="mt-3"
+          onClick={() => {
+            setPrototype({ profile: null })
+            navigate('/mulai')
+          }}
+        >
+          <ArrowCounterClockwiseIcon className="size-5" />
+          Isi ulang data awal
+        </Button>
 
         <div className="mt-5 flex min-h-11 items-center gap-3">
           <Checkbox

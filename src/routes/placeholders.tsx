@@ -4,7 +4,6 @@ import {
   EnvelopeSimpleIcon,
   FilePlusIcon,
   GearSixIcon,
-  IdentificationCardIcon,
   ListChecksIcon,
   MagnifyingGlassIcon,
   NotebookIcon,
@@ -141,23 +140,6 @@ export function Pengaturan() {
       <Planned title="Pengaturan sedang dibuat" icon={GearSixIcon} task="T-10">
         Nanti kamu bisa mengubah data, keluar, dan menghapus semua datamu di
         sini.
-      </Planned>
-    </>
-  )
-}
-
-export function Mulai() {
-  return (
-    <>
-      <PageHeader title="Data awal" />
-      <Planned
-        title="Isian data awal sedang dibuat"
-        icon={IdentificationCardIcon}
-        task="T-05"
-        action={toBeranda}
-      >
-        Nama panggilan, jenjang, kelas, mapel pilihan, email orang tua, dan
-        persetujuan.
       </Planned>
     </>
   )

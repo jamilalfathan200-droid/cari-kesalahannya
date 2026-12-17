@@ -2,10 +2,11 @@ import { createBrowserRouter, RouterProvider } from 'react-router'
 import { AppShell, PlainLayout, Root } from '@/components/layout/shells'
 import AdminLayout from '@/routes/admin/AdminLayout'
 import Beranda from '@/routes/Beranda'
-import { RequireAdmin, RequireAuth } from '@/routes/guards'
+import { RequireAdmin, RequireAuth, RequireProfile } from '@/routes/guards'
 import Latihan from '@/routes/Latihan'
 import Mapel from '@/routes/Mapel'
 import Masuk from '@/routes/Masuk'
+import Mulai from '@/routes/Mulai'
 import {
   AdminAntrean,
   AdminLaporan,
@@ -17,7 +18,6 @@ import {
   FotoSesi,
   HapusData,
   LatihJenis,
-  Mulai,
   NotFound,
   Pengaturan,
   Privasi,
@@ -50,31 +50,36 @@ const router = createBrowserRouter([
             children: [{ path: 'mulai', element: <Mulai /> }],
           },
           {
-            element: <AppShell />,
-            children: [
-              { index: true, element: <Beranda /> },
-              { path: 'mapel/:slug', element: <Mapel /> },
-              { path: 'foto', element: <Foto /> },
-              { path: 'buku-kesalahan', element: <BukuKesalahan /> },
-              { path: 'profil', element: <Profil /> },
-              { path: 'pengaturan', element: <Pengaturan /> },
-            ],
-          },
-          { path: 'latihan/:chapterId', element: <Latihan /> },
-          { path: 'latih/:mistakeTypeId', element: <LatihJenis /> },
-          { path: 'foto/:sessionId', element: <FotoSesi /> },
-          { path: 'tangga/:setId', element: <Tangga /> },
-          {
-            path: 'admin',
-            element: <RequireAdmin />,
+            element: <RequireProfile />,
             children: [
               {
-                element: <AdminLayout />,
+                element: <AppShell />,
                 children: [
-                  { index: true, element: <AdminAntrean /> },
-                  { path: 'soal/baru', element: <AdminSoalBaru /> },
-                  { path: 'soal/:id', element: <AdminSoal /> },
-                  { path: 'laporan', element: <AdminLaporan /> },
+                  { index: true, element: <Beranda /> },
+                  { path: 'mapel/:slug', element: <Mapel /> },
+                  { path: 'foto', element: <Foto /> },
+                  { path: 'buku-kesalahan', element: <BukuKesalahan /> },
+                  { path: 'profil', element: <Profil /> },
+                  { path: 'pengaturan', element: <Pengaturan /> },
+                ],
+              },
+              { path: 'latihan/:chapterId', element: <Latihan /> },
+              { path: 'latih/:mistakeTypeId', element: <LatihJenis /> },
+              { path: 'foto/:sessionId', element: <FotoSesi /> },
+              { path: 'tangga/:setId', element: <Tangga /> },
+              {
+                path: 'admin',
+                element: <RequireAdmin />,
+                children: [
+                  {
+                    element: <AdminLayout />,
+                    children: [
+                      { index: true, element: <AdminAntrean /> },
+                      { path: 'soal/baru', element: <AdminSoalBaru /> },
+                      { path: 'soal/:id', element: <AdminSoal /> },
+                      { path: 'laporan', element: <AdminLaporan /> },
+                    ],
+                  },
                 ],
               },
             ],

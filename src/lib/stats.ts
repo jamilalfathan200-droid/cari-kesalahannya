@@ -13,3 +13,12 @@ export function summarizeAttempts(attempts: Attempt[]) {
     accuracy: done ? Math.round((right / done) * 100) : null,
   }
 }
+
+/** Distinct items of one chapter the student has finished at least once ("3 dari 8 soal"). */
+export function doneItemsInChapter(attempts: Attempt[], chapterId: string) {
+  return new Set(
+    attempts
+      .filter((a) => a.chapter_id === chapterId && a.item_id)
+      .map((a) => a.item_id),
+  ).size
+}

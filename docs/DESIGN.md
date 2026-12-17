@@ -39,7 +39,7 @@ All text pairs checked with `.claude/skills/antislop-human/contrast-check.py` (W
 | `border` | `#E6E4F5` | Card outline (decorative, not a control boundary) | |
 | `input` | `#85839D` | Input, select and checkbox borders | 3.31:1 on background, 3.66:1 on white |
 | `success` / `success-soft` | `#15803D` / `#ECFDF3` | Correct, always with a check icon and a word | 5.02:1 on white, 4.76:1 on soft |
-| `destructive` / `destructive-soft` | `#C2262B` / `#FDECEC` | Wrong, always with an x icon and a word; gentle, never shaming | 5.10:1 on soft, 5.82:1 on white |
+| `destructive` / `destructive-soft` | `#C2262B` / `#FDECEC` | Wrong, always with an x icon and a word; gentle, never shaming. Field errors use the same red with a warning icon | 5.10:1 on soft, 5.82:1 on white, 5.25:1 on background |
 | `hint` | `#B07800` | Amber accent: hint icon, ring around a found mistake | 3.80:1 on white (UI) |
 | `hint-soft` / `hint-foreground` | `#FFF6DB` / `#7A4F00` | Hint box background and its text | 6.60:1 |
 
@@ -70,7 +70,7 @@ The SMP tiles IPA and IPS borrow the color of one member (IPA = Fisika, IPS = Ek
 | --- | --- | --- |
 | Typeface | **Poppins** 400/500/600/700, self-hosted Latin subset (`@fontsource/poppins`) | Round geometric letters read friendly for age 12 and not childish for age 18, matching the owner's reference; self-hosted so no third-party request |
 | Type scale | Body 16px (never smaller for reading text), meta 14px, chips 12px medium, card title 18px semibold, screen title 22-24px bold, header numbers 20px bold | Worked answers must stay readable on a cheap 360px phone |
-| Radius | Cards and sheets 20px; inputs and selects 14px; buttons, chips and tabs pill; icon buttons circle | Pills mark what you can tap or filter, rectangles hold content: radius carries meaning (R-11) |
+| Radius | Cards and sheets 20px; inputs and selects 14px; checkbox 6px (round would read as a radio); buttons, chips and tabs pill; icon buttons circle | Pills mark what you can tap or filter, rectangles hold content: radius carries meaning (R-11) |
 | Elevation | Border only on cards. Shadow `shadow-float` only on the floating bottom nav, the floating main button and dialogs | Shadow says "this floats above the content", nothing else (R-12) |
 | Icons | **Phosphor** (`@phosphor-icons/react`), regular weight; fill weight for the active bottom-nav item | One set with matching regular and fill weights gives a clear active state, as in the reference (R-04). No emoji in UI |
 | Arrow | Only the main forward button carries the white circle arrow ("Mulai latihan", "Soal berikutnya") | The arrow means "go to the next step"; on any other button it is noise (R-08) |
@@ -82,11 +82,15 @@ The SMP tiles IPA and IPS borrow the color of one member (IPA = Fisika, IPS = Ek
 
 | Pattern | Look | Where |
 | --- | --- | --- |
-| Full-color intro | Whole screen `primary`, logo mark, "carikes" wordmark (48px bold) with "Cari Kesalahannya" under it, faint rings in two corners, one specific action at the bottom (a white pill button), and the creator credit "Dibuat oleh **alfadev**" in the footer | `/masuk`, the first screen every visitor sees. The credit is the owner's request and stays on the first screen |
+| Full-color intro | `primary` top: logo mark, "carikes" wordmark (48px bold), "Cari Kesalahannya", one line on what the app does, a faint ring. A white sheet (20px top radius) overlaps it and holds the sign-in form, so field errors use the normal red on white instead of a weaker red on indigo. The creator credit "Dibuat oleh **alfadev**" sits in the footer, and the whole screen fits 360 x 740 without scrolling | `/masuk`, the first screen every visitor sees. The credit is the owner's request and stays on the first screen |
 | Header card | `primary` card: initial avatar + nickname + "SMP · Kelas 8", round icon buttons, a row of 3 real numbers with labels in soft tiles: **Dikerjakan / Ketemu / Akurasi** | Beranda top. Numbers come from the student's own attempts; a new student sees 0, Akurasi shows "-" (read as "belum ada"), plus a one-line nudge, never invented numbers (R-17) |
 | Section title | Bold 18-20px, up to 2 lines ("Ayo cari kesalahannya") | Beranda, Mapel |
 | Filter tabs | Horizontal scroll; selected = `primary` pill with white text, others `muted` pill; 44px tall | Beranda subject filter, Buku Kesalahan, Admin queue |
-| Banner | `primary-soft` card, white title + one line, a Phosphor icon in a soft circle on the right (no stock illustration, R-22) | "Foto PR-ku" on Beranda |
+| Banner | `primary-soft` card, white title + one line, a Phosphor icon in a soft circle on the right (`primary-foreground` at 15%, white icon on it 4.22:1, UI only) (no stock illustration, R-22). The whole banner is one link | "Foto PR-ku" on Beranda |
+| Subject tile | 2-column grid of white cards: subject icon circle, subject name (semibold, may wrap), "{n} bab". A subject with no approved chapter yet is a `muted` card that says "Soal sedang disiapkan." and is not a link (no dead control) | Beranda "Ayo cari kesalahannya"; SMP IPA/IPS is one tile each |
+| Choice pills | Radio or checkbox options as 44px pills that wrap; chosen = `primary` with a bold check icon and white text, others white with `input` border. The real input is visually hidden, so keyboard and screen readers work as normal | Onboarding level, grade, electives |
+| Field error | Under the field: `destructive` text 14px with a warning-circle icon, linked by `aria-describedby`; the field gets `aria-invalid`. On submit, focus moves to the first wrong field | Masuk, Mulai, every form |
+| Progress bar | 8px pill, `primary` fill on `primary` at 20% (5.48:1), always next to the words "{done} dari {total} soal" (the bar is `aria-hidden`) | Chapter cards on Mapel |
 | List card | White card, subject icon chip, semibold 18px title, muted subtitle, small chips with real data (kelas, jumlah soal, progres), a caret on the right because the whole card is one link | Chapter cards, mistake-book entries |
 | Empty, loading, error | No card: a 48px circle (`primary` at 10% for empty, `destructive-soft` for error) with a Phosphor icon that names the page's job (camera for Foto, magnifier for "not found"), a semibold title, one plain sentence, at most one action. Loading shows a static hourglass icon and "Memuat..." (no spinner: nothing loops) | Every data view; prototype placeholders also say which task builds the page |
 | Detail with sheet | `primary` top with back button + centered title, white sheet with 20px top radius overlapping it | Latihan, Foto session, Tangga |

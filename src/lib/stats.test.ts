@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Attempt } from '@/types/domain'
-import { summarizeAttempts } from './stats'
+import { doneItemsInChapter, summarizeAttempts } from './stats'
 
 const attempt = (a: Partial<Attempt>): Attempt => ({
   id: 'a',
@@ -34,5 +34,17 @@ describe('summarizeAttempts', () => {
         attempt({ found_mistake: false, fix_correct: false }),
       ]),
     ).toEqual({ done: 4, found: 3, accuracy: 25 })
+  })
+})
+
+describe('doneItemsInChapter', () => {
+  it('counts each item once, only in that chapter', () => {
+    const a = [
+      attempt({ chapter_id: 'c1', item_id: 'i1' }),
+      attempt({ chapter_id: 'c1', item_id: 'i1' }),
+      attempt({ chapter_id: 'c1', item_id: 'i2' }),
+      attempt({ chapter_id: 'c2', item_id: 'i3' }),
+    ]
+    expect(doneItemsInChapter(a, 'c1')).toBe(2)
   })
 })

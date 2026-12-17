@@ -72,7 +72,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   - Bundle: 154 KB gzip of the 200 KB budget (TECH-PLAN §9). Full zod adds about 50 KB gzip, so the prototype store checks by hand; T-05 should consider `zod/mini` for forms and lazy-load the admin pages before Supabase arrives.
 
 ### T-05 Prototipe masuk, data awal, beranda, mapel
-- [ ] status
+- [x] status
 - Phase: 1 Prototype · Depends on: T-04 · Feature: F-01, F-02, F-03
 - Goal: Clickable login, onboarding, home and chapter list using dummy data.
 - Do:
@@ -83,6 +83,12 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   5. `/mapel/:slug`: chapters for the grade with progress bar; discipline label for IPA/IPS.
 - Done when: PRD 6 criteria for F-03 hold with dummy data; visibility tests pass.
 - How to check (for the user): isi data awal sebagai siswa SMP kelas 8, lihat 6 kotak mapel. Ulangi sebagai SMA kelas 11 dengan pilihan Fisika dan Ekonomi, lihat hanya 5 mapel.
+- Notes (done 2026-12-17):
+  - Sign-in is simulated: the Google button and the "Buka link masuk" button only set the prototype state. T-18 connects Supabase Auth and swaps the Phosphor Google icon for the official Google sign-in asset.
+  - Forms validate with `zod/mini` (`src/lib/schemas/onboarding.ts`); cross-field rules (grade matches level, at least 1 elective for SMA 11-12) are checked by hand because zod/mini skips object refinements when a field already failed.
+  - Profil gets "Isi ulang data awal" so the owner can redo onboarding as another student.
+  - With only 10 example items, most SMA tiles show "Soal sedang disiapkan." This is the empty-subject rule working, not a bug.
+  - Bundle: 165 KB gzip of the 200 KB budget. T-10 builds the admin prototype: lazy-load the admin pages there.
 
 ### T-06 Pemeriksa jawaban otomatis
 - [ ] status

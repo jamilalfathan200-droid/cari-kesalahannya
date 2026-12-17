@@ -114,10 +114,3 @@ export const subjects: Subject[] = [
     sort_order: 10,
   },
 ]
-
-// SMP shows IPA and IPS as one tile each (TECH-PLAN §2.1). Each group borrows
-// the color of one member, so the palette stays at 10 subject colors.
-export const smpGroups = {
-  IPA: { name: 'IPA', color: 'subject-fisika', icon: 'microscope' },
-  IPS: { name: 'IPS', color: 'subject-ekonomi', icon: 'map' },
-} as const

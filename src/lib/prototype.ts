@@ -1,20 +1,27 @@
 import { useSyncExternalStore } from 'react'
-import { dummyProfiles, type DummyProfileKey } from '@/data/profiles'
+import type { Profile } from '@/types/domain'
 
 // Prototype-only state until real login lands (T-18): whether the visitor
-// passed the intro, which dummy student they are, and the admin-menu toggle.
-// Checked by hand: zod would add about 50 KB gzip just for this.
+// signed in, the profile from onboarding (or a dummy one), and the admin-menu
+// toggle. Checked by hand: zod would add about 50 KB gzip just for this.
 type PrototypeState = {
   entered: boolean
-  profileKey: DummyProfileKey
+  profile: Profile | null
   admin: boolean
 }
 
 const KEY = 'carikes.prototype'
-const initial: PrototypeState = {
-  entered: false,
-  profileKey: 'smp8',
-  admin: false,
+const initial: PrototypeState = { entered: false, profile: null, admin: false }
+
+function isProfile(p: unknown): p is Profile {
+  const x = p as Profile | null
+  return (
+    !!x &&
+    typeof x.nickname === 'string' &&
+    (x.level === 'SMP' || x.level === 'SMA') &&
+    typeof x.grade === 'number' &&
+    Array.isArray(x.elective_subject_ids)
+  )
 }
 
 function load(): PrototypeState {
@@ -23,9 +30,9 @@ function load(): PrototypeState {
     if (
       typeof s?.entered === 'boolean' &&
       typeof s.admin === 'boolean' &&
-      Object.hasOwn(dummyProfiles, s.profileKey)
+      (s.profile === null || isProfile(s.profile))
     ) {
-      return { entered: s.entered, profileKey: s.profileKey, admin: s.admin }
+      return { entered: s.entered, profile: s.profile, admin: s.admin }
     }
   } catch {
     // Storage blocked or broken JSON: start fresh.
@@ -52,6 +59,14 @@ function subscribe(listener: () => void) {
 }
 
 export function usePrototype() {
-  const s = useSyncExternalStore(subscribe, () => state)
-  return { ...s, profile: dummyProfiles[s.profileKey] }
+  return useSyncExternalStore(subscribe, () => state)
+}
+
+/** For pages under RequireProfile, where a profile always exists. */
+export function useProfile() {
+  const { profile } = usePrototype()
+  if (!profile) {
+    throw new Error('useProfile is only for pages under RequireProfile')
+  }
+  return profile
 }

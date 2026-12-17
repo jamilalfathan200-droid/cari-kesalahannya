@@ -11,6 +11,8 @@ type ListCardProps = {
   leading?: ReactNode
   /** Short facts from real data, e.g. "Kelas 8", "1 soal". */
   chips?: string[]
+  /** Extra content under the chips, e.g. a progress bar. */
+  children?: ReactNode
 }
 
 /** White card that opens a page. The whole card is one link; the caret says so. */
@@ -20,6 +22,7 @@ export function ListCard({
   subtitle,
   leading,
   chips,
+  children,
 }: ListCardProps) {
   return (
     <Link
@@ -41,6 +44,7 @@ export function ListCard({
             ))}
           </div>
         )}
+        {children}
       </div>
       <CaretRightIcon
         aria-hidden="true"
