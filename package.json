@@ -12,7 +12,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "seed": "node scripts/seed.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",

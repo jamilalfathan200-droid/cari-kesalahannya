@@ -4,6 +4,9 @@
 
 begin;
 
+-- Start from empty content tables; seed.sql filled them.
+truncate public.subjects, public.chapters, public.mistake_types, public.items cascade;
+
 -- Fixtures, as postgres (bypasses RLS).
 insert into auth.users (id, email) values
   ('00000000-0000-0000-0000-0000000000a1', 'a@example.com'),
