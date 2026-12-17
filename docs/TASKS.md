@@ -107,7 +107,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   - Even the small mathjs instance is about 95 KB gzip. Nothing imports the checker yet, so the initial bundle is unchanged; T-07 must load it lazily (TECH-PLAN §9).
 
 ### T-07 Layar latihan: soal ketuk bagian yang salah
-- [ ] status
+- [x] status
 - Phase: 1 Prototype · Depends on: T-06 · Feature: F-04
 - Goal: `ItemPlayer` works for step_error, sentence_error, code_error.
 - Do:
@@ -117,6 +117,13 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   4. After the 3rd wrong tap show the button "Naik tangga pelan-pelan" (links to dummy `/tangga/demo`).
 - Done when: the 3 tap types can be completed on a 360px viewport; `onDone` returns the result object.
 - How to check (for the user): buka Matematika → bab pertama. Ketuk bagian yang salah, perbaiki dengan mengetik "2x = 13 - 5", isi jawaban 4, lihat ringkasan. Coba juga soal Bahasa Indonesia "kepasar".
+- Notes (done 2026-12-17):
+  - `src/components/player/`: `ItemPlayer`, `SegmentCards`, `FixPanel` (+ `AnswerForm`), `Feedback` (hint box, result note), `Summary`, `MathText`. The flow is a pure reducer in `machine.ts` with tests; `onDone` returns `{ found_mistake, wrong_taps, fix_correct, final_correct }`.
+  - Wrong-tapped cards stay tappable: most items have 3 segments, so locking them would make the 3rd wrong tap (and the staircase offer) impossible.
+  - `/latihan/:chapterId` is a lazy route: the answer checker (mathjs) is a 105 KB gzip chunk loaded only there; the first download stays 165 KB gzip. KaTeX (78 KB gzip) loads only when a text has `$...$`; no example item does yet.
+  - Results are kept on the page only ("Prototipe: hasil ini belum disimpan"); T-21 saves attempts. Mapel progress therefore still shows 0.
+  - Order and multiple-choice items show "Jenis soal ini belum bisa dimainkan" with "Lewati soal ini" until T-08.
+  - Fixed: Latihan's back link for SMP Biologi/Fisika/Kimia/Ekonomi/Geografi now goes to the IPA/IPS tile instead of a subject the student cannot open.
 
 ### T-08 Layar latihan: soal urutan dan pilihan ganda
 - [ ] status

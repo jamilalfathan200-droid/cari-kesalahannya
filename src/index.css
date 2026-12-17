@@ -79,6 +79,16 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --shadow-float: 0 8px 24px rgb(59 47 227 / 0.12);
+  /* One gentle shake on a wrong tap (DESIGN.md motion). */
+  --animate-shake: shake 200ms ease-in-out;
+  @keyframes shake {
+    25% {
+      transform: translateX(-4px);
+    }
+    75% {
+      transform: translateX(4px);
+    }
+  }
 }
 
 @layer base {

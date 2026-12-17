@@ -87,10 +87,10 @@ Chemistry equations are not evaluated; use `accepted_list` or `choice` for them.
 
 ### 2.4 Play flow state (bank, "Latih ini" and stepping stones share one component)
 
-`PlayableItem` type = the student-facing subset of `items` (also produced from stepping-stone JSON). Component `<ItemPlayer item onDone(result)>`; states:
+`PlayableItem` type = the student-facing subset of `items` (also produced from stepping-stone JSON). Component `<ItemPlayer item subject mistake? stairsTo? nextLabel onDone(result) onNext>` in `src/components/player/`; the flow is a pure reducer (`machine.ts`, unit-tested). `onDone` fires once when the summary opens; `onNext` is the summary's forward button. States:
 
 1. `find`: tap a segment / drag order / pick option. Wrong tap #1 → show `hint_1`; #2 → `hint_2`; #3 → highlight correct segment, show `explanation`, offer "Naik tangga pelan-pelan" (bank only) and continue to `fix`.
-2. `fix`: tabs "Pilih jawaban" / "Ketik sendiri". Skipped for `order_error` and `multiple_choice`.
+2. `fix`: tabs "Pilih jawaban" / "Ketik sendiri" (only options for `check_method = 'choice'`, only typing when there are no `fix_options`). One try: a wrong fix shows "Yang benar: ..." and the flow continues. Skipped for `order_error` and `multiple_choice`.
 3. `final`: only if `final_answer`.
 4. `summary`: mistake type `label_id`, `hint_rule`, `explanation`, "Soal berikutnya".
 

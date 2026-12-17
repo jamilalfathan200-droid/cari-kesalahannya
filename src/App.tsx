@@ -1,9 +1,9 @@
 import { createBrowserRouter, RouterProvider } from 'react-router'
 import { AppShell, PlainLayout, Root } from '@/components/layout/shells'
+import { LoadingState } from '@/components/patterns/states'
 import AdminLayout from '@/routes/admin/AdminLayout'
 import Beranda from '@/routes/Beranda'
 import { RequireAdmin, RequireAuth, RequireProfile } from '@/routes/guards'
-import Latihan from '@/routes/Latihan'
 import Mapel from '@/routes/Mapel'
 import Masuk from '@/routes/Masuk'
 import Mulai from '@/routes/Mulai'
@@ -31,6 +31,7 @@ const router = createBrowserRouter([
   {
     element: <Root />,
     errorElement: <RouteError />,
+    hydrateFallbackElement: <LoadingState />,
     children: [
       { path: 'masuk', element: <Masuk /> },
       {
@@ -63,7 +64,14 @@ const router = createBrowserRouter([
                   { path: 'pengaturan', element: <Pengaturan /> },
                 ],
               },
-              { path: 'latihan/:chapterId', element: <Latihan /> },
+              // Lazy: the answer checker (mathjs) stays out of the first download.
+              {
+                path: 'latihan/:chapterId',
+                lazy: () =>
+                  import('@/routes/Latihan').then((m) => ({
+                    Component: m.default,
+                  })),
+              },
               { path: 'latih/:mistakeTypeId', element: <LatihJenis /> },
               { path: 'foto/:sessionId', element: <FotoSesi /> },
               { path: 'tangga/:setId', element: <Tangga /> },

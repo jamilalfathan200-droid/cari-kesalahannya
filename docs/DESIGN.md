@@ -41,7 +41,7 @@ All text pairs checked with `.claude/skills/antislop-human/contrast-check.py` (W
 | `success` / `success-soft` | `#15803D` / `#ECFDF3` | Correct, always with a check icon and a word | 5.02:1 on white, 4.76:1 on soft |
 | `destructive` / `destructive-soft` | `#C2262B` / `#FDECEC` | Wrong, always with an x icon and a word; gentle, never shaming. Field errors use the same red with a warning icon | 5.10:1 on soft, 5.82:1 on white, 5.25:1 on background |
 | `hint` | `#B07800` | Amber accent: hint icon, ring around a found mistake | 3.80:1 on white (UI) |
-| `hint-soft` / `hint-foreground` | `#FFF6DB` / `#7A4F00` | Hint box background and its text | 6.60:1 |
+| `hint-soft` / `hint-foreground` | `#FFF6DB` / `#7A4F00` | Hint box background and its text; "Ini bagian yang salah" label | 6.60:1 on soft, 7.13:1 on white; `hint` icon on soft 3.52:1 (UI) |
 
 On `primary`, secondary text is white at 80% opacity or more (5.48:1). On `primary-soft`, use full white only (80% white drops to 3.96:1). Never put `muted-foreground` on `primary`.
 
@@ -94,6 +94,11 @@ The SMP tiles IPA and IPS borrow the color of one member (IPA = Fisika, IPS = Ek
 | List card | White card, subject icon chip, semibold 18px title, muted subtitle, small chips with real data (kelas, jumlah soal, progres), a caret on the right because the whole card is one link | Chapter cards, mistake-book entries |
 | Empty, loading, error | No card: a 48px circle (`primary` at 10% for empty, `destructive-soft` for error) with a Phosphor icon that names the page's job (camera for Foto, magnifier for "not found"), a semibold title, one plain sentence, at most one action. Loading shows a static hourglass icon and "Memuat..." (no spinner: nothing loops) | Every data view; prototype placeholders also say which task builds the page |
 | Detail with sheet | `primary` top with back button + centered title, white sheet with 20px top radius overlapping it | Latihan, Foto session, Tangga |
+| Segment card | Full-width white card (20px radius, `border`), number in a 28px `muted` circle, 16px text; monospace with kept indentation for code. While looking it is a button. Wrong tap: `destructive-soft` background, x icon + "Bukan ini", one 200ms shake; the card stays tappable so the 3rd wrong tap can happen. Found: amber ring (`hint` border + 4px `hint` ring at 40%) with check icon + "Ketemu!" in `success`. Shown after 3 wrong taps: the same ring with magnifier + "Ini bagian yang salah" | Latihan, Tangga, Latih ini (ItemPlayer). The ring is the identity motif: the lens drawn around the mistake |
+| Hint box | `hint-soft` card, filled lightbulb in `hint`, title "Petunjuk 1" / "Petunjuk 2" + one sentence in `hint-foreground`; hints stack and sit in an `aria-live` area | ItemPlayer find step |
+| Result note | `success-soft` + filled check + "Betul!", or `destructive-soft` + filled x + "Belum tepat" with "Yang benar: ..." in body text; the icon scales in (150ms) | Fix and final steps |
+| Option cards | Radio options as full-width cards (20px radius, `input` border, 56px min height) with a 20px circle that fills `primary` with a check when picked; picked card gets `primary` border on `primary` at 10%. Long sentences need full width, so not pills | Fix step "Pilih jawaban" |
+| Loading pill | Small `foreground` pill at the top center with a static hourglass + "Memuat..." while a lazy page loads | Any navigation to Latihan (it carries the answer checker) |
 | Dashed divider | Dashed `border` line | Between the question and the explanation in the summary |
 | Checklist | Filled circle check icon + text | Summary "Yang kamu pelajari", onboarding steps |
 | Main forward button | Large pill `primary` button, white circle arrow on the right, fixed above the bottom edge on long screens | Latihan and Tangga only |

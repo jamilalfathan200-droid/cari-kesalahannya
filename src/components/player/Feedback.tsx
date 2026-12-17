@@ -1,0 +1,56 @@
+import {
+  CheckCircleIcon,
+  LightbulbIcon,
+  XCircleIcon,
+} from '@phosphor-icons/react'
+import type { ReactNode } from 'react'
+import { MathText } from './MathText'
+
+/** Amber hint box: the app's one accent, used only for hints and the found-mistake ring (DESIGN.md). */
+export function HintBox({ title, text }: { title: string; text: string }) {
+  return (
+    <div className="bg-hint-soft text-hint-foreground flex gap-3 rounded-[20px] p-4">
+      <LightbulbIcon
+        aria-hidden="true"
+        weight="fill"
+        className="text-hint mt-0.5 size-5 shrink-0"
+      />
+      <div>
+        <p className="font-semibold">{title}</p>
+        <p className="mt-0.5">
+          <MathText text={text} />
+        </p>
+      </div>
+    </div>
+  )
+}
+
+/** Correct or not, always as icon + word + color (DESIGN.md rules). */
+export function ResultNote({
+  correct,
+  children,
+}: {
+  correct: boolean
+  children?: ReactNode
+}) {
+  const Icon = correct ? CheckCircleIcon : XCircleIcon
+  return (
+    <div
+      className={
+        correct
+          ? 'bg-success-soft text-success flex gap-3 rounded-[20px] p-4'
+          : 'bg-destructive-soft text-destructive flex gap-3 rounded-[20px] p-4'
+      }
+    >
+      <Icon
+        aria-hidden="true"
+        weight="fill"
+        className="animate-in zoom-in-50 mt-0.5 size-5 shrink-0 duration-150"
+      />
+      <div>
+        <p className="font-semibold">{correct ? 'Betul!' : 'Belum tepat'}</p>
+        {children && <div className="text-foreground mt-0.5">{children}</div>}
+      </div>
+    </div>
+  )
+}

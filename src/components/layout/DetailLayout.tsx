@@ -9,6 +9,8 @@ type DetailLayoutProps = {
   children: ReactNode
   /** A fixed bottom action such as <NextButton>; the sheet makes room for it. */
   footer?: ReactNode
+  /** Make the same room when a child renders its own <NextButton> (ItemPlayer). */
+  reserveFooter?: boolean
 }
 
 /** DESIGN.md "detail with sheet": indigo top, white sheet overlapping it. For Latihan, Foto and Tangga. */
@@ -17,6 +19,7 @@ export function DetailLayout({
   back = '/',
   children,
   footer,
+  reserveFooter,
 }: DetailLayoutProps) {
   return (
     <div className="mx-auto flex min-h-svh max-w-[480px] flex-col">
@@ -35,7 +38,7 @@ export function DetailLayout({
       <main
         className={cn(
           'bg-card relative -mt-6 flex-1 rounded-t-[20px] px-5 pt-6',
-          footer
+          footer || reserveFooter
             ? 'pb-[calc(8rem+env(safe-area-inset-bottom))]'
             : 'pb-[max(2.5rem,env(safe-area-inset-bottom))]',
         )}
