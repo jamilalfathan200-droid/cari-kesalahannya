@@ -4,7 +4,7 @@ import { localKeys } from './tests/e2e/support/live.ts'
 // Two projects (docs/TECH-PLAN.md §9):
 // - prototype: the app without Supabase keys, sample data. `npm run e2e`.
 // - live: the app against the local Supabase stack with a fake Gemini and
-//   Resend. Needs `npx supabase start` first; `npm run e2e:live`.
+//   Resend. Needs `npx supabase start -x edge-runtime` first; `npm run e2e:live`.
 // The app reads its keys at build time, so each project gets its own build.
 
 const live = process.env.E2E_LIVE === '1'
@@ -41,7 +41,9 @@ export default defineConfig({
           url: 'http://127.0.0.1:54321/functions/v1/next-hint',
           // One log line per request; E2E_VERBOSE=1 shows them.
           stderr: process.env.E2E_VERBOSE ? 'pipe' : 'ignore',
-          reuseExistingServer: !process.env.CI,
+          // Never reuse: a running edge runtime lacks tests/e2e/functions.env.
+          // Start the stack with `-x edge-runtime`.
+          reuseExistingServer: false,
           timeout: 180_000,
         },
         {

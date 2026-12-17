@@ -70,5 +70,5 @@ jobs:
       - uses: supabase/setup-cli@v1
         with:
           version: 3.6.0
-      - run: supabase start -x studio,postgres-meta,logflare,vector,imgproxy,supavisor --debug
+      - run: supabase start -x edge-runtime,studio,postgres-meta,logflare,vector,imgproxy,supavisor
       - run: npm run e2e:live

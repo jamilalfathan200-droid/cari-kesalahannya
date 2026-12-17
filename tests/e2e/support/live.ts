@@ -1,7 +1,7 @@
 import { execSync } from 'node:child_process'
 import type { Page } from '@playwright/test'
 
-// Live specs run against the local Supabase stack only (`npx supabase start`),
+// Live specs run against the local Supabase stack only (`npx supabase start -x edge-runtime`),
 // never a hosted project: DB, Mailpit and keys all come from the local CLI.
 
 export const LIVE = 'http://localhost:4174'
