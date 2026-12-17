@@ -8,7 +8,7 @@ import type { Item } from '@/types/domain'
 export const draftItems: Item[] = [
   item({
     id: 'draft-matematika-1',
-    chapter_id: 'ch-matematika-8-1',
+    chapter_id: 'ch-matematika-8-3',
     item_type: 'step_error',
     check_method: 'math',
     difficulty: 1,
@@ -30,7 +30,7 @@ export const draftItems: Item[] = [
   }),
   item({
     id: 'draft-bahasa-inggris-1',
-    chapter_id: 'ch-bahasa-inggris-8-1',
+    chapter_id: 'ch-bahasa-inggris-8-5',
     item_type: 'sentence_error',
     check_method: 'accepted_list',
     difficulty: 1,
@@ -60,7 +60,7 @@ export const draftItems: Item[] = [
   }),
   item({
     id: 'draft-informatika-1',
-    chapter_id: 'ch-informatika-10-1',
+    chapter_id: 'ch-informatika-10-7',
     item_type: 'code_error',
     check_method: 'accepted_list',
     difficulty: 2,
@@ -82,7 +82,7 @@ export const draftItems: Item[] = [
   }),
   item({
     id: 'draft-biologi-1',
-    chapter_id: 'ch-biologi-8-2',
+    chapter_id: 'ch-biologi-8-1',
     item_type: 'order_error',
     check_method: 'order',
     difficulty: 2,
@@ -107,7 +107,7 @@ export const draftItems: Item[] = [
   }),
   item({
     id: 'draft-ekonomi-1',
-    chapter_id: 'ch-ekonomi-8-2',
+    chapter_id: 'ch-ekonomi-7-1',
     item_type: 'multiple_choice',
     check_method: 'choice',
     difficulty: 1,

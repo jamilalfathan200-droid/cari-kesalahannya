@@ -4,7 +4,8 @@ import { Link } from 'react-router'
 import { Badge } from '@/components/ui/badge'
 
 type ListCardProps = {
-  to: string
+  /** Leave out for an item that cannot be opened yet: a muted card with no caret. */
+  to?: string
   title: string
   subtitle?: string
   /** Usually a <SubjectIcon>. */
@@ -24,11 +25,8 @@ export function ListCard({
   chips,
   children,
 }: ListCardProps) {
-  return (
-    <Link
-      to={to}
-      className="bg-card hover:border-primary/40 focus-visible:ring-ring focus-visible:ring-offset-background flex items-center gap-4 rounded-[20px] border p-4 transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-offset-2 active:scale-[0.99]"
-    >
+  const body = (
+    <>
       {leading}
       <div className="min-w-0 flex-1">
         <p className="text-lg leading-snug font-semibold">{title}</p>
@@ -38,7 +36,8 @@ export function ListCard({
         {chips && chips.length > 0 && (
           <div className="mt-2 flex flex-wrap gap-1.5">
             {chips.map((c) => (
-              <Badge key={c} variant="muted">
+              // On the muted card a muted chip would lose its outline.
+              <Badge key={c} variant="muted" className={to ? '' : 'bg-card'}>
                 {c}
               </Badge>
             ))}
@@ -46,6 +45,21 @@ export function ListCard({
         )}
         {children}
       </div>
+    </>
+  )
+  if (!to) {
+    return (
+      <div className="bg-muted flex items-center gap-4 rounded-[20px] p-4">
+        {body}
+      </div>
+    )
+  }
+  return (
+    <Link
+      to={to}
+      className="bg-card hover:border-primary/40 focus-visible:ring-ring focus-visible:ring-offset-background flex items-center gap-4 rounded-[20px] border p-4 transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-offset-2 active:scale-[0.99]"
+    >
+      {body}
       <CaretRightIcon
         aria-hidden="true"
         className="text-muted-foreground size-5 shrink-0"

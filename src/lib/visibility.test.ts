@@ -51,19 +51,35 @@ describe('visibleSubjectTiles', () => {
     ])
   })
 
-  it('hides chapters without approved items and keeps the empty tile', () => {
-    const smp = tiles('SMP', 8)
-    const math = smp.find((t) => t.key === 'matematika')
-    expect(math?.chapters.map((c) => c.chapter.title)).toEqual([
-      'Persamaan Linear Satu Variabel',
+  it('lists every chapter of the grade in book order, ready or not', () => {
+    const math = tiles('SMP', 8).find((t) => t.key === 'matematika')
+    expect(math?.chapters.map((c) => c.chapter.sort_order)).toEqual([
+      1, 2, 3, 4, 5, 6,
     ])
-    expect(smp.find((t) => t.key === 'informatika')?.chapters).toEqual([])
+    const ready = math?.chapters.filter((c) => c.approvedCount > 0)
+    expect(ready?.map((c) => c.chapter.title)).toEqual([
+      'Persamaan dan Pertidaksamaan Linear Satu Variabel',
+    ])
+    const info = tiles('SMP', 8).find((t) => t.key === 'informatika')
+    expect(info?.chapters).toHaveLength(9)
+    expect(info?.chapters.every((c) => c.approvedCount === 0)).toBe(true)
   })
 
-  it('labels IPA chapters with their discipline', () => {
+  it('keeps the IPA book order across disciplines and labels each chapter', () => {
     const ipa = tiles('SMP', 8).find((t) => t.key === 'ipa')
     expect(ipa?.isGroup).toBe(true)
-    expect(ipa?.chapters.map((c) => c.subject.name)).toEqual(['Biologi'])
+    expect(ipa?.chapters.map((c) => c.chapter.sort_order)).toEqual([
+      1, 2, 3, 4, 5, 6, 7,
+    ])
+    expect(ipa?.chapters.map((c) => c.subject.name)).toEqual([
+      'Biologi',
+      'Biologi',
+      'Fisika',
+      'Fisika',
+      'Fisika',
+      'Kimia',
+      'Biologi',
+    ])
   })
 })
 

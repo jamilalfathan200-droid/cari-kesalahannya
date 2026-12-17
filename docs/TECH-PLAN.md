@@ -44,7 +44,8 @@ Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indones
 - SMP (grade 7-9): show tiles Matematika, IPA, IPS, Bahasa Indonesia, Bahasa Inggris, Informatika. IPA tile lists chapters of fisika+kimia+biologi for the grade, each labeled with its discipline. Same for IPS (ekonomi+geografi).
 - SMA grade 10: all 10 subjects.
 - SMA grade 11-12: subjects where `is_sma_elective = false` plus those in `profiles.elective_subject_ids`.
-- A chapter is visible only if it has at least 1 item with `status = 'approved'`. A subject tile with no visible chapter shows "Soal sedang disiapkan." and is not clickable.
+- Every chapter of the student's grade is listed (267 chapters for grades 7-12, from `docs/BAB.md`), in book order by `sort_order`. SMP IPA/IPS mix disciplines in one book, so the tile's chapters are sorted by `sort_order` across disciplines, and each shows its discipline.
+- A chapter with no item where `status = 'approved'` is shown muted, cannot be opened, and says "Soal sedang disiapkan". A subject tile says "N bab" and "X siap dilatih" (or "Soal sedang disiapkan" when X = 0); it is clickable whenever it has chapters.
 - Implement once in `src/lib/visibility.ts` (`visibleSubjectTiles(profile, subjects)`) with unit tests.
 
 ### 2.2 Item types and check methods
@@ -104,6 +105,7 @@ Stepping stones pass `maxWrong={2}`: they carry one hint, so the 2nd wrong tap s
 ### 2.4.1 Prototype data (until T-20 to T-23)
 
 - `src/data/attempts.ts`: a sample history filtered to the profile's subjects and level; `useHistory()` feeds Beranda, Profil and Buku Kesalahan. `src/lib/stats.ts` turns attempts into totals, per-subject accuracy (`statsBySubject`) and the 30-day top-3 mistakes per subject (`mistakeProfile`), all tested. T-23 swaps the sample for `attempts` rows and the `mistake_profile` view.
+- `src/data/chapters.ts`: the full chapter list from `docs/BAB.md`, ids `ch-<subject>-<grade>-<n>` (n counts that subject's chapters in the grade). Only 10 chapters have example items; the rest show "Soal sedang disiapkan".
 - `src/data/admin.ts`: sample drafts and reports with `useAdminItems()` / `useReports()`; review decisions last until reload. T-22 reads `items` and `ai_reports`.
 - The prototype store (`src/lib/prototype.ts`) has `view`: `sample`, `empty`, `loading` or `error`, switched under Profil > Mode prototipe ("Tampilan data"), so every data page can show its empty, loading and error states. "Coba lagi" switches back to `sample`.
 - `src/lib/schemas/item.ts`: `validateItem` holds the §2.2 rules for the admin form (and the AI drafts in T-26), tested against every example item. The form edits `fix_options` as "correct + 2 wrong", so exactly one option equals `correct_segment` by construction.
@@ -146,7 +148,7 @@ RLS: select/update own row (`id = auth.uid()`); insert own row; admin select all
 RLS: select for `authenticated`; write admin only.
 
 ### chapters
-`id, subject_id → subjects, level text, grade int, title text, sort_order int`. Index `(subject_id, grade)`.
+`id, subject_id → subjects, level text, grade int, title text, sort_order int`. Index `(subject_id, grade)`. `sort_order` is the chapter number in the Buku Siswa; for SMP IPA/IPS it is the number in the one mixed book. Seeded from `docs/BAB.md` (same rows as `src/data/chapters.ts`).
 RLS: select `authenticated`; write admin.
 
 ### mistake_types
@@ -208,7 +210,7 @@ RLS: insert own; admin select all.
 Bucket `homework-photos`, private. Path `{user_id}/{photo_session_id}.jpg`. Policy: insert into own folder (`(storage.foldername(name))[1] = auth.uid()::text`), max 2 MB, `image/jpeg` only. No select policy for anyone except service role (admins cannot view photos).
 
 ### Views
-- `chapter_stats` (security invoker): per chapter, `approved_count`. Used to hide empty chapters.
+- `chapter_stats` (security invoker): per chapter, `approved_count`. Used to mark chapters with no approved item as "Soal sedang disiapkan".
 - `my_mistake_profile` (security invoker): for `auth.uid()`, last 30 days, per subject + mistake type, count of attempts where `found_mistake = false or fix_correct = false or final_correct = false`.
 
 ## 4. Routes

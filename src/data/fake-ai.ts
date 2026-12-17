@@ -158,7 +158,7 @@ export type FakeStairs = {
 const stairs: Partial<Record<SubjectSlug, FakeStairs>> = {
   matematika: {
     subject: 'matematika',
-    origin: '/latihan/ch-matematika-8-1',
+    origin: '/latihan/ch-matematika-8-3',
     steps: [
       step({
         item_type: 'multiple_choice',
@@ -209,7 +209,7 @@ const stairs: Partial<Record<SubjectSlug, FakeStairs>> = {
   },
   'bahasa-inggris': {
     subject: 'bahasa-inggris',
-    origin: '/latihan/ch-bahasa-inggris-8-1',
+    origin: '/latihan/ch-bahasa-inggris-8-5',
     steps: [
       step({
         item_type: 'sentence_error',

@@ -44,6 +44,35 @@ describe('prototype data', () => {
     }
   })
 
+  // docs/BAB.md: every subject has chapters in every grade it is taught in.
+  it('has chapters for every subject in every grade it is taught in', () => {
+    for (const s of subjects) {
+      for (const level of s.levels) {
+        for (const grade of level === 'SMP' ? [7, 8, 9] : [10, 11, 12]) {
+          const list = chapters.filter(
+            (c) => c.subject_id === s.id && c.grade === grade,
+          )
+          expect(list.length, `${s.slug} kelas ${grade}`).toBeGreaterThan(0)
+        }
+      }
+    }
+  })
+
+  it('numbers chapters 1..n within each book, with no gaps', () => {
+    const book = (c: (typeof chapters)[number]) => {
+      const s = subjects.find((x) => x.id === c.subject_id)
+      const group = c.level === 'SMP' ? s?.smp_group : null
+      return `${group ?? c.subject_id}-${c.grade}`
+    }
+    const books = new Map<string, typeof chapters>()
+    for (const c of chapters)
+      books.set(book(c), [...(books.get(book(c)) ?? []), c])
+    for (const [key, list] of books) {
+      const numbers = list.map((c) => c.sort_order).sort((a, b) => a - b)
+      expect(numbers, key).toEqual(list.map((_, i) => i + 1))
+    }
+  })
+
   it('has one example item per subject', () => {
     const subjectOf = (chapterId: string) =>
       chapters.find((c) => c.id === chapterId)?.subject_id

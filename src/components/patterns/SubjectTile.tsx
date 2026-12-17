@@ -2,9 +2,10 @@ import { Link } from 'react-router'
 import type { SubjectTile as Tile } from '@/lib/visibility'
 import { SubjectIcon } from './SubjectIcon'
 
-/** Beranda subject tile. A subject with no ready chapter is plain text, not a link (TECH-PLAN §2.1). */
+/** Beranda subject tile. A subject with no chapter in the student's grade is plain text, not a link (TECH-PLAN §2.1). */
 export function SubjectTile({ tile }: { tile: Tile }) {
   const count = tile.chapters.length
+  const ready = tile.chapters.filter((c) => c.approvedCount > 0).length
   const body = (
     <>
       <SubjectIcon color={tile.color} icon={tile.icon} />
@@ -12,6 +13,11 @@ export function SubjectTile({ tile }: { tile: Tile }) {
       <span className="text-muted-foreground mt-0.5 block text-sm">
         {count ? `${count} bab` : 'Soal sedang disiapkan.'}
       </span>
+      {count > 0 && (
+        <span className="text-muted-foreground block text-sm">
+          {ready ? `${ready} siap dilatih` : 'Soal sedang disiapkan'}
+        </span>
+      )}
     </>
   )
   if (!count) {

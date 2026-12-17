@@ -42,7 +42,7 @@ export function item(fields: ItemFields): Item {
 export const items: Item[] = [
   item({
     id: 'item-matematika-1',
-    chapter_id: 'ch-matematika-8-1',
+    chapter_id: 'ch-matematika-8-3',
     item_type: 'step_error',
     check_method: 'math',
     difficulty: 1,
@@ -61,7 +61,7 @@ export const items: Item[] = [
   }),
   item({
     id: 'item-fisika-1',
-    chapter_id: 'ch-fisika-11-1',
+    chapter_id: 'ch-fisika-11-2',
     item_type: 'step_error',
     check_method: 'math',
     difficulty: 2,
@@ -90,7 +90,7 @@ export const items: Item[] = [
   }),
   item({
     id: 'item-kimia-1',
-    chapter_id: 'ch-kimia-10-1',
+    chapter_id: 'ch-kimia-10-2',
     item_type: 'multiple_choice',
     check_method: 'choice',
     difficulty: 1,
@@ -124,7 +124,7 @@ export const items: Item[] = [
   }),
   item({
     id: 'item-ekonomi-1',
-    chapter_id: 'ch-ekonomi-11-1',
+    chapter_id: 'ch-ekonomi-10-4',
     item_type: 'sentence_error',
     check_method: 'accepted_list',
     difficulty: 1,
@@ -154,7 +154,7 @@ export const items: Item[] = [
   }),
   item({
     id: 'item-geografi-1',
-    chapter_id: 'ch-geografi-8-1',
+    chapter_id: 'ch-geografi-7-1',
     item_type: 'step_error',
     check_method: 'math',
     difficulty: 2,
@@ -178,7 +178,7 @@ export const items: Item[] = [
   }),
   item({
     id: 'item-sosiologi-1',
-    chapter_id: 'ch-sosiologi-11-1',
+    chapter_id: 'ch-sosiologi-11-2',
     item_type: 'multiple_choice',
     check_method: 'choice',
     difficulty: 1,
@@ -229,7 +229,7 @@ export const items: Item[] = [
   }),
   item({
     id: 'item-bahasa-inggris-1',
-    chapter_id: 'ch-bahasa-inggris-8-1',
+    chapter_id: 'ch-bahasa-inggris-8-5',
     item_type: 'sentence_error',
     check_method: 'accepted_list',
     difficulty: 1,
@@ -256,7 +256,7 @@ export const items: Item[] = [
   }),
   item({
     id: 'item-informatika-1',
-    chapter_id: 'ch-informatika-10-1',
+    chapter_id: 'ch-informatika-10-7',
     item_type: 'code_error',
     check_method: 'accepted_list',
     difficulty: 1,

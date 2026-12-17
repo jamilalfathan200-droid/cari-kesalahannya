@@ -73,7 +73,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | --- | --- | --- | --- |
 | F-01 | Akun & login | Masuk lewat link email atau Google | MVP |
 | F-02 | Data awal & izin | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), email orang tua, centang izin | MVP |
-| F-03 | Pilih mapel & bab | Mapel sesuai jenjang/kelas/pilihan; IPA dan IPS digabung untuk SMP; hanya bab yang sudah punya soal yang tampil | MVP |
+| F-03 | Pilih mapel & bab | Mapel sesuai jenjang/kelas/pilihan; IPA dan IPS digabung untuk SMP; semua bab Kurikulum Merdeka di kelas itu tampil (daftar di `docs/BAB.md`), bab tanpa soal tampil redup | MVP |
 | F-04 | Latihan bank soal | 5 jenis soal (langkah salah, kalimat salah, urutan salah, kode salah, pilihan ganda), 4 cara cek otomatis, petunjuk bertingkat, mudah ke sulit | MVP |
 | F-05 | Foto PR + tutor AI | Foto → AI menulis ulang → siswa konfirmasi → AI cari kesalahan pertama → 3 petunjuk → siswa memperbaiki | MVP |
 | F-06 | Soal batu loncatan | AI membuat 2–4 soal lebih mudah (boleh dari materi kelas sebelumnya) yang mengantar kembali ke soal awal | MVP |
@@ -111,8 +111,10 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Siswa SMP melihat 6 kotak: Matematika, IPA, IPS, Bahasa Indonesia, Bahasa Inggris, Informatika.
 - Siswa SMA kelas 10 melihat 10 mapel.
 - Siswa SMA kelas 11 dengan pilihan Fisika dan Ekonomi hanya melihat Matematika, Bahasa Indonesia, Bahasa Inggris, Fisika, dan Ekonomi.
-- Bab tanpa soal yang disetujui tidak tampil. Mapel tanpa bab berisi menampilkan "Soal sedang disiapkan."
-- Setiap bab menampilkan progres, misalnya "3 dari 8 soal".
+- Setiap mapel menampilkan semua bab di kelas siswa, urut sesuai nomor bab di buku siswa ("Bab 1", "Bab 2", ...). Untuk IPA dan IPS SMP, setiap bab diberi label bidang (Fisika, Kimia, Biologi, Ekonomi, Geografi).
+- Bab tanpa soal yang disetujui tetap tampil, redup, tidak bisa dibuka, dengan tulisan "Soal sedang disiapkan".
+- Kotak mapel di Beranda menampilkan jumlah bab dan jumlah bab yang siap dilatih, misalnya "6 bab · 1 siap dilatih".
+- Setiap bab yang punya soal menampilkan progres, misalnya "3 dari 8 soal".
 
 **F-04 Latihan bank soal**
 - Kelima jenis soal bisa dimainkan sampai selesai di layar 360px.
@@ -215,7 +217,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 
 | Risiko | Cara mengurangi |
 | --- | --- |
-| Bank soal kosong atau terlalu sedikit | Bab tanpa soal disembunyikan. Draf AI dari admin. Target 5 soal per mapel per jenjang dulu, mulai dari bab yang paling sering diujikan |
+| Bank soal kosong atau terlalu sedikit | Bab tanpa soal tampil redup dengan tulisan "Soal sedang disiapkan", jadi siswa tahu bab itu akan datang. Draf AI dari admin. Target 5 soal per mapel per jenjang dulu, mulai dari bab yang paling sering diujikan |
 | AI salah menilai foto, terutama hitungan panjang SMA | Siswa mengonfirmasi hasil bacaan; hitungan dicek ulang komputer; pesan "kurang yakin" kalau ragu; tombol lapor |
 | AI salah membaca tulisan tangan (pecahan bertumpuk, pangkat, subskrip kimia) | Hasil bacaan bisa diedit; tips memotret dengan terang dan tegak |
 | Soal batu loncatan dari AI tidak diperiksa manusia | Dicek ulang komputer untuk hitungan; label "Dibuat oleh AI"; tombol lapor; batas 3 set per hari |
@@ -234,7 +236,7 @@ Dipakai karena Anda memilih "ikut saran semua":
 2. Izin orang tua: centang + email orang tua. Orang tua mendapat email pemberitahuan dan link hapus data.
 3. Login lewat link email dan Google.
 4. Admin: Anda + 1–2 guru. Target awal 5 soal disetujui per mapel per jenjang (±95), lalu naik ke 20 (±400).
-5. Daftar bab disusun Claude Code dari Capaian Pembelajaran Kurikulum Merdeka di `docs/BAB.md`, lalu diperiksa Anda atau guru.
+5. Daftar bab (267 bab, kelas 7-12) disusun Claude Code dari daftar isi Buku Siswa Kurikulum Merdeka di `docs/BAB.md`, lalu diperiksa Anda atau guru (bagian "Perlu dicek guru").
 6. Dibangun dengan Claude Code di repo GitHub `cari-kesalahannya`.
 7. AI: Google Gemini versi Flash, lewat kunci API Anda sendiri.
 8. Biaya: maksimal Rp 300.000/bulan untuk AI. Supabase dan Vercel paket gratis. Batas 5 foto dan 3 set batu loncatan per siswa per hari.

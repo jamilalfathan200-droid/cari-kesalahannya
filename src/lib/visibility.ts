@@ -24,7 +24,7 @@ export type SubjectTile = {
   name: string
   color: string
   icon: string
-  /** Chapters of the student's grade with at least one approved item. Empty = "Soal sedang disiapkan." */
+  /** Every chapter of the student's grade, in book order. approvedCount 0 = "Soal sedang disiapkan". */
   chapters: TileChapter[]
   isGroup: boolean
 }
@@ -65,13 +65,7 @@ export function visibleSubjectTiles(
 ): SubjectTile[] {
   const chaptersOf = (subject: Subject): TileChapter[] =>
     chapters
-      .filter(
-        (c) =>
-          c.subject_id === subject.id &&
-          c.grade === profile.grade &&
-          (approved.get(c.id) ?? 0) > 0,
-      )
-      .sort((a, b) => a.sort_order - b.sort_order)
+      .filter((c) => c.subject_id === subject.id && c.grade === profile.grade)
       .map((chapter) => ({
         chapter,
         subject,
@@ -99,6 +93,10 @@ export function visibleSubjectTiles(
       tiles.push(tile)
     }
     tile.chapters.push(...chaptersOf(s))
+  }
+  // SMP IPA/IPS mix disciplines; sort_order is the chapter number in their one book.
+  for (const t of tiles) {
+    t.chapters.sort((a, b) => a.chapter.sort_order - b.chapter.sort_order)
   }
   return tiles
 }

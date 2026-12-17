@@ -185,6 +185,25 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   - First download 170 KB gzip (was 168).
 
 
+### T-35 Tampilkan semua bab dan daftar bab Kurikulum Merdeka
+- [x] status
+- Phase: 1 Prototype · Depends on: T-05 · Feature: F-03
+- Goal: Every subject lists all its Kurikulum Merdeka chapters for the student's grade, not only chapters that have items.
+- Do:
+  1. Research the Buku Siswa chapter lists for every subject, grades 7-12; write `docs/BAB.md` (tables, Bab numbers, discipline for SMP IPA/IPS, ★ priority per subject per grade, sources, "Perlu dicek guru").
+  2. `src/data/chapters.ts`: the same 267 chapters, `sort_order` = Bab number; remap example items, drafts and photo examples to the right chapters.
+  3. `visibility.ts`: list every chapter of the grade in book order; chapters with no approved item show muted with "Soal sedang disiapkan"; tiles show "N bab" and "X siap dilatih".
+  4. Update PRD F-03, TECH-PLAN §2.1, DESIGN (muted list card) and T-15/T-20/T-34.
+- Done when: SMP 8 Matematika lists Bab 1-6 with only Bab 3 playable; IPA lists 7 chapters in book order with discipline labels; tests pass.
+- How to check (for the user): di Beranda, setiap kotak mapel menulis "N bab · X siap dilatih". Buka satu mapel: semua bab tampil berurutan "Bab 1, Bab 2, ...", bab tanpa soal tampil abu-abu dengan tulisan "Soal sedang disiapkan".
+- Notes (done 2026-12-17):
+  - Asked by the owner: "kok setiap pelajaran cuman bisa 1 bab?". Replaces the old F-03 rule that hid chapters without items.
+  - 267 chapters. Only 10 have example items so far; the rest wait for T-16/T-26/T-32. BAB.md lists 11 points a teacher should check before T-15 seeds the database.
+  - Example items moved to the right grade: Ekonomi (harga keseimbangan) to SMA 10 Bab 4, Geografi (skala peta) to SMP 7 Bab 1, Sosiologi to SMA 11 Bab 2.
+  - Research: 61 web searches, USD 0.30.
+  - First download 173 KB gzip (was 170): the chapter list adds about 3 KB.
+
+
 ### T-11 Coba prototipe di HP dan setujui
 - [ ] status
 - Phase: 1 Prototype · Depends on: T-05, T-07, T-08, T-09, T-10 · Feature: - · **Owner: user**
@@ -244,9 +263,9 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Phase: 2 Backend · Depends on: T-13 · Feature: F-03, F-07
 - Goal: Seed subjects, mistake types and chapters, and give the user a readable chapter list to review.
 - Do:
-  1. `docs/BAB.md`: for each subject and grade (7-12), chapters based on Kurikulum Merdeka Capaian Pembelajaran (Fase D for SMP, Fase E for grade 10, Fase F for 11-12). Mark 3 "prioritas" chapters per subject per level (most often tested). Write in Indonesian, as a table.
+  1. `docs/BAB.md`: done early in T-35 (267 chapters, ★ priority per subject per grade). Apply the teacher's corrections from its "Perlu dicek guru" list to BAB.md and `src/data/chapters.ts` together.
   2. Mistake types per subject (from the original plan table) with `label_id` and one-sentence `hint_rule`, plus `other`.
-  3. `supabase/seed.sql`: subjects (TECH-PLAN §2.1), mistake types, chapters from BAB.md.
+  3. `supabase/seed.sql`: subjects (TECH-PLAN §2.1), mistake types, chapters from BAB.md (generate from `src/data/chapters.ts` so ids and `sort_order` match).
 - Done when: seed runs on a fresh DB; BAB.md readable.
 - How to check (for the user): buka `docs/BAB.md` di GitHub, periksa judul bab bersama guru, kirim koreksi ke Claude Code.
 
@@ -308,10 +327,10 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Goal: Subjects and chapters come from Supabase.
 - Do:
   1. Data hooks (`useSubjects`, `useChapters`) with loading/empty/error states.
-  2. Use `visibility.ts` + `chapter_stats` to hide empty chapters and show "Soal sedang disiapkan."
+  2. Use `visibility.ts` + `chapter_stats` to mark chapters with no approved item "Soal sedang disiapkan" (muted, not clickable).
   3. Chapter progress = distinct approved items with an attempt by this user / approved count.
 - Done when: F-03 criteria pass with real data.
-- How to check (for the user): sebagai siswa SMP, buka Matematika: hanya bab yang punya soal disetujui yang muncul.
+- How to check (for the user): sebagai siswa SMP, buka Matematika: semua bab tampil, dan hanya bab yang punya soal disetujui yang bisa dibuka.
 
 ### T-21 Latihan bank soal tersimpan ke riwayat
 - [ ] status
@@ -487,7 +506,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**
 - Goal: Launch the trial with 10-20 students.
 - Do:
-  1. Jalankan daftar cek akhir bersama Claude Code (`Bantu saya cek akhir sebelum uji coba`): halaman privasi, email orang tua, hapus data, batas harian, bab kosong tersembunyi.
+  1. Jalankan daftar cek akhir bersama Claude Code (`Bantu saya cek akhir sebelum uji coba`): halaman privasi, email orang tua, hapus data, batas harian, bab tanpa soal tampil "Soal sedang disiapkan".
   2. Bagikan alamat app ke 10–20 siswa SMP dan SMA beserta orang tuanya.
   3. Setelah 2 minggu, periksa tujuan di PRD bagian 2 (10 soal/minggu, akurasi foto, biaya). Tulis hasilnya untuk memutuskan fitur v2.
 - Done when: trial running; results noted.
