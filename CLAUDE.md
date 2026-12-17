@@ -8,7 +8,7 @@ React + TypeScript + Vite, Tailwind + shadcn/ui, react-router, dnd-kit, KaTeX, m
 ## Commands
 - `npm run dev` — dev server (http://localhost:5173)
 - `npm test` — Vitest unit tests
-- `npm run lint` / `npm run typecheck`
+- `npm run lint` (oxlint) / `npm run typecheck` / `npm run format` (Prettier)
 - `npm run build` — production build
 - `npx playwright test --trace off` — e2e (mobile viewport)
 - `supabase db push` — apply migrations · `supabase gen types typescript --linked > src/types/database.ts`
