@@ -9,7 +9,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 ## Phase 0 Setup
 
 ### T-01 Siapkan akun GitHub dan Vercel
-- [ ] status
+- [x] status
 - Phase: 0 Setup · Depends on: - · Feature: - · **Owner: user**
 - Goal: Have the repo and a Vercel account ready.
 - Do (Indonesian, click by click):
@@ -37,7 +37,8 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): di tab **Actions** di GitHub, tanda centang hijau muncul.
 
 ### T-03 Deploy pertama ke Vercel
-- [ ] status
+- [x] status
+- Notes (done 2026-12-17): live at https://cari-kesalahannya.vercel.app, connected through v0.app (Vercel). Every push to `main` redeploys. Code changes go through Claude Code tasks, not the v0 chat, so two tools never edit the repo at once.
 - Phase: 0 Setup · Depends on: T-02 · Feature: - · **Owner: user**
 - Goal: The empty app is live, so deploy problems show up early.
 - Do (click by click):
