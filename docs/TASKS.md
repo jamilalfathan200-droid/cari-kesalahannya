@@ -1,6 +1,6 @@
 # Tasks: carikes (versi pertama)
 
-How to use: send Claude Code one task per message, e.g. `Kerjakan T-02 dari docs/TASKS.md`. Tasks marked **Owner: user** are done by you (Claude Code can guide you). Tick `[x]` when done. The owner tasks (T-12, T-24, T-27, T-17, T-19) are collected in the order to do them in `docs/LANGKAH-PEMILIK.md`. Never renumber finished tasks; new tasks get new IDs at the end of their phase.
+How to use: send Claude Code one task per message, e.g. `Kerjakan T-02 dari docs/TASKS.md`. Tasks marked **Owner: user** are done by you (Claude Code can guide you). Tick `[x]` when done. The owner tasks (T-12, T-17, T-19, T-24, T-27, T-32) are collected in the order to do them in `docs/LANGKAH-PEMILIK.md`. Never renumber finished tasks; new tasks get new IDs at the end of their phase.
 
 Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integration · 5 Testing & polish · 6 Deploy
 

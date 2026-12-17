@@ -1,132 +1,240 @@
 # Langkah untuk pemilik (alfadev)
 
-Kodenya sudah siap. Yang tersisa adalah pengaturan di akun-akun Anda, yang hanya bisa Anda klik sendiri. Kerjakan **urut dari atas**. Setiap langkah punya cara mengecek hasilnya tanpa terminal.
+Kodenya sudah siap. Yang tersisa adalah pengaturan di akun-akun Anda, yang hanya bisa Anda klik sendiri. Kerjakan **urut dari langkah 1**. Setiap langkah diakhiri **Cek** supaya Anda tahu langkah itu berhasil.
 
-Aturan keamanan untuk semua langkah:
-- Kata sandi, token, dan kunci API **hanya** diketik di Supabase, GitHub, Vercel, Google, atau Resend. Jangan pernah ditempel di chat.
-- Kalau ada layar yang berbeda dari panduan ini, kirim screenshot ke Claude Code (tutup dulu bagian yang berisi kunci).
+**Cara memakai panduan ini**
+- Kerjakan di laptop atau komputer kalau bisa. Di HP, sebagian menu Supabase, Google, dan GitHub tersembunyi.
+- Setiap link di bawah langsung membuka halaman yang dimaksud, jadi Anda tidak perlu mencari menu. Untuk link Supabase, kalau muncul daftar project, pilih **cari-kesalahannya**.
+- Kata dalam **huruf tebal** adalah tulisan pada tombol atau kolom yang harus Anda tekan atau isi.
+- Kalau layarnya berbeda dari panduan, berhenti di situ dan kirim screenshot ke Claude Code. Sebutkan nomor langkahnya, misalnya "macet di 1C nomor 3". Tutup dulu bagian yang berisi kunci atau kata sandi.
 
-Selama langkah 6 belum selesai, app di Vercel tetap berjalan sebagai prototipe dengan data contoh. Jadi Anda tidak merusak apa pun dengan mengerjakan langkah 1-5 pelan-pelan.
+**Aturan keamanan:** kata sandi, token, dan kunci API **hanya** ditempel di Supabase, GitHub, Vercel, Google, atau Resend. Jangan pernah ditempel di chat. Simpan sementara di aplikasi catatan pribadi Anda, lalu hapus setelah selesai.
+
+Selama langkah 3 belum selesai, app di Vercel tetap berjalan sebagai prototipe dengan data contoh. Jadi Anda tidak merusak apa pun dengan mengerjakan langkah 1–2 pelan-pelan.
+
+**Urutan:** 1 Supabase → 2 Login Google → 3 Nyalakan app → 4 Jadi admin → 5 AI Gemini → 6 Domain dan email → 7 Periksa soal dan uji foto. Setelah langkah 4, app sudah bisa dipakai dengan login Google. Langkah 5 menyalakan fitur foto. Langkah 6 menyalakan login lewat email dan email ke orang tua.
 
 ---
 
-## 1. Project Supabase (T-12)
+## 1. Database Supabase
 
-1. Buka https://supabase.com → **Start your project** → masuk dengan GitHub.
-2. **New project**: nama `cari-kesalahannya`, region **Southeast Asia (Singapore)**. Buat kata sandi database yang kuat, simpan di pengelola kata sandi.
-3. Tunggu sampai selesai. Buka **Project Settings → API**. Catat **Project URL** dan **publishable key** (atau **anon key**). Keduanya baru dipakai di langkah 6.
-4. Catat **project ref**: bagian acak di Project URL, misalnya `abcdefghijkl` dari `https://abcdefghijkl.supabase.co`.
-5. Supabase → foto profil kanan atas → **Account preferences → Access Tokens → Generate new token**. Nama: `github-carikes`. Salin token-nya.
-6. GitHub → repo `cari-kesalahannya` → **Settings → Secrets and variables → Actions → New repository secret**. Buat tiga secret:
-   - `SUPABASE_ACCESS_TOKEN` = token dari langkah 5
-   - `SUPABASE_DB_PASSWORD` = kata sandi database dari langkah 2
-   - `SUPABASE_PROJECT_REF` = project ref dari langkah 4
-7. GitHub → **Actions → Database → Run workflow**. Tunggu centang hijau. Ini membuat semua tabel dan mengisi bab serta soal awal.
-8. GitHub → **Actions → Edge Functions → Run workflow**. Tunggu centang hijau. Ini memasang fungsi AI di server.
+Supabase adalah tempat menyimpan data app (akun siswa, soal, hasil latihan).
 
-**Cek:** Supabase → **Table Editor**: ada tabel `chapters` berisi 267 baris dan `items` berisi 95 baris. Supabase → **Edge Functions**: ada `read-photo`, `check-work`, `next-hint`, `check-step`, `draft-items`.
+### 1A. Buat project
+
+1. Buka https://supabase.com/dashboard → tekan **Continue with GitHub** → izinkan.
+2. Kalau diminta membuat organisasi: isi nama bebas (misalnya `alfadev`), tipe **Personal**, paket **Free** → **Create organization**.
+3. Tekan **New project**. Isi:
+   - **Project name**: `cari-kesalahannya`
+   - **Database password**: tekan **Generate a password**, lalu salin dan simpan di catatan pribadi. Ini **kata sandi database**, dipakai di 1D.
+   - **Region**: **Southeast Asia (Singapore)**
+4. Tekan **Create new project**. Tunggu 1–2 menit sampai halaman project terbuka.
+
+### 1B. Catat alamat project dan kunci publik
+
+1. Buka https://supabase.com/dashboard/project/_?showConnect=true. Muncul jendela **Connect**.
+2. Catat dua hal di catatan Anda:
+   - **Project URL**, bentuknya `https://xxxxxxxxxxxx.supabase.co`
+   - **Publishable key**, diawali `sb_publishable_`. Kalau yang tampil bernama **anon key**, pakai itu.
+   Kalau jendela Connect tidak menampilkannya, buka https://supabase.com/dashboard/project/_/settings/api-keys.
+3. **Project ref** adalah huruf acak di tengah Project URL. Contoh: dari `https://abcdefghijkl.supabase.co`, project ref-nya `abcdefghijkl`. Catat juga.
+
+Ketiganya bukan rahasia, tapi tetap simpan rapi. Dipakai di 1D dan langkah 3.
+
+### 1C. Buat token untuk GitHub
+
+Token ini mengizinkan GitHub memasang database dan fungsi ke Supabase secara otomatis.
+
+1. Buka https://supabase.com/dashboard/account/tokens
+2. Tekan **Generate new token**. Nama: `github-carikes`. Kalau diminta masa berlaku, pilih yang paling lama atau **Never**.
+3. Tekan **Generate token**. Token tampil **sekali saja**. Salin ke catatan pribadi sekarang.
+
+### 1D. Simpan 3 rahasia di GitHub
+
+1. Buka https://github.com/jamilalfathan200-droid/cari-kesalahannya/settings/secrets/actions/new
+2. Di kolom **Name** ketik `SUPABASE_ACCESS_TOKEN`. Di kolom **Secret** tempel token dari 1C. Tekan **Add secret**.
+3. Buka link nomor 1 lagi. **Name**: `SUPABASE_DB_PASSWORD`, **Secret**: kata sandi database dari 1A. **Add secret**.
+4. Buka link nomor 1 lagi. **Name**: `SUPABASE_PROJECT_REF`, **Secret**: project ref dari 1B. **Add secret**.
+
+Nama harus persis sama, huruf besar semua, dengan garis bawah.
+
+**Cek:** di https://github.com/jamilalfathan200-droid/cari-kesalahannya/settings/secrets/actions, bagian **Repository secrets** berisi tiga nama itu.
+
+### 1E. Pasang tabel, soal, dan fungsi
+
+1. Buka https://github.com/jamilalfathan200-droid/cari-kesalahannya/actions/workflows/db.yml
+2. Di kanan atas daftar ada tombol abu-abu **Run workflow** → tekan → muncul kotak kecil → tekan tombol hijau **Run workflow**.
+3. Tunggu sekitar 1–3 menit. Muat ulang halaman. Baris paling atas harus bertanda centang hijau. Kalau tanda silang merah, kirim screenshot ke Claude Code.
+4. Buka https://github.com/jamilalfathan200-droid/cari-kesalahannya/actions/workflows/functions.yml dan ulangi nomor 2–3.
+
+**Cek:**
+- Buka https://supabase.com/dashboard/project/_/editor. Di daftar kiri, tekan `chapters`: di bawah tabel tertulis 267 baris (records). Tekan `items`: 95 baris.
+- Buka https://supabase.com/dashboard/project/_/functions. Ada 10 fungsi, antara lain `read-photo`, `next-hint`, `draft-items`, `notify-parent`.
 
 Setelah ini, setiap perubahan database atau fungsi yang di-push ke GitHub terpasang otomatis.
 
-## 2. Kunci AI Gemini (T-24)
+## 2. Login Google
 
-1. Buka https://aistudio.google.com → masuk → **Get API key** → **Create API key** → pilih (atau buat) project Google Cloud `cari-kesalahannya`.
-2. Google Cloud Console → **Billing**: aktifkan penagihan untuk project itu. Lalu **Billing → Budgets & alerts → Create budget** sebesar Rp 300.000 per bulan, dengan peringatan ke email Anda.
-3. Buka https://ai.google.dev/pricing. Catat nama model **Flash** terbaru, misalnya `gemini-2.5-flash`.
-4. Supabase → **Edge Functions → Secrets** (atau **Project Settings → Edge Functions**). Tambahkan empat secret:
-   - `GEMINI_API_KEY` = kunci dari langkah 1
-   - `AI_MODEL` = nama model dari langkah 3
-   - `AI_ENABLED` = `true`
-   - `AI_MONTHLY_CALL_LIMIT` = `5000`
+Supaya siswa bisa menekan **Masuk dengan Google** di app.
 
-**Cek:** keempat nama itu terlihat di daftar Secrets.
+### 2A. Buat project Google Cloud
 
-Tombol darurat: kalau biaya AI terasa terlalu besar, ubah `AI_ENABLED` menjadi `false`. Fitur foto berhenti dengan pesan ramah, sedangkan latihan bank soal tetap jalan.
+1. Buka https://console.cloud.google.com → masuk dengan akun Google Anda. Kalau diminta, setujui syarat layanan.
+2. Di bar atas, tekan kotak pemilih project (di sebelah tulisan **Google Cloud**) → **New project**.
+3. **Project name**: `cari-kesalahannya` → **Create**. Tunggu, lalu pastikan kotak pemilih project di atas menampilkan `cari-kesalahannya`. Project ini dipakai lagi di langkah 5.
 
-## 3. Domain dan email (T-27)
+### 2B. Atur layar izin Google
 
-Tanpa langkah ini, Supabase hanya mengirim email masuk ke anggota tim project, dan jumlahnya sangat sedikit per jam. Siswa tidak akan menerima link masuk.
+1. Buka https://console.cloud.google.com/auth/overview → tekan **Get started**.
+2. **App name**: `carikes`. **User support email**: pilih email Anda → **Next**.
+3. **Audience**: pilih **External** → **Next**.
+4. **Contact information**: ketik email Anda → **Next**.
+5. Centang persetujuan → **Continue** → **Create**.
+6. Buka https://console.cloud.google.com/auth/audience → tekan **Publish app** → **Confirm**. Status berubah menjadi **In production**. Kalau dilewati, hanya akun yang Anda daftarkan sendiri yang bisa masuk.
 
-1. Beli domain murah, misalnya `.my.id` (sekitar Rp 15.000–30.000 per tahun) di registrar Indonesia mana pun. Domain `.id` biasanya meminta foto KTP saat mendaftar.
-2. Buka https://resend.com → daftar → **Domains → Add Domain** → masukkan domain Anda.
-3. Resend menampilkan beberapa catatan DNS (biasanya TXT dan MX). Salin semuanya ke halaman pengaturan DNS di registrar. Tunggu sampai status di Resend menjadi **Verified**. Ini bisa memakan waktu beberapa menit sampai beberapa jam.
-4. Resend → **API Keys → Create API Key** → salin kuncinya.
-5. Supabase → **Authentication → Emails → SMTP Settings** → aktifkan **Custom SMTP**:
-   - Host: `smtp.resend.com`
-   - Port: `465`
-   - Username: `resend`
-   - Password: kunci API dari langkah 4
-   - Sender email: `halo@domain-anda` · Sender name: `carikes`
-6. Supabase → **Authentication → Rate Limits**: naikkan batas email per jam, misalnya 100.
-7. Supabase → **Edge Functions → Secrets**: tambahkan
-   - `RESEND_API_KEY` = kunci API dari langkah 4
-   - `EMAIL_FROM` = `carikes <halo@domain-anda>`
-   - `SITE_URL` = alamat app, misalnya `https://cari-kesalahannya.vercel.app`
+### 2C. Ambil alamat callback dari Supabase
 
-   Ketiganya dipakai untuk email ke orang tua.
-8. Buat satu kata sandi acak untuk penghapus foto otomatis: minimal 30 huruf dan angka campur, misalnya dari pengelola kata sandi (password manager). Simpan dulu di catatan Anda sendiri, jangan di chat.
-   - Supabase → **Edge Functions → Secrets** → tambahkan `CRON_SECRET` = kata sandi itu.
-   - Supabase → **SQL Editor** → **New query** → tempel dua baris ini, ganti `REF` dengan Project ref (langkah 1) dan `KATA-SANDI` dengan kata sandi yang sama → **Run**:
-     ```sql
-     select vault.create_secret('https://REF.supabase.co', 'project_url');
-     select vault.create_secret('KATA-SANDI', 'cron_secret');
-     ```
-   Setiap hari pukul 03.00 WIB, Supabase menghapus foto PR yang sudah lebih dari 7 hari. Hasil bacaan soalnya tetap tersimpan.
+1. Buka tab baru: https://supabase.com/dashboard/project/_/auth/providers?provider=Google
+2. Muncul panel Google. Cari kolom **Callback URL (for OAuth)**, bentuknya `https://xxxx.supabase.co/auth/v1/callback`. Tekan tombol salin di sebelahnya. Biarkan tab ini terbuka.
+
+### 2D. Buat kunci login Google
+
+1. Kembali ke tab Google. Buka https://console.cloud.google.com/auth/clients/create
+2. **Application type**: **Web application**. **Name**: `carikes web`.
+3. Di **Authorized JavaScript origins** → **Add URI** → ketik `https://cari-kesalahannya.vercel.app`
+4. Di **Authorized redirect URIs** → **Add URI** → tempel Callback URL dari 2C.
+5. Tekan **Create**. Muncul jendela berisi **Client ID** dan **Client secret**. Biarkan jendela ini terbuka (atau tekan unduh JSON dan simpan di tempat pribadi).
+
+### 2E. Nyalakan Google di Supabase
+
+1. Kembali ke tab Supabase dari 2C.
+2. Nyalakan sakelar **Enable Sign in with Google**.
+3. Tempel **Client ID** ke kolom **Client IDs**, dan **Client secret** ke kolom **Client Secret (for OAuth)**.
+4. Tekan **Save**.
+
+### 2F. Daftarkan alamat app di Supabase
+
+1. Buka https://supabase.com/dashboard/project/_/auth/url-configuration
+2. **Site URL**: hapus isinya, ketik `https://cari-kesalahannya.vercel.app` → **Save changes**.
+3. Di **Redirect URLs** → **Add URL** → ketik `https://cari-kesalahannya.vercel.app/**` → **Save URLs**.
+
+**Cek:** buka https://supabase.com/dashboard/project/_/auth/providers. Baris **Google** bertuliskan **Enabled**.
+
+## 3. Nyalakan app sungguhan (Vercel)
+
+Langkah ini menyambungkan app ke database dari langkah 1. Setelah ini app tidak lagi memakai data contoh.
+
+1. Buka https://vercel.com/dashboard → masuk → tekan project **cari-kesalahannya**.
+2. Tekan tab **Settings** di bar atas → di menu kiri tekan **Environment Variables**.
+3. Isi kolom **Key** dan **Value**, lalu tekan **Save**. Ulangi untuk tiap baris:
+   - Key `VITE_SUPABASE_URL` · Value: Project URL dari 1B
+   - Key `VITE_SUPABASE_PUBLISHABLE_KEY` · Value: publishable key dari 1B
+   - Key `VITE_CONTACT_EMAIL` · Value: email yang boleh dihubungi orang tua, tampil di halaman Privasi. Sebaiknya bukan email pribadi. Kalau belum punya, isi dulu email Anda dan ganti nanti setelah langkah 6.
+4. Tekan tab **Deployments** di bar atas. Di baris paling atas, tekan titik tiga **⋯** di ujung kanan → **Redeploy** → **Redeploy**.
+5. Tunggu sampai status baris itu **Ready** (sekitar 1–2 menit).
+
+**Cek di HP:** buka https://cari-kesalahannya.vercel.app → tekan **Masuk dengan Google** → muncul layar pilih akun Google → pilih akun → isi data awal → masuk ke Beranda. Kerjakan satu soal Matematika, lalu buka **Profil**: angka soal dikerjakan bertambah.
+
+## 4. Jadikan Anda admin
+
+Admin bisa memeriksa dan menyetujui soal. Anda harus sudah masuk ke app sekali (langkah 3).
+
+1. Buka https://supabase.com/dashboard/project/_/sql/new. Muncul kotak kosong untuk mengetik.
+2. Tempel baris ini. Ganti `email-anda@contoh.com` dengan email Google yang Anda pakai di app, tetap di dalam tanda kutip:
+   ```sql
+   update profiles set role = 'admin' where id = (select id from auth.users where email = 'email-anda@contoh.com');
+   ```
+3. Tekan tombol hijau **Run** di kanan bawah kotak. Di bawahnya muncul **Success. No rows returned**. Kalau Supabase menanyakan konfirmasi, tekan **Run this query**.
+
+**Cek:** di HP, tutup lalu buka lagi app → **Profil** → muncul tombol **Halaman admin**.
+
+## 5. AI Gemini (fitur foto PR)
+
+Kunci ini menyalakan Foto PR, petunjuk AI, batu loncatan, dan "Buat draf dengan AI". Pemakaian AI berbayar, tapi app punya batas harian per siswa dan batas bulanan.
+
+1. Buka https://aistudio.google.com/apikey → masuk dengan akun Google yang sama → tekan **Create API key**.
+2. Pilih project `cari-kesalahannya` (dari 2A) → **Create key**. Salin kuncinya ke catatan pribadi.
+3. Aktifkan penagihan: di baris kunci tadi, tekan **Set up billing**, lalu ikuti sampai kartu atau metode bayar terdaftar. Ini perlu karena di paket gratis Google boleh memakai isi foto untuk melatih AI-nya. Foto PR anak tidak boleh dipakai begitu.
+4. Pasang batas belanja: buka https://console.cloud.google.com/billing/budgets → **Create budget** → nama `carikes` → **Next** → jumlah `300000` (Rp 300.000 per bulan) → **Next** → biarkan peringatan 50%, 90%, 100% ke email Anda → **Finish**.
+5. Buka https://supabase.com/dashboard/project/_/functions/secrets. Di kartu **Add new secrets**:
+   - **Key** `GEMINI_API_KEY` · **Value**: kunci dari nomor 2
+   - tekan **Add another** · **Key** `AI_ENABLED` · **Value** `true`
+   - tekan **Save**.
 
 **Cek:**
-- Status domain di Resend **Verified**, dan SMTP di Supabase tersimpan.
-- Supabase → **Integrations → Cron** (atau **Database → Cron Jobs**) → ada job `cleanup-photos`. Besok pagi, di tab **History** job itu berstatus **succeeded**.
-
-## 4. Login Google (T-17, langkah 1-5)
-
-1. Buka https://console.cloud.google.com → pilih project `cari-kesalahannya` (sama dengan langkah 2).
-2. **APIs & Services → OAuth consent screen**: tipe **External**, nama app `carikes`, email Anda, simpan.
-   Lalu buka **Audience** → **Publish app** → **Confirm**. Kalau dilewati, status app tetap "Testing" dan hanya akun yang didaftarkan sebagai test user yang bisa masuk dengan Google.
-3. **Credentials → Create credentials → OAuth client ID → Web application**. Di **Authorized redirect URIs**, tempel *Callback URL* dari Supabase (**Authentication → Sign In / Providers → Google**).
-4. Salin **Client ID** dan **Client secret** ke Supabase **Authentication → Sign In / Providers → Google** → aktifkan → simpan.
-5. Supabase → **Authentication → URL Configuration**:
-   - Site URL = `https://cari-kesalahannya.vercel.app`
-   - Redirect URLs: tambahkan `https://cari-kesalahannya.vercel.app/**` dan `http://localhost:5173/**`
-
-**Cek:** di Supabase, Google berstatus **Enabled**.
-
-## 5. Jadikan Anda admin (T-19)
-
-Langkah ini dikerjakan setelah langkah 6, karena Anda perlu masuk ke app sekali dulu.
-
-1. Buka app → masuk → isi data awal.
-2. Supabase → **SQL Editor** → jalankan, dengan email Anda:
-   `update profiles set role = 'admin' where id = (select id from auth.users where email = 'email-anda@contoh.com');`
-
-**Cek:** buka app → **Profil** → muncul tombol **Halaman admin**.
-
-## 6. Nyalakan app sungguhan (T-17, langkah 6)
-
-Ini langkah terakhir. Setelah ini app memakai database, login, dan AI sungguhan.
-
-1. Vercel → project `cari-kesalahannya` → **Settings → Environment Variables**. Tambahkan:
-   - `VITE_SUPABASE_URL` = Project URL (langkah 1.3)
-   - `VITE_SUPABASE_PUBLISHABLE_KEY` = publishable key (langkah 1.3)
-   - `VITE_CONTACT_EMAIL` = email kontak yang tampil di halaman Privasi untuk orang tua, misalnya `halo@domain-anda` (langkah 3). Sebaiknya bukan email pribadi.
-2. **Deployments** → titik tiga di deploy teratas → **Redeploy**.
-
-**Cek di HP:**
-- Buka app → **Masuk dengan Google** membuka layar pilih akun.
-- Masuk dengan link email memakai alamat lain (misalnya email keluarga): emailnya sampai.
-- Kerjakan satu soal Matematika, lalu buka **Profil**: angka soal dikerjakan bertambah.
-- **Foto PR**: foto PR matematika sungguhan. Hasil bacaannya muncul dan bisa dibetulkan. Setelah "Benar, periksa", muncul petunjuk 1 tanpa jawaban akhir.
+- Di halaman secrets tadi, dua nama itu ada di daftar.
+- Di HP: buka **Foto PR** → foto PR matematika sungguhan → hasil bacaan muncul dan bisa dibetulkan → **Benar, periksa** → muncul petunjuk 1 tanpa jawaban akhir.
 - Foto benda lain (misalnya gelas): muncul "Ini sepertinya bukan PR".
-- Batu loncatan: buka **Latihan** → Matematika → bab persamaan linear (kelas 8). Tekan baris yang benar 3 kali sampai pembahasan muncul → **Naik tangga pelan-pelan**. Tunggu beberapa detik: muncul "Anak tangga 1 dari 3" (bisa 2-4) dengan label "Dibuat oleh AI". Anak tangga pertama berupa cerita sehari-hari. Selesaikan semuanya → **Kembali ke soal awal** membuka soal yang tadi.
-- Buat akun uji dengan link email, dan isi **Email orang tua atau wali** dengan email Anda sendiri. Email "Anak Anda mendaftar di carikes" masuk ke kotak masuk Anda (cek juga folder Spam). Klik **hapus data** di email itu → centang → **Hapus semua data** → muncul "Data sudah dihapus". Masuk lagi dengan email akun uji: app meminta data awal dari nol, riwayat lama tidak ada.
-- Kalau email orang tua gagal terkirim, Beranda siswa menampilkan kotak "Email ke orang tuamu belum terkirim" dengan tombol **Kirim lagi**. Biasanya artinya secret di langkah 3.7 belum lengkap.
+- Batu loncatan: buka **Latihan** → Matematika → bab persamaan linear (kelas 8). Tekan baris yang benar 3 kali sampai pembahasan muncul → **Naik tangga pelan-pelan**. Tunggu beberapa detik: muncul "Anak tangga 1 dari 3" (bisa 2–4) dengan label "Dibuat oleh AI". Selesaikan semuanya → **Kembali ke soal awal** membuka soal yang tadi.
 
-Lalu kerjakan langkah 5 (admin).
+**Tombol darurat:** kalau biaya AI terasa terlalu besar, buka halaman secrets yang sama dan ubah `AI_ENABLED` menjadi `false`. Fitur foto berhenti dengan pesan ramah, sedangkan latihan bank soal tetap jalan.
+
+## 6. Domain dan email
+
+Tanpa langkah ini:
+- login lewat email tidak sampai ke siswa (Supabase hanya mengirim ke anggota tim project), dan
+- email pemberitahuan ke orang tua tidak terkirim.
+
+Login Google tetap jalan. Langkah ini butuh biaya domain dan waktu tunggu, jadi boleh dikerjakan belakangan, tapi harus selesai sebelum uji coba ke siswa (T-34).
+
+### 6A. Beli domain
+
+1. Beli domain murah di registrar Indonesia mana pun (misalnya Niagahoster/Hostinger, Rumahweb, Domainesia). Contoh `carikes.my.id`, sekitar Rp 15.000–30.000 per tahun. Domain `.id` biasanya meminta foto KTP.
+2. Di bawah ini, ganti `domain-anda` dengan domain yang Anda beli.
+
+### 6B. Hubungkan domain ke Resend (layanan pengirim email)
+
+1. Buka https://resend.com/signup → daftar.
+2. Buka https://resend.com/domains → **Add Domain** → ketik domain Anda → **Add**.
+3. Resend menampilkan daftar catatan DNS (biasanya 3–4 baris: TXT dan MX). Buka panel registrar domain Anda → menu **DNS** atau **Kelola DNS** → tambahkan setiap baris persis seperti di Resend (Type, Name, Value).
+4. Kembali ke Resend → tekan **Verify DNS Records**. Tunggu sampai status **Verified**. Bisa beberapa menit sampai beberapa jam. Kalau macet lebih dari sehari, kirim screenshot ke Claude Code.
+5. Buka https://resend.com/api-keys → **Create API Key** → nama `carikes` → **Add**. Salin kuncinya (diawali `re_`) ke catatan pribadi.
+
+### 6C. Pakai Resend untuk email login di Supabase
+
+1. Buka https://supabase.com/dashboard/project/_/auth/smtp
+2. Nyalakan sakelar **Enable custom SMTP**. Isi:
+   - **Sender email**: `halo@domain-anda`
+   - **Sender name**: `carikes`
+   - **Host**: `smtp.resend.com`
+   - **Port number**: `465`
+   - **Username**: `resend`
+   - **Password**: kunci API Resend dari 6B
+3. Tekan **Save changes**.
+4. Buka https://supabase.com/dashboard/project/_/auth/rate-limits. Di baris batas email per jam, ubah menjadi `100` → **Save changes**.
+
+### 6D. Email ke orang tua
+
+1. Buka https://supabase.com/dashboard/project/_/functions/secrets. Tambahkan tiga baris (pakai **Add another**), lalu **Save**:
+   - `RESEND_API_KEY` = kunci API Resend dari 6B
+   - `EMAIL_FROM` = `carikes <halo@domain-anda>`
+   - `SITE_URL` = `https://cari-kesalahannya.vercel.app`
+2. Kalau di langkah 3 Anda mengisi `VITE_CONTACT_EMAIL` dengan email pribadi, ganti sekarang di Vercel menjadi `halo@domain-anda`, lalu **Redeploy** lagi.
+
+### 6E. Penghapus foto otomatis
+
+Setiap hari pukul 03.00 WIB, Supabase menghapus foto PR yang sudah lebih dari 7 hari. Hasil bacaan soalnya tetap tersimpan. Penghapus ini butuh satu kata sandi.
+
+1. Buat kata sandi acak minimal 30 huruf dan angka campur, misalnya dari pengelola kata sandi. Simpan di catatan pribadi, jangan di chat.
+2. Buka https://supabase.com/dashboard/project/_/functions/secrets → **Key** `CRON_SECRET`, **Value** kata sandi itu → **Save**.
+3. Buka https://supabase.com/dashboard/project/_/sql/new → tempel dua baris ini. Ganti `REF` dengan project ref (1B) dan `KATA-SANDI` dengan kata sandi yang sama → **Run**:
+   ```sql
+   select vault.create_secret('https://REF.supabase.co', 'project_url');
+   select vault.create_secret('KATA-SANDI', 'cron_secret');
+   ```
+
+**Cek langkah 6:**
+- Status domain di https://resend.com/domains **Verified**.
+- Di HP, keluar dari app → masuk lewat link email memakai alamat lain (misalnya email keluarga): emailnya sampai (cek juga folder Spam).
+- Buat akun uji dengan link email dan isi **Email orang tua atau wali** dengan email Anda sendiri. Email "Anak Anda mendaftar di carikes" masuk. Klik **hapus data** di email itu → centang → **Hapus semua data** → muncul "Data sudah dihapus". Masuk lagi dengan email akun uji: app meminta data awal dari nol.
+- Kalau email orang tua gagal, Beranda siswa menampilkan kotak "Email ke orang tuamu belum terkirim" dengan tombol **Kirim lagi**. Biasanya artinya secret di 6D belum lengkap.
+- Buka https://supabase.com/dashboard/project/_/integrations/cron/jobs → ada job `cleanup-photos`. Besok pagi, job itu berstatus **succeeded** di riwayatnya.
 
 ---
 
 ## 7. Periksa bank soal dan uji foto sungguhan (T-32)
 
-Kerjakan setelah langkah 1–6 selesai dan Anda sudah admin. Bank soal sudah berisi 95 soal: 10 sudah disetujui dan 85 masih draf. Setiap mapel di SMP dan SMA punya 5 soal. Tugas Anda bersama 1–2 guru: periksa semua draf.
+Kerjakan setelah langkah 1–5 selesai dan Anda sudah admin (langkah 4). Bank soal sudah berisi 95 soal: 10 sudah disetujui dan 85 masih draf. Setiap mapel di SMP dan SMA punya 5 soal. Tugas Anda bersama 1–2 guru: periksa semua draf.
 
 **A. Periksa draf (sekitar 3 menit per soal)**
 1. Buka app → **Profil** → **Halaman admin**. Muncul antrean dengan saringan **Draf**.
@@ -136,7 +244,7 @@ Kerjakan setelah langkah 1–6 selesai dan Anda sudah admin. Bank soal sudah ber
 5. Kalau sudah bagus, tekan **Setujui**. Kalau soalnya salah total, tekan **Tolak**.
 6. Ulangi sampai antrean berisi "Semua draf sudah diperiksa."
 
-Kalau guru ingin memeriksa dari HP mereka sendiri, minta guru masuk sekali ke app, lalu jalankan SQL di langkah 5 dengan email guru.
+Kalau guru ingin memeriksa dari HP mereka sendiri, minta guru masuk sekali ke app, lalu jalankan SQL di langkah 4 dengan email guru.
 
 **B. Ganti soal yang ditolak**
 
@@ -157,5 +265,5 @@ Setiap mapel per jenjang perlu minimal 5 soal disetujui. Kalau ada yang ditolak:
 
 ## Belum ada di versi ini
 
-Semua fitur sudah dibuat. Yang tersisa adalah pemeriksaan dan persiapan rilis: tes otomatis (T-30), aksesibilitas dan kecepatan di HP murah (T-31), mengisi bank soal dan uji foto sungguhan (T-32, langkah 7 di atas), pengaturan produksi dan cadangan (T-33), lalu pemeriksaan akhir bersama siswa (T-34).
+Semua fitur sudah dibuat. Yang tersisa: mengisi bank soal dan uji foto sungguhan (T-32, langkah 7 di atas), pengaturan produksi dan cadangan (T-33), lalu pemeriksaan akhir bersama siswa (T-34).
 
