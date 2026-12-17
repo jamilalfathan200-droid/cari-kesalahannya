@@ -274,7 +274,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   - Open point for T-15: the prototype uses readable ids (`ch-matematika-8-3`); the database uses uuids. The seed needs a stable mapping (e.g. `md5(id)::uuid`) so links keep working.
 
 ### T-14 Aturan akses data (RLS) dan admin
-- [ ] status
+- [x] status
 - Phase: 2 Backend · Depends on: T-13 · Feature: F-08, F-09, F-10
 - Goal: Students only reach their own data; admins manage content; nobody can promote themselves.
 - Do:
@@ -284,6 +284,10 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   4. Add RLS test run to CI if a local Supabase can run there; otherwise document the manual command.
 - Done when: all RLS tests pass.
 - How to check (for the user): Claude Code menunjukkan hasil tes "siswa A tidak bisa melihat data siswa B" lulus.
+- Notes (done 2026-12-17):
+  - `supabase/migrations/20261217000100_rls.sql`: `is_admin()`, policies for every table, `protect_profile_columns` (also guards `consent_at`), the stepping-stone column guard, and the private `homework-photos` bucket (2 MB, JPEG) with an own-folder upload policy. No read policy on photos: only Edge Functions (service role) read them.
+  - `supabase/tests/rls.sql`: 31 checks, all passing on the local Supabase Postgres, e.g. "student A cannot read B's attempts", "student cannot make themselves admin", "student cannot read draft items", "non-admin cannot insert items", "anon reads nothing", "admin cannot view photos". A deliberately broken check fails as it should.
+  - CI job `database` starts a local Supabase database and runs every file in `supabase/tests/`.
 
 ### T-15 Daftar bab dan jenis kesalahan
 - [ ] status

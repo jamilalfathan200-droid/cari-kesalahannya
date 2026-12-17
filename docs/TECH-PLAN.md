@@ -143,7 +143,7 @@ Helper: `is_admin()` SQL function, `security definer`, `stable`, returns `exists
 | parent_notified_at | timestamptz | set by `notify-parent` |
 | created_at | timestamptz | |
 
-RLS: select/update own row (`id = auth.uid()`); insert own row; admin select all. Trigger `protect_profile_columns` (before update): if not `is_admin()`, reject changes to `role`, `parent_token`, `parent_notified_at`. Admins are promoted by SQL in the Supabase dashboard only.
+RLS: select/update own row (`id = auth.uid()`); insert own row only as `role = 'student'` with `parent_notified_at` null; admin select all. Trigger `protect_profile_columns` (before update): if the caller is the `authenticated` role and not `is_admin()`, reject changes to `role`, `parent_token`, `parent_notified_at`, `consent_at` (the SQL editor and Edge Functions run as other roles). Admins are promoted by SQL in the Supabase dashboard only.
 
 ### subjects
 `id, slug text unique, name text, levels text[], smp_group text null check in ('IPA','IPS'), is_sma_elective bool, color text, icon text, sort_order int`.
