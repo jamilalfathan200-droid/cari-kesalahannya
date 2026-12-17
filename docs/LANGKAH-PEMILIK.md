@@ -63,9 +63,19 @@ Tanpa langkah ini, Supabase hanya mengirim email masuk ke anggota tim project, d
    - `EMAIL_FROM` = `carikes <halo@domain-anda>`
    - `SITE_URL` = alamat app, misalnya `https://cari-kesalahannya.vercel.app`
 
-   Ketiganya dipakai T-28 (email orang tua).
+   Ketiganya dipakai untuk email ke orang tua.
+8. Buat satu kata sandi acak untuk penghapus foto otomatis: minimal 30 huruf dan angka campur, misalnya dari pengelola kata sandi (password manager). Simpan dulu di catatan Anda sendiri, jangan di chat.
+   - Supabase → **Edge Functions → Secrets** → tambahkan `CRON_SECRET` = kata sandi itu.
+   - Supabase → **SQL Editor** → **New query** → tempel dua baris ini, ganti `REF` dengan Project ref (langkah 1) dan `KATA-SANDI` dengan kata sandi yang sama → **Run**:
+     ```sql
+     select vault.create_secret('https://REF.supabase.co', 'project_url');
+     select vault.create_secret('KATA-SANDI', 'cron_secret');
+     ```
+   Setiap hari pukul 03.00 WIB, Supabase menghapus foto PR yang sudah lebih dari 7 hari. Hasil bacaan soalnya tetap tersimpan.
 
-**Cek:** status domain di Resend **Verified**, dan SMTP di Supabase tersimpan.
+**Cek:**
+- Status domain di Resend **Verified**, dan SMTP di Supabase tersimpan.
+- Supabase → **Integrations → Cron** (atau **Database → Cron Jobs**) → ada job `cleanup-photos`. Besok pagi, di tab **History** job itu berstatus **succeeded**.
 
 ## 4. Login Google (T-17, langkah 1-5)
 
@@ -97,6 +107,7 @@ Ini langkah terakhir. Setelah ini app memakai database, login, dan AI sungguhan.
 1. Vercel → project `cari-kesalahannya` → **Settings → Environment Variables**. Tambahkan:
    - `VITE_SUPABASE_URL` = Project URL (langkah 1.3)
    - `VITE_SUPABASE_PUBLISHABLE_KEY` = publishable key (langkah 1.3)
+   - `VITE_CONTACT_EMAIL` = email kontak yang tampil di halaman Privasi untuk orang tua, misalnya `halo@domain-anda` (langkah 3). Sebaiknya bukan email pribadi.
 2. **Deployments** → titik tiga di deploy teratas → **Redeploy**.
 
 **Cek di HP:**
@@ -105,6 +116,8 @@ Ini langkah terakhir. Setelah ini app memakai database, login, dan AI sungguhan.
 - Kerjakan satu soal Matematika, lalu buka **Profil**: angka soal dikerjakan bertambah.
 - **Foto PR**: foto PR matematika sungguhan. Hasil bacaannya muncul dan bisa dibetulkan. Setelah "Benar, periksa", muncul petunjuk 1 tanpa jawaban akhir.
 - Foto benda lain (misalnya gelas): muncul "Ini sepertinya bukan PR".
+- Buat akun uji dengan link email, dan isi **Email orang tua atau wali** dengan email Anda sendiri. Email "Anak Anda mendaftar di carikes" masuk ke kotak masuk Anda (cek juga folder Spam). Klik **hapus data** di email itu → centang → **Hapus semua data** → muncul "Data sudah dihapus". Masuk lagi dengan email akun uji: app meminta data awal dari nol, riwayat lama tidak ada.
+- Kalau email orang tua gagal terkirim, Beranda siswa menampilkan kotak "Email ke orang tuamu belum terkirim" dengan tombol **Kirim lagi**. Biasanya artinya secret di langkah 3.7 belum lengkap.
 
 Lalu kerjakan langkah 5 (admin).
 
@@ -112,5 +125,4 @@ Lalu kerjakan langkah 5 (admin).
 
 ## Belum ada di versi ini
 
-- **Email ke orang tua, "Hapus semua dataku", dan hapus foto otomatis setelah 7 hari** dibuat di T-28. Sebelum itu, tombol "Hapus semua dataku" di app sungguhan akan menampilkan pesan gagal. Untuk sementara, hapus data siswa lewat Supabase → **Authentication → Users → Delete user**.
 - **Soal batu loncatan** ("Aku belum paham") dibuat di T-29. Di app sungguhan tombol itu disembunyikan sampai saat itu.

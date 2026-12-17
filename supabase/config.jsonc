@@ -508,5 +508,9 @@
     "next-hint": { "verify_jwt": false },
     "check-step": { "verify_jwt": false },
     "draft-items": { "verify_jwt": false },
+    "notify-parent": { "verify_jwt": false },
+    "delete-my-data": { "verify_jwt": false },
+    "parent-delete-data": { "verify_jwt": false },
+    "cleanup-photos": { "verify_jwt": false },
   },
 }

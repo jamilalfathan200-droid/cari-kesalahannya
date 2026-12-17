@@ -114,6 +114,11 @@ insert into public.profiles (id, nickname, level, grade, parent_email, consent_a
 values ('00000000-0000-0000-0000-0000000000c3', 'Citra', 'SMA', 10, 'ortu-c@example.com', now());
 select pg_temp.expect((select role from public.profiles) = 'student', 'new user creates own student profile');
 
+-- Service-role-only helpers for T-28.
+select pg_temp.expect((select count(*) from public.request_log) = 0, 'student cannot read the rate limit log');
+select pg_temp.denied($$insert into public.request_log (key) values ('x')$$, 'student cannot write the rate limit log');
+select pg_temp.denied($$select public.old_photo_paths(7)$$, 'student cannot list stored photos');
+
 -- Student B reads their photo session, but not what the AI keeps back.
 set local role authenticated;
 select pg_temp.as_user('00000000-0000-0000-0000-0000000000b2');

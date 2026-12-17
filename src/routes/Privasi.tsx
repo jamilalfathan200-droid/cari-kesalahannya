@@ -2,8 +2,8 @@ import type { ReactNode } from 'react'
 import { PageHeader } from '@/components/layout/PageHeader'
 import { Badge } from '@/components/ui/badge'
 
-// Draft text for PRD F-10. The owner fills in the contact email and has it
-// checked before launch (T-28, T-34). Plain words: students and parents both read it.
+// Draft text for PRD F-10. The contact email comes from VITE_CONTACT_EMAIL.
+// Have the text checked before launch (T-34). Plain words: students and parents both read it.
 
 function Part({
   id,
@@ -26,7 +26,9 @@ function Part({
   )
 }
 
-const contact = '[email kontak belum diisi]'
+// Set VITE_CONTACT_EMAIL in Vercel (docs/LANGKAH-PEMILIK.md).
+const contact =
+  import.meta.env.VITE_CONTACT_EMAIL || '[email kontak belum diisi]'
 
 export default function Privasi() {
   return (

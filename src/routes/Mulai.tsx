@@ -8,6 +8,7 @@ import { Checkbox } from '@/components/ui/checkbox'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { createProfile, useSession } from '@/lib/session'
+import { live } from '@/lib/supabase'
 import {
   validateOnboarding,
   type OnboardingField,
@@ -96,7 +97,7 @@ export default function Mulai() {
           </Label>
           <p id="parent_email-hint" className="text-muted-foreground text-sm">
             Orang tua menerima email pemberitahuan dan link untuk menghapus
-            data. Untuk sementara belum ada email yang dikirim.
+            data.{!live && ' Prototipe: belum ada email yang dikirim.'}
           </p>
           <Input
             id="field-parent_email"

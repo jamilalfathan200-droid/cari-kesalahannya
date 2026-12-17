@@ -22,11 +22,14 @@ export type Session = {
   entered: boolean
   profile: Profile | null
   admin: boolean
+  /** Live only: the parent email is being sent right now. */
+  notifying: boolean
 }
 
 type LiveState = {
   ready: boolean
   failed: boolean
+  notifying: boolean
   userId: string | null
   profile: Profile | null
 }
@@ -34,6 +37,7 @@ type LiveState = {
 let state: LiveState = {
   ready: false,
   failed: false,
+  notifying: false,
   userId: null,
   profile: null,
 }
@@ -107,6 +111,7 @@ export function useSession(): Session {
       entered: proto.entered,
       profile: proto.profile,
       admin: proto.admin,
+      notifying: false,
     }
   }
   return {
@@ -115,6 +120,7 @@ export function useSession(): Session {
     entered: s.userId !== null,
     profile: s.profile,
     admin: s.profile?.role === 'admin',
+    notifying: s.notifying,
   }
 }
 
@@ -213,6 +219,35 @@ export async function createProfile(input: ProfileInput) {
     .single()
   if (error) throw error
   setState({ profile: toProfile(data) })
+  void notifyParent()
+}
+
+/**
+ * Emails the parent (Edge Function notify-parent). Never throws: on failure
+ * parent_notified_at stays empty and Beranda offers "Kirim lagi".
+ */
+export async function notifyParent() {
+  if (!live || state.notifying) return
+  setState({ notifying: true })
+  try {
+    const db = await supabase()
+    const { data, error } = await db.functions.invoke<{ ok: boolean }>(
+      'notify-parent',
+      { method: 'POST' },
+    )
+    if (!error && data?.ok && state.profile) {
+      setState({
+        profile: {
+          ...state.profile,
+          parent_notified_at: new Date().toISOString(),
+        },
+      })
+    }
+  } catch {
+    // Banner on Beranda covers it.
+  } finally {
+    setState({ notifying: false })
+  }
 }
 
 /** Pengaturan: name, grade and electives. The parent email stays as it is. */

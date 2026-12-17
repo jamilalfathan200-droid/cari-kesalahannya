@@ -109,7 +109,7 @@ Stepping stones pass `maxWrong={2}`: they carry one hint, so the 2nd wrong tap s
 - `src/data/admin.ts`: sample drafts and reports with `useAdminItems()` / `useReports()`; review decisions last until reload. T-22 reads `items` and `ai_reports`.
 - The prototype store (`src/lib/prototype.ts`) has `view`: `sample`, `empty`, `loading` or `error`, switched under Profil > Mode prototipe ("Tampilan data"), so every data page can show its empty, loading and error states. "Coba lagi" switches back to `sample`.
 - `src/lib/schemas/item.ts`: `validateItem` holds the §2.2 rules for the admin form (and the AI drafts in T-26), tested against every example item. The form edits `fix_options` as "correct + 2 wrong", so exactly one option equals `correct_segment` by construction.
-- "Hapus semua dataku" and `/hapus-data` only clear this browser's data or show the done state; T-28 calls `delete-my-data` and `parent-delete-data`.
+- "Hapus semua dataku" and `/hapus-data` only clear this browser's data or show the done state; in live mode they call `delete-my-data` and `parent-delete-data` (T-28).
 
 ### 2.4.2 Live mode and ids (T-18)
 
@@ -277,6 +277,13 @@ Daily limits: `read-photo` 5 (counts as one photo session), `check-step` 10 per 
 | `parent-delete-data` | `{ token }` | `{ ok }` | Public; looks up `parent_token`; same deletion; rate-limited by IP (10/hour) |
 | `cleanup-photos` | header `x-cron-secret` | `{ deleted }` | Daily via Supabase Cron + pg_net; removes photos older than 7 days via Storage API and sets `image_path = null` |
 
+T-28 notes (migration `20261217000300_cleanup_and_limits.sql`):
+- `request_log (id, key, created_at)`: RLS on, no policies, so only the service role reads or writes it. `parent-delete-data` logs `parent-delete:<sha256 of IP>` (no raw IP) and refuses with 429 after 10 tries in an hour; `cleanup-photos` drops rows older than a day.
+- `old_photo_paths(days)`: security definer, executable by `service_role` only; lists `homework-photos` objects older than `days` (1000 per run).
+- Cron job `cleanup-photos` at `0 20 * * *` UTC (03:00 WIB) calls the function with `net.http_post`, reading the URL and secret from Vault (`project_url`, `cron_secret`), so no secret sits in a migration.
+- `notify-parent` runs once right after onboarding without blocking it. If it fails, `parent_notified_at` stays null and Beranda shows "Kirim lagi". `RESEND_BASE_URL` exists only so local tests can point at a fake Resend.
+- `verify_jwt = false` for all four (the functions check the caller themselves); `parent-delete-data` and `cleanup-photos` need no login.
+
 Why `check-work` hides hints 2/3 and the final answer from the client: the "never reveal before trying" rule must hold even if a student reads network responses.
 
 ## 6. AI prompts used in the app
@@ -342,7 +349,8 @@ Never commit real values. `.env.example` lists the frontend ones.
 | `RESEND_API_KEY` | Supabase function secrets + Auth SMTP settings | **yes** | Email |
 | `EMAIL_FROM` | Supabase function secrets | no | e.g. `carikes <halo@domain.my.id>` |
 | `SITE_URL` | Supabase function secrets | no | Links in emails |
-| `CRON_SECRET` | Supabase function secrets + cron job | **yes** | Protects `cleanup-photos` |
+| `CRON_SECRET` | Supabase function secrets + Vault `cron_secret` | **yes** | Protects `cleanup-photos` |
+| `VITE_CONTACT_EMAIL` | Vercel, `.env.local` | no | Contact shown on `/privasi` |
 | `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | auto-provided in Edge Functions | **yes** (service role) | Never in frontend code |
 | `SUPABASE_DB_URL` | GitHub Actions secret | **yes** | Weekly backup |
 | `BACKUP_AGE_RECIPIENT` | GitHub Actions secret | no (public key) | Encrypts backups; private key kept offline by the owner |

@@ -496,6 +496,25 @@ export type Database = {
         }
         Relationships: []
       }
+      request_log: {
+        Row: {
+          created_at: string
+          id: string
+          key: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          key: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          key?: string
+        }
+        Relationships: []
+      }
       stepping_stone_sets: {
         Row: {
           completed: boolean
@@ -636,6 +655,7 @@ export type Database = {
     }
     Functions: {
       is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      old_photo_paths: { Args: { days: number }; Returns: string[] }
     }
     Enums: {
       [_ in never]: never

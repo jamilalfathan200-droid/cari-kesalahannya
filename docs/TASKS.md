@@ -470,7 +470,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Notes: no code is needed for this task; `docs/LANGKAH-PEMILIK.md` step 3 has the clicks and puts it before the Vercel switch in T-17 step 6, because without custom SMTP Supabase only emails the project's team. `RESEND_API_KEY`, `EMAIL_FROM` and `SITE_URL` are read by T-28.
 
 ### T-28 Email orang tua, hapus data, dan hapus foto otomatis
-- [ ] status
+- [x] status
 - Phase: 4 Integration · Depends on: T-27, T-25 · Feature: F-02, F-10
 - Goal: Parent notice, both deletion paths, and the 7-day photo cleanup.
 - Do:
@@ -480,6 +480,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   4. Finalize `/privasi` text with the real contact email and the 7-day photo rule.
 - Done when: F-02 parent email and F-10 deletion/cleanup criteria pass (cleanup tested by temporarily back-dating a session).
 - How to check (for the user): daftar akun uji dengan email orang tua = email Anda; email masuk; klik link hapus; akun uji hilang dan tidak bisa masuk lagi dengan riwayat lama.
+- Note (17 Dec 2026): built and tested locally against a fake Resend: email sent once after onboarding (banner + "Kirim lagi" when it fails), parent link and "Hapus semua dataku" remove the account and photos, a reused link says it is no longer valid, 11th parent-link try in an hour gets 429, cleanup removes only photos older than 7 days and keeps the reading. The real email and the cron run need the owner's steps 3.7, 3.8 and `VITE_CONTACT_EMAIL` in `docs/LANGKAH-PEMILIK.md`. The privacy text itself is reviewed in T-34.
 
 ### T-29 Soal batu loncatan dari AI
 - [ ] status

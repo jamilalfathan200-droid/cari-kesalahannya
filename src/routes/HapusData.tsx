@@ -7,6 +7,8 @@ import { EmptyState, ErrorState } from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
 import { Checkbox } from '@/components/ui/checkbox'
 import { Label } from '@/components/ui/label'
+import { AiError, invoke } from '@/lib/ai'
+import { live } from '@/lib/supabase'
 
 const toPrivacy = (
   <Button asChild variant="outline">
@@ -22,6 +24,8 @@ export default function HapusData() {
   const [sure, setSure] = useState(false)
   const [error, setError] = useState(false)
   const [done, setDone] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const [failed, setFailed] = useState<string | null>(null)
 
   if (!token) {
     return (
@@ -48,24 +52,41 @@ export default function HapusData() {
             Akun anak Anda dan semua datanya sudah dihapus dari carikes. Kalau
             ingin memakai carikes lagi, anak Anda perlu mendaftar ulang dengan
             izin Anda.
-            <span className="mt-2 block text-sm">
-              Prototipe: belum ada data yang benar-benar dihapus.
-            </span>
+            {!live && (
+              <span className="mt-2 block text-sm">
+                Prototipe: belum ada data yang benar-benar dihapus.
+              </span>
+            )}
           </EmptyState>
         </div>
       </>
     )
   }
 
-  function submit(e: FormEvent) {
+  async function submit(e: FormEvent) {
     e.preventDefault()
     if (!sure) {
       setError(true)
       document.getElementById('field-sure')?.focus()
       return
     }
-    // shortcut: no request yet; T-28 sends the token to parent-delete-data.
-    setDone(true)
+    if (!live) {
+      setDone(true)
+      return
+    }
+    setBusy(true)
+    setFailed(null)
+    try {
+      await invoke('parent-delete-data', { token })
+      setDone(true)
+    } catch (err) {
+      setFailed(
+        err instanceof AiError && err.code !== 'network'
+          ? err.message
+          : 'Belum tersambung. Periksa internet Anda, lalu coba lagi.',
+      )
+      setBusy(false)
+    }
   }
 
   return (
@@ -103,13 +124,25 @@ export default function HapusData() {
         {error && (
           <FieldError id="sure-error">Centang dulu kotak di atas.</FieldError>
         )}
-        <Button type="submit" variant="destructive" className="mt-5 w-full">
+        {failed && (
+          <p role="alert" className="text-destructive mt-4 font-medium">
+            {failed}
+          </p>
+        )}
+        <Button
+          type="submit"
+          variant="destructive"
+          className="mt-5 w-full"
+          disabled={busy}
+        >
           <TrashIcon className="size-5" />
-          Hapus semua data
+          {busy ? 'Menghapus...' : 'Hapus semua data'}
         </Button>
-        <p className="text-muted-foreground mt-3 text-sm">
-          Prototipe: link belum diperiksa dan belum ada data yang dihapus.
-        </p>
+        {!live && (
+          <p className="text-muted-foreground mt-3 text-sm">
+            Prototipe: link belum diperiksa dan belum ada data yang dihapus.
+          </p>
+        )}
       </form>
 
       <p className="text-muted-foreground mt-8 text-sm">

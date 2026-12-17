@@ -1,4 +1,8 @@
-import { CameraIcon, GearSixIcon } from '@phosphor-icons/react'
+import {
+  CameraIcon,
+  EnvelopeSimpleIcon,
+  GearSixIcon,
+} from '@phosphor-icons/react'
 import { Link } from 'react-router'
 import type { Attempt } from '@/types/domain'
 import { Banner } from '@/components/patterns/Banner'
@@ -13,7 +17,7 @@ import { subjects } from '@/data/subjects'
 import { greeting } from '@/lib/greeting'
 import { gradeLabel } from '@/lib/labels'
 import { useApprovedCounts, useHistory } from '@/lib/queries'
-import { useProfile } from '@/lib/session'
+import { notifyParent, useProfile, useSession } from '@/lib/session'
 import { mistakeProfile, summarizeAttempts } from '@/lib/stats'
 import { live } from '@/lib/supabase'
 import { visibleSubjectTiles } from '@/lib/visibility'
@@ -43,6 +47,8 @@ export default function Beranda() {
           </Link>
         }
       />
+
+      {live && !profile.parent_notified_at && <ParentEmailRetry />}
 
       <section aria-labelledby="mapel" className="mt-8">
         <h2 id="mapel" className="text-xl leading-snug font-bold">
@@ -93,6 +99,36 @@ export default function Beranda() {
         )}
       </section>
     </>
+  )
+}
+
+/** Shown until the parent notice is sent (T-28); the profile is already saved. */
+function ParentEmailRetry() {
+  const { notifying } = useSession()
+  return (
+    <section
+      aria-live="polite"
+      className="bg-card mt-6 flex items-start gap-3 rounded-[20px] border p-4"
+    >
+      <EnvelopeSimpleIcon
+        aria-hidden="true"
+        className="text-primary mt-0.5 size-6 shrink-0"
+      />
+      <div className="min-w-0 flex-1">
+        <p className="font-semibold">Email ke orang tuamu belum terkirim</p>
+        <p className="text-muted-foreground mt-0.5 text-sm">
+          Orang tuamu perlu tahu kamu mendaftar di carikes.
+        </p>
+        <Button
+          variant="outline"
+          className="mt-3"
+          disabled={notifying}
+          onClick={() => void notifyParent()}
+        >
+          {notifying ? 'Mengirim...' : 'Kirim lagi'}
+        </Button>
+      </div>
+    </section>
   )
 }
 

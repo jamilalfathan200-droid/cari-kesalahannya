@@ -21,7 +21,8 @@ const offline = () =>
     'Belum tersambung. Periksa internetmu, lalu coba lagi.',
   )
 
-async function invoke<T>(name: string, body: object): Promise<T> {
+/** Calls an Edge Function; a refusal becomes an AiError with the function's own message. */
+export async function invoke<T>(name: string, body: object): Promise<T> {
   const db = await supabase()
   const { data, error } = await db.functions.invoke<T>(name, { body })
   if (!error) return data as T
