@@ -134,7 +134,7 @@ Langkah ini menyambungkan app ke database dari langkah 1. Setelah ini app tidak 
 
 1. Buka https://vercel.com/dashboard → masuk → tekan project **cari-kesalahannya**.
 2. Buka https://vercel.com/alfadev/cari-kesalahannya/settings/environment-variables (atau: di menu kiri, gulir ke bawah sampai **Settings** → **Environment Variables**).
-3. Isi kolom **Key** dan **Value**, lalu tekan **Save**. Ulangi untuk tiap baris:
+3. Tekan tombol hitam **Add Environment Variable** di kanan atas. Muncul jendela dengan kolom **Key** dan **Value**. Isi, biarkan pilihan environment (Production, Preview, Development) tercentang semua, lalu tekan **Save**. Ulangi untuk tiap baris:
    - Key `VITE_SUPABASE_URL` · Value: Project URL dari 1B
    - Key `VITE_SUPABASE_PUBLISHABLE_KEY` · Value: publishable key dari 1B
    - Key `VITE_CONTACT_EMAIL` · Value: email yang boleh dihubungi orang tua, tampil di halaman Privasi. Sebaiknya bukan email pribadi. Kalau belum punya, isi dulu email Anda dan ganti nanti setelah langkah 6.
