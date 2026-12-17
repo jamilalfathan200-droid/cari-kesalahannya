@@ -1,52 +1,92 @@
 # Design guide
 
-Visual reference chosen by the owner (17 Dec 2026): a mobile job-app concept in strong indigo, with white rounded cards, pill chips, and a floating pill bottom nav. Copy only the **style** (colors, shapes, spacing, type). Not its content, images or layout pixel for pixel. The reference image is not stored in the repo (third-party work).
+Source of direction: the owner's visual reference (17 Dec 2026), a mobile job-app concept in strong indigo with white rounded cards, pill chips and a floating pill bottom nav. Copy only its **style** (colors, shapes, spacing, type), never its content, photos or layout pixel for pixel (antislop R-30). The reference image is not stored in the repo (third-party work).
+
+Checked with the two design skills in `.claude/skills/`:
+- `ui-ux-pro-max` (design-system search for "education learning app students mobile") confirmed an indigo primary for education apps, asked for darker secondary text and warned against dark mode for this product. Its other picks were **not** adopted: Claymorphism (the owner chose flat color blocks) and Baloo 2 / Comic Neue (too childish for SMA students aged 15-18).
+- `antislop` (mode: during) sets the rules below: written reasons, contrast checks, honest placeholders, Delivery Gate.
+
+## Design Read and dials
+
+> Reading this as: a mobile learning app for Indonesian students aged 12-18, in the owner's flat indigo color-block style, dial **ENERGY 2 / RHYTHM 2 / MOTION 2**.
+
+| Dial | Value | Meaning here |
+| --- | --- | --- |
+| ENERGY | 2 | Bold indigo headers and banners say hello; content areas (questions, answers) stay calm and white so reading is easy |
+| RHYTHM | 2 | Consistent cards and lists, with deliberate breaks: the full-color header card, the photo banner, the detail sheet |
+| MOTION | 2 | Motion only for feedback and place: correct/wrong feedback, sheet slide-in, tab change. Nothing loops, nothing decorates |
+
+**Identity motif: the ring.** A thick ring is a magnifying-glass lens: "cari kesalahannya" means "find the mistake". It appears as the faint decorative rings on indigo headers, as the ring drawn around a mistake once the student finds it, and in the placeholder logo. Use it in those places, not as random decoration.
+
+**One accent: warm amber** (`hint`). It appears only at the two moments that matter: a hint, and the ring around a found mistake. Not on buttons, not on links, not on badges.
+
+**Focal point:** every screen has one. Beranda: the header card. Latihan: the question sheet. Foto: the camera button. Everything else defers to it.
 
 ## Tokens
 
-| Token | Value | Use |
+All text pairs checked with `.claude/skills/antislop-human/contrast-check.py` (WCAG AA: 4.5:1 normal text, 3:1 large text and UI boundaries).
+
+| Token | Value | Use | Checked contrast |
+| --- | --- | --- | --- |
+| `primary` | `#3B2FE3` | Headers, primary buttons, active tab/chip, bottom nav, focus ring | white on it 7.77:1 |
+| `primary-foreground` | `#FFFFFF` | Text/icons on primary | |
+| `primary-soft` | `#5A4FEA` | Banner background (e.g. "Foto PR-ku"), secondary status button | white on it 5.61:1 |
+| `background` | `#F3F2FE` | Page background (light lavender) | text on it 15.35:1 |
+| `card` | `#FFFFFF` | Cards, sheets, inputs | |
+| `muted` | `#EEEDF7` | Unselected tab/chip background | text on it 14.66:1, primary on it 6.70:1 |
+| `foreground` | `#1B1A2E` | Headings, body | |
+| `muted-foreground` | `#67657F` | Secondary text and meta ("Kelas 8", dates) | 5.06:1 on background, 4.83:1 on muted |
+| `border` | `#E6E4F5` | Card outline (decorative, not a control boundary) | |
+| `input` | `#85839D` | Input, select and checkbox borders | 3.31:1 on background, 3.66:1 on white |
+| `success` / `success-soft` | `#15803D` / `#ECFDF3` | Correct, always with a check icon and a word | 5.02:1 on white, 4.76:1 on soft |
+| `destructive` / `destructive-soft` | `#C2262B` / `#FDECEC` | Wrong, always with an x icon and a word; gentle, never shaming | 5.10:1 on soft, 5.82:1 on white |
+| `hint` | `#B07800` | Amber accent: hint icon, ring around a found mistake | 3.80:1 on white (UI) |
+| `hint-soft` / `hint-foreground` | `#FFF6DB` / `#7A4F00` | Hint box background and its text | 6.60:1 |
+
+On `primary`, secondary text is white at 80% opacity or more (5.48:1). On `primary-soft`, use full white only (80% white drops to 3.96:1). Never put `muted-foreground` on `primary`.
+
+**Subject colors** are a small, defined system (R-29): one color per subject, used only as a small icon chip on the subject tile and a 6px dot in lists, always next to the subject name. Reason: students recognize their subject at a glance in a grid of up to 10. They never color a background, button or text.
+
+## Type, shape, elevation, icons
+
+| Decision | Choice | Reason (one line, R-31) |
 | --- | --- | --- |
-| `primary` | `#3B2FE3` | Headers, primary buttons, active chips, bottom nav, selected tab |
-| `primary-foreground` | `#FFFFFF` | Text/icons on primary |
-| `primary-soft` | `#7B72F0` | Secondary chips, banners, decorative circles (also as primary at 30% opacity) |
-| `surface` | `#FFFFFF` | Cards, sheets |
-| `background` | `#F3F2FE` | Page background (very light lavender) |
-| `muted` | `#EEEDF7` | Unselected tab/chip background, input background |
-| `text` | `#1B1A2E` | Headings, body |
-| `text-muted` | `#8C8AA3` | Secondary text, meta (dates, "Kelas 8") |
-| `border` | `#E6E4F5` | Card outline |
-| `success` | `#16A34A` | Correct (always with a check icon) |
-| `error` | `#E5484D` on `#FDECEC` | Wrong (always with an x icon), soft, never shaming |
-| `hint` | `#F5B400` on `#FFF6DB` | Hint boxes |
+| Typeface | **Poppins** 400/500/600/700, self-hosted Latin subset (`@fontsource/poppins`) | Round geometric letters read friendly for age 12 and not childish for age 18, matching the owner's reference; self-hosted so no third-party request |
+| Type scale | Body 16px (never smaller for reading text), meta 14px, chips 12px medium, card title 18px semibold, screen title 22-24px bold, header numbers 20px bold | Worked answers must stay readable on a cheap 360px phone |
+| Radius | Cards and sheets 20px; inputs and selects 14px; buttons, chips and tabs pill; icon buttons circle | Pills mark what you can tap or filter, rectangles hold content: radius carries meaning (R-11) |
+| Elevation | Border only on cards. Shadow `shadow-float` only on the floating bottom nav, the floating main button and dialogs | Shadow says "this floats above the content", nothing else (R-12) |
+| Icons | **Phosphor** (`@phosphor-icons/react`), regular weight; fill weight for the active bottom-nav item | One set with matching regular and fill weights gives a clear active state, as in the reference (R-04). No emoji in UI |
+| Arrow | Only the main forward button carries the white circle arrow ("Mulai latihan", "Soal berikutnya") | The arrow means "go to the next step"; on any other button it is noise (R-08) |
+| Theme | Light only for version 1 | Owner's direction is light and `ui-ux-pro-max` marks dark mode "avoid" for this product; one theme keeps every contrast check honest (R-21, R-34). Revisit if students ask |
+| Logo | **[LOGO] placeholder**: the magnifier ring glyph in `public/favicon.svg` and the word "Cari Kesalahannya" in Poppins bold | Not confirmed by the owner yet (R-23); replace when the owner decides |
+| People | No photos. Avatars are the nickname's first letter in a circle | No real student photos (privacy) and no invented people (R-18, R-23) |
 
-Subject colors stay as **small** accents only (icon chip, thin left bar on chapter cards). Large areas are always `primary` or white.
+## Patterns (reference to this app)
 
-Font: **Poppins** (self-hosted via `@fontsource/poppins`, weights 400/500/600/700; no Google Fonts request). Headings 600-700, body 400, chips 500 at 12px.
-
-Radius: cards and sheets 20px (`rounded-[20px]`), buttons and chips full pill (`rounded-full`), inputs 14px. Shadow: soft lavender `0 8px 24px rgb(59 47 227 / 0.12)` on floating elements only.
-
-## Patterns (reference → this app)
-
-| Pattern | Look | Where in this app |
+| Pattern | Look | Where |
 | --- | --- | --- |
-| Full-color splash | Whole screen `primary`, large white title, decorative semi-transparent circles in corners, bottom "Mulai" text + white circle arrow button | `/masuk` intro |
-| Header stats card | `primary` card, avatar + name + subtitle, round icon buttons on the right, centered pill label, row of 4 numbers with small labels | Beranda top: nickname, "SMP · Kelas 8", label "Latihanku", stats Dikerjakan / Benar / Diperbaiki / Runtunan hari |
-| Section title | Bold 18px, 2 lines allowed ("Ayo cari kesalahannya") | Beranda, Mapel |
-| Search + action | Rounded input with search icon, square primary icon button next to it | Optional; Buku Kesalahan filter |
-| Filter tabs | Horizontal scroll; selected = `primary` pill with white text, others `muted` pill | Mapel tabs on Beranda, Buku Kesalahan filters, Admin queue |
-| Promo banner | `primary-soft` rounded card, white title + small subtitle, illustration on the right | "Foto PR-ku" banner on Beranda |
-| List card | White card, icon on left, bold title, muted subtitle, row of small pill chips, meta row at bottom | Chapter cards (chips: kelas, jumlah soal, progres), mistake-book entries |
-| Detail with sheet | `primary` top with back arrow + centered title + action icon, white rounded sheet overlapping it, icon centered on top | Latihan item screen, Foto PR session, Tangga |
-| Dashed divider | Dashed line between summary and body | Item summary vs explanation |
-| Checklist | Circular filled check icons with text | Summary "Yang kamu pelajari", onboarding steps |
-| Floating CTA | Large pill `primary` button with white circle arrow on the right, floating above content | "Mulai latihan", "Periksa", "Soal berikutnya" |
-| Status button | Small solid pill on card bottom-right (`primary` or `primary-soft`) | "Latih ini", admin Approve |
-| Floating bottom nav | Pill-shaped `primary` bar with margin from screen edges, 4 icons with labels, active item = white icon + white label, others 60% white | Beranda, Foto, Buku, Profil (admin uses top tabs instead) |
+| Full-color intro | Whole screen `primary`, large white title, faint rings in two corners, one specific action at the bottom | `/masuk` intro |
+| Header card | `primary` card: initial avatar + nickname + "SMP · Kelas 8", round icon buttons, a row of 3 real numbers with labels: **Dikerjakan / Ketemu / Akurasi** | Beranda top. Numbers come from the student's own attempts; a new student sees 0 and a one-line nudge, never invented numbers (R-17) |
+| Section title | Bold 18-20px, up to 2 lines ("Ayo cari kesalahannya") | Beranda, Mapel |
+| Filter tabs | Horizontal scroll; selected = `primary` pill with white text, others `muted` pill; 44px tall | Beranda subject filter, Buku Kesalahan, Admin queue |
+| Banner | `primary-soft` card, white title + one line, a Phosphor icon in a soft circle on the right (no stock illustration, R-22) | "Foto PR-ku" on Beranda |
+| List card | White card, subject icon chip, bold title, muted subtitle, small chips with real data (kelas, jumlah soal, progres), meta row at the bottom | Chapter cards, mistake-book entries |
+| Detail with sheet | `primary` top with back button + centered title, white sheet with 20px top radius overlapping it | Latihan, Foto session, Tangga |
+| Dashed divider | Dashed `border` line | Between the question and the explanation in the summary |
+| Checklist | Filled circle check icon + text | Summary "Yang kamu pelajari", onboarding steps |
+| Main forward button | Large pill `primary` button, white circle arrow on the right, fixed above the bottom edge on long screens | Latihan and Tangga only |
+| Status button | Small solid pill on the card's bottom-right (`primary` or `primary-soft`), 44px tall | "Latih ini", admin "Setujui" |
+| Floating bottom nav | Pill-shaped `primary` bar inset from the screen edges, 4 items with icon + label: Beranda, Foto, Buku, Profil. Active = fill icon + white label; others = regular icon + white 80% label | Student pages. Admin uses top tabs |
 
 ## Rules
 
-- Mobile-first, 360px minimum; content max-width 480px centered on larger screens, page background `background`.
-- Tap targets >= 44px even when chips look small (pad the hit area).
-- Contrast AA: never put `text-muted` on `primary`; use white at >= 80% opacity there.
-- Decorative circles are `aria-hidden` CSS shapes, not images.
-- Illustrations: simple, friendly, no real student photos. Until real art exists, use an icon in a soft circle.
+- Mobile-first, 360px minimum; content max-width 480px centered on wider screens over `background`.
+- Tap targets at least 44 x 44px with 8px between them; a small-looking chip gets padding to reach 44px.
+- Pages with the bottom nav reserve its height plus `env(safe-area-inset-bottom)` as bottom padding, so the last item is never hidden.
+- Focus: 3px `primary` ring with a 2px `background` offset on every control. Never remove an outline without this replacement.
+- Correct, wrong and hint states always pair color with an icon and a word ("Betul!", "Belum tepat", "Petunjuk").
+- Every data view has an empty, a loading and an error state, each with one plain sentence and, where useful, one action.
+- Motion: correct = check icon scales in (150ms); wrong = one gentle 200ms shake of the tapped card; sheets slide in (250ms). Nothing loops. Everything stops under `prefers-reduced-motion`.
+- Decorative rings are `aria-hidden` CSS shapes, not images.
+- Copy: specific verbs on buttons ("Mulai latihan", "Periksa jawaban", "Soal berikutnya"), never generic ones like "Mulai Sekarang" or "Pelajari lebih lanjut". No em dashes, no emoji, no hype words ("canggih", "revolusioner", "AI Powered").
+- Before delivering any UI task, run the antislop Delivery Gate (`.claude/skills/antislop/SKILL.md`) and report it.

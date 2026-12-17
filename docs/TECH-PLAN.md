@@ -8,7 +8,7 @@ Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indones
 | --- | --- | --- |
 | Frontend | React 18+ + TypeScript + Vite | Chosen in the original plan; simple SPA, fast dev server |
 | Routing | react-router (data router) | Standard for Vite SPAs |
-| Styling/UI | Tailwind CSS + shadcn/ui | Accessible components, mobile-first, no design system to build |
+| Styling/UI | Tailwind CSS v4 + shadcn/ui (vendored in `src/components/ui/`) + Phosphor icons | Accessible components, mobile-first; Phosphor gives regular + fill weights for active states (see `docs/DESIGN.md`) |
 | Drag to order | dnd-kit (`@dnd-kit/core`, `@dnd-kit/sortable`) with TouchSensor + PointerSensor | Works with touch on cheap phones |
 | Formulas | KaTeX (lazy-loaded) | Fast math rendering incl. chemistry like `H_2O` |
 | Answer checking | mathjs (lazy-loaded) | Numeric and unit equivalence without AI |

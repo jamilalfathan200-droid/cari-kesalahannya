@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import 'tw-animate-css';
 @import '@fontsource/poppins/latin-400.css';
 @import '@fontsource/poppins/latin-500.css';
 @import '@fontsource/poppins/latin-600.css';
@@ -15,20 +16,22 @@
   --popover-foreground: #1b1a2e;
   --primary: #3b2fe3;
   --primary-foreground: #ffffff;
-  --primary-soft: #7b72f0;
+  --primary-soft: #5a4fea;
   --secondary: #eeedf7;
   --secondary-foreground: #1b1a2e;
   --muted: #eeedf7;
-  --muted-foreground: #8c8aa3;
+  --muted-foreground: #67657f;
   --accent: #eeedf7;
   --accent-foreground: #3b2fe3;
-  --destructive: #e5484d;
+  --destructive: #c2262b;
   --destructive-soft: #fdecec;
-  --success: #16a34a;
-  --hint: #f5b400;
+  --success: #15803d;
+  --success-soft: #ecfdf3;
+  --hint: #b07800;
   --hint-soft: #fff6db;
+  --hint-foreground: #7a4f00;
   --border: #e6e4f5;
-  --input: #e6e4f5;
+  --input: #85839d;
   --ring: #3b2fe3;
 }
 
@@ -56,8 +59,10 @@
   --color-destructive: var(--destructive);
   --color-destructive-soft: var(--destructive-soft);
   --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
   --color-hint: var(--hint);
   --color-hint-soft: var(--hint-soft);
+  --color-hint-foreground: var(--hint-foreground);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
@@ -70,5 +75,32 @@
   }
   body {
     @apply bg-background text-foreground font-sans antialiased;
+  }
+  /* Every enabled control shows it can be used (antislop R-39). */
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  label[for],
+  [role='button']:not([aria-disabled='true']),
+  [role='tab'],
+  [role='checkbox'],
+  [role='option'] {
+    cursor: pointer;
+  }
+  :disabled,
+  [aria-disabled='true'] {
+    cursor: not-allowed;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

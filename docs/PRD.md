@@ -81,14 +81,14 @@ Cari Kesalahannya adalah web app belajar untuk HP, bagi siswa SMP dan SMA (kelas
 | F-08 | Riwayat & buku kesalahan | Total dan akurasi per mapel; semua soal yang pernah salah beserta pembahasannya, bisa disaring | MVP |
 | F-09 | Halaman admin | Antrean persetujuan, form soal dengan pratinjau, draf soal dengan AI, daftar laporan AI | MVP |
 | F-10 | Pengaman | Batas harian AI, tombol lapor kesalahan AI, foto terhapus otomatis setelah 7 hari, "Hapus semua dataku", halaman privasi, email orang tua | MVP |
-| F-11 | Rangkuman & soal dari link YouTube atau foto halaman buku | — | v2 |
-| F-12 | Latihan kelemahan otomatis & ulangan berkala (1, 3, 7, 14 hari) | — | v2 |
-| F-13 | Mode kelas untuk guru & kuis kelas | — | v2 |
-| F-14 | Gamifikasi: poin, level, lencana "Detektif", runtunan harian (tanpa papan peringkat umum) | — | v2 |
-| F-15 | Paket persiapan ujian | — | v2 |
-| F-16 | Upload file video sendiri | — | Nanti |
-| F-17 | Mode offline & aplikasi Android | — | Nanti |
-| F-18 | Jenjang SD & SMK, Sejarah (urutan & sebab-akibat) | — | Nanti |
+| F-11 | Rangkuman & soal dari link YouTube atau foto halaman buku | - | v2 |
+| F-12 | Latihan kelemahan otomatis & ulangan berkala (1, 3, 7, 14 hari) | - | v2 |
+| F-13 | Mode kelas untuk guru & kuis kelas | - | v2 |
+| F-14 | Gamifikasi: poin, level, lencana "Detektif", runtunan harian (tanpa papan peringkat umum) | - | v2 |
+| F-15 | Paket persiapan ujian | - | v2 |
+| F-16 | Upload file video sendiri | - | Nanti |
+| F-17 | Mode offline & aplikasi Android | - | Nanti |
+| F-18 | Jenjang SD & SMK, Sejarah (urutan & sebab-akibat) | - | Nanti |
 
 **Mapel versi pertama:** Matematika, Fisika, Kimia, Biologi, Ekonomi (termasuk akuntansi), Geografi, Sosiologi (SMA saja), Bahasa Indonesia, Bahasa Inggris, Informatika. Di SMP, Fisika/Kimia/Biologi tampil sebagai **IPA** dan Ekonomi/Geografi sebagai **IPS**.
 **Tidak dimasukkan:** Seni Budaya, PJOK, Pendidikan Agama, PPKn, Sejarah.

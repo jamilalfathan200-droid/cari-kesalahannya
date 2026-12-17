@@ -10,7 +10,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 
 ### T-01 Siapkan akun GitHub dan Vercel
 - [ ] status
-- Phase: 0 Setup · Depends on: — · Feature: — · **Owner: user**
+- Phase: 0 Setup · Depends on: - · Feature: - · **Owner: user**
 - Goal: Have the repo and a Vercel account ready.
 - Do (Indonesian, click by click):
   1. Pastikan repo GitHub `cari-kesalahannya` sudah ada dan berisi folder `docs/` dan `CLAUDE.md`.
@@ -20,16 +20,17 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): Anda bisa membuka repo di GitHub dan masuk ke dashboard Vercel.
 
 ### T-02 Buat kerangka proyek
-- [ ] status
-- Phase: 0 Setup · Depends on: T-01 · Feature: —
+- [x] status
+- Notes (done 2026-12-17): oxlint (the Vite template's linter) replaces ESLint. shadcn/ui components were copied from the official GitHub source into `src/components/ui/` because the session network blocks ui.shadcn.com; they use Phosphor icons and 44px targets. `toast` is the shadcn `sonner` component. Design skills `ui-ux-pro-max` and `antislop` installed in `.claude/skills/`.
+- Phase: 0 Setup · Depends on: T-01 · Feature: -
 - Goal: Empty Vite + React + TS app with tooling, runnable and buildable.
 - Do:
   1. Scaffold Vite React-TS in the repo root (keep `docs/`, `CLAUDE.md`).
   2. Add Tailwind CSS, shadcn/ui (init + `button`, `card`, `input`, `tabs`, `dialog`, `badge`, `progress`, `checkbox`, `select`, `toast`), react-router, zod.
-  3. ESLint + Prettier, `npm run lint`, `npm run typecheck`, Vitest with one sample test, `npm test`.
+  3. Linter (oxlint) + Prettier, `npm run lint`, `npm run typecheck`, Vitest with one sample test, `npm test`.
   4. Path alias `@/` → `src/`.
   5. `vercel.json` SPA rewrite (TECH-PLAN §4). `.env.example` with the three `VITE_` vars. `.gitignore` includes `.env*` except `.env.example`.
-  6. Placeholder page "Cari Kesalahannya — segera hadir" with Indonesian `<html lang="id">`, viewport meta, app title.
+  6. Placeholder page "Cari Kesalahannya: segera hadir" with Indonesian `<html lang="id">`, viewport meta, app title.
   7. GitHub Actions `ci.yml`: install, lint, typecheck, test, build on every push.
   8. Fill the Commands section of `CLAUDE.md` if any differ.
 - Done when: `npm run dev`, `npm run build`, `npm test`, `npm run lint` all succeed; CI green.
@@ -37,7 +38,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 
 ### T-03 Deploy pertama ke Vercel
 - [ ] status
-- Phase: 0 Setup · Depends on: T-02 · Feature: — · **Owner: user**
+- Phase: 0 Setup · Depends on: T-02 · Feature: - · **Owner: user**
 - Goal: The empty app is live, so deploy problems show up early.
 - Do (click by click):
   1. Vercel → **Add New… → Project** → pilih repo `cari-kesalahannya` → **Import**.
@@ -139,7 +140,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 
 ### T-11 Coba prototipe di HP dan setujui
 - [ ] status
-- Phase: 1 Prototype · Depends on: T-05, T-07, T-08, T-09, T-10 · Feature: — · **Owner: user**
+- Phase: 1 Prototype · Depends on: T-05, T-07, T-08, T-09, T-10 · Feature: - · **Owner: user**
 - Goal: You approve the look and flow before backend work.
 - Do:
   1. Push sudah otomatis ter-deploy ke Vercel. Buka alamatnya di HP murah (kalau ada).
@@ -154,7 +155,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 
 ### T-12 Buat project Supabase
 - [ ] status
-- Phase: 2 Backend · Depends on: T-11 · Feature: — · **Owner: user**
+- Phase: 2 Backend · Depends on: T-11 · Feature: - · **Owner: user**
 - Goal: A Supabase project exists and the app knows its address.
 - Do (click by click):
   1. Buka https://supabase.com → **Start your project** → masuk dengan GitHub.
@@ -207,7 +208,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Goal: Starter items so the app is not empty.
 - Do:
   1. Add to seed the 10 example items from the original plan as `status='approved', created_by='human'`.
-  2. Add ~85 more items (5 per subject per level total, every item_type covered, priority chapters first) as `status='draft', created_by='ai'` — they need admin approval (T-22).
+  2. Add ~85 more items (5 per subject per level total, every item_type covered, priority chapters first) as `status='draft', created_by='ai'`; they need admin approval (T-22).
   3. Validate every seeded item with the zod item schema and the checker (math items: `final_answer` must pass `mathEqual` against a recomputation where possible) in a Vitest test that parses seed data from a shared JSON file `supabase/seed/items.json`.
 - Done when: seed runs; validation test passes.
 - How to check (for the user): di Supabase **Table Editor → items**, ada 10 soal "approved" dan sisanya "draft".
