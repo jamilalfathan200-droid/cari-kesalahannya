@@ -124,7 +124,38 @@ Lalu kerjakan langkah 5 (admin).
 
 ---
 
+## 7. Periksa bank soal dan uji foto sungguhan (T-32)
+
+Kerjakan setelah langkah 1–6 selesai dan Anda sudah admin. Bank soal sudah berisi 95 soal: 10 sudah disetujui dan 85 masih draf. Setiap mapel di SMP dan SMA punya 5 soal. Tugas Anda bersama 1–2 guru: periksa semua draf.
+
+**A. Periksa draf (sekitar 3 menit per soal)**
+1. Buka app → **Profil** → **Halaman admin**. Muncul antrean dengan saringan **Draf**.
+2. Tekan **Periksa** pada satu soal.
+3. Buka tab **Pratinjau** dan kerjakan soalnya seperti siswa. Cek: hanya ada satu bagian yang salah, jawaban benarnya memang benar, petunjuk tidak langsung membocorkan jawaban, pembahasan mudah dipahami.
+4. Kalau ada yang kurang pas, buka tab **Isian**, betulkan, lalu **Simpan perubahan**.
+5. Kalau sudah bagus, tekan **Setujui**. Kalau soalnya salah total, tekan **Tolak**.
+6. Ulangi sampai antrean berisi "Semua draf sudah diperiksa."
+
+Kalau guru ingin memeriksa dari HP mereka sendiri, minta guru masuk sekali ke app, lalu jalankan SQL di langkah 5 dengan email guru.
+
+**B. Ganti soal yang ditolak**
+
+Setiap mapel per jenjang perlu minimal 5 soal disetujui. Kalau ada yang ditolak:
+1. **Halaman admin** → **Buat soal baru**.
+2. Pilih mapel, bab, dan jenis soal → **Buat draf dengan AI**. Tunggu sampai isian terisi (batas 50 draf per hari).
+3. Periksa seperti di bagian A, lalu **Setujui**.
+
+**C. Uji foto dengan 15 PR sungguhan**
+1. Siapkan 15 lembar PR tulisan tangan siswa: 5 hitungan (Matematika/Fisika), 5 karangan atau kalimat (Bahasa Indonesia/Inggris), 5 kode atau esai singkat (Informatika, IPS).
+2. Satu per satu: buka **Foto PR** → foto → lihat hasil bacaan. Lanjutkan sampai petunjuk muncul.
+3. Untuk setiap foto, isi satu baris di file `docs/UJI-FOTO.md` (bisa juga ditulis di kertas atau di chat). Akun siswa hanya boleh dipakai 5 foto per hari, jadi bagi uji ini ke 3 hari atau 3 akun.
+4. Kirim catatan Anda ke Claude Code: `Ini hasil uji foto T-32: ...`. Claude Code akan mengisi file itu dan menindaklanjuti masalahnya. Jangan kirim foto wajah atau nama siswa.
+
+**Cek:** buka **Beranda** dengan akun SMP, lalu ganti jenjang ke SMA di **Pengaturan**. Setiap mapel bisa dibuka dan ada soal di dalamnya. Di **Halaman admin** dengan saringan **Disetujui**, jumlahnya minimal 95.
+
+---
+
 ## Belum ada di versi ini
 
-Semua fitur sudah dibuat. Yang tersisa adalah pemeriksaan dan persiapan rilis: tes otomatis (T-30), aksesibilitas dan kecepatan di HP murah (T-31), mengisi bank soal dan uji foto sungguhan (T-32), pengaturan produksi dan cadangan (T-33), lalu pemeriksaan akhir bersama siswa (T-34).
+Semua fitur sudah dibuat. Yang tersisa adalah pemeriksaan dan persiapan rilis: tes otomatis (T-30), aksesibilitas dan kecepatan di HP murah (T-31), mengisi bank soal dan uji foto sungguhan (T-32, langkah 7 di atas), pengaturan produksi dan cadangan (T-33), lalu pemeriksaan akhir bersama siswa (T-34).
 
