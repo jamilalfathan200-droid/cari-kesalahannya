@@ -1,17 +1,15 @@
 import { createBrowserRouter, RouterProvider } from 'react-router'
+import type { ComponentType } from 'react'
 import { AppShell, PlainLayout, Root } from '@/components/layout/shells'
 import { LoadingState } from '@/components/patterns/states'
-import AdminLayout from '@/routes/admin/AdminLayout'
 import Beranda from '@/routes/Beranda'
-import Foto from '@/routes/Foto'
 import { RequireAdmin, RequireAuth, RequireProfile } from '@/routes/guards'
-import Mapel from '@/routes/Mapel'
 import Masuk from '@/routes/Masuk'
-import Mulai from '@/routes/Mulai'
-import HapusData from '@/routes/HapusData'
 import { AuthCallback, NotFound, RouteError } from '@/routes/placeholders'
-import Privasi from '@/routes/Privasi'
-import Profil from '@/routes/Profil'
+
+/** Route code loads on first visit; only Masuk and Beranda ship in the first download (TECH-PLAN §9). */
+const page = (load: () => Promise<{ default: ComponentType }>) => () =>
+  load().then((m) => ({ Component: m.default }))
 
 // Routes from docs/TECH-PLAN.md §4.
 const router = createBrowserRouter([
@@ -25,8 +23,11 @@ const router = createBrowserRouter([
         element: <PlainLayout />,
         children: [
           { path: 'auth/callback', element: <AuthCallback /> },
-          { path: 'privasi', element: <Privasi /> },
-          { path: 'hapus-data', element: <HapusData /> },
+          { path: 'privasi', lazy: page(() => import('@/routes/Privasi')) },
+          {
+            path: 'hapus-data',
+            lazy: page(() => import('@/routes/HapusData')),
+          },
           { path: '*', element: <NotFound /> },
         ],
       },
@@ -35,7 +36,9 @@ const router = createBrowserRouter([
         children: [
           {
             element: <PlainLayout />,
-            children: [{ path: 'mulai', element: <Mulai /> }],
+            children: [
+              { path: 'mulai', lazy: page(() => import('@/routes/Mulai')) },
+            ],
           },
           {
             element: <RequireProfile />,
@@ -44,8 +47,11 @@ const router = createBrowserRouter([
                 element: <AppShell />,
                 children: [
                   { index: true, element: <Beranda /> },
-                  { path: 'mapel/:slug', element: <Mapel /> },
-                  { path: 'foto', element: <Foto /> },
+                  {
+                    path: 'mapel/:slug',
+                    lazy: page(() => import('@/routes/Mapel')),
+                  },
+                  { path: 'foto', lazy: page(() => import('@/routes/Foto')) },
                   // Lazy: the filters bring the select menu.
                   {
                     path: 'buku-kesalahan',
@@ -54,7 +60,10 @@ const router = createBrowserRouter([
                         Component: m.default,
                       })),
                   },
-                  { path: 'profil', element: <Profil /> },
+                  {
+                    path: 'profil',
+                    lazy: page(() => import('@/routes/Profil')),
+                  },
                   // Lazy: the delete dialog stays out of the first download.
                   {
                     path: 'pengaturan',
@@ -100,7 +109,7 @@ const router = createBrowserRouter([
                 element: <RequireAdmin />,
                 children: [
                   {
-                    element: <AdminLayout />,
+                    lazy: page(() => import('@/routes/admin/AdminLayout')),
                     children: [
                       {
                         index: true,

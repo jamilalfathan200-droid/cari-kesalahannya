@@ -17,7 +17,15 @@
     <title>carikes</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Shown until the app script runs (slow 3G); React replaces it. -->
+      <div
+        role="status"
+        class="text-muted-foreground flex min-h-svh items-center justify-center"
+      >
+        Memuat carikes...
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

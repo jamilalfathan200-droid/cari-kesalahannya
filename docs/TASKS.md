@@ -514,7 +514,8 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Note (17 Dec 2026): 11 specs in `tests/e2e/` (6 prototype, 5 live), all passing locally and run in CI (`e2e-prototype`, `e2e-live`). Instead of an `AI_MOCK` flag in `_shared/ai.ts`, the live specs point `GEMINI_BASE_URL`/`RESEND_BASE_URL` at a fake server, so production code has no test switch. No new bugs found while porting; the one found during T-29 (mathjs in the first bundle) was fixed there.
 
 ### T-31 Aksesibilitas dan kecepatan di HP murah
-- [ ] status
+- [x] status
+- Notes (2026-12-17): Lighthouse mobile (simulated throttling, cold cache, prototype build): Beranda performance 98 / accessibility 100 / best practices 100 (FCP 1.8 s, LCP 2.1 s, TBT 70 ms, CLS 0.001); Latihan (`/latihan/ch-matematika-8-3`) 90 / 100 / 100 (LCP 3.4 s, mathjs loads with the route); Masuk 98. Accessibility 100 on Profil, Buku Kesalahan, Foto, Pengaturan, Mapel, Privasi, Hapus Data, Tangga, Foto sesi, Admin, Admin soal baru, Admin laporan. Initial JS 178 KB gzip before, 163 KB after lazy routes (live build 164 KB; supabase-js 56 KB, mathjs 86 KB, KaTeX 76 KB stay in their own chunks). Slow 3G (400 ms latency, 400 Kbps, CPU 4x): placeholder after 0.55 s, Beranda ready 4.9 s; every tap shows feedback within 0.2 s (Mapel, Latihan, Buku Kesalahan, Profil, Foto). Changes: lazy routes for Privasi, Hapus Data, Mulai, Mapel, Foto, Profil, Admin; first-paint placeholder in `index.html`; e2e live functions server now stops with SIGINT so its edge runtime container does not linger. Not checked: a real low-end phone and the hosted live app.
 - Phase: 5 Testing & polish · Depends on: T-30 · Feature: all MVP
 - Goal: Meets TECH-PLAN §9.
 - Do:

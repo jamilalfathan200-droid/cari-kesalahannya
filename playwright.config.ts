@@ -44,6 +44,8 @@ export default defineConfig({
           // Never reuse: a running edge runtime lacks tests/e2e/functions.env.
           // Start the stack with `-x edge-runtime`.
           reuseExistingServer: false,
+          // Ctrl-C lets the CLI remove its edge runtime container.
+          gracefulShutdown: { signal: 'SIGINT', timeout: 15_000 },
           timeout: 180_000,
         },
         {
