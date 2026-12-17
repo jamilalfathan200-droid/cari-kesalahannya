@@ -126,7 +126,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   - Fixed: Latihan's back link for SMP Biologi/Fisika/Kimia/Ekonomi/Geografi now goes to the IPA/IPS tile instead of a subject the student cannot open.
 
 ### T-08 Layar latihan: soal urutan dan pilihan ganda
-- [ ] status
+- [x] status
 - Phase: 1 Prototype · Depends on: T-07 · Feature: F-04
 - Goal: `ItemPlayer` supports order_error and multiple_choice.
 - Do:
@@ -135,6 +135,12 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   3. Same hint flow as T-07 (wrong check counts as wrong tap).
 - Done when: all 5 item types finish end to end on 360px, including drag with a finger (Playwright touch emulation or manual).
 - How to check (for the user): di HP, buka Biologi (SMP lewat IPA) dan seret kartu "usus halus" ke atas "usus besar". Coba soal Sosiologi pilihan ganda sebagai siswa SMA.
+- Notes (done 2026-12-17):
+  - `OrderCards` uses dnd-kit `MouseSensor` (5px) + `TouchSensor` (press 200ms) instead of `PointerSensor`, so a finger can still scroll the page over the cards. Up/down buttons move a card one place and keep focus usable at the ends.
+  - No separate `ChoiceList`: multiple choice reuses `SegmentCards` (same tap, hint and reveal flow), so the planned component was not needed.
+  - New reducer phase `review` for order and multiple choice (they have no fix step). `fix_correct` for them = solved before the reveal.
+  - Latihan chunk grew to 121 KB gzip (dnd-kit); the first download stays 165 KB gzip.
+  - All 5 item types now play end to end; the "belum bisa dimainkan" notice from T-07 is gone.
 
 ### T-09 Prototipe foto PR dan batu loncatan
 - [ ] status

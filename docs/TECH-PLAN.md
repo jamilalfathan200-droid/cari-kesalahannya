@@ -89,8 +89,9 @@ Chemistry equations are not evaluated; use `accepted_list` or `choice` for them.
 
 `PlayableItem` type = the student-facing subset of `items` (also produced from stepping-stone JSON). Component `<ItemPlayer item subject mistake? stairsTo? nextLabel onDone(result) onNext>` in `src/components/player/`; the flow is a pure reducer (`machine.ts`, unit-tested). `onDone` fires once when the summary opens; `onNext` is the summary's forward button. States:
 
-1. `find`: tap a segment / drag order / pick option. Wrong tap #1 → show `hint_1`; #2 → `hint_2`; #3 → highlight correct segment, show `explanation`, offer "Naik tangga pelan-pelan" (bank only) and continue to `fix`.
-2. `fix`: tabs "Pilih jawaban" / "Ketik sendiri" (only options for `check_method = 'choice'`, only typing when there are no `fix_options`). One try: a wrong fix shows "Yang benar: ..." and the flow continues. Skipped for `order_error` and `multiple_choice`.
+1. `find`: tap a segment (step/sentence/code), drag cards then "Periksa urutan" (`order_error`), or pick an option (`multiple_choice`, options are the shuffled `fix_options`, checked with `check()`). Each wrong tap, wrong order check or wrong pick counts as one wrong tap: #1 → show `hint_1`; #2 → `hint_2`; #3 → highlight the correct segment (or show the correct order / mark the right option), show `explanation`, offer "Naik tangga pelan-pelan" (bank only) and continue.
+2. `fix` (step/sentence/code only): tabs "Pilih jawaban" / "Ketik sendiri" (only options for `check_method = 'choice'`, only typing when there are no `fix_options`). One try: a wrong fix shows "Yang benar: ..." and the flow continues.
+   `review` (`order_error`, `multiple_choice`): replaces `fix`. The answered cards are locked, the result or explanation shows, and "Lihat ringkasan" (or "Isi jawaban akhir") continues. For these types `fix_correct` = solved before the reveal.
 3. `final`: only if `final_answer`.
 4. `summary`: mistake type `label_id`, `hint_rule`, `explanation`, "Soal berikutnya".
 
@@ -323,7 +324,7 @@ cari-kesalahannya/
 │   ├── routes/           one file per page + guards.tsx
 │   ├── components/
 │   │   ├── ui/           shadcn generated
-│   │   ├── player/       ItemPlayer, SegmentCards, OrderCards, ChoiceList, FixPanel, Summary
+│   │   ├── player/       ItemPlayer, SegmentCards (also multiple choice), OrderCards, FixPanel, Feedback, Summary
 │   │   ├── layout/       AppShell, BottomNav
 │   │   └── common/       EmptyState, ErrorState, Loading, MathText (KaTeX), AiBadge, ReportButton
 │   ├── lib/

@@ -10,6 +10,7 @@ import type { PlayableItem } from '@/types/domain'
 import { ResultNote } from './Feedback'
 import type { Checked } from './machine'
 import { MathText } from './MathText'
+import { shuffle } from './shuffle'
 
 type AnswerFormProps = {
   label: string
@@ -168,15 +169,6 @@ const typedHint: Partial<Record<PlayableItem['item_type'], string>> = {
   sentence_error:
     'Tulis ulang kalimatnya, atau cukup bagian yang kamu perbaiki.',
   code_error: 'Tulis ulang baris kodenya.',
-}
-
-function shuffle<T>(list: T[]): T[] {
-  const out = [...list]
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[out[i], out[j]] = [out[j], out[i]]
-  }
-  return out
 }
 
 /** Answer area of the fix step: shuffled options and/or a typed answer, then the result. */

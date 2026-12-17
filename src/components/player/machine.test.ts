@@ -107,3 +107,63 @@ describe('ItemPlayer flow', () => {
     ).toBe(initialState)
   })
 })
+
+const bio = items.find((i) => i.id === 'item-biologi-1')!
+const kimia = items.find((i) => i.id === 'item-kimia-1')!
+
+describe('ItemPlayer flow: order and multiple choice', () => {
+  it('order: a wrong order counts as a wrong tap; the right one opens review, then summary', () => {
+    const s = play(bio, 'biologi', [
+      { type: 'order', order: [0, 1, 2, 3, 4] },
+      { type: 'order', order: [0, 1, 2, 4, 3] },
+    ])
+    expect(s).toMatchObject({ phase: 'review', found: true, wrongTaps: 1 })
+    const end = reducer({ item: bio, subject: 'biologi' }, s, {
+      type: 'continue',
+    })
+    expect(end.phase).toBe('summary')
+    expect(resultOf(bio, end)).toEqual({
+      found_mistake: true,
+      wrong_taps: 1,
+      fix_correct: true,
+      final_correct: null,
+    })
+  })
+
+  it('order: 3 wrong checks show the answer', () => {
+    const wrong: PlayerAction = { type: 'order', order: [0, 1, 2, 3, 4] }
+    const s = play(bio, 'biologi', [wrong, wrong, wrong])
+    expect(s).toMatchObject({ phase: 'review', found: false, wrongTaps: 3 })
+    expect(resultOf(bio, s)).toMatchObject({
+      found_mistake: false,
+      fix_correct: false,
+    })
+  })
+
+  it('multiple choice: a wrong pick is marked, the right pick opens review', () => {
+    const s = play(kimia, 'kimia', [
+      { type: 'pick', index: 2, option: 'H₂ + O₂ → 2H₂O' },
+      { type: 'pick', index: 0, option: '2H₂ + O₂ → 2H₂O' },
+    ])
+    expect(s).toMatchObject({
+      phase: 'review',
+      found: true,
+      wrongTaps: 1,
+      tapped: [2],
+    })
+  })
+
+  it('ignores actions meant for another item type', () => {
+    const ctx = { item: bio, subject: 'biologi' as const }
+    expect(reducer(ctx, initialState, { type: 'tap', index: 3 })).toBe(
+      initialState,
+    )
+    expect(
+      reducer(ctx, initialState, { type: 'pick', index: 0, option: 'Mulut' }),
+    ).toBe(initialState)
+    const mathCtx = { item: math, subject: 'matematika' as const }
+    expect(
+      reducer(mathCtx, initialState, { type: 'order', order: [0, 1, 2] }),
+    ).toBe(initialState)
+  })
+})

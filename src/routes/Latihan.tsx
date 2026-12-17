@@ -78,33 +78,25 @@ export default function Latihan() {
             <FlagCheckeredIcon className="size-6" />
           </span>
           <h2 className="mt-4 text-xl font-bold">Bab selesai!</h2>
-          {results.length > 0 ? (
-            <>
-              <p className="text-muted-foreground mt-1">
-                Kamu sudah mengerjakan {results.length} soal di bab ini.
-              </p>
-              <dl className="mt-5 grid w-full grid-cols-2 gap-2.5">
-                {[
-                  ['Ketemu sendiri', found],
-                  ['Perbaikan betul', fixed],
-                ].map(([label, n]) => (
-                  <div
-                    key={label}
-                    className="border-border flex flex-col-reverse rounded-[20px] border p-4"
-                  >
-                    <dt className="text-muted-foreground text-sm">{label}</dt>
-                    <dd className="text-xl font-bold">
-                      {n} dari {results.length}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </>
-          ) : (
-            <p className="text-muted-foreground mt-1">
-              Soal di bab ini belum bisa dimainkan. Jenisnya dibuat di T-08.
-            </p>
-          )}
+          <p className="text-muted-foreground mt-1">
+            Kamu sudah mengerjakan {results.length} soal di bab ini.
+          </p>
+          <dl className="mt-5 grid w-full grid-cols-2 gap-2.5">
+            {[
+              ['Ketemu sendiri', found],
+              ['Perbaikan betul', fixed],
+            ].map(([label, n]) => (
+              <div
+                key={label}
+                className="border-border flex flex-col-reverse rounded-[20px] border p-4"
+              >
+                <dt className="text-muted-foreground text-sm">{label}</dt>
+                <dd className="text-xl font-bold">
+                  {n} dari {results.length}
+                </dd>
+              </div>
+            ))}
+          </dl>
           <p className="text-muted-foreground mt-5 text-sm">
             Prototipe: hasil ini belum disimpan ke riwayatmu.
           </p>

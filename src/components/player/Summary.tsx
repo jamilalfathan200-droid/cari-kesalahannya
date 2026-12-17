@@ -25,26 +25,39 @@ function Line({ ok, children }: { ok: boolean; children: string }) {
 /** Summary step: what the mistake was, its rule, the explanation, and how the student did. */
 export function Summary({
   result,
+  hasFix,
   mistake,
   explanation,
 }: {
   result: PlayResult
+  /** Order and multiple-choice items have no separate fix step. */
+  hasFix: boolean
   mistake?: MistakeInfo
   explanation: string
 }) {
   return (
     <div className="flex flex-col gap-5">
       <ul className="flex flex-col gap-2" aria-label="Hasilmu">
-        <Line ok={result.found_mistake}>
-          {result.found_mistake
-            ? 'Kamu menemukan kesalahannya sendiri.'
-            : 'Kesalahannya ditunjukkan setelah 3 kali salah ketuk.'}
-        </Line>
-        <Line ok={result.fix_correct}>
-          {result.fix_correct
-            ? 'Perbaikanmu betul.'
-            : 'Perbaikanmu belum tepat.'}
-        </Line>
+        {hasFix ? (
+          <>
+            <Line ok={result.found_mistake}>
+              {result.found_mistake
+                ? 'Kamu menemukan kesalahannya sendiri.'
+                : 'Kesalahannya ditunjukkan setelah 3 kali salah ketuk.'}
+            </Line>
+            <Line ok={result.fix_correct}>
+              {result.fix_correct
+                ? 'Perbaikanmu betul.'
+                : 'Perbaikanmu belum tepat.'}
+            </Line>
+          </>
+        ) : (
+          <Line ok={result.found_mistake}>
+            {result.found_mistake
+              ? 'Kamu menjawab dengan benar.'
+              : 'Jawaban yang benar ditunjukkan setelah 3 kali mencoba.'}
+          </Line>
+        )}
         {result.final_correct !== null && (
           <Line ok={result.final_correct}>
             {result.final_correct

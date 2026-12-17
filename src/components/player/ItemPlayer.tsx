@@ -1,5 +1,5 @@
-import { HourglassMediumIcon, StairsIcon } from '@phosphor-icons/react'
-import { useEffect, useId, useReducer, useRef } from 'react'
+import { StairsIcon } from '@phosphor-icons/react'
+import { useEffect, useId, useReducer, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import { NextButton } from '@/components/patterns/NextButton'
 import { Button } from '@/components/ui/button'
@@ -7,6 +7,7 @@ import type { PlayableItem, SubjectSlug } from '@/types/domain'
 import { HintBox, ResultNote } from './Feedback'
 import { AnswerForm, FixPanel } from './FixPanel'
 import {
+  hasFixStep,
   initialState,
   reducer,
   resultOf,
@@ -15,10 +16,10 @@ import {
   type PlayResult,
 } from './machine'
 import { MathText } from './MathText'
+import { OrderCards, StaticOrder } from './OrderCards'
 import { SegmentCards } from './SegmentCards'
+import { shuffle } from './shuffle'
 import { Summary, type MistakeInfo } from './Summary'
-
-const TAP_TYPES = ['step_error', 'sentence_error', 'code_error']
 
 type ItemPlayerProps = {
   item: PlayableItem
@@ -49,12 +50,18 @@ export function ItemPlayer({
   )
   const id = useId()
   const hints = useRef<HTMLDivElement>(null)
+  const [options] = useState(() => shuffle(item.fix_options ?? []))
+  const [order, setOrder] = useState(() => item.segments.map((_, i) => i))
+  const isOrder = item.item_type === 'order_error'
+  const isChoice = item.item_type === 'multiple_choice'
+  const withFix = hasFixStep(item)
 
   // Move focus to the newest step so keyboard and screen reader users follow along.
   const target =
     state.phase === 'find'
       ? null
-      : state.phase === 'fix' && state.found === false
+      : state.found === false &&
+          (state.phase === 'fix' || state.phase === 'review')
         ? 'reveal'
         : state.phase
   useEffect(() => {
@@ -86,26 +93,6 @@ export function ItemPlayer({
     </h2>
   )
 
-  if (!TAP_TYPES.includes(item.item_type)) {
-    return (
-      <div className="flex flex-col items-center py-8 text-center">
-        <span
-          aria-hidden="true"
-          className="bg-primary/10 text-primary grid size-12 place-items-center rounded-full"
-        >
-          <HourglassMediumIcon className="size-6" />
-        </span>
-        <h2 className="mt-4 text-lg font-semibold">
-          Jenis soal ini belum bisa dimainkan
-        </h2>
-        <p className="text-muted-foreground mt-1">
-          Soal urutan dan pilihan ganda dibuat di T-08.
-        </p>
-        <NextButton onClick={onNext}>Lewati soal ini</NextButton>
-      </div>
-    )
-  }
-
   if (state.phase === 'summary') {
     return (
       <section aria-labelledby={`${id}-summary`}>
@@ -113,6 +100,7 @@ export function ItemPlayer({
         <div className="mt-3">
           <Summary
             result={resultOf(item, state)}
+            hasFix={withFix}
             mistake={mistake}
             explanation={item.explanation}
           />
@@ -122,7 +110,24 @@ export function ItemPlayer({
     )
   }
 
-  const marked = state.found === null ? null : item.wrong_index
+  const looking = state.phase === 'find'
+  const marked =
+    state.found === null
+      ? null
+      : isChoice
+        ? options.indexOf(item.correct_segment ?? '')
+        : item.wrong_index
+  const instruction = looking
+    ? isOrder
+      ? 'Susun kartu ke urutan yang benar. Tekan lama lalu seret, atau pakai tombol panah.'
+      : isChoice
+        ? 'Pilih jawaban yang benar.'
+        : 'Ketuk bagian yang salah.'
+    : isOrder
+      ? 'Urutan yang benar:'
+      : isChoice
+        ? 'Pilihan jawaban:'
+        : 'Jawaban yang diperiksa:'
   return (
     <div className="flex flex-col gap-6">
       <section aria-labelledby={`${id}-find`}>
@@ -133,31 +138,62 @@ export function ItemPlayer({
           id={`${id}-find`}
           className="text-muted-foreground mt-1 mb-3 text-base font-normal"
         >
-          {state.phase === 'find'
-            ? 'Ketuk bagian yang salah.'
-            : 'Jawaban yang diperiksa:'}
+          {instruction}
         </h2>
-        <SegmentCards
-          itemType={item.item_type}
-          segments={item.segments}
-          onTap={
-            state.phase === 'find'
-              ? (index) => dispatch({ type: 'tap', index })
-              : undefined
-          }
-          tapped={state.tapped}
-          marked={marked}
-          found={state.found}
-        />
+        {isOrder ? (
+          looking ? (
+            <>
+              <OrderCards
+                segments={item.segments}
+                order={order}
+                onChange={setOrder}
+              />
+              <Button
+                className="mt-4 w-full"
+                onClick={() => dispatch({ type: 'order', order })}
+              >
+                Periksa urutan
+              </Button>
+            </>
+          ) : (
+            <StaticOrder
+              segments={item.segments}
+              order={item.correct_order ?? order}
+            />
+          )
+        ) : (
+          <SegmentCards
+            itemType={item.item_type}
+            segments={isChoice ? options : item.segments}
+            onTap={
+              looking
+                ? (index) =>
+                    dispatch(
+                      isChoice
+                        ? { type: 'pick', index, option: options[index] }
+                        : { type: 'tap', index },
+                    )
+                : undefined
+            }
+            tapped={state.tapped}
+            marked={marked}
+            found={state.found}
+          />
+        )}
         <div
           ref={hints}
           aria-live="polite"
           className="flex flex-col gap-2.5 pt-3 empty:pt-0"
         >
-          {state.phase === 'find' && state.wrongTaps >= 1 && (
+          {looking && isOrder && state.wrongTaps >= 1 && (
+            <ResultNote correct={false}>
+              Urutannya belum benar. Coba susun lagi.
+            </ResultNote>
+          )}
+          {looking && state.wrongTaps >= 1 && (
             <HintBox title="Petunjuk 1" text={item.hint_1} />
           )}
-          {state.phase === 'find' && state.wrongTaps >= 2 && (
+          {looking && state.wrongTaps >= 2 && (
             <HintBox title="Petunjuk 2" text={item.hint_2} />
           )}
         </div>
@@ -185,7 +221,19 @@ export function ItemPlayer({
         </section>
       )}
 
-      {state.phase !== 'find' && (
+      {!withFix && !looking && state.found && (
+        <div
+          id={`${id}-review`}
+          tabIndex={-1}
+          className="scroll-mt-4 outline-none"
+        >
+          <ResultNote correct>
+            {isOrder ? 'Urutannya sudah benar.' : 'Pilihanmu tepat.'}
+          </ResultNote>
+        </div>
+      )}
+
+      {withFix && !looking && (
         <section aria-labelledby={`${id}-fix`}>
           {heading('fix', 'Perbaiki bagian ini')}
           <div className="mt-3">
@@ -229,9 +277,10 @@ export function ItemPlayer({
       )}
 
       {((state.phase === 'fix' && state.fix) ||
+        state.phase === 'review' ||
         (state.phase === 'final' && state.final)) && (
         <NextButton onClick={() => dispatch({ type: 'continue' })}>
-          {state.phase === 'fix' && item.final_answer
+          {state.phase !== 'final' && item.final_answer
             ? 'Isi jawaban akhir'
             : 'Lihat ringkasan'}
         </NextButton>

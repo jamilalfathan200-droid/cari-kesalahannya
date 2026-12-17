@@ -3,14 +3,15 @@ import type { PlayableItem, SubjectSlug } from '@/types/domain'
 
 // ItemPlayer flow (TECH-PLAN 2.4) as a pure reducer, so it is unit-tested without React.
 
-export type Phase = 'find' | 'fix' | 'final' | 'summary'
+/** `review` replaces `fix` for order and multiple-choice items: their answer is the fix. */
+export type Phase = 'find' | 'fix' | 'review' | 'final' | 'summary'
 
 export type Checked = { answer: string; correct: boolean }
 
 export type PlayerState = {
   phase: Phase
   wrongTaps: number
-  /** Wrong segments tapped, in tap order (a segment can repeat). */
+  /** Wrong segments or options tapped, in tap order (one can repeat). */
   tapped: number[]
   /** true = found by the student, false = shown after the 3rd wrong tap. */
   found: boolean | null
@@ -20,6 +21,8 @@ export type PlayerState = {
 
 export type PlayerAction =
   | { type: 'tap'; index: number }
+  | { type: 'pick'; index: number; option: string }
+  | { type: 'order'; order: number[] }
   | { type: 'checkFix'; answer: string }
   | { type: 'checkFinal'; answer: string }
   | { type: 'continue' }
@@ -47,24 +50,56 @@ type Ctx = { item: PlayableItem; subject: SubjectSlug }
 const afterFix = (item: PlayableItem): Phase =>
   item.final_answer ? 'final' : 'summary'
 
+/** Tap types fix the found segment; order and multiple-choice items do not. */
+export const hasFixStep = (item: Pick<PlayableItem, 'item_type'>) =>
+  item.item_type === 'step_error' ||
+  item.item_type === 'sentence_error' ||
+  item.item_type === 'code_error'
+
+function attempt(
+  item: PlayableItem,
+  state: PlayerState,
+  correct: boolean,
+  mark?: number,
+): PlayerState {
+  const next: Phase = hasFixStep(item) ? 'fix' : 'review'
+  if (correct) return { ...state, found: true, phase: next }
+  const wrongTaps = state.wrongTaps + 1
+  return {
+    ...state,
+    wrongTaps,
+    tapped: mark === undefined ? state.tapped : [...state.tapped, mark],
+    ...(wrongTaps >= MAX_WRONG_TAPS && { found: false, phase: next }),
+  }
+}
+
 export function reducer(
   { item, subject }: Ctx,
   state: PlayerState,
   action: PlayerAction,
 ): PlayerState {
   switch (action.type) {
-    case 'tap': {
-      if (state.phase !== 'find') return state
-      if (action.index === item.wrong_index)
-        return { ...state, found: true, phase: 'fix' }
-      const wrongTaps = state.wrongTaps + 1
-      return {
-        ...state,
-        wrongTaps,
-        tapped: [...state.tapped, action.index],
-        ...(wrongTaps >= MAX_WRONG_TAPS && { found: false, phase: 'fix' }),
-      }
-    }
+    case 'tap':
+      if (state.phase !== 'find' || !hasFixStep(item)) return state
+      return attempt(
+        item,
+        state,
+        action.index === item.wrong_index,
+        action.index,
+      )
+    case 'pick':
+      if (state.phase !== 'find' || item.item_type !== 'multiple_choice')
+        return state
+      return attempt(
+        item,
+        state,
+        check(item, action.option, subject).correct,
+        action.index,
+      )
+    case 'order':
+      if (state.phase !== 'find' || item.item_type !== 'order_error')
+        return state
+      return attempt(item, state, check(item, action.order, subject).correct)
     case 'checkFix': {
       if (state.phase !== 'fix' || state.fix || !action.answer.trim())
         return state
@@ -78,7 +113,7 @@ export function reducer(
       return { ...state, final: { answer: action.answer, correct } }
     }
     case 'continue':
-      if (state.phase === 'fix' && state.fix)
+      if ((state.phase === 'fix' && state.fix) || state.phase === 'review')
         return { ...state, phase: afterFix(item) }
       if (state.phase === 'final' && state.final)
         return { ...state, phase: 'summary' }
@@ -90,7 +125,10 @@ export function resultOf(item: PlayableItem, state: PlayerState): PlayResult {
   return {
     found_mistake: state.found === true,
     wrong_taps: state.wrongTaps,
-    fix_correct: state.fix?.correct ?? false,
+    // Without a fix step, the student's own arrangement or pick is the fix.
+    fix_correct: hasFixStep(item)
+      ? (state.fix?.correct ?? false)
+      : state.found === true,
     final_correct: item.final_answer ? (state.final?.correct ?? false) : null,
   }
 }

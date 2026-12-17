@@ -11,6 +11,7 @@ const unitLabel: Partial<Record<ItemType, string>> = {
   step_error: 'Langkah',
   sentence_error: 'Kalimat',
   code_error: 'Baris',
+  multiple_choice: 'Pilihan',
 }
 
 type SegmentCardsProps = {
@@ -33,6 +34,7 @@ export function SegmentCards({
   found,
 }: SegmentCardsProps) {
   const unit = unitLabel[itemType] ?? 'Bagian'
+  const isChoice = itemType === 'multiple_choice'
   const isCode = itemType === 'code_error'
   const last = tapped[tapped.length - 1]
 
@@ -86,13 +88,22 @@ export function SegmentCards({
                     weight="fill"
                     className="animate-in zoom-in-50 size-4 duration-150"
                   />
-                  Ketemu!
+                  {isChoice ? 'Betul!' : 'Ketemu!'}
                 </span>
               )}
               {isMarked && found === false && (
                 <span className="text-hint-foreground mt-1 flex items-center gap-1 text-sm font-semibold">
-                  <MagnifyingGlassIcon aria-hidden="true" className="size-4" />
-                  Ini bagian yang salah
+                  {isChoice ? (
+                    <CheckCircleIcon aria-hidden="true" className="size-4" />
+                  ) : (
+                    <MagnifyingGlassIcon
+                      aria-hidden="true"
+                      className="size-4"
+                    />
+                  )}
+                  {isChoice
+                    ? 'Ini jawaban yang benar'
+                    : 'Ini bagian yang salah'}
                 </span>
               )}
             </span>
