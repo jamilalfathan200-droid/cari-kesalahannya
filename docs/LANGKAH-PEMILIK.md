@@ -71,6 +71,7 @@ Tanpa langkah ini, Supabase hanya mengirim email masuk ke anggota tim project, d
 
 1. Buka https://console.cloud.google.com → pilih project `cari-kesalahannya` (sama dengan langkah 2).
 2. **APIs & Services → OAuth consent screen**: tipe **External**, nama app `carikes`, email Anda, simpan.
+   Lalu buka **Audience** → **Publish app** → **Confirm**. Kalau dilewati, status app tetap "Testing" dan hanya akun yang didaftarkan sebagai test user yang bisa masuk dengan Google.
 3. **Credentials → Create credentials → OAuth client ID → Web application**. Di **Authorized redirect URIs**, tempel *Callback URL* dari Supabase (**Authentication → Sign In / Providers → Google**).
 4. Salin **Client ID** dan **Client secret** ke Supabase **Authentication → Sign In / Providers → Google** → aktifkan → simpan.
 5. Supabase → **Authentication → URL Configuration**:
