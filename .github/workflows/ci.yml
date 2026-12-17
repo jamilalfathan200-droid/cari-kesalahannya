@@ -19,3 +19,15 @@ jobs:
       - run: npm run format:check
       - run: npm test
       - run: npm run build
+
+  database:
+    runs-on: ubuntu-latest
+    env:
+      DB: postgresql://postgres:postgres@127.0.0.1:54322/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with:
+          version: 3.6.0
+      - run: supabase db start
+      - run: for f in supabase/tests/*.sql; do psql "$DB" -v ON_ERROR_STOP=1 -q -f "$f"; done
