@@ -41,6 +41,15 @@ jobs:
         uses: supabase/setup-cli@v1
         with:
           version: 3.6.0
+      - name: Show the projects this token can open
+        if: steps.ready.outputs.ok == 'true'
+        # A wrong token/ref pair only says "Not Found"; this names the mismatch.
+        # The ref secret is masked as *** wherever it appears.
+        run: |
+          ref="$SUPABASE_PROJECT_REF"
+          echo "Project ref secret: ${#ref} characters (a ref has 20)."
+          case "$ref" in *[!a-z]*) echo "::warning::The ref secret holds more than lowercase letters (spaces, a URL or a new line?)." ;; esac
+          supabase projects list
       - if: steps.ready.outputs.ok == 'true'
         run: supabase link --project-ref "$SUPABASE_PROJECT_REF"
       - if: steps.ready.outputs.ok == 'true'
