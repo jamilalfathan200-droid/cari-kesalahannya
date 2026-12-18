@@ -56,7 +56,7 @@ Token ini mengizinkan GitHub memasang database dan fungsi ke Supabase secara oto
 3. Buka link nomor 1 lagi. **Name**: `SUPABASE_DB_PASSWORD`, **Secret**: kata sandi database dari 1A. **Add secret**.
 4. Buka link nomor 1 lagi. **Name**: `SUPABASE_PROJECT_REF`, **Secret**: project ref dari 1B. **Add secret**.
 
-Nama harus persis sama, huruf besar semua, dengan garis bawah.
+Nama harus persis sama, huruf besar semua, dengan garis bawah. Simpan di tab **Secrets** bagian **Repository secrets**, bukan di tab **Variables** dan bukan di **Environment secrets**.
 
 **Cek:** di https://github.com/jamilalfathan200-droid/cari-kesalahannya/settings/secrets/actions, bagian **Repository secrets** berisi tiga nama itu.
 
@@ -64,7 +64,7 @@ Nama harus persis sama, huruf besar semua, dengan garis bawah.
 
 1. Buka https://github.com/jamilalfathan200-droid/cari-kesalahannya/actions/workflows/db.yml
 2. Di kanan atas daftar ada tombol abu-abu **Run workflow** → tekan → muncul kotak kecil → tekan tombol hijau **Run workflow**.
-3. Tunggu sekitar 1–3 menit. Muat ulang halaman. Baris paling atas harus bertanda centang hijau. Kalau tanda silang merah, kirim screenshot ke Claude Code.
+3. Tunggu sekitar 1–3 menit. Muat ulang halaman. Baris paling atas harus bertanda centang hijau. Kalau tanda silang merah, klik baris itu: biasanya tertulis rahasia mana yang belum ada (ulangi 1D). Kalau pesannya lain, kirim screenshot ke Claude Code.
 4. Buka https://github.com/jamilalfathan200-droid/cari-kesalahannya/actions/workflows/functions.yml dan ulangi nomor 2–3.
 
 **Cek:**
@@ -148,7 +148,7 @@ Langkah ini menyambungkan app ke database dari langkah 1. Setelah ini app tidak 
 Admin bisa memeriksa dan menyetujui soal. Anda harus sudah masuk ke app sekali (langkah 3).
 
 1. Buka https://supabase.com/dashboard/project/_/sql/new. Muncul kotak kosong untuk mengetik.
-2. Tempel baris ini. Ganti `email-anda@contoh.com` dengan email Google yang Anda pakai di app, tetap di dalam tanda kutip:
+2. Tempel baris ini. Hapus seluruh tulisan `email-anda@contoh.com` (termasuk kata `email-` di depannya), lalu ketik email Google yang Anda pakai di app. Tanda kutip `'` di kiri dan kanannya jangan dihapus:
    ```sql
    update profiles set role = 'admin' where id = (select id from auth.users where email = 'email-anda@contoh.com');
    ```

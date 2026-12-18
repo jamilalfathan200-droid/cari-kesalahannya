@@ -33,6 +33,13 @@ jobs:
             echo "ok=true" >> "$GITHUB_OUTPUT"
           else
             echo "::notice::Supabase secrets are not set yet; nothing was deployed."
+            # A manual run means the owner expects a result: fail and name what is missing.
+            if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+              for n in SUPABASE_ACCESS_TOKEN SUPABASE_DB_PASSWORD SUPABASE_PROJECT_REF; do
+                [ -n "${!n}" ] || echo "::error::Repository secret $n is missing (Settings > Secrets and variables > Actions > Repository secrets)."
+              done
+              exit 1
+            fi
           fi
       - if: steps.ready.outputs.ok == 'true'
         uses: actions/checkout@v4
