@@ -46,7 +46,7 @@ Ketiganya bukan rahasia, tapi tetap simpan rapi. Dipakai di 1D dan langkah 3.
 Token ini mengizinkan GitHub memasang database dan fungsi ke Supabase secara otomatis.
 
 1. Buka https://supabase.com/dashboard/account/tokens
-2. Tekan **Generate new token**. Nama: `github-carikes`. Kalau diminta masa berlaku, pilih yang paling lama atau **Never**.
+2. Tekan **Generate new token**. Nama: `github-carikes`. Kalau diminta masa berlaku, pilih yang paling lama atau **Never**. Kalau ada pilihan izin (permissions), pilih akses penuh, atau minimal centang izin **write** untuk database dan **Edge Functions**.
 3. Tekan **Generate token**. Token tampil **sekali saja**. Salin ke catatan pribadi sekarang.
 
 ### 1D. Simpan 3 rahasia di GitHub
