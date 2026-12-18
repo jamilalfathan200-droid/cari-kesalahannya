@@ -60,9 +60,9 @@ grant execute on function pg_temp.as_user(text), pg_temp.expect(boolean, text), 
 -- Anonymous visitors read nothing.
 set local role anon;
 select pg_temp.as_user(null);
-select pg_temp.expect((select count(*) from public.subjects) = 0, 'anon reads no subjects');
-select pg_temp.expect((select count(*) from public.items) = 0, 'anon reads no items');
-select pg_temp.expect((select count(*) from public.profiles) = 0, 'anon reads no profiles');
+select pg_temp.denied('select count(*) from public.subjects', 'anon reads no subjects');
+select pg_temp.denied('select count(*) from public.items', 'anon reads no items');
+select pg_temp.denied('select count(*) from public.profiles', 'anon reads no profiles');
 
 -- Student A.
 set local role authenticated;
