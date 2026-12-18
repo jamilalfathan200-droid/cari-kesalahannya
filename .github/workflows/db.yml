@@ -53,4 +53,4 @@ jobs:
       - if: steps.ready.outputs.ok == 'true'
         run: supabase link --project-ref "$SUPABASE_PROJECT_REF"
       - if: steps.ready.outputs.ok == 'true'
-        run: supabase db push --include-seed --yes
+        run: supabase db push --remote --password "$SUPABASE_DB_PASSWORD" --include-seed --yes
