@@ -43,6 +43,7 @@ Deno.serve(
       .select('id, status, subject_id, subjects(slug, name)')
       .eq('id', session_id)
       .eq('user_id', user.id)
+      .eq('mode', 'check')
       .maybeSingle()
     if (!session || session.status !== 'confirming') throw badRequest()
     const { id: sessionId, subject_id: subjectId } = session

@@ -77,8 +77,8 @@ test('Foto PR dengan AI tiruan: petunjuk, batas harian dan bulanan, draf admin',
     .waitFor()
   expectEq(
     'reading shown',
-    await page.getByLabel('Soal').inputValue(),
-    'Tentukan nilai x dari 2x + 5 = 13.',
+    await page.getByText('Tentukan nilai x dari 2x + 5 = 13.').count(),
+    1,
   )
   expectEq(
     'session row',

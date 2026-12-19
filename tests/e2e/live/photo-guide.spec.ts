@@ -1,0 +1,160 @@
+import { expect, test } from '@playwright/test'
+import { OUT, harness } from '../support/harness.ts'
+import { FAKE, LIVE as BASE, onboard, signIn, sql } from '../support/live.ts'
+
+// T-37/T-38: papan soal with a careful re-read, then guide mode step by step.
+const { problems, log, audit } = harness()
+const expectEq = (label, got, want) => {
+  if (JSON.stringify(got) !== JSON.stringify(want))
+    problems.push(
+      `${label}: got ${JSON.stringify(got)} want ${JSON.stringify(want)}`,
+    )
+  else log('ok  ', label)
+}
+const EMAIL = `t38-${Date.now()}@example.com`
+const uid = () => sql(`select id from auth.users where email='${EMAIL}'`)
+
+test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tetap rahasia', async ({
+  browser,
+}) => {
+  const ctx = await browser.newContext({
+    viewport: { width: 360, height: 740 },
+    deviceScaleFactor: 1,
+  })
+  const page = await ctx.newPage()
+  page.on('pageerror', (e) => problems.push('pageerror: ' + e.message))
+  const received = []
+  page.on('response', async (r) => {
+    if (!r.url().includes(':54321')) return
+    try {
+      received.push(await r.text())
+    } catch {}
+  })
+  const seen = (s) => received.some((b) => b.includes(s))
+
+  await signIn(page, EMAIL)
+  await onboard(page)
+  await fetch(FAKE + '/mode', {
+    method: 'POST',
+    body: JSON.stringify({ mode: 'school' }),
+  })
+  const photo = `${OUT}/t38-photo.jpg`
+  await page.screenshot({ path: photo, type: 'jpeg' })
+  await page.goto(BASE + '/foto')
+  await page.getByText('Matematika', { exact: true }).click()
+  await page.getByText('Bimbing aku mengerjakan').click()
+  await page.getByText('Potret soalnya saja.', { exact: false }).waitFor()
+  await page.locator('input[type=file]:not([capture])').setInputFiles(photo)
+  await page.getByRole('button', { name: 'Kirim foto' }).click()
+  await page.waitForURL(/\/foto\/[0-9a-f-]{36}$/, { timeout: 30000 })
+  const sid = page.url().split('/').pop()
+
+  // Papan soal: the typed exponent shows as a superscript.
+  await page.getByText('Papan soal').waitFor()
+  expectEq(
+    'exponent raised',
+    await page.locator('main sup').first().innerText(),
+    'x+3',
+  )
+  expectEq(
+    'mode stored',
+    sql(`select mode from photo_sessions where id='${sid}'`),
+    'guide',
+  )
+  expectEq(
+    'no answer lines in guide mode',
+    await page.getByText('Jawabanmu').count(),
+    0,
+  )
+  await page.screenshot({ path: `${OUT}/t37-board.png`, fullPage: true })
+  await audit(page, 'papan soal')
+
+  // Careful re-read: twice, then the button is spent; the daily photo count stays 1.
+  await page.getByRole('button', { name: 'Baca ulang lebih teliti' }).click()
+  await page.getByText(/BACA-ULANG/).waitFor({ timeout: 30000 })
+  await page.getByRole('button', { name: 'Baca ulang lebih teliti' }).click()
+  await page
+    .getByRole('button', { name: 'Jatah baca ulang habis' })
+    .waitFor({ timeout: 30000 })
+  expectEq(
+    'usage: one photo, two re-reads',
+    sql(
+      `select string_agg(function_name||'='||n, ',' order by function_name) from (select function_name, count(*) n from ai_usage where user_id='${uid()}' group by 1) x`,
+    ),
+    'read-photo=1,read-photo-retry=2',
+  )
+
+  // Type the question, confirm, start without the overview.
+  await page.getByRole('button', { name: 'Ketik sendiri' }).click()
+  await page.getByLabel('Soal').fill('Tentukan nilai x dari 2^(x+3) = 32.')
+  await page.getByRole('button', { name: 'Soal sudah benar' }).click()
+  await page.getByRole('heading', { name: 'Mau mulai dari mana?' }).waitFor()
+  await audit(page, 'guide start')
+  await page.getByRole('button', { name: 'Langsung mulai' }).click()
+  await page
+    .getByRole('heading', { name: 'Langkah 1' })
+    .waitFor({ timeout: 30000 })
+  await page.getByText('Ubah 32 menjadi 2 pangkat berapa.').waitFor()
+  expectEq('overview hidden until asked', seen('RENCANA'), false)
+  expectEq('formula hidden until asked', seen('RUMUS-1'), false)
+  expectEq(
+    'step answers never sent',
+    seen('2^5') || seen('Samakan pangkatnya'),
+    false,
+  )
+  await page.screenshot({ path: `${OUT}/t38-step1.png`, fullPage: true })
+  await audit(page, 'guide step 1')
+
+  // Wrong answer (AI says no), then the formula, then a right answer checked locally.
+  await page.getByLabel('Jawaban langkah 1').fill('33')
+  await page.getByRole('button', { name: 'Periksa jawaban' }).click()
+  await page.getByText('Coba lagi, atau buka rumus langkah ini.').waitFor()
+  await page
+    .getByRole('button', { name: 'Tunjukkan rumus langkah ini' })
+    .click()
+  await page.getByText(/RUMUS-1/).waitFor()
+  await page.getByLabel('Jawaban langkah 1').fill('32')
+  await page.getByRole('button', { name: 'Periksa jawaban' }).click()
+  await page.getByRole('heading', { name: 'Langkah 2' }).waitFor()
+  await page.getByText('Jawabanmu: 32').waitFor()
+
+  // Overview on request.
+  await page.getByRole('button', { name: 'Paparkan rumus soalnya' }).click()
+  await page.getByText(/RENCANA/).waitFor()
+
+  // Step 2: the answer can be shown only after the formula and 3 tries.
+  for (let i = 0; i < 3; i++) {
+    await page.getByLabel('Jawaban langkah 2').fill(`x = ${9 + i}`)
+    await page.getByRole('button', { name: 'Periksa jawaban' }).click()
+    await expect
+      .poll(() =>
+        sql(`select revealed->>'tries' from photo_sessions where id='${sid}'`),
+      )
+      .toBe(String(i + 1))
+  }
+  expectEq(
+    'no show button before the formula',
+    await page
+      .getByRole('button', { name: 'Tunjukkan jawaban langkah ini' })
+      .count(),
+    0,
+  )
+  expectEq('final answer still hidden', seen('x = 2'), false)
+  await page
+    .getByRole('button', { name: 'Tunjukkan rumus langkah ini' })
+    .click()
+  await page
+    .getByRole('button', { name: 'Tunjukkan jawaban langkah ini' })
+    .click()
+  await page.getByText('Kamu menyelesaikan soal ini!').waitFor()
+  await page.getByText('Jawabannya: x = 2').waitFor()
+  expectEq(
+    'session solved',
+    sql(`select status from photo_sessions where id='${sid}'`),
+    'solved',
+  )
+  await page.screenshot({ path: `${OUT}/t38-done.png`, fullPage: true })
+  await audit(page, 'guide done')
+
+  expect(problems).toEqual([])
+})

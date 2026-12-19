@@ -41,8 +41,14 @@ export async function invoke<T>(name: string, body: object): Promise<T> {
 
 // ---- Photo tutoring ----
 
+export type PhotoMode = 'check' | 'guide'
+
 /** Uploads the compressed photo to the student's own folder, then lets the AI read it. Returns the session id. */
-export async function startPhotoSession(subjectSlug: string, photo: Blob) {
+export async function startPhotoSession(
+  subjectSlug: string,
+  photo: Blob,
+  mode: PhotoMode = 'check',
+) {
   const db = await supabase()
   const id = crypto.randomUUID()
   const path = `${currentUserId()}/${id}.jpg`
@@ -53,6 +59,7 @@ export async function startPhotoSession(subjectSlug: string, photo: Blob) {
   await invoke('read-photo', {
     subject_id: dbId(`sub-${subjectSlug}`),
     image_path: path,
+    mode,
   })
   return id
 }
@@ -66,12 +73,22 @@ export type Revealed = {
   wrong_after_3?: number
   solved?: string
   final_answer?: string | null
+  /** Careful re-reads used (T-37). */
+  rereads?: number
+  // Guide mode (T-38).
+  overview?: string
+  step?: number
+  tasks?: string[]
+  formulas?: (string | null)[]
+  answers?: string[]
+  shown?: number[]
 }
 
 export type PhotoSession = {
   id: string
   subject_id: string
   status: string
+  mode: PhotoMode
   transcription: {
     question?: string
     segments?: string[]
@@ -90,7 +107,7 @@ export function usePhotoSession(id: string): Loaded<PhotoSession | null> {
     const { data, error } = await db
       .from('photo_sessions')
       .select(
-        'id, subject_id, status, transcription, confirmed_segments, hint_level, needs_review, revealed',
+        'id, subject_id, status, mode, transcription, confirmed_segments, hint_level, needs_review, revealed',
       )
       .eq('id', id)
       .maybeSingle()
@@ -114,6 +131,26 @@ export const checkWork = (id: string, question: string, segments: string[]) =>
       session_id: id,
       question,
       confirmed_segments: segments,
+    }),
+  )
+
+/** Asks the AI to read the same photo again, more carefully (T-37). */
+export const rereadPhoto = (id: string) =>
+  after(id, invoke('read-photo', { session_id: id, reread: true }))
+
+/** Guide mode (T-38): plan the steps, open formulas, check a step's answer. */
+export const guideStep = (
+  id: string,
+  body:
+    | { action: 'start'; question: string; overview: boolean }
+    | { action: 'overview' | 'formula' | 'show' }
+    | { action: 'answer'; answer: string },
+) =>
+  after(
+    id,
+    invoke<{ ok: true; is_correct?: boolean }>('guide-step', {
+      session_id: id,
+      ...body,
     }),
   )
 

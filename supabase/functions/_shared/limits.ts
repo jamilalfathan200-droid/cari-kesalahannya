@@ -7,6 +7,7 @@ import { HttpError } from './cors.ts'
 export const DAILY_LIMITS: Record<string, number> = {
   'read-photo': 5,
   'stepping-stones': 3,
+  'guide-plan': 5,
   'draft-items': 50,
 }
 
@@ -15,6 +16,7 @@ const dailyMessages: Record<string, string> = {
     'Jatah foto hari ini sudah habis. Coba latihan dari bank soal dulu, ya!',
   'stepping-stones':
     'Jatah soal batu loncatan hari ini sudah habis. Coba lagi besok, ya!',
+  'guide-plan': 'Jatah bimbingan hari ini sudah habis. Coba lagi besok, ya!',
   'draft-items': 'Batas draf AI hari ini sudah tercapai. Lanjutkan besok.',
 }
 

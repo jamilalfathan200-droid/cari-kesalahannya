@@ -1,8 +1,14 @@
 import {
+  ArrowClockwiseIcon,
+  BookOpenTextIcon,
   CameraIcon,
   CheckCircleIcon,
+  EyeIcon,
+  PencilSimpleIcon,
   ImageBrokenIcon,
+  LightbulbIcon,
   MagnifyingGlassIcon,
+  PlayIcon,
   PlusIcon,
   StairsIcon,
   TrashIcon,
@@ -37,7 +43,9 @@ import {
   AiError,
   checkStep,
   checkWork,
+  guideStep,
   nextHint,
+  rereadPhoto,
   usePhotoSession,
   type PhotoSession,
   type ReportRef,
@@ -293,9 +301,27 @@ function LiveSteps({
       </EmptyState>
     )
   }
+  const reread = {
+    left: MAX_REREADS - (r.rereads ?? 0),
+    run: () => rereadPhoto(row.id),
+  }
+  if (row.status === 'confirming' && row.mode === 'guide') {
+    return (
+      <GuideIntro
+        key={r.rereads ?? 0}
+        row={row}
+        itemType={itemType}
+        report={report}
+        reread={reread}
+      />
+    )
+  }
+  if (row.mode === 'guide') return <Guide row={row} report={report} />
   if (row.status === 'confirming') {
     return (
       <Confirm
+        key={r.rereads ?? 0}
+        reread={reread}
         question={row.transcription?.question ?? ''}
         segments={row.transcription?.segments ?? ['']}
         itemType={itemType}
@@ -332,6 +358,297 @@ function LiveSteps({
         onOpen: () => {},
       }}
     />
+  )
+}
+
+/** Same as read-photo's MAX_REREADS. */
+const MAX_REREADS = 2
+
+/** Guide mode before the plan: confirm the question, then pick how to start. */
+function GuideIntro({
+  row,
+  itemType,
+  report,
+  reread,
+}: {
+  row: PhotoSession
+  itemType: ItemType
+  report: ReportRef
+  reread: { left: number; run: () => Promise<unknown> }
+}) {
+  const [question, setQuestion] = useState<string | null>(null)
+  const [busy, setBusy] = useState<'overview' | 'direct' | null>(null)
+  const [error, setError] = useState('')
+  useStageFocus(question === null ? 'confirm' : 'start')
+
+  if (question === null) {
+    return (
+      <Confirm
+        guide
+        question={question ?? row.transcription?.question ?? ''}
+        segments={[]}
+        itemType={itemType}
+        report={report}
+        reread={reread}
+        onConfirm={(q) => setQuestion(q)}
+      />
+    )
+  }
+
+  async function start(overview: boolean) {
+    if (busy || question === null) return
+    setBusy(overview ? 'overview' : 'direct')
+    setError('')
+    try {
+      await guideStep(row.id, { action: 'start', question, overview })
+    } catch (e) {
+      setError(messageOf(e))
+      setBusy(null)
+    }
+  }
+
+  return (
+    <section aria-labelledby="sesi-start" className="flex flex-col gap-4">
+      <QuestionBoard question={question} />
+      <h2
+        id="sesi-start"
+        tabIndex={-1}
+        className="scroll-mt-4 text-lg font-semibold outline-none"
+      >
+        Mau mulai dari mana?
+      </h2>
+      <Button
+        size="lg"
+        disabled={busy !== null}
+        onClick={() => void start(true)}
+      >
+        <BookOpenTextIcon aria-hidden="true" />
+        {busy === 'overview'
+          ? 'Menyiapkan rumusnya...'
+          : 'Paparkan rumus soalnya'}
+      </Button>
+      <Button
+        size="lg"
+        variant="outline"
+        disabled={busy !== null}
+        onClick={() => void start(false)}
+      >
+        <PlayIcon aria-hidden="true" />
+        {busy === 'direct' ? 'Menyiapkan langkah 1...' : 'Langsung mulai'}
+      </Button>
+      <Button
+        variant="ghost"
+        disabled={busy !== null}
+        onClick={() => setQuestion(null)}
+      >
+        <PencilSimpleIcon aria-hidden="true" />
+        Ubah soal
+      </Button>
+      <div aria-live="polite">
+        {error && (
+          <div role="alert">
+            <FieldError id="sesi-start-error">{error}</FieldError>
+          </div>
+        )}
+      </div>
+    </section>
+  )
+}
+
+function QuestionBoard({ question }: { question: string }) {
+  return (
+    <div className="bg-card rounded-[20px] border p-4">
+      <h3 className="text-muted-foreground text-sm font-medium">Papan soal</h3>
+      <p className="mt-1 text-lg leading-relaxed break-words whitespace-pre-line">
+        <MathText text={question} pretty />
+      </p>
+    </div>
+  )
+}
+
+/** Guide mode (F-20): one task at a time; formulas on request; answers stay on the server. */
+function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
+  const r = row.revealed
+  const tasks = r.tasks ?? []
+  const answers = r.answers ?? []
+  const formulas = r.formulas ?? []
+  const step = r.step ?? 0
+  const tries = r.tries ?? 0
+  const done = row.status === 'solved'
+  const [busy, setBusy] = useState<string | null>(null)
+  const [error, setError] = useState('')
+  useStageFocus(done ? 'done' : `step-${step}`)
+
+  async function run(kind: string, call: () => Promise<unknown>) {
+    if (busy) return
+    setBusy(kind)
+    setError('')
+    try {
+      await call()
+    } catch (e) {
+      setError(messageOf(e))
+    } finally {
+      setBusy(null)
+    }
+  }
+
+  return (
+    <div className="flex flex-col gap-5">
+      <div className="flex flex-wrap items-center gap-2">
+        <AiBadge>Dibimbing oleh AI</AiBadge>
+        <span className="ml-auto">
+          <ReportButton what="bimbingan ini" target={report} />
+        </span>
+      </div>
+      <QuestionBoard question={r.question ?? ''} />
+      {r.overview ? (
+        <HintBox title="Rumus dan rencana" text={r.overview} pretty />
+      ) : (
+        !done && (
+          <Button
+            variant="outline"
+            disabled={busy !== null}
+            onClick={() =>
+              void run('overview', () =>
+                guideStep(row.id, { action: 'overview' }),
+              )
+            }
+          >
+            <BookOpenTextIcon aria-hidden="true" />
+            {busy === 'overview'
+              ? 'Membuka rumus...'
+              : 'Paparkan rumus soalnya'}
+          </Button>
+        )
+      )}
+
+      <ol className="flex flex-col gap-5">
+        {tasks.map((task, i) => {
+          const current = !done && i === step
+          return (
+            <li key={i} className="flex flex-col gap-2.5">
+              <h2
+                id={`sesi-step-${i}`}
+                tabIndex={-1}
+                className="scroll-mt-4 text-lg font-semibold outline-none"
+              >
+                Langkah {i + 1}
+              </h2>
+              <p>
+                <MathText text={task} pretty />
+              </p>
+              {formulas[i] && (
+                <HintBox
+                  title={`Rumus langkah ${i + 1}`}
+                  text={formulas[i]}
+                  pretty
+                />
+              )}
+              {i < answers.length && (
+                <p
+                  className={`flex items-center gap-2 font-semibold ${(r.shown ?? []).includes(i) ? 'text-muted-foreground' : 'text-success'}`}
+                >
+                  <CheckCircleIcon
+                    aria-hidden="true"
+                    weight="fill"
+                    className="size-5 shrink-0"
+                  />
+                  <span>
+                    {(r.shown ?? []).includes(i)
+                      ? 'Jawabannya: '
+                      : 'Jawabanmu: '}
+                    <MathText text={answers[i]} pretty />
+                  </span>
+                </p>
+              )}
+              {current && (
+                <>
+                  {!formulas[i] && (
+                    <Button
+                      variant="outline"
+                      disabled={busy !== null}
+                      onClick={() =>
+                        void run('formula', () =>
+                          guideStep(row.id, { action: 'formula' }),
+                        )
+                      }
+                    >
+                      <LightbulbIcon aria-hidden="true" />
+                      {busy === 'formula'
+                        ? 'Membuka rumus...'
+                        : 'Tunjukkan rumus langkah ini'}
+                    </Button>
+                  )}
+                  <AnswerForm
+                    key={i}
+                    label={`Jawaban langkah ${i + 1}`}
+                    busy={busy === 'answer'}
+                    onSubmit={(answer) =>
+                      void run('answer', () =>
+                        guideStep(row.id, { action: 'answer', answer }),
+                      )
+                    }
+                  />
+                  <div aria-live="polite">
+                    {error ? (
+                      <div role="alert">
+                        <FieldError id="sesi-guide-error">{error}</FieldError>
+                      </div>
+                    ) : (
+                      tries > 0 && (
+                        <ResultNote key={tries} correct={false}>
+                          {formulas[i]
+                            ? 'Coba pakai rumus di atas, lalu tulis lagi.'
+                            : 'Coba lagi, atau buka rumus langkah ini.'}
+                        </ResultNote>
+                      )
+                    )}
+                  </div>
+                  {formulas[i] && tries >= 3 && (
+                    <Button
+                      variant="ghost"
+                      disabled={busy !== null}
+                      onClick={() =>
+                        void run('show', () =>
+                          guideStep(row.id, { action: 'show' }),
+                        )
+                      }
+                    >
+                      Tunjukkan jawaban langkah ini
+                    </Button>
+                  )}
+                </>
+              )}
+            </li>
+          )
+        })}
+      </ol>
+
+      {done && (
+        <>
+          {(r.shown ?? []).includes(tasks.length - 1) ? (
+            <p className="bg-muted rounded-[20px] p-4">
+              Jawaban akhirnya:{' '}
+              <span className="font-semibold">
+                <MathText text={r.final_answer ?? ''} pretty />
+              </span>
+            </p>
+          ) : (
+            <ResultNote correct>
+              {r.final_answer && (
+                <>
+                  Jawaban akhirnya:{' '}
+                  <span className="font-semibold">
+                    <MathText text={r.final_answer} pretty />
+                  </span>
+                </>
+              )}
+            </ResultNote>
+          )}
+          <Done title="Kamu menyelesaikan soal ini!" />
+        </>
+      )}
+    </div>
   )
 }
 
@@ -535,24 +852,43 @@ function Confirm({
   segments: initialSegments,
   itemType,
   report,
+  guide = false,
+  reread,
   onConfirm,
 }: {
   question: string
   segments: string[]
   itemType: ItemType
   report?: ReportRef
+  /** Guide mode: the photo holds only the question, so there are no answer lines. */
+  guide?: boolean
+  /** Careful re-read (live mode); `left` re-reads remain. */
+  reread?: { left: number; run: () => Promise<unknown> }
   onConfirm: (question: string, segments: string[]) => unknown
 }) {
   const id = useId()
   const unit = segmentUnitLabels[itemType] ?? 'Bagian'
   const mono = itemType === 'code_error'
   const [question, setQuestion] = useState(initialQuestion)
+  const [editing, setEditing] = useState(!initialQuestion.trim())
   const [segments, setSegments] = useState(
     initialSegments.length ? initialSegments : [''],
   )
   const [error, setError] = useState<'question' | 'segments' | null>(null)
-  const [busy, setBusy] = useState(false)
+  const [busy, setBusy] = useState<'confirm' | 'reread' | null>(null)
   const [failed, setFailed] = useState('')
+
+  async function run(kind: 'confirm' | 'reread', step: () => unknown) {
+    setBusy(kind)
+    setFailed('')
+    try {
+      await step()
+    } catch (err) {
+      setFailed(messageOf(err))
+    } finally {
+      setBusy(null)
+    }
+  }
 
   async function submit(e: FormEvent) {
     e.preventDefault()
@@ -561,23 +897,16 @@ function Confirm({
     const kept = segments.filter((s) => s.trim() !== '')
     if (!question.trim()) {
       setError('question')
-      document.getElementById(`${id}-q`)?.focus()
+      setEditing(true)
+      setTimeout(() => document.getElementById(`${id}-q`)?.focus())
       return
     }
-    if (kept.length === 0) {
+    if (!guide && kept.length === 0) {
       setError('segments')
       document.getElementById(`${id}-s0`)?.focus()
       return
     }
-    setBusy(true)
-    setFailed('')
-    try {
-      await onConfirm(question.trim(), kept)
-    } catch (err) {
-      setFailed(messageOf(err))
-    } finally {
-      setBusy(false)
-    }
+    await run('confirm', () => onConfirm(question.trim(), guide ? [] : kept))
   }
 
   const setAt = (i: number, value: string) =>
@@ -599,102 +928,164 @@ function Confirm({
         Ini yang aku baca dari fotomu. Sudah benar?
       </h2>
       <p className="text-muted-foreground mt-1">
-        Betulkan hanya yang terbaca keliru. Kalau ada jawaban yang menurutmu
-        salah, biarkan dulu.
+        {guide
+          ? 'Cocokkan dengan fotomu. Kalau ada yang keliru, ketik sendiri atau minta aku membaca ulang.'
+          : 'Betulkan hanya yang terbaca keliru. Kalau ada jawaban yang menurutmu salah, biarkan dulu.'}
       </p>
 
       <form noValidate onSubmit={submit} className="mt-4 flex flex-col gap-5">
-        <div>
-          <Label htmlFor={`${id}-q`} className="text-base">
-            Soal
-          </Label>
-          <textarea
-            id={`${id}-q`}
-            value={question}
-            onChange={(e) => {
-              setQuestion(e.target.value)
-              setError(null)
-            }}
-            rows={2}
-            aria-invalid={error === 'question' || undefined}
-            aria-describedby={error === 'question' ? `${id}-qe` : undefined}
-            className="border-input bg-card focus-visible:border-ring focus-visible:ring-ring aria-invalid:border-destructive mt-2 w-full rounded-[14px] border px-4 py-3 text-base outline-none focus-visible:ring-[3px]"
-          />
-          {error === 'question' && (
-            <FieldError id={`${id}-qe`}>Tulis soalnya dulu.</FieldError>
+        <div className="bg-card rounded-[20px] border p-4">
+          {editing ? (
+            <>
+              <Label htmlFor={`${id}-q`} className="text-base">
+                Soal
+              </Label>
+              <textarea
+                id={`${id}-q`}
+                value={question}
+                onChange={(e) => {
+                  setQuestion(e.target.value)
+                  setError(null)
+                }}
+                rows={4}
+                aria-invalid={error === 'question' || undefined}
+                aria-describedby={`${id}-qh${error === 'question' ? ` ${id}-qe` : ''}`}
+                className="border-input bg-card focus-visible:border-ring focus-visible:ring-ring aria-invalid:border-destructive mt-2 w-full rounded-[14px] border px-4 py-3 text-base outline-none focus-visible:ring-[3px]"
+              />
+              <p id={`${id}-qh`} className="text-muted-foreground text-sm">
+                Pangkat pakai ^, misalnya 2^(x+3). Akar: akar(9).
+              </p>
+              {error === 'question' && (
+                <FieldError id={`${id}-qe`}>Tulis soalnya dulu.</FieldError>
+              )}
+            </>
+          ) : (
+            <>
+              <h3 className="text-muted-foreground text-sm font-medium">
+                Papan soal
+              </h3>
+              <p className="mt-1 text-lg leading-relaxed break-words whitespace-pre-line">
+                <MathText text={question} pretty />
+              </p>
+            </>
           )}
+          <div className="mt-3 flex flex-col gap-2">
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => setEditing((x) => !x)}
+            >
+              {editing ? (
+                <>
+                  <EyeIcon aria-hidden="true" />
+                  Lihat di papan soal
+                </>
+              ) : (
+                <>
+                  <PencilSimpleIcon aria-hidden="true" />
+                  Ketik sendiri
+                </>
+              )}
+            </Button>
+            {reread && (
+              <Button
+                type="button"
+                variant="outline"
+                disabled={busy !== null || reread.left <= 0}
+                onClick={() => void run('reread', reread.run)}
+              >
+                <ArrowClockwiseIcon aria-hidden="true" />
+                {busy === 'reread'
+                  ? 'Membaca ulang dengan teliti...'
+                  : reread.left <= 0
+                    ? 'Jatah baca ulang habis'
+                    : 'Baca ulang lebih teliti'}
+              </Button>
+            )}
+          </div>
         </div>
 
-        <fieldset
-          aria-describedby={error === 'segments' ? `${id}-se` : undefined}
-        >
-          <legend className="font-medium">Jawabanmu</legend>
-          <ol className="mt-2 flex flex-col gap-3">
-            {segments.map((s, i) => (
-              <li key={i}>
-                <Label htmlFor={`${id}-s${i}`} className="text-sm">
-                  {unit} {i + 1}
-                </Label>
-                <div className="mt-1 flex gap-2">
-                  <Input
-                    id={`${id}-s${i}`}
-                    value={s}
-                    onChange={(e) => {
-                      setAt(i, e.target.value)
-                      setError(null)
-                    }}
-                    className={mono ? 'font-mono' : undefined}
-                    autoComplete="off"
-                    autoCorrect="off"
-                    autoCapitalize={mono ? 'none' : undefined}
-                    spellCheck={false}
-                  />
-                  {segments.length > 1 && (
-                    <Button
-                      type="button"
-                      variant="ghost"
-                      size="icon"
-                      className="size-12"
-                      aria-label={`Hapus ${unit.toLowerCase()} ${i + 1}`}
-                      onClick={() =>
-                        setSegments((x) => x.filter((_, j) => j !== i))
-                      }
-                    >
-                      <TrashIcon aria-hidden="true" />
-                    </Button>
-                  )}
-                </div>
-              </li>
-            ))}
-          </ol>
-          {error === 'segments' && (
-            <FieldError id={`${id}-se`}>
-              Tulis paling tidak satu {unit.toLowerCase()}.
-            </FieldError>
-          )}
-          <Button
-            type="button"
-            variant="outline"
-            className="mt-3 w-full"
-            onClick={() => setSegments((x) => [...x, ''])}
+        {!guide && (
+          <fieldset
+            aria-describedby={error === 'segments' ? `${id}-se` : undefined}
           >
-            <PlusIcon aria-hidden="true" />
-            Tambah {unit.toLowerCase()}
-          </Button>
-        </fieldset>
+            <legend className="font-medium">Jawabanmu</legend>
+            <ol className="mt-2 flex flex-col gap-3">
+              {segments.map((s, i) => (
+                <li key={i}>
+                  <Label htmlFor={`${id}-s${i}`} className="text-sm">
+                    {unit} {i + 1}
+                  </Label>
+                  <div className="mt-1 flex gap-2">
+                    <Input
+                      id={`${id}-s${i}`}
+                      value={s}
+                      onChange={(e) => {
+                        setAt(i, e.target.value)
+                        setError(null)
+                      }}
+                      className={mono ? 'font-mono' : undefined}
+                      autoComplete="off"
+                      autoCorrect="off"
+                      autoCapitalize={mono ? 'none' : undefined}
+                      spellCheck={false}
+                    />
+                    {segments.length > 1 && (
+                      <Button
+                        type="button"
+                        variant="ghost"
+                        size="icon"
+                        className="size-12"
+                        aria-label={`Hapus ${unit.toLowerCase()} ${i + 1}`}
+                        onClick={() =>
+                          setSegments((x) => x.filter((_, j) => j !== i))
+                        }
+                      >
+                        <TrashIcon aria-hidden="true" />
+                      </Button>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ol>
+            {error === 'segments' && (
+              <FieldError id={`${id}-se`}>
+                Tulis paling tidak satu {unit.toLowerCase()}.
+              </FieldError>
+            )}
+            <Button
+              type="button"
+              variant="outline"
+              className="mt-3 w-full"
+              onClick={() => setSegments((x) => [...x, ''])}
+            >
+              <PlusIcon aria-hidden="true" />
+              Tambah {unit.toLowerCase()}
+            </Button>
+          </fieldset>
+        )}
 
         {!live && (
           <p className="text-muted-foreground text-sm">
             Prototipe: ini contoh hasil bacaan, belum dari fotomu.
           </p>
         )}
-        {failed && (
-          <div role="alert">
-            <FieldError id={`${id}-fail`}>{failed}</FieldError>
-          </div>
-        )}
-        <Button type="submit" size="lg" disabled={busy}>
-          {busy ? 'Memeriksa...' : 'Benar, periksa'}
+        <div aria-live="polite">
+          {failed && (
+            <div role="alert">
+              <FieldError id={`${id}-fail`}>{failed}</FieldError>
+            </div>
+          )}
+        </div>
+        <Button type="submit" size="lg" disabled={busy !== null}>
+          <CheckCircleIcon aria-hidden="true" />
+          {busy === 'confirm'
+            ? guide
+              ? 'Menyiapkan...'
+              : 'Memeriksa...'
+            : guide
+              ? 'Soal sudah benar'
+              : 'Benar, periksa'}
         </Button>
       </form>
     </section>

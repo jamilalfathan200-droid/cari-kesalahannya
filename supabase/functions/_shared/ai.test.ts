@@ -92,13 +92,13 @@ Deno.test('thinking is capped; photo reading can turn it off', async () => {
 })
 
 Deno.test(
-  'a model that rejects the thinking setting is asked again without it',
+  'a model that rejects a thinking setting gets thinkingLevel, then none',
   async () => {
     const bodies: string[] = []
     const fetch = (_url: string | URL | Request, init?: RequestInit) => {
       bodies.push(String(init!.body))
       return Promise.resolve(
-        bodies.length === 1
+        bodies.length <= 2
           ? new Response('thinking not supported', { status: 400 })
           : Response.json({
               candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }],
@@ -106,14 +106,17 @@ Deno.test(
       )
     }
     const out = await callAi(
-      { system: 's', parts: [], schema },
+      { system: 's', parts: [], schema, thinkingBudget: 0 },
       { fetch: fetch as typeof globalThis.fetch, get },
     )
     assertEquals(out, { ok: true })
-    assertEquals(bodies.length, 2)
-    assertEquals(
-      JSON.parse(bodies[1]).generationConfig.thinkingConfig,
-      undefined,
+    const configs = bodies.map(
+      (b) => JSON.parse(b).generationConfig.thinkingConfig,
     )
+    assertEquals(configs, [
+      { thinkingBudget: 0 },
+      { thinkingLevel: 'minimal' },
+      undefined,
+    ])
   },
 )

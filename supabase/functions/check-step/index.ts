@@ -31,6 +31,7 @@ Deno.serve(
       )
       .eq('id', session_id)
       .eq('user_id', user.id)
+      .eq('mode', 'check')
       .maybeSingle()
     if (!session || session.status !== 'tutoring') throw badRequest()
     if (session.check_step_count >= MAX_CHECKS) {

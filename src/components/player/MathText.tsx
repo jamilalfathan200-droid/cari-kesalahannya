@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { splitMath } from './math-text'
+import { prettyPlain, splitMath } from './math-text'
 
 type Katex = typeof import('katex').default
 
@@ -13,8 +13,19 @@ function loadKatex() {
   return katexPromise
 }
 
-/** Text with optional inline TeX between $...$ (TECH-PLAN items.prompt). */
-export function MathText({ text }: { text: string }) {
+/** Typed math such as "2^(x+3)" with real superscripts (photo readings, T-37). */
+export function PlainMath({ text }: { text: string }) {
+  return (
+    <>
+      {prettyPlain(text).map((p, i) =>
+        p.sup ? <sup key={i}>{p.text}</sup> : <span key={i}>{p.text}</span>,
+      )}
+    </>
+  )
+}
+
+/** Text with optional inline TeX between $...$ (TECH-PLAN items.prompt); `pretty` also raises typed exponents. */
+export function MathText({ text, pretty }: { text: string; pretty?: boolean }) {
   const parts = splitMath(text)
   const hasMath = parts.some((p) => p.math)
   const [katex, setKatex] = useState<Katex | null>(null)
@@ -32,7 +43,7 @@ export function MathText({ text }: { text: string }) {
     }
   }, [hasMath])
 
-  if (!hasMath) return <>{text}</>
+  if (!hasMath) return pretty ? <PlainMath text={text} /> : <>{text}</>
   return (
     <>
       {parts.map((p, i) =>

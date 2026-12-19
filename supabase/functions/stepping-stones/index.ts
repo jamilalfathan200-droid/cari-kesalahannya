@@ -36,6 +36,7 @@ Deno.serve(
         )
         .eq('id', session_id)
         .eq('user_id', user.id)
+        .eq('mode', 'check')
         .maybeSingle()
       // Only after hint 3, as the page offers it (TECH-PLAN §2.5).
       if (!s || s.status !== 'tutoring' || s.hint_level < 3) throw badRequest()

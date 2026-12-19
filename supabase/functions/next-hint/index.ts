@@ -15,6 +15,7 @@ Deno.serve(
       .select('id, status, hint_level, ai_result, revealed')
       .eq('id', session_id)
       .eq('user_id', user.id)
+      .eq('mode', 'check')
       .maybeSingle()
     if (!session || session.status !== 'tutoring') throw badRequest()
 

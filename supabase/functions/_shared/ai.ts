@@ -36,7 +36,15 @@ export async function callAi<T>(
     get('GEMINI_BASE_URL') ?? 'https://generativelanguage.googleapis.com'
   const model = get('AI_MODEL') ?? 'gemini-flash-latest'
   // Flash models think by default, which made a photo take tens of seconds.
-  let thinking = true
+  // Older models take thinkingBudget, Gemini 3 takes thinkingLevel; some take neither.
+  const budget = opts.thinkingBudget ?? 1024
+  const settings = [
+    { thinkingBudget: budget },
+    { thinkingLevel: budget === 0 ? 'minimal' : 'low' },
+    null,
+  ]
+  let setting = 0
+  const started = Date.now()
   const body = () =>
     JSON.stringify({
       systemInstruction: { parts: [{ text: opts.system }] },
@@ -44,9 +52,7 @@ export async function callAi<T>(
       generationConfig: {
         responseMimeType: 'application/json',
         temperature: 0.2,
-        ...(thinking && {
-          thinkingConfig: { thinkingBudget: opts.thinkingBudget ?? 1024 },
-        }),
+        ...(settings[setting] && { thinkingConfig: settings[setting] }),
       },
     })
 
@@ -58,9 +64,9 @@ export async function callAi<T>(
     })
     if (!res.ok) {
       console.error('gemini', res.status, (await res.text()).slice(0, 300))
-      // A model that rejects this thinking setting gets one free retry without it.
-      if (res.status === 400 && thinking) {
-        thinking = false
+      // A model that rejects this thinking setting gets a free retry with the next one.
+      if (res.status === 400 && setting < settings.length - 1) {
+        setting++
         attempt--
       }
       continue
@@ -71,7 +77,10 @@ export async function callAi<T>(
       .join('')
     try {
       const parsed = opts.schema.safeParse(JSON.parse(text))
-      if (parsed.success) return parsed.data
+      if (parsed.success) {
+        console.log('gemini ok', model, `${Date.now() - started}ms`)
+        return parsed.data
+      }
       console.error(
         'gemini reply does not match the schema',
         parsed.error.message,

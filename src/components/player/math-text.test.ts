@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { splitMath } from './math-text'
+import { prettyPlain, splitMath } from './math-text'
 
 describe('splitMath', () => {
   it('keeps plain text as one part', () => {
@@ -28,5 +28,34 @@ describe('splitMath', () => {
   })
   it('returns no parts for an empty string', () => {
     expect(splitMath('')).toEqual([])
+  })
+})
+
+describe('prettyPlain', () => {
+  it('raises exponents, with or without brackets', () => {
+    expect(prettyPlain('2^(x+3) = 32')).toEqual([
+      { sup: false, text: '2' },
+      { sup: true, text: 'x+3' },
+      { sup: false, text: ' = 32' },
+    ])
+    expect(prettyPlain('x^2 + y^-1')).toEqual([
+      { sup: false, text: 'x' },
+      { sup: true, text: '2' },
+      { sup: false, text: ' + y' },
+      { sup: true, text: '-1' },
+    ])
+  })
+  it('keeps nested brackets inside one exponent and a lone caret as typed', () => {
+    expect(prettyPlain('e^((a+b)/2)')[1]).toEqual({
+      sup: true,
+      text: '(a+b)/2',
+    })
+    expect(prettyPlain('a^(b')).toEqual([{ sup: false, text: 'a^(b' }])
+    expect(prettyPlain('a ^ b')).toEqual([{ sup: false, text: 'a ^ b' }])
+  })
+  it('writes roots and times signs', () => {
+    expect(prettyPlain('akar(9) * 2')).toEqual([
+      { sup: false, text: '√(9) × 2' },
+    ])
   })
 })

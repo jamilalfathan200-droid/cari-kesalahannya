@@ -120,6 +120,53 @@ http
         system: system.slice(0, 40),
         user: user.slice(0, 80),
       })
+      if (
+        system.startsWith('Kamu membaca foto') &&
+        system.includes('Bacaan sebelumnya')
+      ) {
+        return reply(res, {
+          is_schoolwork: true,
+          question: 'BACA-ULANG: Tentukan nilai x dari 2^(x+3) = 32.',
+          segments: [],
+          unreadable_parts: 0,
+        })
+      }
+      if (
+        system.startsWith('Kamu membaca foto') &&
+        system.includes('hanya berisi soal')
+      ) {
+        return reply(res, {
+          is_schoolwork: true,
+          question: 'Tentukan nilai x dari 2^(x+3) = 23.',
+          segments: [],
+          unreadable_parts: 0,
+        })
+      }
+      if (system.startsWith('Kamu guru') && system.includes('bimbinganmu')) {
+        return reply(res, {
+          overview: 'RENCANA: samakan basisnya, lalu samakan pangkatnya.',
+          steps: [
+            {
+              task: 'Ubah 32 menjadi 2 pangkat berapa.',
+              formula: 'RUMUS-1: 2^n = 2 x 2 x ... (n kali)',
+              answer: '2^5',
+            },
+            {
+              task: 'Samakan pangkatnya, lalu cari x.',
+              formula: 'RUMUS-2: a^m = a^n maka m = n',
+              answer: 'x = 2',
+            },
+          ],
+          final_answer: 'x = 2',
+        })
+      }
+      if (system.startsWith('Siswa mengerjakan satu langkah')) {
+        return reply(res, {
+          is_correct: false,
+          feedback: 'Belum.',
+          confidence: 0.9,
+        })
+      }
       if (system.startsWith('Kamu membaca foto')) {
         return reply(
           res,

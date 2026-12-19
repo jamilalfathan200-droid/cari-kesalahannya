@@ -8,7 +8,16 @@ import { Sound } from '@/components/patterns/Sound'
 import { MathText } from './MathText'
 
 /** Amber hint box: the app's one accent, used only for hints and the found-mistake ring (DESIGN.md). */
-export function HintBox({ title, text }: { title: string; text: string }) {
+export function HintBox({
+  title,
+  text,
+  pretty,
+}: {
+  title: string
+  text: string
+  /** Raise typed exponents such as 2^(x+3). */
+  pretty?: boolean
+}) {
   return (
     <div className="bg-hint-soft text-hint-foreground flex gap-3 rounded-[20px] p-4">
       <LightbulbIcon
@@ -19,7 +28,7 @@ export function HintBox({ title, text }: { title: string; text: string }) {
       <div>
         <p className="font-semibold">{title}</p>
         <p className="mt-0.5">
-          <MathText text={text} />
+          <MathText text={text} pretty={pretty} />
         </p>
       </div>
     </div>

@@ -123,6 +123,7 @@ select pg_temp.denied($$select public.old_photo_paths(7)$$, 'student cannot list
 set local role authenticated;
 select pg_temp.as_user('00000000-0000-0000-0000-0000000000b2');
 select pg_temp.expect((select count(id) from public.photo_sessions where revealed = '{}') = 1, 'student reads own photo session');
+select pg_temp.expect((select count(id) from public.photo_sessions where mode = 'check') = 1, 'student reads the photo session mode');
 select pg_temp.denied($$select ai_result from public.photo_sessions$$, 'student cannot read hidden hints and answers');
 select pg_temp.denied($$select image_path from public.photo_sessions$$, 'student cannot read the photo path');
 

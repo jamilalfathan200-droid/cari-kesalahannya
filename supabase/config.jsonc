@@ -513,5 +513,6 @@
     "parent-delete-data": { "verify_jwt": false },
     "cleanup-photos": { "verify_jwt": false },
     "stepping-stones": { "verify_jwt": false },
+    "guide-step": { "verify_jwt": false },
   },
 }

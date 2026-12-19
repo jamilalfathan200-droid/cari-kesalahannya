@@ -148,6 +148,8 @@ test('Foto PR contoh dan batu loncatan contoh', async ({ browser }) => {
     4,
   )
   await page.getByRole('button', { name: 'Hapus langkah 4' }).click()
+  await expectText(page, 'Papan soal')
+  await page.getByRole('button', { name: 'Ketik sendiri' }).click()
   await page.getByLabel('Soal').fill('')
   await page.getByRole('button', { name: 'Benar, periksa' }).click()
   await expectText(page, 'Tulis soalnya dulu.')

@@ -22,9 +22,25 @@ export const readPhotoReply = z.object({
   unreadable_parts: z.number().int().min(0),
 })
 
-export const readPhotoPrompt = (s: Student, subject: string) =>
+export type PhotoMode = 'check' | 'guide'
+
+/** `previous`: a reading the student says is wrong, for the careful re-read (T-37). */
+export const readPhotoPrompt = (
+  s: Student,
+  subject: string,
+  mode: PhotoMode = 'check',
+  previous?: string,
+) =>
   withShape(
-    `Kamu membaca foto pekerjaan siswa ${s.level} kelas ${s.grade} untuk mapel ${subject}. Tulis ulang soal dan jawaban siswa PERSIS seperti tertulis, termasuk yang salah. Jangan membetulkan apa pun. Pecah jawaban menjadi bagian: langkah hitungan, kalimat, atau baris kode. Tulis rumus dengan teks biasa yang mudah diketik siswa di HP, misalnya 2^(x+3) = 32, (a+b)/2, akar(9), H2O. Jangan pakai LaTeX, tanda $, atau perintah seperti \\frac. Tulis [tidak terbaca] untuk bagian yang tidak terbaca. Jika foto bukan pekerjaan sekolah, is_schoolwork=false.`,
+    `Kamu membaca foto pekerjaan siswa ${s.level} kelas ${s.grade} untuk mapel ${subject}. ${
+      mode === 'guide'
+        ? 'Foto ini hanya berisi soal. Tulis ulang soalnya PERSIS dan lengkap, termasuk semua angka dan pilihan jawaban. segments boleh kosong.'
+        : 'Tulis ulang soal dan jawaban siswa PERSIS seperti tertulis, termasuk yang salah. Jangan membetulkan apa pun. Pecah jawaban menjadi bagian: langkah hitungan, kalimat, atau baris kode.'
+    }${
+      previous
+        ? ` Bacaan sebelumnya mungkin keliru: "${previous}". Baca ulang foto huruf demi huruf, perhatikan pangkat, pecahan, akar, tanda minus, koma, dan angka yang mirip (1 dan 7, 5 dan S, 0 dan O).`
+        : ''
+    } Tulis rumus dengan teks biasa yang mudah diketik siswa di HP, misalnya 2^(x+3) = 32, (a+b)/2, akar(9), H2O. Jangan pakai LaTeX, tanda $, atau perintah seperti \\frac. Tulis [tidak terbaca] untuk bagian yang tidak terbaca. Jika foto bukan pekerjaan sekolah, is_schoolwork=false.`,
     '{ "is_schoolwork": boolean, "question": string, "segments": string[] (maks 30), "unreadable_parts": number }',
   )
 
@@ -146,4 +162,38 @@ export const stonesPrompt = (p: {
   withShape(
     `Siswa ${p.student.level} kelas ${p.student.grade} belum paham soal ${p.subject} ini: ${p.question}. Kesalahannya: ${p.mistake}. Buat 2 sampai 4 soal yang jauh lebih mudah, seperti anak tangga menuju soal asli. Anak tangga pertama untuk orang awam: pakai contoh sehari-hari (uang jajan, makanan, perjalanan ke sekolah) dan hindari istilah sulit. Untuk siswa SMA, anak tangga boleh turun ke materi dasar SMP. Setiap anak tangga hanya melatih SATU ide dan sedikit lebih dekat ke soal asli. Anak tangga terakhir sangat mirip soal asli dengan angka atau kalimat berbeda. Pilih item_type yang cocok. Setiap anak tangga memuat tepat satu kesalahan untuk dicari siswa, jenisnya dari daftar ${p.codes.join(', ')}. Untuk check_method math, final_answer harus bisa dihitung.`,
     '{ "steps": [{ "idea": string (satu ide yang dilatih), "item_type": "step_error"|"sentence_error"|"code_error"|"multiple_choice", "check_method": "math"|"accepted_list"|"choice", "question": string, "segments": string[] (langkah/kalimat/baris, satu di antaranya salah; multiple_choice: satu pernyataan salah), "wrong_index": number|null (mulai dari 0), "correct_segment": string (perbaikan yang benar), "wrong_options": [string, string] (dua pilihan perbaikan yang salah), "accepted_answers": string[], "correct_order": [], "final_answer": string|null, "mistake_type": string (kode), "hint": string (satu petunjuk tanpa jawaban), "explanation": string }] }',
+  )
+
+// ---- guide-step (T-38) ----
+
+export const guidePlanReply = z.object({
+  overview: z.string().max(1500),
+  steps: z
+    .array(
+      z.object({
+        task: z.string().min(1).max(500),
+        formula: z.string().max(500),
+        answer: z.string().min(1).max(300),
+      }),
+    )
+    .min(1)
+    .max(8),
+  final_answer: z.string().max(300),
+})
+export type GuidePlan = z.infer<typeof guidePlanReply>
+
+export const guidePlanPrompt = (s: Student, subject: string) =>
+  withShape(
+    `Kamu guru ${subject} ${s.level} kelas ${s.grade} yang sabar. Siswa ingin mengerjakan soal ini sendiri dengan bimbinganmu. Pecah pengerjaannya menjadi 2 sampai 8 langkah kecil berurutan. Setiap langkah: task berupa perintah singkat untuk siswa, misalnya "Cari dulu nilai 2^5." atau "Ubah 32 menjadi bilangan berpangkat 2."; formula berupa rumus atau aturan yang dipakai di langkah itu, tanpa hasilnya; answer berupa hasil langkah itu sesingkat mungkin (angka, ekspresi, atau beberapa kata), tanpa kalimat penjelasan. Langkah terakhir menghasilkan jawaban akhir. overview: rumus dan rencana besar pengerjaan, tanpa angka hasil. final_answer: jawaban akhir. Tulis rumus dengan teks biasa seperti 2^(x+3), (a+b)/2, akar(9), H2O; jangan pakai LaTeX atau tanda $.`,
+    '{ "overview": string, "steps": [{ "task": string, "formula": string, "answer": string }] (2-8), "final_answer": string }',
+  )
+
+export const guideCheckPrompt = (
+  subject: string,
+  task: string,
+  correct: string,
+) =>
+  withShape(
+    `Siswa mengerjakan satu langkah soal ${subject}. Tugas langkah ini: ${task}. Hasil yang benar: ${correct}. Anggap benar jika nilainya atau maknanya setara walau ditulis berbeda (misalnya 2^5 dan 32, x=2 dan 2). Jangan menyebut hasil yang benar di feedback.`,
+    '{ "is_correct": boolean, "feedback": string (maks 2 kalimat), "confidence": number }',
   )

@@ -10,13 +10,18 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { ChoiceGroup, FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
 import { subjects } from '@/data/subjects'
-import { AiError, startPhotoSession } from '@/lib/ai'
+import { AiError, startPhotoSession, type PhotoMode } from '@/lib/ai'
 import { compressImage } from '@/lib/image'
 import { photoSessionKey } from '@/lib/prototype'
 import { useProfile } from '@/lib/session'
 import { live } from '@/lib/supabase'
 import { allowedSubjects } from '@/lib/visibility'
 import type { SubjectSlug } from '@/types/domain'
+
+const modes: { value: PhotoMode; label: string }[] = [
+  { value: 'check', label: 'Periksa jawabanku' },
+  { value: 'guide', label: 'Bimbing aku mengerjakan' },
+]
 
 const tips = [
   'Soal dan semua langkah jawabanmu masuk ke foto.',
@@ -39,6 +44,8 @@ export default function Foto() {
   }))
   const [subject, setSubject] = useState<SubjectSlug[]>([])
   const [subjectError, setSubjectError] = useState(false)
+  const [mode, setMode] = useState<PhotoMode[]>(['check'])
+  const guide = mode[0] === 'guide'
   const [photo, setPhoto] = useState<Photo>({ state: 'none' })
   const [sending, setSending] = useState(false)
   const [sendError, setSendError] = useState('')
@@ -74,7 +81,7 @@ export default function Foto() {
       setSending(true)
       setSendError('')
       try {
-        navigate(`/foto/${await startPhotoSession(slug, photo.blob)}`)
+        navigate(`/foto/${await startPhotoSession(slug, photo.blob, mode[0])}`)
       } catch (e) {
         setSendError(
           e instanceof AiError
@@ -111,8 +118,9 @@ export default function Foto() {
     <>
       <PageHeader title="Foto PR" />
       <p className="text-muted-foreground mt-1">
-        Potret soal dan jawabanmu. Kamu dapat petunjuk dulu, bukan langsung
-        jawabannya.
+        {guide
+          ? 'Potret soalnya saja. Aku beri tugas langkah demi langkah, kamu yang mengerjakan.'
+          : 'Potret soal dan jawabanmu. Kamu dapat petunjuk dulu, bukan langsung jawabannya.'}
       </p>
 
       <div className="bg-card mt-5 flex flex-col gap-6 rounded-[20px] border p-5">
@@ -128,6 +136,18 @@ export default function Foto() {
           }}
           error={subjectError ? 'Pilih mapelnya dulu.' : undefined}
         />
+
+        {/* shortcut: guide mode has no prototype sample, so the choice shows in live mode only. */}
+        {live && (
+          <ChoiceGroup
+            name="mode"
+            legend="Mau dibantu apa?"
+            type="radio"
+            options={modes}
+            value={mode}
+            onChange={(v) => v.length && setMode(v)}
+          />
+        )}
 
         <section aria-labelledby="foto-title">
           <h2 id="foto-title" className="font-medium">
@@ -198,7 +218,13 @@ export default function Foto() {
             Supaya fotomu terbaca
           </h2>
           <ul className="mt-2 flex flex-col gap-2">
-            {tips.map((t) => (
+            {(guide
+              ? [
+                  'Seluruh soal masuk ke foto, termasuk angka dan pilihannya.',
+                  ...tips.slice(1),
+                ]
+              : tips
+            ).map((t) => (
               <li key={t} className="flex gap-2.5">
                 <CheckCircleIcon
                   aria-hidden="true"
