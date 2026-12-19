@@ -124,6 +124,10 @@ Stepping stones pass `maxWrong={2}`: they carry one hint, so the 2nd wrong tap s
 3. After hint 3: "Aku belum paham" goes to the staircase; two wrong fixes after hint 3 also offer it. The final answer is shown only once the fix is right.
 4. All correct (or fixed): a done screen with "Foto PR lain".
 
+T-37 (reading): the confirm screen starts with the "papan soal": the question rendered with MathText and three buttons, "Soal sudah benar", "Ketik sendiri" (opens the textarea) and "Baca ulang lebih teliti" (`read-photo` with `{ session_id, reread: true }`). Check mode keeps the answer lines under it.
+
+T-38 (guide mode, F-20): `photo_sessions.mode = 'guide'`. The photo holds only the question; the reading has no segments. After "Soal sudah benar" the student picks "Paparkan rumus soalnya" or "Langsung mulai"; both call `guide-step` `start`, which builds the plan once (AI) and moves the session to `tutoring`. The page then shows the solved steps, the current task, "Tunjukkan rumus langkah ini" and an answer box. A step's answer can be shown only after its formula is open and 3 wrong tries; the last step's correct answer ends the session (`solved`) and shows the final answer.
+
 Prototype (T-09): `src/data/fake-ai.ts` stands in for `read-photo`, `check-work`, `check-step` and `stepping-stones`. The reading is the subject's example item; ids are `contoh` or `contoh-<subject>`; progress lives in `sessionStorage`; `?kembali=` (in-app paths only) says where the staircase returns. T-25 and T-26 replaced these in live mode (keys set) with the Edge Functions and `photo_sessions` (the page reads the row; `revealed` holds what the student has been shown). Since T-29 live mode offers the staircase too: the button opens `/tangga/baru?foto=<session>` (or `?soal=<item>` from the bank), which calls `stepping-stones` and replaces itself with `/tangga/<set id>`. A photo session reuses its set (no second AI call) and has its try counters reset. Practice links back with `?soal=<item>` so the student lands on the problem they climbed from. Live progress (`current_step`, `completed`) is saved on every step; each finished step writes an `attempts` row with `source = 'stepping_stone'`; a finished set opens again from step 1.
 
 ## 3. Data model (Postgres, schema `public`)
@@ -200,7 +204,8 @@ RLS: select/insert own; no update/delete by students (delete happens through acc
 
 ### photo_sessions
 `id, user_id, subject_id, image_path text null, transcription jsonb, confirmed_segments jsonb, ai_result jsonb, hint_level int default 0, check_step_count int default 0, needs_review bool default false, status text check in ('reading','confirming','tutoring','solved','stepping_stones','rejected'), revealed jsonb default '{}', created_at, updated_at`.
-`revealed` (T-25): what the student has been shown: `question, wrong_index, mistake_type_id, hints[], tries, wrong_after_3, solved, final_answer`.
+`revealed` (T-25): what the student has been shown: `question, wrong_index, mistake_type_id, hints[], tries, wrong_after_3, solved, final_answer`. T-37 adds `rereads` (careful re-reads used, max 2).
+T-38 (migration `20261219000000_photo_guide.sql`): `mode text not null default 'check' check in ('check','guide')`, readable through the column grant. Guide sessions keep the plan in `ai_result`: `{ overview, steps: [{ task, formula, answer }], final_answer }` (2-8 steps), and `revealed` adds `overview?, step` (current index), `tasks[]` (tasks shown), `formulas[]` (formula per shown step or null), `answers[]` (the student's correct answers), `shown[]` (indexes whose answer was revealed after 3 tries).
 RLS: select own, but only through column grants that leave out `ai_result` and `image_path` (migration `20261217000200_photo_private.sql`); insert/update only by Edge Functions (service role). `image_path` set to null when the photo is deleted.
 
 ### stepping_stone_sets
@@ -262,11 +267,13 @@ All in `supabase/functions/`. Shared code in `supabase/functions/_shared/`:
 - `prompts.ts`: system prompts below.
 - `cors.ts`.
 
-Daily limits: `read-photo` 5 (counts as one photo session), `check-step` 10 per photo session (`photo_sessions.check_step_count`), `stepping-stones` 3, `draft-items` 50 (admin). Limit reached → HTTP 429 with `{ code: 'daily_limit', message }`; monthly cap or `AI_ENABLED=false` → HTTP 503 `{ code: 'ai_paused' }`.
+Daily limits: `read-photo` 5 (counts as one photo session; re-reads use `read-photo-retry`, monthly cap only), `guide-plan` 5, `check-step` 10 per photo session (`photo_sessions.check_step_count`), `stepping-stones` 3, `draft-items` 50 (admin). Limit reached → HTTP 429 with `{ code: 'daily_limit', message }`; monthly cap or `AI_ENABLED=false` → HTTP 503 `{ code: 'ai_paused' }`.
 
 | Function | Input | Output | Notes |
 | --- | --- | --- | --- |
 | `read-photo` | `{ subject_id, image_path }` | `{ session_id, is_schoolwork, question, segments[], unreadable_parts }` | Creates `photo_sessions`; downloads image with service role; sends inline base64 |
+| `read-photo` (T-37/38) | `{ subject_id, image_path, mode? }` or `{ session_id, reread: true }` | same | `mode` `'guide'` reads only the question. A re-read needs status `confirming` and the photo; max 2 per session (`revealed.rereads`), counted as `read-photo-retry` (monthly cap only); sends the previous reading as "may be wrong" and thinks longer (`thinkingBudget` 2048). The first read uses `thinkingBudget` 0 for speed |
+| `guide-step` (T-38) | `{ session_id, action: 'start', question, overview: boolean }` · `{ session_id, action: 'formula' \| 'overview' \| 'show' }` · `{ session_id, action: 'answer', answer }` | `{ ok, is_correct? }` (the page re-reads `revealed`) | `start` claims `confirming` → `tutoring` (double tap pays once) and calls the AI once (`guide-plan`, daily 5). `answer`: local check (`fixIsCorrect`) first, AI (`check-step` prompt, thinking 0) only when it fails; 20 checks per session (`check_step_count`). `show` only when the formula is open and `tries >= 3` |
 | `check-work` | `{ session_id, confirmed_segments[], question }` | `{ all_correct, first_wrong_index, mistake_type_id, hint_1, needs_review }` | Claims the session (`confirming` → `tutoring`) so a double tap pays once. Stores the full AI result in `ai_result` (not readable by students: column grants); returns only hint_1. Inserts the `attempts` row (`source='photo'`, `found_mistake = fix_correct = all_correct`) |
 | `next-hint` | `{ session_id }` | `{ hint_level, hint }` | No AI call; reads stored `hint_2`/`hint_3` |
 | `check-step` | `{ session_id, answer }` | `{ is_correct, feedback, final_answer? }` | Local check first, AI only when it fails. A wrong fix gets only "Belum tepat."; `final_answer` only when correct (then the attempt gets `fix_correct = true`). 10 checks per session (`step_limit`) |
@@ -303,6 +310,16 @@ System:
 Kamu membaca foto pekerjaan siswa {jenjang} kelas {kelas} untuk mapel {mapel}. Tulis ulang soal dan jawaban siswa PERSIS seperti tertulis, termasuk yang salah. Jangan membetulkan apa pun. Pecah jawaban menjadi bagian: langkah hitungan, kalimat, atau baris kode. Pakai LaTeX untuk rumus dan rumus kimia. Tulis [tidak terbaca] untuk bagian yang tidak terbaca. Jika foto bukan pekerjaan sekolah, is_schoolwork=false.
 ```
 Schema: `{ is_schoolwork: boolean, question: string, segments: string[] (max 30), unreadable_parts: number }`.
+
+### read-photo, guide mode and careful re-read (T-37/38)
+Guide mode: same prompt, but "Foto ini hanya berisi soal. Tulis ulang soalnya saja dengan lengkap; segments boleh kosong." Re-read appends the previous reading: "Bacaan sebelumnya mungkin keliru: {question}. Baca ulang foto huruf demi huruf, perhatikan pangkat, pecahan, tanda minus dan koma."
+
+### guide-plan (T-38)
+System:
+```
+Kamu guru {mapel} {jenjang} yang sabar. Buat rencana pengerjaan soal ini menjadi 2 sampai 8 langkah kecil. Setiap langkah: task berupa perintah singkat untuk siswa ("Cari dulu nilai 2^5."), formula berupa rumus atau aturan yang dipakai di langkah itu tanpa hasil akhirnya, answer berupa hasil langkah itu sesingkat mungkin (angka atau ekspresi, tanpa kalimat). overview: rumus dan rencana besar tanpa angka hasil. final_answer: jawaban akhir. Tulis rumus dengan teks biasa seperti 2^(x+3), (a+b)/2, akar(9).
+```
+Schema: `{ overview: string, steps: [{ task, formula, answer }] (2-8), final_answer: string }`. Thinking budget 1024.
 
 ### check-work
 System:

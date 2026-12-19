@@ -47,12 +47,19 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 8. Kalau salah ketuk 3 kali, muncul tawaran "Naik tangga pelan-pelan" (soal batu loncatan).
 
 **Siswa, foto PR**
-1. Beranda → "Foto PR-ku" → pilih mapel → foto soal dan jawaban.
-2. AI menuliskan ulang isi foto → siswa memeriksa dan membetulkan → "Benar, periksa".
+1. Beranda → "Foto PR-ku" → pilih mapel → pilih "Periksa jawabanku" (foto soal dan jawaban) atau "Bimbing aku mengerjakan" (foto soalnya saja, lihat alur berikutnya).
+2. AI menuliskan ulang isi foto di papan soal → siswa memeriksa: "Soal sudah benar", "Ketik sendiri" (membetulkan sendiri), atau "Baca ulang lebih teliti" (AI membaca foto lagi dengan lebih teliti, paling banyak 2 kali) → "Benar, periksa".
 3. AI menemukan bagian pertama yang salah. Kalau semua benar, app memberi selamat.
 4. Petunjuk 1 (menunjuk bagian) → siswa mencoba → petunjuk 2 (pertanyaan pancingan) → petunjuk 3 (aturan dengan contoh lain).
 5. Siswa mengetik perbaikan → AI memeriksa.
 6. Kalau masih belum paham atau salah 2 kali setelah petunjuk 3 → soal batu loncatan → kembali ke soal awal.
+
+**Siswa, foto soal untuk dibimbing (F-20)**
+1. Foto soalnya saja → papan soal dengan tombol "Soal sudah benar", "Ketik sendiri", "Baca ulang lebih teliti".
+2. Siswa memilih "Paparkan rumus soalnya" (rumus dan rencana pengerjaan tampil dulu) atau "Langsung mulai".
+3. AI memberi tugas langkah 1, misalnya "Cari dulu nilai 2^5." Siswa mengetik hasilnya.
+4. Kalau belum bisa: "Tunjukkan rumus langkah ini". Benar → tugas langkah berikutnya. Begitu seterusnya sampai jawaban akhir.
+5. Jawaban satu langkah baru boleh dibuka setelah rumusnya dibuka dan siswa mencoba 3 kali. Jawaban akhir tidak pernah diberikan langsung.
 
 **Siswa, latihan kelemahan**
 1. Beranda → kartu "Kesalahan yang sering kamu lewatkan" → "Latih ini" → 5 soal dengan jenis kesalahan itu.
@@ -81,6 +88,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | F-08 | Riwayat & buku kesalahan | Total dan akurasi per mapel; semua soal yang pernah salah beserta pembahasannya, bisa disaring | MVP |
 | F-09 | Halaman admin | Antrean persetujuan, form soal dengan pratinjau, draf soal dengan AI, daftar laporan AI | MVP |
 | F-10 | Pengaman | Batas harian AI, tombol lapor kesalahan AI, foto terhapus otomatis setelah 7 hari, "Hapus semua dataku", halaman privasi, email orang tua | MVP |
+| F-20 | Bimbingan langkah demi langkah | Foto soal saja → AI memberi tugas per langkah, rumus bisa dibuka per langkah atau di awal, siswa mengerjakan sendiri sampai selesai | MVP |
 | F-19 | Efek suara & hiasan | Suara lembut saat pindah menu, menekan Lanjut, jawaban benar/salah, dan bab selesai; bisa dimatikan di Pengaturan. Hiasan coretan tangan yang tidak menutupi teks | MVP |
 | F-11 | Rangkuman & soal dari link YouTube atau foto halaman buku | - | v2 |
 | F-12 | Latihan kelemahan otomatis & ulangan berkala (1, 3, 7, 14 hari) | - | v2 |
@@ -133,11 +141,21 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - "She go to school every day" → kata "go" ditandai dengan petunjuk tentang subject-verb agreement.
 - Foto kode dengan `range(1, 10)` untuk mencetak 0–9 → baris itu ditandai.
 - Jawaban biologi dengan urutan pencernaan tertukar → bagian yang tertukar ditandai.
-- Siswa selalu bisa membetulkan hasil bacaan sebelum diperiksa.
+- Siswa selalu bisa membetulkan hasil bacaan sebelum diperiksa: "Ketik sendiri" membuka kotak isian soal, "Baca ulang lebih teliti" meminta AI membaca foto lagi (maksimal 2 kali per foto, tidak memotong jatah foto harian).
+- Rumus di papan soal tampil rapi (pangkat, pecahan, akar), bukan kode seperti `$` atau `\frac`.
+- Bacaan pertama selesai dalam kira-kira 10 detik dengan sinyal biasa.
 - Kalau AI ragu (keyakinan < 0,7) atau hitungannya berbeda dengan hitungan komputer, muncul "Aku kurang yakin dengan pemeriksaan ini. Coba tanya gurumu juga."
 - Foto bukan pekerjaan sekolah ditolak dengan sopan.
 - Foto ke-6 dalam sehari ditolak dengan pesan "Jatah foto hari ini sudah habis. Coba latihan dari bank soal dulu, ya!"
 - Kunci API AI tidak pernah muncul di browser.
+
+**F-20 Bimbingan langkah demi langkah**
+- Foto "2^(x+3) = 32" → tugas langkah 1 seperti "Ubah 32 menjadi bilangan berpangkat 2", bukan jawaban x = 2.
+- "Paparkan rumus soalnya" menampilkan rumus dan rencana; "Langsung mulai" langsung memberi tugas langkah 1.
+- "Tunjukkan rumus langkah ini" hanya membuka rumus langkah itu, bukan jawabannya.
+- Jawaban langkah yang salah dibalas "Belum tepat" tanpa menyebut jawaban benar. Jawaban langkah baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
+- Jawaban yang setara dianggap benar (misalnya 2^5 dan 32).
+- Setelah langkah terakhir benar, app memberi selamat dan menampilkan jawaban akhir.
 
 **F-06 Soal batu loncatan**
 - Untuk 2x + 5 = 13: anak tangga pertama berupa cerita sehari-hari tanpa huruf x, dan yang terakhir mirip soal asli (misalnya 3x + 4 = 19).
@@ -185,7 +203,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | Mapel | Daftar bab untuk kelas siswa, dengan progres. Untuk IPA/IPS SMP, bab diberi label disiplin |
 | Latihan | Satu soal per layar, petunjuk, perbaikan, jawaban akhir, ringkasan |
 | Latih ini | Latihan 5 soal untuk satu jenis kesalahan |
-| Foto PR | Pilih mapel, kamera/unggah, hasil bacaan yang bisa diedit, alur petunjuk, tombol lapor |
+| Foto PR | Pilih mapel, pilih "Periksa jawabanku" atau "Bimbing aku mengerjakan", kamera/unggah, papan soal (benar / ketik sendiri / baca ulang), alur petunjuk atau tugas per langkah, tombol lapor |
 | Tangga (batu loncatan) | Bar anak tangga, soal per anak tangga, kembali ke soal awal |
 | Buku kesalahan | Daftar soal yang salah beserta saringan |
 | Profil | Nama, jenjang, kelas, total dan akurasi per mapel, link Pengaturan |
@@ -204,7 +222,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - **Jenis kesalahan**: per mapel, misalnya "Lupa konversi satuan", beserta aturan singkatnya.
 - **Soal**: bab, jenis soal, cara cek, tingkat kesulitan, isi, bagian yang salah, jawaban benar, pilihan, petunjuk, pembahasan, status (draf/disetujui/ditolak), pembuat (manusia/AI).
 - **Percobaan**: siapa, soal apa, dari mana (bank/foto/batu loncatan), benar atau salah, jenis kesalahan.
-- **Sesi foto**: foto (dihapus setelah 7 hari), hasil bacaan, hasil AI, tingkat petunjuk.
+- **Sesi foto**: jenis (periksa/bimbing), foto (dihapus setelah 7 hari), hasil bacaan, hasil AI (termasuk rencana langkah untuk bimbingan), tingkat petunjuk, langkah yang sudah dikerjakan.
 - **Set batu loncatan**: anak tangga dari AI dan posisi siswa sekarang.
 - **Pemakaian AI**: siapa, fungsi apa, kapan. Dipakai untuk batas harian dan bulanan.
 - **Laporan AI**: dari siapa, tentang apa, catatan.

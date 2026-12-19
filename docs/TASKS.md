@@ -496,6 +496,41 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 
 ---
 
+### T-37 Foto PR: papan soal, ketik sendiri, baca ulang lebih teliti
+- [ ] status
+- Phase: 4 Integration · Depends on: T-25 · Feature: F-05
+- Goal: The student can fix a wrong reading in one tap: confirm it, type it, or ask the AI to read the photo again more carefully.
+- Do:
+  1. `read-photo`: `{ session_id, reread: true }` re-reads a `confirming` session's photo with the previous reading as "may be wrong" and `thinkingBudget` 2048; max 2 per session (`revealed.rereads`), counted as `read-photo-retry` (monthly cap only). Tests.
+  2. FotoSesi confirm screen: "papan soal" with MathText and buttons "Soal sudah benar", "Ketik sendiri", "Baca ulang lebih teliti"; check mode keeps the answer lines.
+  3. `src/lib/ai.ts`: `rereadPhoto(id)`.
+- Done when: a re-read replaces the reading on screen; a third re-read is refused politely; the daily photo count does not change.
+- How to check (for the user): foto soal. Kalau bacaannya salah, tekan "Baca ulang lebih teliti" dan tunggu; atau tekan "Ketik sendiri" dan betulkan. Lalu tekan "Soal sudah benar".
+
+### T-38 Bimbingan langkah demi langkah dari foto soal
+- [ ] status
+- Phase: 4 Integration · Depends on: T-37 · Feature: F-20
+- Goal: From a photo of only the question, the AI gives one small task at a time and the student works it out.
+- Do:
+  1. Migration `20261219000000_photo_guide.sql`: `photo_sessions.mode` (`check` | `guide`) + column grant; schema/RLS tests.
+  2. `read-photo` accepts `mode`; guide prompt reads only the question.
+  3. New Edge Function `guide-step` (`start`, `overview`, `formula`, `answer`, `show`), prompt `guidePlanPrompt`, daily limit `guide-plan` 5; tests.
+  4. Foto: "Bimbing aku mengerjakan" / "Periksa jawabanku" choice (live mode). FotoSesi: guide start ("Paparkan rumus soalnya" / "Langsung mulai"), step list, "Tunjukkan rumus langkah ini", answer box, done screen.
+  5. e2e:live with the fake Gemini.
+- Done when: PRD F-20 criteria hold; the step answers and the final answer never reach the browser before they may be shown (`ai_result` stays private).
+- How to check (for the user): Foto PR → pilih "Bimbing aku mengerjakan" → foto soalnya saja → "Soal sudah benar" → pilih "Paparkan rumus soalnya" atau "Langsung mulai" → kerjakan tugas langkah 1, coba tekan "Tunjukkan rumus langkah ini".
+
+### T-39 Foto PR lebih cepat
+- [ ] status
+- Phase: 4 Integration · Depends on: T-37 · Feature: F-05
+- Goal: The first reading and every step check come back fast.
+- Do:
+  1. `_shared/ai.ts`: when a model refuses `thinkingBudget`, retry with `thinkingLevel: 'low'` before dropping thinking config (newer Gemini models).
+  2. Step checks (`check-step`, `guide-step` answer) use thinking 0; local mathjs check first.
+  3. Log the time of each AI call (`console.log` with function name and ms) so slow calls show in the Supabase logs.
+- Done when: tests cover the fallback; the owner sees the first reading in about 10 seconds.
+- How to check (for the user): foto soal dan hitung berapa detik sampai hasil bacaan muncul.
+
 ## Phase 5 Testing & polish
 - Note (17 Dec 2026): built and tested locally against a fake Gemini: bank (3rd wrong tap) and photo (after hint 3) both open an AI staircase; a step with a wrong answer is regenerated; progress survives a reload; each step saves an attempt; the end returns to the same problem; reports land in `ai_reports`; the 4th set in a day is refused; when the AI keeps writing wrong steps the student is sent back to the explanation. The step schema in TECH-PLAN §6 gained `correct_segment` and `wrong_options` (the fix step needs them). Real Gemini output is untested until the owner's step 2.
 
