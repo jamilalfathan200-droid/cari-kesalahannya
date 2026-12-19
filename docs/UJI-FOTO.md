@@ -35,3 +35,5 @@ Kolom:
 ## Masalah yang dilaporkan
 
 (diisi Claude Code dari laporan pemilik)
+
+1. **2026-12-19, Matematika (eksponen):** membaca foto dan memeriksa terasa sangat lama; soal tertulis dengan LaTeX (`$$2^{x+3} = 32$$`) sehingga sulit dibetulkan di HP. Perbaikan (c067a15): mode berpikir Gemini dimatikan untuk membaca foto dan dibatasi untuk memeriksa; prompt membaca meminta rumus teks biasa (`2^(x+3) = 32`). Perlu diuji ulang dengan foto baru.
