@@ -28,6 +28,7 @@ React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/
 - Before a task, read `docs/PRD.md` and `docs/TECH-PLAN.md`, then the task in `docs/TASKS.md`.
 - Do only the task asked. Do not start the next task. If the plan is wrong or missing something, say so and propose a new task instead of silently expanding scope.
 - After a task: run lint, typecheck, tests and build; tick its checkbox in `docs/TASKS.md`; reply in simple Indonesian with what changed and how the user can check it (no terminal steps if possible).
+- Every reply about a change to the app ends with a clickable link to the live app: [Buka carikes](https://cari-kesalahannya.vercel.app) (owner's request).
 - End every reply about a change to the app with a clickable link to the live app: [Buka carikes](https://cari-kesalahannya.vercel.app) (owner's request, 2026-12-19).
 - All UI text and AI replies to students in Bahasa Indonesia (English subject content stays English). Code, comments, DB names in English.
 - Never commit secrets. Secrets live in Supabase function secrets, Vercel env vars or GitHub Actions secrets. The service role key and `GEMINI_API_KEY` must never reach frontend code.
