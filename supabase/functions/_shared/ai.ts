@@ -20,7 +20,13 @@ type Deps = {
 }
 
 export async function callAi<T>(
-  opts: { system: string; parts: Part[]; schema: z.ZodType<T> },
+  opts: {
+    system: string
+    parts: Part[]
+    schema: z.ZodType<T>
+    /** Thinking tokens: 0 for plain copying (photo reading), more for judging. */
+    thinkingBudget?: number
+  },
   { fetch: send = fetch, get = (k) => Deno.env.get(k) }: Deps = {},
 ): Promise<T> {
   const key = get('GEMINI_API_KEY')
@@ -29,23 +35,34 @@ export async function callAi<T>(
   const base =
     get('GEMINI_BASE_URL') ?? 'https://generativelanguage.googleapis.com'
   const model = get('AI_MODEL') ?? 'gemini-flash-latest'
-  const body = JSON.stringify({
-    systemInstruction: { parts: [{ text: opts.system }] },
-    contents: [{ role: 'user', parts: opts.parts }],
-    generationConfig: {
-      responseMimeType: 'application/json',
-      temperature: 0.2,
-    },
-  })
+  // Flash models think by default, which made a photo take tens of seconds.
+  let thinking = true
+  const body = () =>
+    JSON.stringify({
+      systemInstruction: { parts: [{ text: opts.system }] },
+      contents: [{ role: 'user', parts: opts.parts }],
+      generationConfig: {
+        responseMimeType: 'application/json',
+        temperature: 0.2,
+        ...(thinking && {
+          thinkingConfig: { thinkingBudget: opts.thinkingBudget ?? 1024 },
+        }),
+      },
+    })
 
   for (let attempt = 0; attempt < 2; attempt++) {
     const res = await send(`${base}/v1beta/models/${model}:generateContent`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
-      body,
+      body: body(),
     })
     if (!res.ok) {
       console.error('gemini', res.status, (await res.text()).slice(0, 300))
+      // A model that rejects this thinking setting gets one free retry without it.
+      if (res.status === 400 && thinking) {
+        thinking = false
+        attempt--
+      }
       continue
     }
     const data = await res.json()

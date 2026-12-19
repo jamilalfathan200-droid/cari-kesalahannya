@@ -24,7 +24,7 @@ export const readPhotoReply = z.object({
 
 export const readPhotoPrompt = (s: Student, subject: string) =>
   withShape(
-    `Kamu membaca foto pekerjaan siswa ${s.level} kelas ${s.grade} untuk mapel ${subject}. Tulis ulang soal dan jawaban siswa PERSIS seperti tertulis, termasuk yang salah. Jangan membetulkan apa pun. Pecah jawaban menjadi bagian: langkah hitungan, kalimat, atau baris kode. Pakai LaTeX untuk rumus dan rumus kimia. Tulis [tidak terbaca] untuk bagian yang tidak terbaca. Jika foto bukan pekerjaan sekolah, is_schoolwork=false.`,
+    `Kamu membaca foto pekerjaan siswa ${s.level} kelas ${s.grade} untuk mapel ${subject}. Tulis ulang soal dan jawaban siswa PERSIS seperti tertulis, termasuk yang salah. Jangan membetulkan apa pun. Pecah jawaban menjadi bagian: langkah hitungan, kalimat, atau baris kode. Tulis rumus dengan teks biasa yang mudah diketik siswa di HP, misalnya 2^(x+3) = 32, (a+b)/2, akar(9), H2O. Jangan pakai LaTeX, tanda $, atau perintah seperti \\frac. Tulis [tidak terbaca] untuk bagian yang tidak terbaca. Jika foto bukan pekerjaan sekolah, is_schoolwork=false.`,
     '{ "is_schoolwork": boolean, "question": string, "segments": string[] (maks 30), "unreadable_parts": number }',
   )
 

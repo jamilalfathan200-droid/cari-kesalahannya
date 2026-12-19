@@ -75,3 +75,45 @@ Deno.test('no API key: fails without calling out', async () => {
   )
   assertEquals(g.calls.length, 0)
 })
+
+Deno.test('thinking is capped; photo reading can turn it off', async () => {
+  const g = fakeGemini(['{"ok":true}', '{"ok":true}'])
+  await callAi({ system: 's', parts: [], schema }, { fetch: g.fetch, get })
+  await callAi(
+    { system: 's', parts: [], schema, thinkingBudget: 0 },
+    { fetch: g.fetch, get },
+  )
+  const budgets = g.calls.map(
+    (c) =>
+      JSON.parse(String(c.init.body)).generationConfig.thinkingConfig
+        .thinkingBudget,
+  )
+  assertEquals(budgets, [1024, 0])
+})
+
+Deno.test(
+  'a model that rejects the thinking setting is asked again without it',
+  async () => {
+    const bodies: string[] = []
+    const fetch = (_url: string | URL | Request, init?: RequestInit) => {
+      bodies.push(String(init!.body))
+      return Promise.resolve(
+        bodies.length === 1
+          ? new Response('thinking not supported', { status: 400 })
+          : Response.json({
+              candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }],
+            }),
+      )
+    }
+    const out = await callAi(
+      { system: 's', parts: [], schema },
+      { fetch: fetch as typeof globalThis.fetch, get },
+    )
+    assertEquals(out, { ok: true })
+    assertEquals(bodies.length, 2)
+    assertEquals(
+      JSON.parse(bodies[1]).generationConfig.thinkingConfig,
+      undefined,
+    )
+  },
+)

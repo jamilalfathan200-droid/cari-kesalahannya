@@ -58,6 +58,7 @@ Deno.serve(
         },
       ],
       schema: readPhotoReply,
+      thinkingBudget: 0,
     })
 
     const { error } = await db.from('photo_sessions').insert({
