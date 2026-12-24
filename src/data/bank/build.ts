@@ -181,6 +181,8 @@ function factItem(
     const segments = f.body
       .split('||')
       .map((s) => (code ? s.trimEnd() : s.trim()))
+    // "Baca catatan tentang Turing." is the instruction, not a sentence to judge.
+    const read = !code && /^Baca [^{]*$/.test(segments[0]) && segments.shift()
     const wrong = segments.findIndex((s) => BRACES.test(s))
     if (wrong < 0) throw new Error(`${f.id}: no planted mistake`)
     const { all } = versions(segments[wrong], f.id, code)
@@ -189,7 +191,9 @@ function factItem(
       ...common,
       ...choiceOf(all),
       item_type: code ? 'code_error' : 'sentence_error',
-      prompt: f.prompt ?? passagePrompt[slug] ?? 'Ada satu kalimat yang salah.',
+      prompt: read
+        ? `${read} Ada satu kalimat yang salah.`
+        : (f.prompt ?? passagePrompt[slug] ?? 'Ada satu kalimat yang salah.'),
       segments,
       wrong_index: wrong,
       hint_1: `Coba cek lagi ${code ? 'baris' : 'kalimat'} ke-${wrong + 1}.`,
@@ -213,7 +217,7 @@ function factItem(
       ...common,
       ...choiceOf(all),
       item_type: 'sentence_error',
-      prompt: `${name} menulis tiga ${noun} tentang ${chapterById.get(f.chapterId)!.title}. Satu ${noun} salah.`,
+      prompt: `${name} menulis tiga ${noun} di bab “${chapterById.get(f.chapterId)!.title}”. Satu ${noun} salah.`,
       segments,
       wrong_index: wrong,
       hint_1: `Coba cek lagi kalimat ke-${wrong + 1}.`,

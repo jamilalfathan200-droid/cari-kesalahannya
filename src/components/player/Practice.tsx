@@ -172,12 +172,14 @@ export function Practice({
   return (
     <DetailLayout title={title} back={back} reserveFooter>
       <div className="mb-5">
-        <div className="flex flex-wrap items-center gap-1.5">
-          <p className="mr-auto text-sm font-semibold">
+        <div className="flex items-start justify-between gap-2">
+          <p className="shrink-0 text-sm font-semibold">
             Soal {index + 1} dari {list.length}
           </p>
-          <Badge variant="muted">{itemTypeLabels[item.item_type]}</Badge>
-          <Badge variant="muted">{difficultyLabels[item.difficulty]}</Badge>
+          <div className="flex flex-wrap justify-end gap-1.5">
+            <Badge variant="muted">{itemTypeLabels[item.item_type]}</Badge>
+            <Badge variant="muted">{difficultyLabels[item.difficulty]}</Badge>
+          </div>
         </div>
         <Progress
           aria-hidden="true"

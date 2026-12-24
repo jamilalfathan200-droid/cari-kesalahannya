@@ -17,6 +17,13 @@ const seg = (page, n) =>
 const EMAIL = `t20-${Date.now()}@example.com`
 const uid = () => sql(`select id from auth.users where email='${EMAIL}'`)
 
+// The rest of this spec counts single items, so the question bank steps aside.
+test.afterAll(() => {
+  sql(
+    `update items set status='approved' where status='rejected' and created_by='ai'`,
+  )
+})
+
 test('Bab dari database, latihan tersimpan, buku kesalahan, Latih ini, admin', async ({
   browser,
 }) => {
@@ -48,6 +55,33 @@ test('Bab dari database, latihan tersimpan, buku kesalahan, Latih ini, admin', a
     true,
   )
   await audit(page, '/ live')
+
+  // T-49: every chapter is open, with at least 20 questions.
+  expectEq(
+    'chapters under 20 questions',
+    sql(
+      `select count(*) from chapters c where (select count(*) from items i where i.chapter_id=c.id and i.status='approved') < 20`,
+    ),
+    '0',
+  )
+  await page.getByRole('link', { name: /Matematika/ }).click()
+  await page.waitForURL('**/mapel/matematika')
+  await page
+    .getByText(/0 dari \d+ soal/)
+    .first()
+    .waitFor()
+  expectEq(
+    'six chapters open',
+    ((await page.innerText('main')).match(/0 dari 2\d soal/g) || []).length,
+    6,
+  )
+  await page.getByRole('link', { name: /Linear Satu Variabel/ }).click()
+  await page.getByText(/^Soal 1 dari 2\d$/).waitFor()
+  await audit(page, 'practice with the bank')
+  sql(
+    `update items set status='rejected' where status='approved' and created_by='ai'`,
+  )
+  await page.goto(BASE + '/')
 
   // Mapel Matematika SMP 8: all 6 chapters, only 8-3 has an approved item.
   await page.getByRole('link', { name: /Matematika/ }).click()
@@ -139,7 +173,7 @@ test('Bab dari database, latihan tersimpan, buku kesalahan, Latih ini, admin', a
     `select id from items where prompt='Susun jalan udara saat kita menarik napas.'`,
   )
   sql(
-    `update items set status='draft', reviewed_by=null, reviewed_at=null where id='${draftId}'`,
+    `update items set status='draft', created_by='ai', reviewed_by=null, reviewed_at=null where id='${draftId}'`,
   )
   await page.goto(BASE + '/mapel/ipa')
   await page.getByText('Struktur dan Fungsi Tubuh (II)').waitFor()
@@ -231,6 +265,17 @@ test('Bab dari database, latihan tersimpan, buku kesalahan, Latih ini, admin', a
     'draft|step_error|human',
   )
   await page.getByText(`Draf (${drafts()})`).waitFor()
+
+  // The filters reach every question: one subject, then one chapter.
+  await page.getByRole('button', { name: /^Ditolak/ }).click()
+  await page.getByText(/^100 soal terbaru/).waitFor()
+  await page.getByRole('combobox', { name: 'Mapel' }).click()
+  await page.getByRole('option', { name: 'Informatika', exact: true }).click()
+  await page.getByRole('combobox', { name: 'Bab' }).click()
+  await page.getByRole('option', { name: /^SMA 11 · Tentang/ }).click()
+  await page.getByText(/^2\d soal\./).waitFor()
+  await audit(page, '/admin one chapter')
+  await page.screenshot({ path: `${OUT}/t49-admin.png` })
 
   // Reports page loads (empty).
   sql(`delete from ai_reports`)

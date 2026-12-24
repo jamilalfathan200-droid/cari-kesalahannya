@@ -247,24 +247,16 @@ Setiap hari pukul 03.00 WIB, Supabase menghapus foto PR yang sudah lebih dari 7 
 
 ## 7. Periksa bank soal dan uji foto sungguhan (T-32)
 
-Kerjakan setelah langkah 1–5 selesai dan Anda sudah admin (langkah 4). Bank soal sudah berisi 95 soal: 10 sudah disetujui dan 85 masih draf. Setiap mapel di SMP dan SMA punya 5 soal. Tugas Anda bersama 1–2 guru: periksa semua draf.
+**Bank soal sudah lengkap.** Setiap bab dari kelas 7 sampai 12 punya minimal 20 soal, dan semuanya sudah disetujui atas perintah Anda (24 Des 2026). Soal ditulis dan diperiksa oleh Claude Code dan tes otomatis, belum oleh guru. Yang tersisa untuk Anda: bagian C.
 
-**A. Periksa draf (sekitar 3 menit per soal)**
-1. Buka app → **Profil** → **Halaman admin**. Muncul antrean dengan saringan **Draf**.
-2. Tekan **Periksa** pada satu soal.
-3. Buka tab **Pratinjau** dan kerjakan soalnya seperti siswa. Cek: hanya ada satu bagian yang salah, jawaban benarnya memang benar, petunjuk tidak langsung membocorkan jawaban, pembahasan mudah dipahami.
-4. Kalau ada yang kurang pas, buka tab **Isian**, betulkan, lalu **Simpan perubahan**.
-5. Kalau sudah bagus, tekan **Setujui**. Kalau soalnya salah total, tekan **Tolak**.
-6. Ulangi sampai antrean berisi "Semua draf sudah diperiksa."
+**A. Minta guru melihat contoh soal (disarankan, tidak wajib)**
+1. Buka app → **Profil** → **Halaman admin** → saringan **Disetujui**.
+2. Pilih **Mapel**, lalu pilih **Bab**. Tekan **Ubah** pada satu soal, lalu buka tab **Pratinjau**.
+3. Kalau ada yang kurang pas, buka tab **Isian**, betulkan, lalu **Simpan perubahan**.
 
-Kalau guru ingin memeriksa dari HP mereka sendiri, minta guru masuk sekali ke app, lalu jalankan SQL di langkah 4 dengan email guru.
+**B. Kalau siswa atau guru menemukan soal yang keliru**
 
-**B. Ganti soal yang ditolak**
-
-Setiap mapel per jenjang perlu minimal 5 soal disetujui. Kalau ada yang ditolak:
-1. **Halaman admin** → **Buat soal baru**.
-2. Pilih mapel, bab, dan jenis soal → **Buat draf dengan AI**. Tunggu sampai isian terisi (batas 50 draf per hari).
-3. Periksa seperti di bagian A, lalu **Setujui**.
+Kirim fotonya ke Claude Code, satu soal per pesan, atau betulkan sendiri lewat bagian A. Perubahan Anda tidak akan tertimpa pembaruan berikutnya.
 
 **C. Uji foto dengan 15 PR sungguhan**
 1. Siapkan 15 lembar PR tulisan tangan siswa: 5 hitungan (Matematika/Fisika), 5 karangan atau kalimat (Bahasa Indonesia/Inggris), 5 kode atau esai singkat (Informatika, IPS).
@@ -272,11 +264,11 @@ Setiap mapel per jenjang perlu minimal 5 soal disetujui. Kalau ada yang ditolak:
 3. Untuk setiap foto, isi satu baris di file `docs/UJI-FOTO.md` (bisa juga ditulis di kertas atau di chat).
 4. Kirim catatan Anda ke Claude Code: `Ini hasil uji foto T-32: ...`. Claude Code akan mengisi file itu dan menindaklanjuti masalahnya. Jangan kirim foto wajah atau nama siswa.
 
-**Cek:** buka **Beranda** dengan akun SMP, lalu ganti jenjang ke SMA di **Pengaturan**. Setiap mapel bisa dibuka dan ada soal di dalamnya. Di **Halaman admin** dengan saringan **Disetujui**, jumlahnya minimal 95.
+**Cek:** buka **Beranda** dengan akun SMP, lalu ganti jenjang ke SMA di **Pengaturan**. Setiap bab bisa dibuka dan berisi minimal 20 soal.
 
 ---
 
 ## Belum ada di versi ini
 
-Semua fitur sudah dibuat. Yang tersisa: mengisi bank soal dan uji foto sungguhan (T-32, langkah 7 di atas), pengaturan produksi dan cadangan (T-33), lalu pemeriksaan akhir bersama siswa (T-34).
+Semua fitur sudah dibuat. Yang tersisa: uji 15 foto PR sungguhan (T-32, langkah 7C di atas), pengaturan produksi dan cadangan (T-33), lalu pemeriksaan akhir bersama siswa (T-34).
 

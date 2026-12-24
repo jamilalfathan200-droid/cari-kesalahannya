@@ -617,6 +617,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 ### T-32 Isi bank soal dan uji foto sungguhan
 - [ ] status
 - Notes (2026-12-17): bank ready for review: 95 items in the seed, 10 approved + 85 drafts, exactly 5 per subject per level (19 groups). Owner steps written as LANGKAH-PEMILIK step 7; photo log template in `docs/UJI-FOTO.md`. Waiting on the owner: teacher review on the live app and the 15-photo test.
+- Notes (2026-12-24): step 1 done differently, by the owner's order: the owner asked Claude Code to check and approve all 85 drafts and to fill every chapter with at least 20 questions (T-49). All 85 were read one by one and recomputed; no teacher has reviewed them. Step 2 (15 real homework photos) is still open and only the owner can do it.
 - Phase: 5 Testing & polish · Depends on: T-26, T-22 · Feature: F-04, F-05 · **Owner: user**
 - Goal: Enough approved items and real-world photo accuracy data.
 - Do:
@@ -674,6 +675,18 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Done when: e2e shows the early check is used and not paid twice, its answer never reaches the browser, 23 photos in a day work, and a reopened finished question shows no second party.
 - How to check (for the user): foto PR yang jawabannya benar, tekan "Benar, periksa", ketuk lembar jawaban di layar perayaan, lalu tekan "Kembali ke Foto PR".
 - Note: real AI speed is not measured; production logs are out of reach here. The admin sees it under "Waktu AI" on the photo page.
+
+### T-49 Minimal 20 soal di setiap bab
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-16, T-22 · Feature: F-04, F-09
+- Goal: Every one of the 267 chapters has at least 20 approved questions, live (owner's order, 2026-12-24).
+- Do:
+  1. Write the bank in `src/data/bank/` (5,357 questions) with a checker.
+  2. Deliver it through `supabase/bank/*.sql` and the `Database` workflow; keep admin edits and rejections.
+  3. Admin list with thousands of questions: filter by status, subject and chapter; load one question by id.
+- Done when: tests prove 20 per chapter, no broken question, no duplicate; the local database shows 0 chapters under 20; the live push succeeded.
+- How to check (for the user): buka mapel apa saja; setiap bab bertuliskan "0 dari 20 soal" atau lebih.
+- Note: the 56 Python questions were run with python3 (the right version prints what the question says, the wrong ones do not). Calculations are computed by the generator. Facts were written and checked by Claude Code, not by a teacher.
 
 ---
 

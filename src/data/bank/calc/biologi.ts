@@ -70,7 +70,6 @@ export const biologi: Record<string, Template[]> = {
     })),
   ],
   'biologi-12-2': [
-    monohibrid,
     t(
       [
         [160, 9, 'bulat kuning'],

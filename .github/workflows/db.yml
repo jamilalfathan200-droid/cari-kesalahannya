@@ -7,7 +7,7 @@ name: Database
 on:
   push:
     branches: [main]
-    paths: ['supabase/migrations/**', 'supabase/seed.sql']
+    paths: ['supabase/migrations/**', 'supabase/seed.sql', 'supabase/bank/**']
   workflow_dispatch:
 
 concurrency: db-push

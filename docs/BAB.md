@@ -1,6 +1,6 @@
 # Daftar bab Kurikulum Merdeka (kelas 7-12)
 
-Daftar ini dipakai di `src/data/chapters.ts` dan nanti di seed database (T-15). Jumlahnya 267 bab untuk 10 mapel. Urutannya mengikuti Buku Siswa Kurikulum Merdeka terbitan Kemdikbudristek/Kemendikdasmen. Di aplikasi, **semua** bab di kelas siswa tampil (F-03). Bab yang belum punya soal tampil redup dengan tulisan "Soal sedang disiapkan".
+Daftar ini dipakai di `src/data/chapters.ts` dan nanti di seed database (T-15). Jumlahnya 267 bab untuk 10 mapel. Urutannya mengikuti Buku Siswa Kurikulum Merdeka terbitan Kemdikbudristek/Kemendikdasmen. Di aplikasi, **semua** bab di kelas siswa tampil (F-03). Sejak T-49 (24 Des 2026) setiap bab punya minimal 20 soal. Bab tanpa soal, kalau nanti ada, tampil redup dengan tulisan "Soal sedang disiapkan".
 
 ## Cara membaca
 

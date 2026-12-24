@@ -19,7 +19,7 @@ import {
   itemStatusLabels,
   itemTypeLabels,
 } from '@/lib/labels'
-import { useAdminItems } from '@/lib/queries'
+import { ADMIN_LIST_LIMIT, useAdminCounts, useAdminItems } from '@/lib/queries'
 import { live } from '@/lib/supabase'
 import type { Item } from '@/types/domain'
 
@@ -33,9 +33,6 @@ const statusTabs: { value: StatusFilter; label: string }[] = [
   { value: 'all', label: 'Semua' },
 ]
 
-const subjectOf = (i: Item) =>
-  chapters.find((c) => c.id === i.chapter_id)?.subject_id
-
 const toNewItem = (
   <Button asChild>
     <Link to="/admin/soal/baru">Buat soal baru</Link>
@@ -44,15 +41,15 @@ const toNewItem = (
 
 /** PRD F-09: the admin reviews drafts before students see them. */
 export default function AdminAntrean() {
-  const data = useAdminItems()
+  const counts = useAdminCounts()
   return (
     <>
       <h2 className="sr-only">Antrean soal</h2>
-      {data.state === 'loading' ? (
+      {counts.state === 'loading' ? (
         <LoadingState label="Memuat antrean..." />
-      ) : data.state === 'error' ? (
-        <LoadFailed title="Antrean gagal dimuat" onRetry={data.retry} />
-      ) : data.data.length === 0 ? (
+      ) : counts.state === 'error' ? (
+        <LoadFailed title="Antrean gagal dimuat" onRetry={counts.retry} />
+      ) : Object.values(counts.data).every((n) => n === 0) ? (
         <EmptyState
           title="Belum ada soal"
           icon={ListChecksIcon}
@@ -62,13 +59,13 @@ export default function AdminAntrean() {
           setelah AI tersambung.
         </EmptyState>
       ) : (
-        <Queue rows={data.data} />
+        <Queue counts={counts.data} />
       )}
     </>
   )
 }
 
-function Queue({ rows }: { rows: Item[] }) {
+function Queue({ counts }: { counts: Record<Status, number> }) {
   // The item page sends back what was decided there.
   const { state } = useLocation()
   const [message, setMessage] = useState(
@@ -76,13 +73,9 @@ function Queue({ rows }: { rows: Item[] }) {
   )
   const [status, setStatus] = useState<StatusFilter>('draft')
   const [subject, setSubject] = useState(ALL)
-
-  const shown = rows
-    .filter((i) => status === 'all' || i.status === status)
-    .filter((i) => subject === ALL || subjectOf(i) === subject)
-    .sort((a, b) => b.created_at.localeCompare(a.created_at))
-  const counts = (s: StatusFilter) =>
-    rows.filter((i) => s === 'all' || i.status === s).length
+  const [chapter, setChapter] = useState(ALL)
+  const countOf = (s: StatusFilter) =>
+    s === 'all' ? counts.draft + counts.approved + counts.rejected : counts[s]
 
   return (
     <div>
@@ -90,7 +83,7 @@ function Queue({ rows }: { rows: Item[] }) {
         label="Saring status"
         options={statusTabs.map((t) => ({
           value: t.value,
-          label: `${t.label} (${counts(t.value)})`,
+          label: `${t.label} (${countOf(t.value).toLocaleString('id-ID')})`,
         }))}
         value={status}
         onChange={(s) => {
@@ -98,56 +91,105 @@ function Queue({ rows }: { rows: Item[] }) {
           setMessage('')
         }}
       />
-      <div className="mt-3">
+      <div className="mt-3 flex flex-col gap-3">
         <FilterSelect
           id="saring-mapel"
           label="Mapel"
           value={subject}
-          onChange={setSubject}
+          onChange={(s) => {
+            setSubject(s)
+            setChapter(ALL)
+          }}
           options={subjects.map((s) => ({ value: s.id, label: s.name }))}
         />
-      </div>
-
-      <p role="status" className="mt-4 text-sm">
-        {message || (
-          <span className="text-muted-foreground">
-            {shown.length} soal.{!live && ' Prototipe: dari soal contoh.'}
-          </span>
+        {subject !== ALL && (
+          <FilterSelect
+            id="saring-bab"
+            label="Bab"
+            value={chapter}
+            onChange={setChapter}
+            options={chapters
+              .filter((c) => c.subject_id === subject)
+              .map((c) => ({
+                value: c.id,
+                label: `${c.level} ${c.grade} · ${c.title}`,
+              }))}
+          />
         )}
-      </p>
-
-      {shown.length === 0 ? (
-        <EmptyState
-          title="Tidak ada soal di sini"
-          icon={FunnelSimpleIcon}
-          action={
-            status === 'draft' ? (
-              toNewItem
-            ) : (
-              <Button
-                variant="outline"
-                onClick={() => {
-                  setStatus('all')
-                  setSubject(ALL)
-                }}
-              >
-                Lihat semua soal
-              </Button>
-            )
-          }
-        >
-          {status === 'draft'
-            ? 'Semua draf sudah diperiksa.'
-            : 'Tidak ada soal dengan saringan ini.'}
-        </EmptyState>
-      ) : (
-        <ul className="mt-3 flex flex-col gap-3">
-          {shown.map((i) => (
-            <QueueCard key={i.id} item={i} status={i.status} />
-          ))}
-        </ul>
+      </div>
+      {message && (
+        <p role="status" className="mt-4 text-sm">
+          {message}
+        </p>
       )}
+      <QueueList
+        status={status}
+        subject={subject}
+        chapter={chapter}
+        showAll={() => {
+          setStatus('all')
+          setSubject(ALL)
+          setChapter(ALL)
+        }}
+      />
     </div>
+  )
+}
+
+function QueueList({
+  status,
+  subject,
+  chapter,
+  showAll,
+}: {
+  status: StatusFilter
+  subject: string
+  chapter: string
+  showAll: () => void
+}) {
+  const items = useAdminItems({
+    status: status === 'all' ? null : status,
+    subjectId: subject === ALL ? null : subject,
+    chapterId: chapter === ALL ? null : chapter,
+  })
+  if (items.state === 'loading') return <LoadingState label="Memuat soal..." />
+  if (items.state === 'error')
+    return <LoadFailed title="Soal gagal dimuat" onRetry={items.retry} />
+  const shown = items.data
+  if (shown.length === 0)
+    return (
+      <EmptyState
+        title="Tidak ada soal di sini"
+        icon={FunnelSimpleIcon}
+        action={
+          status === 'draft' ? (
+            toNewItem
+          ) : (
+            <Button variant="outline" onClick={showAll}>
+              Lihat semua soal
+            </Button>
+          )
+        }
+      >
+        {status === 'draft'
+          ? 'Semua draf sudah diperiksa.'
+          : 'Tidak ada soal dengan saringan ini.'}
+      </EmptyState>
+    )
+  return (
+    <>
+      <p role="status" className="text-muted-foreground mt-4 text-sm">
+        {shown.length < ADMIN_LIST_LIMIT
+          ? `${shown.length} soal.`
+          : `${ADMIN_LIST_LIMIT} soal terbaru. Pilih mapel dan bab untuk melihat yang lain.`}
+        {!live && ' Prototipe: dari soal contoh.'}
+      </p>
+      <ul className="mt-3 flex flex-col gap-3">
+        {shown.map((i) => (
+          <QueueCard key={i.id} item={i} status={i.status} />
+        ))}
+      </ul>
+    </>
   )
 }
 

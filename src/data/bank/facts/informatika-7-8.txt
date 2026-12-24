@@ -298,7 +298,7 @@ Fungsi untuk menjumlahkan data yang memenuhi satu syarat adalah {SUMIF|COUNT|MIN
 Fungsi untuk memilih hasil berdasarkan syarat adalah {IF|SUM|MAX|AVERAGE}. ~ Berarti "jika". ~ IF memberi hasil berbeda jika benar atau salah.
 Fungsi untuk mencari data secara tegak di dalam tabel adalah {VLOOKUP|HLOOKUP|SUMIF|COUNT}. ~ V dari vertical. ~ VLOOKUP mencari ke bawah pada kolom pertama.
 Fungsi untuk mencari data secara mendatar di dalam tabel adalah {HLOOKUP|VLOOKUP|COUNTIF|MIN}. ~ H dari horizontal. ~ HLOOKUP mencari pada baris pertama.
-Alamat sel yang tidak berubah saat disalin ditulis dengan tanda {$|#|&|@}. ~ Contohnya $A$1. ~ Tanda dolar membuat alamat menjadi absolut.
+Alamat sel yang tidak berubah saat rumusnya disalin disebut alamat {absolut|relatif|campuran|ganda}. ~ Kebalikan dari alamat relatif. ~ Alamat absolut dikunci dengan tanda dolar di depan kolom dan barisnya.
 Tabel yang meringkas data dalam jumlah besar disebut {pivot table|footer|heading|mail merge}. ~ Bisa diputar-putar. ~ Pivot table meringkas data menurut kategori.
 Data yang jauh berbeda dari data lain disebut {pencilan (outlier)|rata-rata|median|modus}. ~ "Terpencil" dari kumpulan data. ~ Pencilan bisa memengaruhi rata-rata.
 Nilai yang paling sering muncul disebut {modus|median|rata-rata|jangkauan}. ~ Kata lainnya "mode". ~ Modus adalah data yang paling sering muncul.
@@ -308,7 +308,7 @@ Diagram yang membandingkan jumlah pengunjung setiap hari adalah diagram {batang|
 Data nilai: 70, 80, 80, 90, 100. ~ Modusnya adalah {80|84|100|90}. ~ Angka mana yang muncul dua kali? ~ 80 muncul dua kali.
 Data nilai: 6, 9, 7, 10, 8. ~ Mediannya adalah {8|7|10|6}. ~ Urutkan dulu: 6, 7, 8, 9, 10. ~ Yang di tengah adalah 8.
 Sel A1 sampai A5 berisi 60, 80, 90, 75, 50. ~ Hasil =COUNTIF(A1:A5;">=75") adalah {3|2|245|5}. ~ Hitung nilai yang 75 atau lebih. ~ 80, 90, dan 75 memenuhi syarat.
-Baca catatan tentang alamat absolut. || Rumus =B2*$D$1 disalin ke bawah satu baris. || Rumusnya menjadi {=B3*$D$1|=B3*$D$2|=B2*$D$1|=C2*$D$1}. || Sel D1 tetap dipakai. ~ Alamat dengan tanda dolar tidak berubah. ~ B2 menjadi B3, $D$1 tetap.
+Baca catatan tentang menyalin rumus. || Rumus =B2+C2 disalin ke bawah satu baris. || Rumusnya menjadi {=B3+C3|=B2+C2|=C2+D2|=B3+C2}. || Alamat yang ikut berubah disebut alamat relatif. ~ Turun satu baris berarti nomor barisnya bertambah 1. ~ B2 menjadi B3 dan C2 menjadi C3.
 Baca catatan tentang hasil survei. || Dari 40 siswa, 10 siswa naik sepeda. || Persentasenya {25%|10%|40%|4%}. || Grafik lingkaran bisa menampilkan persentase itu. ~ 10 dari 40. ~ 10 : 40 × 100% = 25%.
 Data survei yang jawabannya "sangat setuju" sampai "tidak setuju" termasuk data {kategori|angka desimal|tanggal|gambar}. ~ Bukan angka. ~ Tingkat persetujuan adalah kategori.
 @ Urutkan langkah menganalisis data survei. ~ Menentukan pertanyaan >> Mengumpulkan jawaban >> Membersihkan data yang salah >> Membuat ringkasan dan grafik >> Menarik kesimpulan ~ Data dibersihkan sebelum diolah. ~ Pertanyaan, kumpulkan, bersihkan, ringkas, simpulkan.

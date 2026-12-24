@@ -32,7 +32,7 @@ import { chapters } from '@/data/chapters'
 import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
 import { AiError, draftWithAi } from '@/lib/ai'
-import { reviewItem, saveItem, useAdminItems } from '@/lib/queries'
+import { reviewItem, saveItem, useAdminItem } from '@/lib/queries'
 import { useProfile } from '@/lib/session'
 import { live } from '@/lib/supabase'
 import {
@@ -121,11 +121,11 @@ export function AdminSoalBaru() {
 
 export default function AdminSoal() {
   const { id } = useParams()
-  const data = useAdminItems()
+  const data = useAdminItem(id ?? '')
   if (data.state === 'loading') return <LoadingState />
   if (data.state === 'error')
     return <LoadFailed title="Soal belum bisa dimuat" onRetry={data.retry} />
-  const item = data.data.find((i) => i.id === id)
+  const item = data.data
   if (!item) {
     return (
       <EmptyState

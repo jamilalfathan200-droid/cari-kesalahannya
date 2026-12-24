@@ -4,11 +4,19 @@ import { itemToDraft, validateItem } from '@/lib/schemas/item'
 import type { SubjectSlug } from '@/types/domain'
 import seedSql from '../../supabase/seed.sql?raw'
 import { chapters } from './chapters'
+import { bankItems } from './bank'
+import { problemsOf } from './bank/check'
 import { items } from './items'
 import { mistakeTypes } from './mistake-types'
-import { buildSeedSql, draftItems, type SeedItem } from './seed'
+import {
+  allItems,
+  buildBankSql,
+  buildSeedSql,
+  earlyItems,
+  type SeedItem,
+} from './seed'
 
-const all: SeedItem[] = [...items, ...draftItems]
+const all: SeedItem[] = [...items, ...earlyItems]
 const chapterById = new Map(chapters.map((c) => [c.id, c]))
 const mistakeById = new Map(mistakeTypes.map((m) => [m.id, m]))
 const slugOf = (i: SeedItem) =>
@@ -36,7 +44,7 @@ const recomputed: Record<string, string> = {
 }
 
 describe('seed items', () => {
-  it('has the 10 approved examples and 5 items per subject per level', () => {
+  it('has the 10 prototype examples and 5 items per subject per level', () => {
     expect(items).toHaveLength(10)
     const perLevel = new Map<string, number>()
     for (const i of all) {
@@ -46,12 +54,12 @@ describe('seed items', () => {
     }
     expect(perLevel.size).toBe(19)
     expect([...perLevel.values()].every((n) => n === 5)).toBe(true)
-    const types = new Set(draftItems.map((i) => i.item_type))
+    const types = new Set(earlyItems.map((i) => i.item_type))
     expect(types.size).toBe(5)
   })
 
   it('has unique ids', () => {
-    expect(new Set(all.map((i) => i.id)).size).toBe(all.length)
+    expect(new Set(allItems.map((i) => i.id)).size).toBe(allItems.length)
   })
 
   it.each(all.map((i) => [i.id, i] as const))('%s is valid', (_, item) => {
@@ -86,6 +94,51 @@ describe('seed items', () => {
       for (const o of item.fix_options!.slice(1))
         expect(mathEqual(o, item.correct_segment), o).toBe(false)
     }
+  })
+})
+
+describe('question bank (T-49)', () => {
+  it('has at least 20 questions in every chapter', () => {
+    const count = new Map<string, number>()
+    for (const i of bankItems)
+      count.set(i.chapter_id, (count.get(i.chapter_id) ?? 0) + 1)
+    const few = chapters.filter((c) => (count.get(c.id) ?? 0) < 20)
+    expect(few.map((c) => `${c.id}: ${count.get(c.id) ?? 0}`)).toEqual([])
+  })
+
+  it('has no broken question', () => {
+    const broken = bankItems.flatMap((i) => {
+      const problems = problemsOf(i)
+      return problems.length ? [`${i.id}: ${problems.join('; ')}`] : []
+    })
+    expect(broken).toEqual([])
+  })
+
+  it('never asks the same question twice', () => {
+    const seen = new Map<string, string>()
+    const twice: string[] = []
+    for (const i of allItems) {
+      const key = JSON.stringify([i.prompt, [...i.segments].sort()])
+      if (seen.has(key)) twice.push(`${i.id} = ${seen.get(key)}`)
+      seen.set(key, i.id)
+    }
+    expect(twice).toEqual([])
+  })
+})
+
+describe('supabase/bank/*.sql', () => {
+  it('is up to date (run `npm run seed`)', () => {
+    const files = import.meta.glob<string>('../../supabase/bank/*.sql', {
+      query: '?raw',
+      import: 'default',
+      eager: true,
+    })
+    const onDisk = new Map(
+      Object.entries(files).map(([p, sql]) => [p.split('/').pop()!, sql]),
+    )
+    const built = buildBankSql()
+    expect([...onDisk.keys()].sort()).toEqual([...built.keys()].sort())
+    for (const [name, sql] of built) expect(onDisk.get(name) === sql).toBe(true)
   })
 })
 

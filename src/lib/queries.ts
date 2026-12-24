@@ -248,7 +248,8 @@ export function useChapterItems(chapterId: string): Loaded<Item[]> {
           .eq('chapter_id', dbId(chapterId))
           .eq('status', 'approved')
           .order('difficulty')
-          .order('created_at'),
+          .order('created_at')
+          .order('id'),
       )
       return data.map(toItem)
     },
@@ -287,6 +288,7 @@ export function useMistakeItems(
           .eq('status', 'approved')
           .eq('chapters.level', level)
           .order('difficulty')
+          .order('id')
           .limit(5),
       )
       return data.map(toItem)
@@ -327,18 +329,100 @@ export async function saveAttempt(a: AttemptInput) {
 
 // ---- Admin ----
 
-/** Every item, newest first; admins also see drafts and rejected ones (RLS). */
-export function useAdminItems(): Loaded<Item[]> {
+export type ItemFilter = {
+  status: Item['status'] | null
+  subjectId: string | null
+  chapterId: string | null
+}
+
+/** The admin list shows at most this many questions; one chapter always fits. */
+export const ADMIN_LIST_LIMIT = 100
+
+const adminSample = () => adminItems.map((i) => ({ ...i, status: statusOf(i) }))
+
+/** Items that match the filters, newest first; admins also see drafts and rejected ones (RLS). */
+export function useAdminItems({
+  status,
+  subjectId,
+  chapterId,
+}: ItemFilter): Loaded<Item[]> {
   const sample = useSample(
-    () => adminItems.map((i) => ({ ...i, status: statusOf(i) })),
+    () =>
+      adminSample()
+        .filter(
+          (i) =>
+            (!status || i.status === status) &&
+            (!chapterId || i.chapter_id === chapterId) &&
+            (!subjectId ||
+              chapters.find((c) => c.id === i.chapter_id)?.subject_id ===
+                subjectId),
+        )
+        .sort((a, b) => b.created_at.localeCompare(a.created_at)),
     [],
   )
-  const query = useQuery(live ? 'admin-items' : null, async () => {
+  const query = useQuery(
+    live ? `admin-items:list:${status}:${subjectId}:${chapterId}` : null,
+    async () => {
+      const db = await supabase()
+      let q = db.from('items').select('*, chapters!inner(subject_id)')
+      if (status) q = q.eq('status', status)
+      if (subjectId) q = q.eq('chapters.subject_id', dbId(subjectId))
+      if (chapterId) q = q.eq('chapter_id', dbId(chapterId))
+      const data = await rows(
+        q
+          .order('created_at', { ascending: false })
+          .order('id')
+          .limit(ADMIN_LIST_LIMIT),
+      )
+      return data.map(toItem)
+    },
+  )
+  return live ? query : sample
+}
+
+/** How many items have each status. */
+export function useAdminCounts(): Loaded<Record<Item['status'], number>> {
+  const sample = useSample(
+    () => {
+      const n = { draft: 0, approved: 0, rejected: 0 }
+      for (const i of adminSample()) n[i.status]++
+      return n
+    },
+    { draft: 0, approved: 0, rejected: 0 },
+  )
+  const query = useQuery(live ? 'admin-items:counts' : null, async () => {
     const db = await supabase()
-    const data = await rows(
-      db.from('items').select('*').order('created_at', { ascending: false }),
+    const count = async (status: Item['status']) => {
+      const { count, error } = await db
+        .from('items')
+        .select('id', { count: 'exact', head: true })
+        .eq('status', status)
+      if (error) throw error
+      return count ?? 0
+    }
+    const [draft, approved, rejected] = await Promise.all([
+      count('draft'),
+      count('approved'),
+      count('rejected'),
+    ])
+    return { draft, approved, rejected }
+  })
+  return live ? query : sample
+}
+
+/** One item for the admin form; null when the address matches none. */
+export function useAdminItem(id: string): Loaded<Item | null> {
+  const sample = useSample(
+    () => adminSample().find((i) => i.id === id) ?? null,
+    null,
+  )
+  const query = useQuery(live ? `admin-items:one:${id}` : null, async () => {
+    if (!/^[\da-f-]{36}$/i.test(id)) return null
+    const db = await supabase()
+    const row = await rows(
+      db.from('items').select('*').eq('id', id).maybeSingle(),
     )
-    return data.map(toItem)
+    return row && toItem(row)
   })
   return live ? query : sample
 }
@@ -378,7 +462,13 @@ export async function saveItem(content: ItemContent, id?: string) {
     mistake_type_id: dbId(content.mistake_type_id),
   }
   const { data, error } = id
-    ? await db.from('items').update(row).eq('id', id).select('id').single()
+    ? await db
+        .from('items')
+        // An edited question belongs to the admin: the bank files skip it from now on.
+        .update({ ...row, created_by: 'human' })
+        .eq('id', id)
+        .select('id')
+        .single()
     : await db
         .from('items')
         .insert({ ...row, status: 'draft', created_by: 'human' })

@@ -17,7 +17,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Minimal 60% soal bank selesai tanpa membuka petunjuk ketiga.
 - Minimal 80% hasil bacaan foto disetujui siswa tanpa diedit atau hanya dengan sedikit edit.
 - Biaya AI di bawah Rp 300.000 per bulan.
-- Bank soal berisi minimal 5 soal yang sudah disetujui per mapel per jenjang (±95 soal) saat uji coba, lalu naik ke 20.
+- Bank soal berisi minimal 20 soal yang sudah disetujui di **setiap bab** (267 bab, SMP dan SMA). Keputusan pemilik 24 Des 2026, menggantikan target lama 5 soal per mapel per jenjang.
 
 ## 3. Pengguna & peran
 
@@ -183,6 +183,8 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Bukan admin tidak bisa membuka halaman admin, baik lewat menu maupun dengan mengetik alamatnya.
 - Admin bisa membuat soal untuk kelima jenis soal dan melihat pratinjaunya.
 - Draf dari AI tersimpan sebagai draf dan tidak tampil sebelum disetujui.
+- Pengecualian satu kali (keputusan pemilik, 24 Des 2026): 85 draf awal dan 5.357 soal tambahan (T-49) disetujui sekaligus atas perintah pemilik, setelah diperiksa oleh Claude Code dan tes otomatis. Belum diperiksa guru. Admin tetap bisa mengubah atau menolak soal mana pun.
+- Admin bisa menyaring soal per status, mapel, dan bab.
 - Admin melihat semua laporan kesalahan AI.
 
 **F-10 Pengaman**

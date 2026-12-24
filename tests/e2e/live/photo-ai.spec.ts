@@ -284,7 +284,7 @@ test('Foto PR dengan AI tiruan: petunjuk, tanpa batas harian, batas bulanan, dra
   expectEq(
     'student cannot see the draft',
     sql(
-      `select count(*) from chapter_stats s join items i on i.chapter_id=s.chapter_id where i.prompt like 'AI-DRAF%' and s.approved_count > 1`,
+      `select count(*) from chapter_stats s join items i on i.chapter_id=s.chapter_id where i.prompt like 'AI-DRAF%' and s.approved_count <> (select count(*) from items a where a.chapter_id=i.chapter_id and a.status='approved')`,
     ),
     '0',
   )

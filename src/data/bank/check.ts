@@ -29,6 +29,9 @@ export function problemsOf(i: BankItem): string[] {
   if (!valid.ok) out.push(JSON.stringify(valid.errors))
   if (text(i).some((s) => /undefined|NaN|Infinity|\[object|[—–]| ~ /.test(s)))
     out.push('stray characters')
+  // Two dollar signs would turn the words between them into a formula.
+  if (i.item_type !== 'code_error' && text(i).some((s) => s.includes('$')))
+    out.push('dollar sign')
   if (new Set(i.segments).size !== i.segments.length)
     out.push('repeated segment')
   if (i.item_type === 'order_error') return out

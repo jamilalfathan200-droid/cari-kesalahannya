@@ -303,6 +303,9 @@ Alel ganda pada golongan darah manusia terdiri dari {IA, IB, dan i|A dan B saja|
 Ayah bergolongan darah O dan ibu AB. ~ Golongan darah anaknya yang mungkin adalah {A atau B|O atau AB|O saja|AB saja}. ~ Ayah ii hanya memberi alel i. ~ Anak mendapat i dari ayah dan IA atau IB dari ibu.
 Mutasi pada satu basa DNA disebut mutasi {gen|kromosom|aneuploidi|poliploidi}. ~ Contohnya penyakit sel sabit. ~ Mutasi gen (titik) mengubah satu basa saja.
 Sindrom Down terjadi karena kelebihan kromosom nomor {21|13|18|X}. ~ Disebut juga trisomi. ~ Penderitanya punya 47 kromosom.
+Enzim yang membuka rantai ganda DNA saat replikasi adalah {helikase|ligase|amilase|lipase}. ~ Kerjanya seperti membuka ritsleting. ~ Helikase memutus ikatan hidrogen antara dua rantai DNA.
+Molekul RNA yang membawa asam amino ke ribosom adalah {tRNA|mRNA|rRNA|DNA}. ~ Huruf t dari kata transfer. ~ tRNA membawa asam amino yang sesuai dengan kodon mRNA.
+Rantai DNA dengan urutan ATG berpasangan dengan urutan {TAC|UAC|ATG|GTA}. ~ A dengan T, G dengan C. ~ A berpasangan dengan T, T dengan A, dan G dengan C, jadi TAC.
 # ch-biologi-12-3
 Teori evolusi melalui seleksi alam dikemukakan oleh {Charles Darwin|Lamarck|Mendel|Linnaeus}. ~ Ia mengamati burung finch di Galapagos. ~ Darwin menulis The Origin of Species pada 1859.
 Menurut Lamarck, leher jerapah panjang karena {sering diregangkan dan diwariskan|seleksi alam|mutasi buatan|rekayasa gen}. ~ Ini teori use and disuse. ~ Lamarck: organ yang sering dipakai berkembang dan diwariskan. Teori ini tidak terbukti.
