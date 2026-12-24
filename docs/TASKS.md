@@ -699,7 +699,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   4. Server check that keeps answers out of both; unit and e2e tests.
 - Done when: tests show that coaching or small tasks holding an answer never reach the browser, and that a split step comes back.
 - How to check (for the user): Foto PR → "Bimbing aku mengerjakan" → foto soal baru → jawab langkah 1 dengan salah. Muncul kotak kuning "Dari jawabanmu". Tekan "Pecah jadi lebih kecil".
-- Notes (done 2026-12-24): tested with a fake Gemini only; the wording and speed of the real AI need the owner's check on a phone. Each wrong answer now costs one more AI call. The leak check finds the answer as written, not in other words. "Periksa jawabanku" is unchanged.
+- Notes (done 2026-12-24): tested with a fake Gemini only; the owner then tried the real AI and called its coaching good (one try; speed not reported). Each wrong answer now costs one more AI call. The leak check finds the answer as written, not in other words. "Periksa jawabanku" is unchanged.
 
 ---
 
