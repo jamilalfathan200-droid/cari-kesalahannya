@@ -6,6 +6,7 @@ import {
 import { useEffect, useState, type FormEvent } from 'react'
 import { Link, Navigate } from 'react-router'
 import * as z from 'zod/mini'
+import { DeskScene } from '@/components/brand/DeskScene'
 import { LogoMark } from '@/components/brand/LogoMark'
 import { FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
@@ -18,7 +19,7 @@ import { live } from '@/lib/supabase'
 
 const emailSchema = z.email('Email belum benar. Contoh: nama@gmail.com')
 
-// Indigo brand top + white sheet with the sign-in form, so errors can use the
+// Ink brand top + white sheet with the sign-in form, so errors can use the
 // normal red on white (DESIGN.md "Full-color intro"). Without Supabase keys
 // the sign-in is simulated (prototype).
 export default function Masuk() {
@@ -72,24 +73,22 @@ export default function Masuk() {
   }
 
   return (
-    <div className="bg-primary mx-auto flex min-h-svh max-w-[480px] flex-col">
-      <header className="text-primary-foreground relative overflow-hidden px-6 pt-8 pb-12">
-        {/* Rings = the magnifier lens motif (DESIGN.md). */}
-        <div
-          aria-hidden="true"
-          className="border-primary-foreground/10 absolute -top-24 -right-24 size-72 rounded-full border-[40px]"
-        />
+    <div className="bg-ink bg-kotak mx-auto flex min-h-svh max-w-[480px] flex-col">
+      <header className="after-splash animate-in fade-in text-ink-foreground relative overflow-hidden px-6 pt-8 pb-12 duration-500">
+        <DeskScene className="absolute top-4 -right-1 w-40" />
         <LogoMark tone="onPrimary" className="relative size-10" />
-        <h1 className="relative mt-4 text-5xl leading-none font-bold">
+        <h1 className="relative mt-4 text-5xl leading-none font-extrabold">
           carikes
         </h1>
-        <p className="relative mt-2 text-lg font-semibold">Cari Kesalahannya</p>
-        <p className="text-primary-foreground/90 relative mt-2 max-w-72">
+        <p className="bg-marker text-marker-foreground relative mt-3 w-max -rotate-2 rounded-md px-2.5 py-0.5 font-semibold">
+          Cari Kesalahannya
+        </p>
+        <p className="text-ink-foreground/90 relative mt-3 max-w-72">
           Temukan bagian yang salah, lalu perbaiki sendiri.
         </p>
       </header>
 
-      <main className="bg-card relative -mt-6 flex-1 rounded-t-[20px] px-6 pt-6 pb-4">
+      <main className="after-splash animate-in slide-in-from-bottom-24 fade-in bg-card relative -mt-6 flex-1 rounded-t-[28px] px-6 pt-6 pb-4 duration-500 ease-out">
         {sentTo ? (
           <section aria-live="polite">
             <span

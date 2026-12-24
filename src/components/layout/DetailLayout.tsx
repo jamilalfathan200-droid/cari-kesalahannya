@@ -13,7 +13,7 @@ type DetailLayoutProps = {
   reserveFooter?: boolean
 }
 
-/** DESIGN.md "detail with sheet": indigo top, white sheet overlapping it. For Latihan, Foto and Tangga. */
+/** DESIGN.md "detail with sheet": ink top, white sheet overlapping it. For Latihan, Foto and Tangga. */
 export function DetailLayout({
   title,
   back = '/',
@@ -23,10 +23,10 @@ export function DetailLayout({
 }: DetailLayoutProps) {
   return (
     <div className="mx-auto flex min-h-svh max-w-[480px] flex-col">
-      <header className="bg-primary text-primary-foreground relative overflow-hidden px-5 pt-6 pb-12">
+      <header className="bg-ink bg-kotak text-ink-foreground relative overflow-hidden px-5 pt-6 pb-12">
         <div
           aria-hidden="true"
-          className="border-primary-foreground/10 absolute -top-20 -right-16 size-48 rounded-full border-[32px]"
+          className="border-primary absolute -top-20 -right-16 size-48 rounded-full border-[32px]"
         />
         <div className="relative grid grid-cols-[2.75rem_1fr_2.75rem] items-center gap-2">
           <BackButton fallback={back} tone="onPrimary" />

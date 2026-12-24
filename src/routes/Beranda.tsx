@@ -1,14 +1,16 @@
 import {
   CameraIcon,
+  ChartBarIcon,
   EnvelopeSimpleIcon,
   GearSixIcon,
+  NotebookIcon,
 } from '@phosphor-icons/react'
 import { Link } from 'react-router'
 import type { Attempt } from '@/types/domain'
-import { Banner } from '@/components/patterns/Banner'
 import { CoretanUnderline } from '@/components/patterns/Coretan'
 import { HeaderCard } from '@/components/patterns/HeaderCard'
 import { Reveal } from '@/components/patterns/Reveal'
+import { SwipeCards } from '@/components/patterns/SwipeCards'
 import { SubjectTile } from '@/components/patterns/SubjectTile'
 import { LoadFailed, LoadingState } from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
@@ -42,7 +44,7 @@ export default function Beranda() {
           <Link
             to="/pengaturan"
             aria-label="Pengaturan"
-            className="bg-primary-foreground/15 hover:bg-primary-foreground/25 focus-visible:ring-primary-foreground grid size-11 shrink-0 place-items-center rounded-full outline-none focus-visible:ring-[3px]"
+            className="bg-ink-foreground/15 hover:bg-ink-foreground/25 focus-visible:ring-marker grid size-11 shrink-0 place-items-center rounded-full outline-none focus-visible:ring-[3px]"
           >
             <GearSixIcon aria-hidden="true" className="size-6" />
           </Link>
@@ -51,7 +53,35 @@ export default function Beranda() {
 
       {live && !profile.parent_notified_at && <ParentEmailRetry />}
 
-      <section aria-labelledby="mapel" className="mt-8">
+      <section aria-label="Menu cepat" className="mt-4">
+        <SwipeCards
+          cards={[
+            {
+              to: '/foto',
+              title: 'Foto PR-ku',
+              text: 'Potret PR-mu, lalu dapat petunjuk tanpa langsung diberi jawaban.',
+              icon: CameraIcon,
+              tone: 'primary',
+            },
+            {
+              to: '/buku-kesalahan',
+              title: 'Ulangi yang salah',
+              text: 'Soal yang pernah keliru tersimpan di Buku Kesalahan.',
+              icon: NotebookIcon,
+              tone: 'marker',
+            },
+            {
+              to: '/profil',
+              title: 'Lihat hasilmu',
+              text: 'Akurasi dan jumlah soal untuk setiap mapel.',
+              icon: ChartBarIcon,
+              tone: 'pen',
+            },
+          ]}
+        />
+      </section>
+
+      <section aria-labelledby="mapel" className="mt-6">
         <h2 id="mapel" className="text-xl leading-snug font-bold">
           Ayo cari <CoretanUnderline>kesalahannya</CoretanUnderline>
         </h2>
@@ -62,8 +92,12 @@ export default function Beranda() {
         ) : (
           <ul className="mt-4 grid grid-cols-2 gap-3">
             {visibleSubjectTiles(profile, subjects, chapters, counts.data).map(
-              (t) => (
-                <Reveal as="li" key={t.key}>
+              (t, i) => (
+                <Reveal
+                  as="li"
+                  key={t.key}
+                  effect={i % 2 ? 'slide-left' : 'slide-right'}
+                >
                   <SubjectTile tile={t} />
                 </Reveal>
               ),
@@ -71,15 +105,6 @@ export default function Beranda() {
           </ul>
         )}
       </section>
-
-      <div className="mt-6">
-        <Banner
-          to="/foto"
-          title="Foto PR-ku"
-          text="Potret PR-mu, lalu dapat petunjuk tanpa langsung diberi jawaban."
-          icon={CameraIcon}
-        />
-      </div>
 
       <section
         aria-labelledby="kesalahan"

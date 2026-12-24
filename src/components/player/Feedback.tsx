@@ -4,6 +4,7 @@ import {
   XCircleIcon,
 } from '@phosphor-icons/react'
 import type { ReactNode } from 'react'
+import { Burst } from '@/components/patterns/Burst'
 import { Reveal } from '@/components/patterns/Reveal'
 import { Sound } from '@/components/patterns/Sound'
 import { MathText } from './MathText'
@@ -49,11 +50,12 @@ export function ResultNote({
     <Reveal
       className={
         correct
-          ? 'bg-success-soft text-success flex gap-3 rounded-[20px] p-4'
+          ? 'bg-success-soft text-success relative flex gap-3 rounded-[20px] p-4'
           : 'bg-destructive-soft text-destructive flex gap-3 rounded-[20px] p-4'
       }
     >
       <Sound cue={correct ? 'correct' : 'wrong'} />
+      {correct && <Burst />}
       <Icon
         aria-hidden="true"
         weight="fill"

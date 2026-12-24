@@ -5,7 +5,7 @@ Display name is **carikes** (lowercase); "Cari Kesalahannya" is the full name sh
 Mobile-first web app for Indonesian SMP/SMA students (grades 7-12, Kurikulum Merdeka). Students find and fix one planted mistake in a worked answer; they can also photograph their own work and get AI hints that never reveal the answer first.
 
 ## Stack
-React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/`, Phosphor icons), react-router, dnd-kit, Motion (`motion/mini`, through `src/components/patterns/Reveal.tsx` only), KaTeX, mathjs, zod. Supabase (Postgres + RLS, Auth, Storage, Edge Functions in Deno, Cron). Gemini Flash via Edge Functions only. Resend for email. Hosted on Vercel.
+React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/`, Phosphor icons), react-router, dnd-kit, Sal (`sal.js`, through `src/components/patterns/Reveal.tsx` only), Motion (`motion/mini`, in `Burst.tsx` only), KaTeX, mathjs, zod. Supabase (Postgres + RLS, Auth, Storage, Edge Functions in Deno, Cron). Gemini Flash via Edge Functions only. Resend for email. Hosted on Vercel.
 
 ## Commands
 - `npm run dev`: dev server (http://localhost:5173)
@@ -43,8 +43,9 @@ React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/
 
 ## Design skills (installed in `.claude/skills/`)
 - `ui-ux-pro-max`: design and UX data. For a new page or component, query it first, e.g. `python3 .claude/skills/ui-ux-pro-max/scripts/search.py "bottom navigation mobile" --domain ux` or `--stack react`. Treat results as advice: `docs/DESIGN.md` wins when they conflict. Do not run `--persist`; `docs/DESIGN.md` is the single design source.
-- `canvas-design`: decoration art and its philosophy (`docs/brand/coretan-teliti.md`); `real-sfx` (with the CC0 uisfx pack in `vendor/`): UI sounds. Follow `docs/DESIGN.md` "Hiasan" and "Suara" before adding either. `openverse-audio` holds Openverse API curl examples (its SKILL.md is mispackaged; the API needs a token and the host is not allowed in this environment).
-- Contrast checks: `python3 .claude/skills/antislop-human/contrast-check.py "#FFFFFF" "#3B2FE3"`. Check every new color pair and add the ratio to `docs/DESIGN.md`.
+- `canvas-design`: decoration art and its philosophy (`docs/brand/coretan-teliti.md`, `docs/brand/stabilo.md`); `real-sfx` (with the CC0 uisfx pack in `vendor/`): UI sounds. Follow `docs/DESIGN.md` "Hiasan" and "Suara" before adding either. `openverse-audio` holds Openverse API curl examples (its SKILL.md is mispackaged; the API needs a token and the host is not allowed in this environment).
+- `sal-animasi` (ours): how Sal scroll animations work here, how to use `<Reveal>`, and its traps. Read it before adding or debugging a scroll animation.
+- Contrast checks: `python3 .claude/skills/antislop-human/contrast-check.py "#FFFFFF" "#2B45FF"`. Check every new color pair and add the ratio to `docs/DESIGN.md`.
 
 <!-- antislop:start -->
 ## antislop

@@ -1,16 +1,21 @@
-import type { ReactNode } from 'react'
+import { useEffect, type ReactNode } from 'react'
 import { HourglassMediumIcon } from '@phosphor-icons/react'
 import { Outlet, ScrollRestoration, useNavigation } from 'react-router'
+import { Splash } from '@/components/brand/Splash'
+import { soundOnPress } from '@/lib/sound'
 import { BottomNav } from './BottomNav'
+import { useTabSwipe } from './useTabSwipe'
 
 /** Root route: new pages open at the top, back keeps the old scroll spot. */
 export function Root() {
+  useEffect(soundOnPress, [])
   // Lazy pages (Latihan carries mathjs) can take a moment on a slow phone.
   const loading = useNavigation().state === 'loading'
   return (
     <>
       <ScrollRestoration />
       <Outlet />
+      <Splash />
       {loading && (
         <div
           role="status"
@@ -26,10 +31,14 @@ export function Root() {
 
 /** Student pages with the floating bottom nav. */
 export function AppShell() {
+  const main = useTabSwipe<HTMLElement>()
   return (
-    <div className="mx-auto min-h-svh max-w-[480px]">
+    <div className="mx-auto min-h-svh max-w-[480px] overflow-x-clip">
       {/* Bottom padding = nav height + its gap + safe area, so nothing hides under it. */}
-      <main className="px-5 pt-6 pb-[calc(7rem+env(safe-area-inset-bottom))]">
+      <main
+        ref={main}
+        className="px-5 pt-6 pb-[calc(7rem+env(safe-area-inset-bottom))]"
+      >
         <Outlet />
       </main>
       <BottomNav />

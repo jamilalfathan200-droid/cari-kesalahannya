@@ -22,6 +22,8 @@ export default defineConfig({
   use: {
     viewport: { width: 360, height: 740 },
     trace: 'off',
+    // Specs check what is on the page, not the way in; motion.spec.ts turns motion on.
+    contextOptions: { reducedMotion: 'reduce' },
     actionTimeout: 30_000,
   },
   projects: live

@@ -626,6 +626,20 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Done when: ≥95 approved items; accuracy notes written in `docs/UJI-FOTO.md` (Claude Code can create the file from your notes).
 - How to check (for the user): setiap mapel di Beranda bisa dibuka sebagai SMP dan SMA.
 
+### T-45 Tampilan baru: animasi pembuka, geser halus, warna, font, dan suara tombol
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-44 · Feature: F-19
+- Goal: The app feels lively and modern, as in the owner's three reference videos (24 Dec 2026).
+- Do:
+  1. Opening screen drawn from the logo with a short description, once per visit, skippable.
+  2. New colors, desk scene, full-color subject tiles, swipe cards, new sign-in screen.
+  3. Page slides, swiping between tabs, pressable buttons, count-up numbers, scraps on "Betul!".
+  4. Sal for scroll animations (`Reveal`) and the project skill `sal-animasi`.
+  5. New fonts (Plus Jakarta Sans, Bricolage Grotesque) with ligatures off, because "2x" became "2×".
+  6. Soft sound on every button from the owner's real-sfx skill.
+- Done when: `motion.spec.ts` passes with motion on and with reduced motion; no contrast below AA; every other spec still passes.
+- How to check (for the user): tutup lalu buka lagi app; animasi logo tampil. Geser layar ke samping di Beranda. Tekan tombol dengan suara HP menyala.
+
 ---
 
 ## Phase 6 Deploy

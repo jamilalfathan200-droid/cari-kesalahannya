@@ -5,7 +5,7 @@ const { problems, log, audit } = harness()
 const path = (p) => new URL(p.url()).pathname
 const tileNames = (p) =>
   p.$$eval('section[aria-labelledby="mapel"] li', (lis) =>
-    lis.map((li) => li.querySelector('span.font-semibold').innerText),
+    lis.map((li) => li.querySelector('span.font-display').innerText),
   )
 const expectEq = (label, got, want) => {
   if (JSON.stringify(got) !== JSON.stringify(want))

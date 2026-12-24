@@ -2,24 +2,26 @@
 
 Source of direction: the owner's visual reference (17 Dec 2026), a mobile job-app concept in strong indigo with white rounded cards, pill chips and a floating pill bottom nav. Copy only its **style** (colors, shapes, spacing, type), never its content, photos or layout pixel for pixel (antislop R-30). The reference image is not stored in the repo (third-party work).
 
+**Restyled on 24 Dec 2026 (T-45)** at the owner's request, with three reference videos: "tidak boring", an opening animation from the logo, smooth swiping, buttons that react, a busier design that fits the subject, newer colors and a newer font. The direction is **tinta, stabilo, pulpen merah**: ink, highlighter and red pen on squared math-book paper, the things on a student's desk. Philosophy in `docs/brand/stabilo.md` (canvas-design skill), study in `docs/brand/stabilo.png`. From the videos we took the ideas (a light that draws the logo, a picture header with a white sheet over it, side-swiping cards, numbers that count up), not their look.
+
 Checked with the two design skills in `.claude/skills/`:
 - `ui-ux-pro-max` (design-system search for "education learning app students mobile") confirmed an indigo primary for education apps, asked for darker secondary text and warned against dark mode for this product. Its other picks were **not** adopted: Claymorphism (the owner chose flat color blocks) and Baloo 2 / Comic Neue (too childish for SMA students aged 15-18).
 - `antislop` (mode: during) sets the rules below: written reasons, contrast checks, honest placeholders, Delivery Gate.
 
 ## Design Read and dials
 
-> Reading this as: a mobile learning app for Indonesian students aged 12-18, in the owner's flat indigo color-block style, dial **ENERGY 2 / RHYTHM 2 / MOTION 2**.
+> Reading this as: a mobile learning app for Indonesian students aged 12-18, in a flat ink, highlighter and red-pen style, dial **ENERGY 3 / RHYTHM 3 / MOTION 3**.
 
 | Dial | Value | Meaning here |
 | --- | --- | --- |
-| ENERGY | 2 | Bold indigo headers and banners say hello; content areas (questions, answers) stay calm and white so reading is easy |
-| RHYTHM | 2 | Consistent cards and lists, with deliberate breaks: the full-color header card, the photo banner, the detail sheet |
-| MOTION | 2 | Motion only for feedback and place: correct/wrong feedback, sheet slide-in, tab change, new content arriving (`Reveal`). Nothing loops, nothing decorates |
-| SOUND | 1 | Soft sounds only at five moments (see "Suara"); off with one switch in Pengaturan |
+| ENERGY | 3 | Front doors (opening, Masuk, Beranda) are loud: ink headers with the desk scene, full-color tiles. Questions and answers stay calm and white so reading is easy |
+| RHYTHM | 3 | Ink header, swipe row, color tiles, white cards: each block of Beranda has its own shape |
+| MOTION | 3 | See "Gerak". Every movement happens once and ends; nothing loops |
+| SOUND | 2 | Every button and link clicks softly, outcomes sound clearer (see "Suara"); off with one switch in Pengaturan |
 
-**Identity motif: the ring.** A thick ring is a magnifying-glass lens: "cari kesalahannya" means "find the mistake". It appears as the faint decorative rings on indigo headers, as the ring drawn around a mistake once the student finds it, and in the placeholder logo. Use it in those places, not as random decoration.
+**Identity motif: the ring.** A thick ring is a magnifying-glass lens: "cari kesalahannya" means "find the mistake". It appears as the ring on ink headers, as the ring drawn around a mistake once the student finds it, in the logo, and as the lens the opening screen passes through. Use it in those places, not as random decoration.
 
-**One accent: warm amber** (`hint`). It appears only at the two moments that matter: a hint, and the ring around a found mistake. Not on buttons, not on links, not on badges.
+**Color roles.** `ink` fills headers, the bottom nav and the opening. `primary` is what can be pressed. `marker` (highlighter) marks where you are or what matters: active nav item, the name under the logo, the avatar. `pen` (red pen) is a small dot or loop: the logo dot, the circled mistake, one swipe card; never text on white. `hint` (amber) stays for hints and the ring around a found mistake only.
 
 **Focal point:** every screen has one. Beranda: the header card. Latihan: the question sheet. Foto: the camera button. Everything else defers to it.
 
@@ -29,39 +31,41 @@ All text pairs checked with `.claude/skills/antislop-human/contrast-check.py` (W
 
 | Token | Value | Use | Checked contrast |
 | --- | --- | --- | --- |
-| `primary` | `#3B2FE3` | Headers, primary buttons, active tab/chip, bottom nav, focus ring | white on it 7.77:1 |
+| `primary` | `#2B45FF` | Buttons, links, chosen chip, focus ring | white on it 6.18:1; on background 5.52:1, on muted 5.15:1 |
 | `primary-foreground` | `#FFFFFF` | Text/icons on primary | |
-| `primary-soft` | `#5A4FEA` | Banner background (e.g. "Foto PR-ku"), secondary status button | white on it 5.61:1 |
-| `background` | `#F3F2FE` | Page background (light lavender) | text on it 15.35:1 |
+| `primary-edge` | `#1A2CB8` | The lower edge of a primary button (decorative) | |
+| `edge` | `#C3CAE8` | The lower edge of an outline button (decorative) | |
+| `ink` / `ink-foreground` | `#0E1238` / `#FFFFFF` | Headers, bottom nav, opening screen | 18.07:1; white 80% on it 11.75:1, on its stat tiles 9.38:1 |
+| `marker` / `marker-foreground` | `#D6FF3D` / `#0E1238` | Highlighter: active nav item, name under the logo, avatar, swipe card | 15.68:1 |
+| `pen` / `pen-foreground` | `#FF5C4D` / `#0E1238` | Red pen: logo dot, circled mistake, swipe card | 5.93:1; pen on white 3.05:1 (UI only, never text) |
+| `background` | `#EFF2FB` | Page background | text on it 16.14:1 |
 | `card` | `#FFFFFF` | Cards, sheets, inputs | |
-| `muted` | `#EEEDF7` | Unselected tab/chip background | text on it 14.66:1, primary on it 6.70:1 |
-| `foreground` | `#1B1A2E` | Headings, body | |
-| `muted-foreground` | `#67657F` | Secondary text and meta ("Kelas 8", dates) | 5.06:1 on background, 4.83:1 on muted |
-| `border` | `#E6E4F5` | Card outline (decorative, not a control boundary) | |
-| `input` | `#85839D` | Input, select and checkbox borders | 3.31:1 on background, 3.66:1 on white |
-| `success` / `success-soft` | `#15803D` / `#ECFDF3` | Correct or done, always with a check icon and a word | 5.02:1 on white, 4.76:1 on soft, 4.52:1 on background |
-| `destructive` / `destructive-soft` | `#C2262B` / `#FDECEC` | Wrong, always with an x icon and a word; gentle, never shaming. Field errors use the same red with a warning icon | 5.10:1 on soft, 5.82:1 on white, 5.25:1 on background |
+| `muted` | `#E6EAF8` | Unselected tab/chip background | text on it 15.05:1, primary on it 5.15:1 |
+| `foreground` | `#0E1238` | Headings, body | 18.07:1 on white |
+| `muted-foreground` | `#585D7E` | Secondary text and meta ("Kelas 8", dates) | 5.72:1 on background, 5.33:1 on muted, 6.40:1 on white |
+| `border` | `#D9DFF3` | Card outline (decorative, not a control boundary) | |
+| `input` | `#7A80A3` | Input, select and checkbox borders | 3.45:1 on background, 3.86:1 on white |
+| `success` / `success-soft` | `#137638` / `#ECFDF3` | Correct or done, always with a check icon and a word | 5.71:1 on white, 5.42:1 on soft, 5.10:1 on background |
+| `destructive` / `destructive-soft` | `#C2262B` / `#FDECEC` | Wrong, always with an x icon and a word; gentle, never shaming. Field errors use the same red with a warning icon | 5.10:1 on soft, 5.82:1 on white, 5.20:1 on background |
 | `hint` | `#B07800` | Amber accent: hint icon, ring around a found mistake | 3.80:1 on white (UI) |
 | `hint-soft` / `hint-foreground` | `#FFF6DB` / `#7A4F00` | Hint box background and its text; "Ini bagian yang salah" label | 6.60:1 on soft, 7.13:1 on white; `hint` icon on soft 3.52:1 (UI) |
 
-On `primary`, secondary text is white at 80% opacity or more (5.48:1). On `primary-soft`, use full white only (80% white drops to 3.96:1). Never put `muted-foreground` on `primary`.
+On `ink` and `primary`, secondary text is white at 80% opacity or more. Never put `muted-foreground` on either.
 
-On the header card's stat tiles (`primary-foreground` at 10% over `primary`), labels at white 80% measure 4.68:1 and numbers in full white 6.36:1.
+**Subject colors** are a small, defined system (R-29): one color per subject, used as the full background of its Beranda tile (white text), as an icon chip (white Phosphor icon, 44px circle) on list cards, and as a 6px dot in lists, always next to the subject name. They never color a button or text. Reason: students recognize their subject at a glance in a grid of up to 10. Tokens are `--subject-<slug>` in `src/index.css`; the `subjects.color` column stores the token name (e.g. `subject-matematika`), never a hex value.
 
-**Subject colors** are a small, defined system (R-29): one color per subject, used only as a small icon chip (white Phosphor icon on the color, 44px circle) on subject tiles and list cards, and a 6px dot in lists, always next to the subject name. Reason: students recognize their subject at a glance in a grid of up to 10. They never color a background, button or text. Tokens are `--subject-<slug>` in `src/index.css`; the `subjects.color` column stores the token name (e.g. `subject-matematika`), never a hex value.
-
-| Subject | Token value | White icon on it |
+| Subject | Token value | White text on it |
 | --- | --- | --- |
-| Matematika | `#1D4ED8` | 6.70:1 |
-| Fisika | `#0E7490` | 5.36:1 |
-| Kimia | `#7E22CE` | 6.98:1 |
-| Biologi | `#4D7C0F` | 4.99:1 |
-| Ekonomi | `#C2410C` | 5.18:1 |
+| Matematika | `#2563EB` | 5.17:1 |
+| Fisika | `#0B7A94` | 4.97:1 |
+| Kimia | `#8B2FE0` | 5.86:1 |
+| Biologi | `#3F7D14` | 5.05:1 |
+| Ekonomi | `#C8430A` | 4.93:1 |
 | Geografi | `#0F766E` | 5.47:1 |
-| Sosiologi | `#BE185D` | 6.04:1 |
-| Bahasa Indonesia | `#B91C1C` | 6.47:1 |
-| Bahasa Inggris | `#854D0E` | 6.85:1 |
-| Informatika | `#334155` | 10.35:1 |
+| Sosiologi | `#C81E6B` | 5.45:1 |
+| Bahasa Indonesia | `#C81E1E` | 5.74:1 |
+| Bahasa Inggris | `#8F5200` | 6.22:1 |
+| Informatika | `#3B4A63` | 8.95:1 |
 
 The SMP tiles IPA and IPS borrow the color of one member (IPA = Fisika, IPS = Ekonomi), so the palette stays at 10 colors; their icons are Microscope and MapTrifold.
 
@@ -69,35 +73,37 @@ The SMP tiles IPA and IPS borrow the color of one member (IPA = Fisika, IPS = Ek
 
 | Decision | Choice | Reason (one line, R-31) |
 | --- | --- | --- |
-| Typeface | **Poppins** 400/500/600/700, self-hosted Latin subset (`@fontsource/poppins`) | Round geometric letters read friendly for age 12 and not childish for age 18, matching the owner's reference; self-hosted so no third-party request |
+| Typeface | **Plus Jakarta Sans** (`font-sans`, text and controls) and **Bricolage Grotesque** (`font-display`: `h1`, `h2`, wordmark, tile names, big numbers), variable, self-hosted (`@fontsource-variable/*`, about 69 KB Latin for both) | Owner asked for a newer, better font (24 Dec 2026). Jakarta Sans is open and easy to read small, was drawn for an Indonesian city, and gives the clean modern look; Bricolage has slightly cut, hand-made corners that suit the desk theme. Ligatures are **off** on `body`: Jakarta Sans turns the x in "2x" into a times sign, which changes the math |
 | Type scale | Body 16px (never smaller for reading text), meta 14px, chips 12px medium, card title 18px semibold, screen title 22-24px bold, header numbers 20px bold | Worked answers must stay readable on a cheap 360px phone |
 | Radius | Cards and sheets 20px; inputs and selects 14px; checkbox 6px (round would read as a radio); buttons, chips and tabs pill; icon buttons circle | Pills mark what you can tap or filter, rectangles hold content: radius carries meaning (R-11) |
-| Elevation | Border only on cards. Shadow `shadow-float` only on the floating bottom nav, the floating main button and dialogs | Shadow says "this floats above the content", nothing else (R-12) |
+| Elevation | Border only on cards. Filled and outline buttons have a 4px solid lower edge that goes down when pressed. Shadow `shadow-float` only on the floating bottom nav, the floating main button and dialogs | The edge says "press me"; the shadow says "this floats above the content", nothing else (R-12) |
 | Icons | **Phosphor** (`@phosphor-icons/react`), regular weight; fill weight for the active bottom-nav item | One set with matching regular and fill weights gives a clear active state, as in the reference (R-04). No emoji in UI |
 | Arrow | Only the main forward button carries the white circle arrow ("Mulai latihan", "Soal berikutnya") | The arrow means "go to the next step"; on any other button it is noise (R-08) |
 | Theme | Light only for version 1 | Owner's direction is light and `ui-ux-pro-max` marks dark mode "avoid" for this product; one theme keeps every contrast check honest (R-21, R-34). Revisit if students ask |
 | Forced dark | `color-scheme: only light` in the page head and `:root` | Phones that force dark colors onto pages broke the checked contrasts |
-| Logo | **Logo C** (chosen by the owner, 17 Dec 2026): an open ring that is both the letter C (Cari) and a lens, with an amber dot in the gap for the mistake found. Files in `docs/brand/`; in code use `<LogoMark tone="onPrimary" \| "onLight" />`. Wordmark: **carikes** in lowercase Poppins bold (owner's choice, 17 Dec 2026); the full name "Cari Kesalahannya" sits under it in semibold where there is room (intro, lockups). Lowercase keeps the "c" the same shape as the open ring | It carries the identity motif (the ring) and stays readable at 16px. Dot is `brand-amber` `#F5B400` on indigo and `hint` `#B07800` on light backgrounds |
+| Logo | **Logo C** (chosen by the owner, 17 Dec 2026): an open ring that is both the letter C (Cari) and a lens, with a red-pen dot in the gap for the mistake found. Files in `docs/brand/`; in code use `<LogoMark tone="onPrimary" \| "onLight" />`. Wordmark: **carikes** in lowercase Bricolage Grotesque extrabold (Poppins until 24 Dec 2026) (owner's choice, 17 Dec 2026); the full name "Cari Kesalahannya" sits under it in semibold where there is room (intro, lockups). Lowercase keeps the "c" the same shape as the open ring | It carries the identity motif (the ring) and stays readable at 16px. Dot is `pen` `#FF5C4D` everywhere; on light backgrounds the ring is `primary` |
 | People | No photos. Avatars are the nickname's first letter in a circle | No real student photos (privacy) and no invented people (R-18, R-23) |
 
 ## Patterns (reference to this app)
 
 | Pattern | Look | Where |
 | --- | --- | --- |
-| Full-color intro | `primary` top: logo mark, "carikes" wordmark (48px bold), "Cari Kesalahannya", one line on what the app does, a faint ring. A white sheet (20px top radius) overlaps it and holds the sign-in form, so field errors use the normal red on white instead of a weaker red on indigo. The creator credit "Dibuat oleh **alfadev**" sits in the footer, and the whole screen fits 360 x 740 without scrolling | `/masuk`, the first screen every visitor sees. The credit is the owner's request and stays on the first screen |
-| Header card | `primary` card: initial avatar + nickname + "SMP · Kelas 8", round icon buttons, a row of 3 real numbers with labels in soft tiles: **Dikerjakan / Ketemu / Akurasi** | Beranda top. Numbers come from the student's own attempts; a new student sees 0, Akurasi shows "-" (read as "belum ada"), plus a one-line nudge, never invented numbers (R-17) |
+| Full-color intro | `ink` top on squared paper (`bg-kotak`): logo mark, wordmark, "Cari Kesalahannya" on a highlighter stroke, one line on what the app does, the desk scene on the right. A white sheet (28px top radius) slides up over it and holds the sign-in form, so field errors use the normal red on white. The creator credit "Dibuat oleh **alfadev**" sits in the footer, and the whole screen fits 360 x 740 without scrolling | `/masuk`, the first screen every visitor sees. The credit is the owner's request and stays on the first screen |
+| Opening screen | `Splash`: `ink` on squared paper; a highlighter light draws the logo ring, the red dot lands, the letters of "carikes" stand up, "Cari Kesalahannya" on a highlighter stroke, then one sentence on what the app is for. After 3 s the page opens through the ring. A tap or key skips it. `aria-hidden`; Masuk repeats the words as real text | `/` and `/masuk`, once per visit. Not on deep links: someone who came for one question should not wait |
+| Desk scene | `DeskScene`: a flat SVG of a worksheet with one line marked and circled and the next one right, an atom, a flask, a pencil. `aria-hidden` | Masuk header, Beranda header. Reason (R-22): it shows what the app does, not generic decoration |
+| Header card | Full-width `ink` header on squared paper: `marker` avatar with the initial, nickname + "SMP · Kelas 8", settings button, "Ada langkah yang salah. Ketemu?" beside the desk scene, and 3 real numbers in soft tiles that count up once: **Dikerjakan / Ketemu / Akurasi** | Beranda top. Numbers come from the student's own attempts; a new student sees 0, Akurasi shows "-" (read as "belum ada"), plus a one-line nudge, never invented numbers (R-17) |
 | Section title | Bold 18-20px, up to 2 lines ("Ayo cari kesalahannya") | Beranda, Mapel |
 | Filter tabs | Horizontal scroll; selected = `primary` pill with white text, others `muted` pill; 44px tall; `aria-pressed` buttons in a named group. Counts go in the label when they help ("Draf (4)") | Buku Kesalahan subjects, Admin queue status |
 | Filter select | Labelled dropdown (14px label above a 48px select), first choice "Semua"; two side by side when both fit. A status line under the filters says "X dari Y soal", and an empty result offers "Hapus saringan" | Buku Kesalahan bab and jenis kesalahan (after a subject is picked), Admin queue mapel |
-| Banner | `primary-soft` card, white title + one line, a Phosphor icon in a soft circle on the right (`primary-foreground` at 15%, white icon on it 4.22:1, UI only) (no stock illustration, R-22). The whole banner is one link | "Foto PR-ku" on Beranda |
-| Subject tile | 2-column grid of white cards: subject icon circle, subject name (semibold, may wrap), "{n} bab". A subject with no approved chapter yet is a `muted` card that says "Soal sedang disiapkan." and is not a link (no dead control) | Beranda "Ayo cari kesalahannya"; SMP IPA/IPS is one tile each |
+| Swipe cards | A row of large cards (78% wide, so the next one peeks in) that snaps while swiping; cards tilt a little as they enter or leave. `primary`, `marker` and `pen` with a title, one line and a big filled Phosphor glyph that always moves away from the text color, so text over it stays readable. Each card is one link; the list also scrolls with the keyboard | Beranda: "Foto PR-ku", "Ulangi yang salah", "Lihat hasilmu" |
+| Subject tile | 2-column grid of tiles in the full subject color with a big darker glyph, subject name (`font-display`, may wrap), "{n} bab" in white. A subject with no approved chapter yet is a `muted` card that says "Soal sedang disiapkan." and is not a link (no dead control) | Beranda "Ayo cari kesalahannya"; SMP IPA/IPS is one tile each |
 | Choice pills | Radio or checkbox options as 44px pills that wrap; chosen = `primary` with a bold check icon and white text, others white with `input` border. The real input is visually hidden, so keyboard and screen readers work as normal | Onboarding level, grade, electives |
 | Field error | Under the field: `destructive` text 14px with a warning-circle icon, linked by `aria-describedby`; the field gets `aria-invalid`. On submit, focus moves to the first wrong field | Masuk, Mulai, every form |
 | Progress bar | 8px pill, `primary` fill on `primary` at 20% (5.48:1), always next to the words "{done} dari {total} soal" (the bar is `aria-hidden`) | Chapter cards on Mapel |
 | List card | White card, subject icon chip, semibold 18px title, muted subtitle, small chips with real data (kelas, jumlah soal, progres), a caret on the right because the whole card is one link | Chapter cards, mistake-book entries |
 | List card, not ready | Same layout on `bg-muted`, no caret, not a link; the chip says "Soal sedang disiapkan". `muted-foreground` on it is 4.83:1 | Chapters with no approved item yet |
 | Empty, loading, error | No card: a 48px circle (`primary` at 10% for empty, `destructive-soft` for error) with a Phosphor icon that names the page's job (camera for Foto, magnifier for "not found"), a semibold title, one plain sentence, at most one action. Loading shows a static hourglass icon and "Memuat..." (no spinner: nothing loops) | Every data view; prototype placeholders also say which task builds the page |
-| Detail with sheet | `primary` top with back button + centered title, white sheet with 20px top radius overlapping it | Latihan, Foto session, Tangga |
+| Detail with sheet | `ink` top on squared paper with a `primary` ring, back button + centered title, white sheet with 20px top radius overlapping it | Latihan, Foto session, Tangga |
 | Segment card | Full-width white card (20px radius, `border`), number in a 28px `muted` circle, 16px text; monospace with kept indentation for code. While looking it is a button. Wrong tap: `destructive-soft` background, x icon + "Bukan ini", one 200ms shake; the card stays tappable so the 3rd wrong tap can happen. Found: amber ring (`hint` border + 4px `hint` ring at 40%) with check icon + "Ketemu!" in `success`. Shown after 3 wrong taps: the same ring with magnifier + "Ini bagian yang salah". Multiple choice reuses these cards ("Pilihan N"): "Betul!" when picked right, check icon + "Ini jawaban yang benar" after 3 wrong picks | Latihan, Tangga, Latih ini (ItemPlayer). The ring is the identity motif: the lens drawn around the mistake |
 | Button help | A 44px ghost icon button with a round question mark to the right of the button it explains (filled while open); a tap opens one or two plain sentences in a `muted` box (14px radius, 14.66:1) under both. Only where the effect is not obvious from the label, never on "Periksa jawaban" or "Ketik sendiri" | Photo session: formula, start, re-read, clue, show answer, staircase |
 | Guide step | The current step is the only card with a 2px `primary` border: task, formula and clues, answer box, result, then "Butuh bantuan?" with small outline buttons under a divider. Finished steps are plain bordered cards with the answer and a folded formula | Guided photo session |
@@ -115,16 +121,16 @@ The SMP tiles IPA and IPS borrow the color of one member (IPA = Fisika, IPS = Ek
 | Dashed divider | Dashed `border` line | Between the question and the explanation in the summary |
 | Checklist | Filled circle check icon + text | Summary "Yang kamu pelajari", onboarding steps |
 | Main forward button | Large pill `primary` button, white circle arrow on the right, fixed above the bottom edge on long screens | Latihan and Tangga only |
-| Status button | Small solid pill on the card's bottom-right (`primary` or `primary-soft`), 44px tall | "Latih ini", admin "Periksa" |
+| Status button | Small solid pill on the card's bottom-right (`primary`), 44px tall | "Latih ini", admin "Periksa" |
 | Stats card | White card per subject: subject icon, name, "X% akurasi" on the right (bold number), "N soal dikerjakan", progress bar for the accuracy (`aria-hidden`; the words carry it). A totals line sits above the cards | Profil "Hasil per mapel" |
 | Mistake list | Inside a white card: subject name with its color dot, then rows of mistake label + "N kali" (muted) and a "Latih ini" status button whose screen-reader name includes the label. One line says the time window (30 days) | Beranda "Kesalahan yang sering kamu lewatkan" |
 | Destructive confirm | A plain section (heading, one sentence on what goes and that it cannot be undone) with a full-width `destructive` button + trash icon (white on red 5.82:1). Students: a dialog asks to type HAPUS (case ignored, phone keyboards capitalize); a wrong word shows a field error on submit instead of a disabled button. Parents: a checkbox "Saya orang tua atau wali..." with the same error-on-submit. Afterwards a `success-soft` note with a filled check says the data is gone | Pengaturan, `/hapus-data`, Masuk after deletion |
 | Admin item form | Two tabs: "Isian" and "Pratinjau". Isian groups fields under semibold headings with a bottom border (Tempat soal, Bentuk soal, Isi soal, Bantuan untuk siswa); choice pills for type, check method (its rule shown as the hint) and difficulty; the card editor reuses the Reading check rows; the wrong card is a pill radio; the right order uses Order cards. Pratinjau shows the real ItemPlayer in a dashed frame, restarting whenever the content changes; when rules fail it lists the missing fields with "Lengkapi isian". "Buat draf dengan AI" stays a disabled outline button with the reason under it until T-26. Approving happens here, after the preview | `/admin/soal/baru`, `/admin/soal/:id` |
-| Floating bottom nav | Pill-shaped `primary` bar inset from the screen edges, 4 items with icon + label: Beranda, Foto, Buku, Profil. Active = fill icon + white label; others = regular icon + white 80% label | Student pages. Admin uses top tabs |
+| Floating bottom nav | Pill-shaped `ink` bar inset from the screen edges, 4 items with icon + label: Beranda, Foto, Buku, Profil. The active icon is filled, in `ink` on a `marker` pill that slides to the new item; others = regular icon + white 80% label. A sideways swipe on the page moves to the next or previous item; it ignores the 24px screen edges (phone back gesture), fields and rows that scroll sideways | Student pages. Admin uses top tabs |
 
 ## Hiasan: coretan teliti
 
-Owner's request (17 Dec 2026): "tambahkan visual menarik yang tidak berlebihan, hanya sebagai penghias". Made with the canvas-design skill: philosophy `docs/brand/coretan-teliti.md`, canvas study `docs/brand/coretan-teliti.png` (a field of ticks and one circled cross). Reason (R-22): the marks a careful reader leaves on a page are what the app teaches, so they decorate without being generic illustration. They complement the ring; they never replace it on the indigo headers.
+Owner's request (17 Dec 2026): "tambahkan visual menarik yang tidak berlebihan, hanya sebagai penghias". Made with the canvas-design skill: philosophy `docs/brand/coretan-teliti.md`, canvas study `docs/brand/coretan-teliti.png` (a field of ticks and one circled cross). Reason (R-22): the marks a careful reader leaves on a page are what the app teaches, so they decorate without being generic illustration. They complement the ring; they never replace it on the ink headers.
 
 | Mark | Where | Rule |
 | --- | --- | --- |
@@ -134,19 +140,38 @@ Owner's request (17 Dec 2026): "tambahkan visual menarik yang tidak berlebihan, 
 
 All marks are `aria-hidden` SVG in `currentColor`, round caps, no motion, never on top of text. Do not add them elsewhere without a written reason here.
 
+## Gerak
+
+Owner's request (24 Dec 2026). All one-shot, 150 to 450 ms except the opening; nothing loops; `prefers-reduced-motion` removes all of it.
+
+| Movement | How | Reason |
+| --- | --- | --- |
+| Opening screen | CSS keyframes in `src/index.css`, `Splash.tsx` | Introduces the name and what the app is for |
+| Page change | View Transitions: forward slides left, back slides right, tabs follow their order (`src/lib/slide.ts`). Browsers without it change at once | Shows where you are going |
+| Buttons | The lower edge sinks 3px while pressed; cards shrink to 97% | Answers the finger at once |
+| Cards arriving | `<Reveal>` on Sal; how it works and its traps are in `.claude/skills/sal-animasi/SKILL.md` | Shows where something new appeared |
+| Swipe cards | CSS view timeline tilt, where the browser supports it | Shows the row can move |
+| Header numbers | `CountUp`, once | Draws the eye to the student's own progress |
+| "Betul!" | `Burst`: a few scraps in the four main colors fly out once (`motion/mini`) | A small celebration for the main moment |
+| Wrong tap | One gentle 200ms shake | Feedback without shaming |
+
 ## Suara
 
-Owner's request (17 Dec 2026): sounds for moving between pages, correct, wrong and finishing. Files: `public/sounds/*.mp3`, from the uisfx "soft" pack (CC0, "rounded felt, warm and reassuring"), via the real-sfx skill, mono 64 kbps, 31 KB in all. Levels are baked into the files (iOS ignores `audio.volume`): taps quiet, outcomes clearer.
+Owner's requests: sounds for outcomes and pages (17 Dec 2026), then a sound on every button (24 Dec 2026). Files: `public/sounds/*.mp3`, from the uisfx "soft" pack (CC0, "rounded felt, warm and reassuring") inside the owner's real-sfx skill, mono 64 kbps, about 50 KB in all. Levels are baked into the files (iOS ignores `audio.volume`): touches quiet, outcomes clearer.
 
-| Cue | File (uisfx soft) | Level | Plays when |
-| --- | --- | --- | --- |
-| `tap` | select | -30 LUFS | A bottom-nav item that is not the current page |
-| `next` | forward | -27 LUFS | The fixed `NextButton` |
-| `correct` | success | -23 LUFS | A "Betul!" `ResultNote` appears (also when "Efek suara" is turned on) |
-| `wrong` | error | -25 LUFS | A "Belum tepat" `ResultNote` appears |
-| `done` | complete | -23 LUFS | An end screen appears (cuts the `next` tap that opened it) |
+| Cue | File (uisfx soft) | Plays when |
+| --- | --- | --- |
+| `press` | press | Any button or link |
+| `check` | check | A choice, checkbox or filter |
+| `open` | open | Something unfolds (`aria-expanded`, `summary`) |
+| `back` | back | The back button |
+| `swipe` | swipe | A sideways swipe to another tab |
+| `tap` | select | A bottom-nav item that is not the current page |
+| `next` | forward | The fixed `NextButton` |
+| `correct` / `wrong` | success / error | A "Betul!" or "Belum tepat" `ResultNote` appears (`correct` also when "Efek suara" is turned on) |
+| `done` | complete | An end screen appears |
 
-`src/lib/sound.ts` plays one sound at a time and stays silent when blocked; `<Sound cue>` plays on appear. "Efek suara" in Pengaturan (`carikes.suara` in localStorage) turns all sounds off. Sound never carries meaning alone: every cue sits next to an icon and words.
+`soundOnPress` in `src/lib/sound.ts` listens once for the whole app and picks the cue (`cueFor`); a control can name its own with `data-sfx`. One sound at a time: a control's own cue or an outcome replaces the plain press. Typing, scrolling, text fields and the current nav item stay silent, and so does the opening screen (browsers block sound before the first tap). "Efek suara" in Pengaturan (`carikes.suara` in localStorage) turns all sounds off. Sound never carries meaning alone: every cue sits next to an icon and words.
 
 ## Rules
 
@@ -156,7 +181,7 @@ Owner's request (17 Dec 2026): sounds for moving between pages, correct, wrong a
 - Focus: 3px `primary` ring with a 2px `background` offset on every control. Never remove an outline without this replacement.
 - Correct, wrong and hint states always pair color with an icon and a word ("Betul!", "Belum tepat", "Petunjuk").
 - Every data view has an empty, a loading and an error state, each with one plain sentence and, where useful, one action.
-- Motion: correct = check icon scales in (150ms); wrong = one gentle 200ms shake of the tapped card; sheets slide in (250ms). New content (a guide step, hint, result, "?" explanation, and cards on Beranda and Mapel when they scroll into view) slides up 12px and fades in once over 250ms with `<Reveal>`, built on `motion/mini` (owner's request, 24 Dec 2026). Reason: it shows where something new appeared. Nothing loops. Everything stops under `prefers-reduced-motion`.
+- Motion: only what "Gerak" lists. Never hide content behind an animation that might not run.
 - Decorative rings are `aria-hidden` CSS shapes, not images.
 - Copy: specific verbs on buttons ("Mulai latihan", "Periksa jawaban", "Soal berikutnya"), never generic ones like "Mulai Sekarang" or "Pelajari lebih lanjut". No em dashes, no emoji, no hype words ("canggih", "revolusioner", "AI Powered").
 - Before delivering any UI task, run the antislop Delivery Gate (`.claude/skills/antislop/SKILL.md`) and report it.

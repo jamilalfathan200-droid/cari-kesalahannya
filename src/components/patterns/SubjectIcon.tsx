@@ -1,34 +1,6 @@
-import {
-  AtomIcon,
-  CodeIcon,
-  CoinsIcon,
-  DnaIcon,
-  FlaskIcon,
-  GlobeHemisphereEastIcon,
-  MapTrifoldIcon,
-  MathOperationsIcon,
-  MicroscopeIcon,
-  TextAaIcon,
-  TranslateIcon,
-  UsersThreeIcon,
-  type Icon,
-} from '@phosphor-icons/react'
+import { MathOperationsIcon } from '@phosphor-icons/react'
 import { cn } from '@/lib/utils'
-
-const icons: Record<string, Icon> = {
-  math: MathOperationsIcon,
-  atom: AtomIcon,
-  flask: FlaskIcon,
-  dna: DnaIcon,
-  coins: CoinsIcon,
-  globe: GlobeHemisphereEastIcon,
-  users: UsersThreeIcon,
-  text: TextAaIcon,
-  translate: TranslateIcon,
-  code: CodeIcon,
-  microscope: MicroscopeIcon,
-  map: MapTrifoldIcon,
-}
+import { subjectIcons } from './subject-icons'
 
 type SubjectIconProps = {
   /** Subject color token, e.g. "subject-matematika". */
@@ -39,7 +11,7 @@ type SubjectIconProps = {
 
 /** Small colored chip that helps spot a subject. Always place it next to the subject name. */
 export function SubjectIcon({ color, icon, className }: SubjectIconProps) {
-  const Glyph = icons[icon] ?? MathOperationsIcon
+  const Glyph = subjectIcons[icon] ?? MathOperationsIcon
   return (
     <span
       aria-hidden="true"

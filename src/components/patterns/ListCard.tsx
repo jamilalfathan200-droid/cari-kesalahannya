@@ -1,6 +1,7 @@
 import { CaretRightIcon } from '@phosphor-icons/react'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
+import { slide } from '@/lib/slide'
 import { Badge } from '@/components/ui/badge'
 
 type ListCardProps = {
@@ -57,12 +58,14 @@ export function ListCard({
   return (
     <Link
       to={to}
-      className="bg-card hover:border-primary/40 focus-visible:ring-ring focus-visible:ring-offset-background flex items-center gap-4 rounded-[20px] border p-4 transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-offset-2 active:scale-[0.99]"
+      viewTransition
+      onClick={() => slide(1)}
+      className="group bg-card hover:border-primary/40 focus-visible:ring-ring focus-visible:ring-offset-background flex items-center gap-4 rounded-[20px] border p-4 transition outline-none focus-visible:ring-[3px] focus-visible:ring-offset-2 active:scale-[0.97]"
     >
       {body}
       <CaretRightIcon
         aria-hidden="true"
-        className="text-muted-foreground size-5 shrink-0"
+        className="text-muted-foreground size-5 shrink-0 transition-transform group-active:translate-x-1"
       />
     </Link>
   )

@@ -422,7 +422,7 @@ cari-kesalahannya/
 - Initial JS < 200 KB gzip; KaTeX, mathjs, dnd-kit loaded lazily on pages that need them.
 - Lighthouse mobile performance >= 80 on Beranda and Latihan.
 - Accessibility: every interactive card is a button with a label; colors are never the only signal (icons for correct/wrong); contrast AA.
-- Visual style, colors, font and components follow `docs/DESIGN.md` (indigo primary, white rounded cards, pill chips, floating pill bottom nav, Poppins). Subject colors are small accents only; correct = green, wrong = soft red, hint = yellow. Encouraging tone, never shaming. No public leaderboard.
+- Visual style, colors, font and components follow `docs/DESIGN.md` (ink headers, electric blue buttons, highlighter and red-pen accents, white rounded cards, floating pill bottom nav, Plus Jakarta Sans + Bricolage Grotesque). Subject colors fill only the subject tiles and icon chips; correct = green, wrong = soft red, hint = yellow. Encouraging tone, never shaming. No public leaderboard.
 - Every data screen has loading, empty and error states.
 - Dates and daily limits use `Asia/Jakarta`.
 - Loading on slow networks (T-31): `index.html` holds a "Memuat carikes..." placeholder inside `#root` that shows before the script arrives; React replaces it. Only Masuk, Beranda and the guards load eagerly; every other route is a `lazy` route in `src/App.tsx`, and the shell shows "Memuat..." while a route chunk loads. Possible later saving: Phosphor icons ship all six weights (~88 KB minified in the initial chunk); importing only the weights used would cut that.

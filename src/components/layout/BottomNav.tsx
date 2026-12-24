@@ -6,6 +6,7 @@ import {
   type Icon,
 } from '@phosphor-icons/react'
 import { Link, useLocation } from 'react-router'
+import { slide } from '@/lib/slide'
 import { play } from '@/lib/sound'
 import { cn } from '@/lib/utils'
 
@@ -44,33 +45,51 @@ const items: NavItem[] = [
   },
 ]
 
-/** Floating pill nav from DESIGN.md: current item = fill icon + white label. */
+/** Floating pill nav from DESIGN.md: a highlighter bubble slides to the current item. */
 export function BottomNav() {
   const { pathname } = useLocation()
+  const now = items.findIndex((i) => i.active(pathname))
   return (
     <nav
       aria-label="Menu utama"
-      className="fixed inset-x-0 bottom-0 z-10 mx-auto max-w-[480px] px-4 pb-[max(1rem,env(safe-area-inset-bottom))]"
+      className="fixed inset-x-0 bottom-0 z-10 mx-auto max-w-[480px] px-4 pb-[max(1rem,env(safe-area-inset-bottom))] [view-transition-name:bottom-nav]"
     >
-      <ul className="bg-primary shadow-float flex h-16 items-center rounded-full px-2">
-        {items.map(({ to, label, icon: Glyph, active }) => {
-          const current = active(pathname)
+      <ul className="bg-ink shadow-float relative flex h-16 items-center rounded-full px-2">
+        {now >= 0 && (
+          <li
+            aria-hidden="true"
+            className="pointer-events-none absolute top-2 left-2 grid w-[calc((100%-1rem)/4)] place-items-center transition-transform duration-300 ease-[cubic-bezier(0.3,1.4,0.5,1)]"
+            style={{ transform: `translateX(${now * 100}%)` }}
+          >
+            <span className="bg-marker h-8 w-14 rounded-full" />
+          </li>
+        )}
+        {items.map(({ to, label, icon: Glyph }, i) => {
+          const current = i === now
           return (
-            <li key={to} className="flex-1">
+            <li key={to} className="relative flex-1">
               <Link
                 to={to}
                 aria-current={current ? 'page' : undefined}
-                onClick={() => !current && play('tap')}
+                viewTransition
+                onClick={() => {
+                  if (current) return
+                  play('tap')
+                  slide(i > now ? 1 : -1)
+                }}
                 className={cn(
-                  'focus-visible:ring-primary-foreground flex h-14 flex-col items-center justify-center gap-0.5 rounded-full text-xs outline-none focus-visible:ring-[3px]',
+                  'focus-visible:ring-marker group flex h-14 flex-col items-center justify-start gap-1 rounded-full pt-1.5 text-xs outline-none focus-visible:ring-[3px]',
                   current
-                    ? 'text-primary-foreground font-semibold'
-                    : 'text-primary-foreground/80 hover:text-primary-foreground font-medium',
+                    ? 'text-ink-foreground font-semibold'
+                    : 'text-ink-foreground/80 hover:text-ink-foreground font-medium',
                 )}
               >
                 <Glyph
                   aria-hidden="true"
-                  className="size-6"
+                  className={cn(
+                    'size-6 transition-transform duration-150 group-active:scale-80',
+                    current && 'text-marker-foreground',
+                  )}
                   weight={current ? 'fill' : 'regular'}
                 />
                 {label}

@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react'
+import { DeskScene } from '@/components/brand/DeskScene'
+import { CountUp } from './CountUp'
 
 type HeaderCardProps = {
   nickname: string
@@ -10,7 +12,7 @@ type HeaderCardProps = {
   action?: ReactNode
 }
 
-/** Beranda focal point (DESIGN.md "header card"). Numbers come only from the student's own attempts. */
+/** Beranda focal point (DESIGN.md "header card"): full width, ink, with the desk scene. Numbers come only from the student's own attempts. */
 export function HeaderCard({
   nickname,
   greeting,
@@ -19,26 +21,23 @@ export function HeaderCard({
   action,
 }: HeaderCardProps) {
   const cells = [
-    { label: 'Dikerjakan', value: String(stats.done) },
-    { label: 'Ketemu', value: String(stats.found) },
+    { label: 'Dikerjakan', value: stats.done },
+    { label: 'Ketemu', value: stats.found },
     {
       label: 'Akurasi',
-      value: stats.accuracy === null ? null : `${stats.accuracy}%`,
+      value: stats.accuracy,
+      suffix: '%',
     },
   ]
   return (
     <section
       aria-label="Ringkasan belajarmu"
-      className="bg-primary text-primary-foreground relative overflow-hidden rounded-[20px] p-5"
+      className="bg-ink bg-kotak text-ink-foreground relative -mx-5 -mt-6 overflow-hidden rounded-b-[28px] px-5 pt-6 pb-5"
     >
-      <div
-        aria-hidden="true"
-        className="border-primary-foreground/10 absolute -top-16 -right-16 size-44 rounded-full border-[28px]"
-      />
       <div className="relative flex items-center gap-3">
         <span
           aria-hidden="true"
-          className="bg-primary-foreground text-primary grid size-12 shrink-0 place-items-center rounded-full text-lg font-bold"
+          className="bg-marker text-marker-foreground grid size-12 shrink-0 place-items-center rounded-full text-lg font-bold"
         >
           {nickname.charAt(0).toUpperCase()}
         </span>
@@ -46,19 +45,27 @@ export function HeaderCard({
           <p className="text-lg leading-snug font-semibold wrap-break-word">
             {greeting ? `${greeting}, ${nickname}` : nickname}
           </p>
-          <p className="text-primary-foreground/80 text-sm">{subtitle}</p>
+          <p className="text-ink-foreground/80 text-sm">{subtitle}</p>
         </div>
         {action}
       </div>
-      <dl className="relative mt-5 grid grid-cols-3 gap-2 text-center">
-        {cells.map(({ label, value }) => (
+      <div className="relative mt-3 flex items-center">
+        <p className="font-display min-w-0 flex-1 text-[1.7rem] leading-tight font-bold">
+          Ada langkah yang salah. <span className="text-marker">Ketemu?</span>
+        </p>
+        <DeskScene className="-my-1 -mr-3 w-40 shrink-0" />
+      </div>
+      <dl className="relative mt-3 grid grid-cols-3 gap-2 text-center">
+        {cells.map(({ label, value, suffix }) => (
           <div
             key={label}
-            className="bg-primary-foreground/10 flex flex-col-reverse rounded-2xl px-1 py-3"
+            className="bg-ink-foreground/10 flex flex-col-reverse rounded-2xl px-1 py-3"
           >
-            <dt className="text-primary-foreground/80 text-sm">{label}</dt>
-            <dd className="text-xl font-bold">
-              {value ?? (
+            <dt className="text-ink-foreground/80 text-sm">{label}</dt>
+            <dd className="font-display text-2xl font-bold">
+              {value !== null ? (
+                <CountUp value={value} suffix={suffix} />
+              ) : (
                 <>
                   <span aria-hidden="true">-</span>
                   <span className="sr-only">belum ada</span>
@@ -69,7 +76,7 @@ export function HeaderCard({
         ))}
       </dl>
       {stats.done === 0 && (
-        <p className="text-primary-foreground/90 relative mt-4 text-sm">
+        <p className="text-ink-foreground/90 relative mt-4 text-sm">
           Belum ada latihan. Angka di atas terisi setelah kamu mengerjakan soal.
         </p>
       )}

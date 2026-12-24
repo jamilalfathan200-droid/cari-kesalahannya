@@ -298,7 +298,7 @@ function SoundSetting() {
           }}
         />
         <Label htmlFor="field-sound" className="text-base leading-snug">
-          Efek suara saat menjawab dan pindah halaman
+          Efek suara saat menekan tombol dan menjawab
         </Label>
       </div>
     </section>

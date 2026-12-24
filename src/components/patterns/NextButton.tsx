@@ -39,7 +39,7 @@ export function NextButton({
       )}
       <Button
         size="lg"
-        className="shadow-float w-full justify-between pr-2 pl-6"
+        className="w-full justify-between pr-2 pl-6"
         disabled={disabled}
         onClick={() => {
           play('next')
