@@ -14,7 +14,7 @@ import {
   type GuideRevealed,
 } from '../_shared/guide.ts'
 import { judge } from '../_shared/judge.ts'
-import { aiConfig, assertAiAllowed, usageStore } from '../_shared/limits.ts'
+import { aiConfig, checkAiAllowed, usageStore } from '../_shared/limits.ts'
 import {
   guideCheckPrompt,
   guidePlanPrompt,
@@ -27,6 +27,9 @@ import { fixIsCorrect, surelyWrong } from '../_shared/tutor.ts'
 // gets one task at a time and opens formulas, never the answers up front.
 
 const MAX_CHECKS = 20
+
+// Supabase keeps the function alive for work handed to waitUntil.
+declare const EdgeRuntime: { waitUntil(work: Promise<unknown>): void }
 
 Deno.serve(
   handler(async (body, req) => {
@@ -82,34 +85,55 @@ Deno.serve(
         session.ai_result?.steps && session.ai_result.question === question
           ? (session.ai_result as GuidePlan)
           : null
-      const makePlan = async () => {
-        await assertAiAllowed(usageStore(db), user.id, 'guide-plan', aiConfig())
-        const plan = await callAi({
-          system: guidePlanPrompt(user, subject.name),
-          parts: [{ text: `Soal: ${question}` }],
-          schema: guidePlanReply,
-        })
+      const makePlan = async (
+        effort: 'quick' | 'normal',
+        fn = 'guide-plan',
+      ) => {
+        const store = usageStore(db)
+        await checkAiAllowed(store, user.id, fn, aiConfig())
+        const [plan] = await Promise.all([
+          callAi({
+            system: guidePlanPrompt(user, subject.name),
+            parts: [{ text: `Soal: ${question}` }],
+            schema: guidePlanReply,
+            effort,
+          }),
+          store.add(user.id, fn),
+        ])
         return { ...plan, question }
       }
 
       // Plans ahead while the student still checks the reading (T-42).
       if (action === 'prepare') {
         if (ready) return { ok: true }
-        // The question is marked first: a slow plan for an older reading must
-        // not replace the plan for the corrected one.
-        const { error: markError } = await db
-          .from('photo_sessions')
-          .update({ ai_result: { question } })
-          .eq('id', session.id)
-          .eq('status', 'confirming')
-        if (markError) throw markError
-        const { error } = await db
-          .from('photo_sessions')
-          .update({ ai_result: await makePlan() })
-          .eq('id', session.id)
-          .eq('status', 'confirming')
-          .eq('ai_result->>question', question)
+        // Only while the student has not started, and only for the question on
+        // the board: a slow plan for an older reading must not replace it.
+        const store = async (plan: GuidePlan & { question: string }) => {
+          const { error } = await db
+            .from('photo_sessions')
+            .update({ ai_result: plan })
+            .eq('id', session.id)
+            .eq('status', 'confirming')
+            .eq('ai_result->>question', question)
+          if (error) throw error
+        }
+        const [plan, { error }] = await Promise.all([
+          makePlan('quick'),
+          db
+            .from('photo_sessions')
+            .update({ ai_result: { question } })
+            .eq('id', session.id)
+            .eq('status', 'confirming'),
+        ])
         if (error) throw error
+        await store(plan)
+        // The stronger model plans again in the background (T-43). A student
+        // who is still reading the board gets its plan; nobody waits for it.
+        EdgeRuntime.waitUntil(
+          makePlan('normal', 'guide-plan-second')
+            .then(store)
+            .catch(() => {}),
+        )
         return { ok: true }
       }
 
@@ -122,7 +146,7 @@ Deno.serve(
         .select('id')
       if (!claimed?.length) throw badRequest()
       try {
-        const plan = ready ?? (await makePlan())
+        const plan = ready ?? (await makePlan('quick'))
         return await save(startGuide(plan, question, input.overview === true), {
           ai_result: plan,
         })

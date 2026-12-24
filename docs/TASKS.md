@@ -566,6 +566,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): foto soal, tunggu Papan soal, tekan "Soal sudah benar" lalu "Langsung mulai": langkah 1 muncul cepat. Buka rumus, tombol "Minta petunjuk" muncul. Ketuk "?" di samping tombol. Di bawah halaman ada "Waktu AI" (khusus admin).
 - Notes (done 2026-12-24): real waiting times are not measured from the build environment; the admin line shows them on the phone. A corrected question costs a second plan.
 
+### T-43 Rumus dan langkah siap lebih cepat
+- [x] status
+- Phase: 4 Integration · Depends on: T-42 · Feature: F-20
+- Goal: The student no longer waits for the slow model when the formula and steps are prepared.
+- Do: quick plan by the fast model, stronger model as backup after 4 s, stronger plan in the background.
+- Done when: tests cover the backup and the background plan; the owner times it on a phone.
+- How to check (for the user): foto soal, tekan "Soal sudah benar", lalu "Paparkan rumus soalnya", hitung detiknya.
+- Notes (done 2026-12-24): each plan now costs two AI calls. A student who starts at once works with the fast model's plan, which is more likely to hold a mistake. Not measured in production.
+
 ## Phase 5 Testing & polish
 - Note (17 Dec 2026): built and tested locally against a fake Gemini: bank (3rd wrong tap) and photo (after hint 3) both open an AI staircase; a step with a wrong answer is regenerated; progress survives a reload; each step saves an attempt; the end returns to the same problem; reports land in `ai_reports`; the 4th set in a day is refused; when the AI keeps writing wrong steps the student is sent back to the explanation. The step schema in TECH-PLAN §6 gained `correct_segment` and `wrong_options` (the fix step needs them). Real Gemini output is untested until the owner's step 2.
 

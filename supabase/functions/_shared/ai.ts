@@ -18,13 +18,16 @@ export const aiFailed = () =>
 type Deps = {
   fetch?: typeof fetch
   get?: (key: string) => string | undefined
+  /** Silence from the fast model before the stronger one is asked as well. */
+  backupAfterMs?: number
 }
 
 /**
  * fast: the student is waiting on a short reply (reading, judging one answer).
+ * quick: the student is waiting too, but the AI has to solve something first.
  * careful: the student said the first reading was wrong.
  */
-type Effort = 'fast' | 'normal' | 'careful'
+type Effort = 'fast' | 'quick' | 'normal' | 'careful'
 
 // Google's newest Flash models refuse "minimal" and thinkingBudget with a 400;
 // Flash-Lite takes "minimal". Starting with a refused setting costs a round trip.
@@ -50,7 +53,11 @@ export async function callAi<T>(
     schema: z.ZodType<T>
     effort?: Effort
   },
-  { fetch: send = fetch, get = (k) => Deno.env.get(k) }: Deps = {},
+  {
+    fetch: send = fetch,
+    get = (k) => Deno.env.get(k),
+    backupAfterMs = 4000,
+  }: Deps = {},
 ): Promise<T> {
   const key = get('GEMINI_API_KEY')
   if (!key) throw aiFailed()
@@ -62,8 +69,9 @@ export async function callAi<T>(
   const lite = get('AI_FAST_MODEL') ?? 'gemini-flash-lite-latest'
   const started = Date.now()
 
-  // The second model answers when the first is busy, slow, missing or confused.
-  for (const model of effort === 'fast' ? [lite, smart] : [smart, lite]) {
+  const finished = new AbortController()
+
+  const ask = async (model: string): Promise<T> => {
     for (const thinkingConfig of thinkingSettings(model, effort)) {
       const asked = Date.now()
       const note = (result: string | number) =>
@@ -86,7 +94,10 @@ export async function callAi<T>(
                 ...(thinkingConfig && { thinkingConfig }),
               },
             }),
-            signal: AbortSignal.timeout(model === lite ? 10_000 : 60_000),
+            signal: AbortSignal.any([
+              finished.signal,
+              AbortSignal.timeout(model === lite ? 20_000 : 60_000),
+            ]),
           },
         )
         if (!res.ok) {
@@ -124,6 +135,36 @@ export async function callAi<T>(
       }
       break
     }
+    throw aiFailed()
   }
-  throw aiFailed()
+
+  // The second model answers when the first is busy, missing or confused.
+  if (effort !== 'fast' && effort !== 'quick') {
+    return ask(smart).catch(() => ask(lite))
+  }
+
+  // Someone is waiting: a silent fast model gets company instead of a long wait.
+  const first = ask(lite)
+  let timer: ReturnType<typeof setTimeout> | undefined
+  const silence = new Promise<false>((done) => {
+    timer = setTimeout(() => done(false), backupAfterMs)
+  })
+  const backup = async () => {
+    const answered = await Promise.race([
+      first.then(
+        () => true,
+        () => false,
+      ),
+      silence,
+    ])
+    return answered ? first : ask(smart)
+  }
+  try {
+    return await Promise.any([first, backup()])
+  } catch {
+    throw aiFailed()
+  } finally {
+    clearTimeout(timer)
+    finished.abort()
+  }
 }

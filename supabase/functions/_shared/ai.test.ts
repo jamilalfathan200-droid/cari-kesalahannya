@@ -101,13 +101,15 @@ function scripted(statuses: number[]) {
 }
 
 Deno.test('each effort starts with a setting its model accepts', async () => {
-  const s = scripted([200, 200, 200])
+  const s = scripted([200, 200, 200, 200])
   const ask = { system: 's', parts: [], schema }
   await callAi({ ...ask, effort: 'fast' }, s.deps)
+  await callAi({ ...ask, effort: 'quick' }, s.deps)
   await callAi(ask, s.deps)
   await callAi({ ...ask, effort: 'careful' }, s.deps)
   assertEquals(s.seen, [
     ['m-lite', { thinkingLevel: 'minimal' }],
+    ['m-lite', { thinkingLevel: 'low' }],
     ['m', { thinkingLevel: 'low' }],
     ['m', { thinkingLevel: 'medium' }],
   ])
@@ -139,3 +141,28 @@ Deno.test(
     }
   },
 )
+
+Deno.test('a silent fast model does not keep the student waiting', async () => {
+  const asked: string[] = []
+  const fetch = (url: string | URL | Request, init?: RequestInit) => {
+    asked.push(/models\/(.+):/.exec(String(url))![1])
+    if (asked.length === 1) {
+      return new Promise<Response>((_, reject) =>
+        init!.signal!.addEventListener('abort', () =>
+          reject(init!.signal!.reason),
+        ),
+      )
+    }
+    return Promise.resolve(
+      Response.json({
+        candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }],
+      }),
+    )
+  }
+  const out = await callAi(
+    { system: 's', parts: [], schema, effort: 'quick' },
+    { fetch: fetch as typeof globalThis.fetch, get, backupAfterMs: 5 },
+  )
+  assertEquals(out, { ok: true })
+  assertEquals(asked, ['m-lite', 'm'])
+})
