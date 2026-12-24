@@ -297,11 +297,10 @@ test('Foto PR contoh dan batu loncatan contoh', async ({ browser }) => {
   await audit(page, 'party')
   await page.getByRole('button', { name: 'Lihat pengerjaanku' }).click()
   await page.getByRole('dialog').waitFor({ state: 'detached' })
-  expectEq(
-    'focus on done',
-    await page.evaluate(() => document.activeElement?.id),
-    'sesi-done',
-  )
+  // The dialog hands focus back one timer tick after it closes.
+  await expect
+    .poll(() => page.evaluate(() => document.activeElement?.id))
+    .toBe('sesi-done')
   await page.screenshot({ path: `${OUT}/t09-solved.png`, fullPage: true })
   await audit(page, 'solved')
 
