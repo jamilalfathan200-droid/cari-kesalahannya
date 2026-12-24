@@ -59,15 +59,14 @@ Deno.test('one good reply: right address, key in a header only', async () => {
   assertEquals(body.response_format.json_schema.schema.required, ['ok'])
 })
 
-Deno.test('only a fast call skips the thinking', async () => {
-  const f = fake([ok(), ok(), ok()])
-  await callAi({ ...ask, effort: 'fast' }, f.deps)
-  await callAi({ ...ask, effort: 'normal' }, f.deps)
-  await callAi(ask, f.deps)
+Deno.test('a refused format is asked again without it', async () => {
+  const f = fake([refused(400, 8007, 'Failed to compile json grammar'), ok()])
+  assertEquals(await callAi(ask, f.deps), { ok: true })
   assertEquals(
-    f.calls.map((c) => c.body.chat_template_kwargs.enable_thinking),
-    [false, true, true],
+    f.calls.map((c) => 'response_format' in c.body),
+    [true, false],
   )
+  assert(f.calls.every((c) => !c.body.chat_template_kwargs.enable_thinking))
 })
 
 Deno.test('a reply inside a code block still counts', async () => {
@@ -121,8 +120,18 @@ Deno.test('a missing account or token: fails without calling out', async () => {
   }
 })
 
-Deno.test('every reply shape can be sent as an output format', () => {
-  const shapes = Object.entries(prompts).filter(([n]) => n.endsWith('Reply'))
-  assertEquals(shapes.length, 8)
-  for (const [, shape] of shapes) z.toJSONSchema(shape as z.ZodType)
-})
+Deno.test(
+  'every reply shape can be sent, without the limits Workers AI refuses',
+  async () => {
+    const shapes = Object.entries(prompts).filter(([n]) => n.endsWith('Reply'))
+    assertEquals(shapes.length, 8)
+    for (const [name, shape] of shapes) {
+      const f = fake([ok(), ok()])
+      await callAi({ ...ask, schema: shape as z.ZodType }, f.deps).catch(
+        () => {},
+      )
+      const sent = JSON.stringify(f.calls[0].body.response_format)
+      assert(!/"(m(ax|in)(Length|imum)|default|\$schema)":/.test(sent), name)
+    }
+  },
+)

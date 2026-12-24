@@ -19,7 +19,7 @@ import {
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import { Link, useParams } from 'react-router'
 import { DetailLayout } from '@/components/layout/DetailLayout'
-import { AiBadge, ReportButton } from '@/components/patterns/ai'
+import { AiBadge, AiTiming, ReportButton } from '@/components/patterns/ai'
 import { FieldError } from '@/components/patterns/form'
 import { Reveal } from '@/components/patterns/Reveal'
 import { WithHelp } from '@/components/patterns/WithHelp'
@@ -45,7 +45,6 @@ import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
 import {
   AiError,
-  aiTimings,
   checkStep,
   checkWork,
   coachGuide,
@@ -62,7 +61,6 @@ import {
 import { appId } from '@/lib/ids'
 import { segmentUnitLabels } from '@/lib/labels'
 import { photoSessionKey } from '@/lib/prototype'
-import { useProfile } from '@/lib/session'
 import { live } from '@/lib/supabase'
 import { Celebration, type DoneLine } from '@/components/patterns/Celebration'
 import { CoretanCheer } from '@/components/patterns/Coretan'
@@ -282,23 +280,6 @@ function LiveSession({ id }: { id: string }) {
         </>
       )}
     </DetailLayout>
-  )
-}
-
-/** Where the waiting time goes, for the owner: production logs are out of reach on a phone. */
-function AiTiming() {
-  if (useProfile().role !== 'admin' || aiTimings.length === 0) return null
-  return (
-    <details className="text-muted-foreground mt-8 text-sm">
-      <summary className="flex min-h-11 cursor-pointer items-center">
-        Waktu AI (hanya terlihat oleh admin)
-      </summary>
-      <ul className="flex flex-col gap-1 break-words">
-        {aiTimings.map((line, i) => (
-          <li key={i}>{line}</li>
-        ))}
-      </ul>
-    </details>
   )
 }
 

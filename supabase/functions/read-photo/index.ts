@@ -105,11 +105,10 @@ async function loadPhoto(db: Db, path: string): Promise<Part> {
   return toPart(new Uint8Array(await file.arrayBuffer()))
 }
 
-/** Fast reading; when it has gaps or sees no homework, a slower reading with thinking follows. */
+/** One reading; when it has gaps or sees no homework, the photo is read once more. */
 async function readFirst(db: Db, userId: string, photo: Part, system: string) {
-  const ask = (effort: 'fast' | 'normal') =>
-    callAi({ system, parts: [photo], schema: readPhotoReply, effort })
-  const quick = await ask('fast')
+  const ask = () => callAi({ system, parts: [photo], schema: readPhotoReply })
+  const quick = await ask()
   if (
     quick.is_schoolwork &&
     quick.unreadable_parts === 0 &&
@@ -124,7 +123,7 @@ async function readFirst(db: Db, userId: string, photo: Part, system: string) {
       'read-photo-retry',
       aiConfig(),
     )
-    return await ask('normal')
+    return await ask()
   } catch {
     return quick // The student can still fix the gaps on the question board.
   }

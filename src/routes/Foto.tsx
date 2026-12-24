@@ -7,6 +7,7 @@ import {
 import { useEffect, useRef, useState, type ChangeEvent } from 'react'
 import { useNavigate } from 'react-router'
 import { PageHeader } from '@/components/layout/PageHeader'
+import { AiTiming } from '@/components/patterns/ai'
 import { ChoiceGroup, FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
 import { subjects } from '@/data/subjects'
@@ -183,6 +184,7 @@ export default function Foto() {
                   <FieldError id="kirim-error">{sendError}</FieldError>
                 </div>
               )}
+              {sendError && <AiTiming open />}
             </div>
           ) : photo.state === 'busy' ? (
             <p

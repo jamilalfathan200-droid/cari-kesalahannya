@@ -11,7 +11,7 @@ export function judgeAllowed(db: SupabaseClient): Promise<void> {
   return allowed
 }
 
-/** Is the student's answer right? A quick verdict decides; an unsure "no" gets a second look with thinking. */
+/** Is the student's answer right? An unsure "no" gets a second look. */
 export async function judge(
   db: SupabaseClient,
   userId: string,
@@ -19,14 +19,13 @@ export async function judge(
   text: string,
   allowed: Promise<void>,
 ): Promise<boolean> {
-  for (const effort of ['fast', 'normal'] as const) {
-    await (effort === 'fast' ? allowed : judgeAllowed(db))
+  for (const second of [false, true]) {
+    await (second ? judgeAllowed(db) : allowed)
     const [reply] = await Promise.all([
       callAi({
         system,
         parts: [{ type: 'text', text }],
         schema: checkStepReply,
-        effort,
       }),
       usageStore(db).add(userId, 'check-step'),
     ])

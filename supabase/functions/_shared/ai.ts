@@ -33,13 +33,24 @@ type Deps = {
 const isQuotaUsed = (status: number, text: string) =>
   status === 429 && /\b3036\b|daily free allocation/.test(text)
 
+/**
+ * The reply's shape without text lengths and number bounds: Workers AI refuses
+ * some of them (error 8007). zod still checks them on the reply.
+ */
+const shapeOf = (schema: z.ZodType) =>
+  JSON.parse(
+    JSON.stringify(z.toJSONSchema(schema), (key, value) =>
+      /^(\$schema|default|minimum|maximum|minLength|maxLength)$/.test(key)
+        ? undefined
+        : value,
+    ),
+  )
+
 export async function callAi<T>(
   opts: {
     system: string
     parts: Part[]
     schema: z.ZodType<T>
-    /** fast: a short reply without thinking first (reading, judging one answer). */
-    effort?: 'fast' | 'normal'
   },
   { fetch: send = fetch, get = (k) => Deno.env.get(k) }: Deps = {},
 ): Promise<T> {
@@ -49,23 +60,22 @@ export async function callAi<T>(
   // The base URL only points tests at a fake server.
   const base = get('CLOUDFLARE_BASE_URL') ?? 'https://api.cloudflare.com'
   const model = get('CLOUDFLARE_MODEL') ?? '@cf/google/gemma-4-26b-a4b-it'
-  const fast = opts.effort === 'fast'
-  const body = JSON.stringify({
+  const body = {
     model,
     messages: [
       { role: 'system', content: opts.system },
       { role: 'user', content: opts.parts },
     ],
-    // Room for the thinking as well as the reply.
     max_completion_tokens: 8000,
-    chat_template_kwargs: { enable_thinking: !fast },
-    response_format: {
-      type: 'json_schema',
-      json_schema: { name: 'reply', schema: z.toJSONSchema(opts.schema) },
-    },
-  })
+    // Thinking can use up the whole reply and leave it empty.
+    chat_template_kwargs: { enable_thinking: false },
+  }
+  const response_format = {
+    type: 'json_schema',
+    json_schema: { name: 'reply', schema: shapeOf(opts.schema) },
+  }
 
-  const ask = async (): Promise<T> => {
+  const ask = async (format: object): Promise<T> => {
     const asked = Date.now()
     let result = 'bad reply'
     try {
@@ -77,13 +87,15 @@ export async function callAi<T>(
             Authorization: `Bearer ${token}`,
             'Content-Type': 'application/json',
           },
-          body,
-          signal: AbortSignal.timeout(fast ? 20_000 : 60_000),
+          body: JSON.stringify({ ...body, ...format }),
+          // Two tries fit in the 150 s an Edge Function may take.
+          signal: AbortSignal.timeout(60_000),
         },
       )
       const text = await res.text()
       if (!res.ok) {
-        result = String(res.status)
+        const code = text.match(/"code":\s*"?(\d+)/)?.[1]
+        result = [res.status, code].filter(Boolean).join('/')
         // The API's message names settings, never what the student wrote.
         console.error('ai', model, result, text.slice(0, 300))
         if (isQuotaUsed(res.status, text)) throw quotaUsed()
@@ -114,9 +126,10 @@ export async function callAi<T>(
     }
   }
 
-  return ask().catch((e) => {
+  return ask({ response_format }).catch((e) => {
     // Asking again cannot bring the daily allocation back.
     if (e.code === 'ai_paused') throw e
-    return ask()
+    // The prompt describes the shape too, in case the format was refused.
+    return ask({})
   })
 }

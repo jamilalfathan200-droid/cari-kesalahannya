@@ -14,7 +14,8 @@ import {
   DialogTrigger,
 } from '@/components/ui/dialog'
 import { Label } from '@/components/ui/label'
-import { reportAi, type ReportRef } from '@/lib/ai'
+import { aiTimings, reportAi, type ReportRef } from '@/lib/ai'
+import { useProfile } from '@/lib/session'
 import { live } from '@/lib/supabase'
 
 /** Plain label on everything the AI made or checked (PRD F-06). No icon: AI icons read as hype (antislop R-04). */
@@ -128,5 +129,22 @@ export function ReportButton({
         </form>
       </DialogContent>
     </Dialog>
+  )
+}
+
+/** Where the waiting time goes, for the owner: production logs are out of reach on a phone. A failed call shows its error code. */
+export function AiTiming({ open }: { open?: boolean }) {
+  if (useProfile().role !== 'admin' || aiTimings.length === 0) return null
+  return (
+    <details open={open} className="text-muted-foreground mt-8 text-sm">
+      <summary className="flex min-h-11 cursor-pointer items-center">
+        Waktu AI (hanya terlihat oleh admin)
+      </summary>
+      <ul className="flex flex-col gap-1 break-words">
+        {aiTimings.map((line, i) => (
+          <li key={i}>{line}</li>
+        ))}
+      </ul>
+    </details>
   )
 }
