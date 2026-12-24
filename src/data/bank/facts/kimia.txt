@@ -1,0 +1,255 @@
+# ch-kimia-7-1
+Zat yang bentuk dan volumenya tetap adalah zat {padat|cair|gas|uap}. ~ Batu tetap berbentuk sama di wadah apa pun. ~ Partikel zat padat rapat dan hanya bergetar di tempatnya.
+Zat cair mempunyai volume tetap, tetapi bentuknya {mengikuti wadahnya|selalu bulat|tetap seperti semula|tidak bisa dilihat}. ~ Pikirkan air di gelas dan di botol. ~ Partikel zat cair bisa bergeser, jadi bentuknya mengikuti wadah.
+Perubahan wujud dari padat menjadi cair disebut {mencair|membeku|menguap|menyublim}. ~ Contohnya es batu di suhu ruang. ~ Padat menjadi cair disebut mencair atau melebur.
+Titik air di luar gelas es terjadi karena uap air di udara {mengembun|menguap|membeku|menyublim}. ~ Uap air berubah menjadi cair. ~ Uap air yang menyentuh gelas dingin melepas kalor dan mengembun.
+Kapur barus yang makin lama makin kecil mengalami peristiwa {menyublim|membeku|mengembun|mencair}. ~ Kapur barus tidak menjadi cair dulu. ~ Menyublim adalah perubahan langsung dari padat menjadi gas.
+Kertas yang dibakar mengalami perubahan {kimia|fisika|wujud saja|bentuk saja}. ~ Bisakah abu kembali menjadi kertas? ~ Pembakaran menghasilkan zat baru, jadi termasuk perubahan kimia.
+Perubahan yang termasuk perubahan fisika adalah {es yang mencair|besi yang berkarat|kayu yang terbakar|nasi yang basi}. ~ Mana yang tidak menghasilkan zat baru? ~ Es dan air tetap zat yang sama, hanya wujudnya berubah.
+Zat yang tidak bisa diuraikan lagi menjadi zat lebih sederhana dengan cara kimia adalah {unsur|senyawa|campuran|larutan}. ~ Contohnya emas dan oksigen. ~ Unsur adalah zat tunggal paling sederhana.
+Air (H₂O) termasuk {senyawa|unsur|campuran|logam}. ~ Air tersusun dari hidrogen dan oksigen. ~ Senyawa terbentuk dari dua unsur atau lebih yang bergabung secara kimia.
+Udara termasuk {campuran|unsur|senyawa|logam}. ~ Udara berisi nitrogen, oksigen, dan gas lain. ~ Gas-gas di udara bercampur tanpa reaksi kimia.
+Partikel zat gas letaknya {berjauhan dan bergerak bebas|sangat rapat|teratur dan diam|menempel satu sama lain}. ~ Mengapa bau parfum cepat menyebar? ~ Partikel gas bergerak bebas sehingga memenuhi seluruh ruangan.
+Tanda terjadinya perubahan kimia adalah {terbentuknya gas atau endapan|benda menjadi kecil|benda berpindah tempat|benda menjadi basah}. ~ Tanda ini menunjukkan ada zat baru. ~ Gas, endapan, perubahan warna, dan perubahan suhu menandai adanya zat baru.
+Gula yang larut dalam air termasuk perubahan {fisika|kimia|biologi|nuklir}. ~ Bisakah gula didapat kembali dengan menguapkan airnya? ~ Gula tetap gula, jadi melarut termasuk perubahan fisika.
+Saat mendidih, air berubah dari cair menjadi {gas|padat|plasma|kristal}. ~ Perhatikan apa yang keluar dari ceret. ~ Mendidih adalah penguapan di seluruh bagian zat cair.
+Minyak mengapung di atas air karena massa jenis minyak {lebih kecil|lebih besar|sama|nol} dibanding air. ~ Zat yang lebih ringan per volumenya berada di mana? ~ Massa jenis minyak sekitar 0,8 g/cm³, lebih kecil dari air 1 g/cm³.
+@ Urutkan wujud air saat es batu dipanaskan terus. ~ Es batu padat >> Es mulai mencair >> Air cair makin panas >> Air mendidih >> Uap air ~ Mulai dari wujud yang partikelnya paling rapat. ~ Padat mencair menjadi cair, lalu mendidih menjadi gas.
+# ch-kimia-8-1
+Memisahkan pasir dari air dengan kertas saring disebut {filtrasi|distilasi|kromatografi|sublimasi}. ~ Kata lainnya adalah penyaringan. ~ Filtrasi menahan butiran padat yang tidak larut di kertas saring.
+Garam dipisahkan dari air laut dengan cara {penguapan|penyaringan|sublimasi|dekantasi}. ~ Petani garam menjemur air laut. ~ Air menguap, garamnya tertinggal sebagai kristal.
+Memisahkan alkohol dari air dilakukan dengan {distilasi|filtrasi|pengayakan|penarikan magnet}. ~ Titik didih keduanya berbeda. ~ Distilasi menguapkan zat dengan titik didih lebih rendah, lalu mengembunkannya.
+Memisahkan serbuk besi dari pasir paling mudah memakai {magnet|kertas saring|air panas|pendingin}. ~ Besi punya sifat khusus yang tidak dimiliki pasir. ~ Besi ditarik magnet, sedangkan pasir tidak.
+Memisahkan warna-warna pada tinta dilakukan dengan {kromatografi|filtrasi|sublimasi|distilasi}. ~ Tinta merambat di kertas dengan kecepatan berbeda. ~ Setiap zat warna terbawa pelarut dengan kecepatan berbeda.
+Memisahkan kapur barus dari pasir dilakukan dengan {sublimasi|filtrasi|kromatografi|magnet}. ~ Kapur barus mudah berubah langsung menjadi gas. ~ Kapur barus menyublim saat dipanaskan, lalu mengkristal lagi di tempat dingin.
+Air garam termasuk campuran {homogen|heterogen|suspensi|koloid}. ~ Apakah butiran garamnya masih terlihat? ~ Campuran homogen tercampur merata dan zat penyusunnya tidak terlihat terpisah.
+Air dan pasir termasuk campuran {heterogen|homogen|larutan|senyawa}. ~ Pasir mengendap di dasar gelas. ~ Campuran heterogen tidak merata dan zatnya masih dapat dibedakan.
+Zat yang jumlahnya lebih banyak dalam larutan disebut {pelarut|terlarut|endapan|residu}. ~ Dalam air gula, air berperan sebagai apa? ~ Pelarut jumlahnya lebih banyak, zat terlarut lebih sedikit.
+Cairan yang lolos dari kertas saring disebut {filtrat|residu|distilat|pelarut}. ~ Yang tertinggal di kertas disebut residu. ~ Filtrat adalah hasil saringan yang jernih.
+Gula lebih cepat larut dalam air {panas|dingin|es|yang diam}. ~ Bandingkan teh panas dan es teh. ~ Suhu tinggi membuat partikel bergerak lebih cepat sehingga gula cepat larut.
+Susu termasuk {koloid|larutan|suspensi|unsur}. ~ Partikelnya tidak mengendap tetapi susu tidak bening. ~ Ukuran partikel koloid berada di antara larutan dan suspensi.
+Memisahkan minyak dan air memakai {corong pisah|kertas saring|magnet|ayakan}. ~ Keduanya cair dan tidak bercampur. ~ Air berada di bawah, jadi bisa dikeluarkan lebih dulu lewat keran corong pisah.
+Dekantasi adalah cara memisahkan dengan {menuang cairan di atas endapan|memanaskan campuran|memakai magnet|membekukan campuran}. ~ Biarkan mengendap dulu. ~ Setelah padatan mengendap, cairan di atasnya dituang perlahan.
+Tawas pada penjernihan air berfungsi {menggumpalkan kotoran|membunuh semua kuman|memberi rasa|menambah oksigen}. ~ Kotoran kecil menjadi besar lalu mengendap. ~ Tawas mengikat kotoran halus menjadi gumpalan yang mudah mengendap.
+Batu kerikil dan pasir dipisahkan dengan {pengayakan|distilasi|sublimasi|kromatografi}. ~ Ukuran butirannya berbeda. ~ Ayakan meloloskan butiran kecil dan menahan butiran besar.
+Klorin ditambahkan pada air bersih untuk {membunuh kuman|mengendapkan lumpur|memberi warna|menyaring pasir}. ~ Bau kaporit di kolam renang berasal dari zat ini. ~ Klorin adalah desinfektan yang membunuh bakteri.
+Perhatikan catatan tentang distilasi air laut. || Pada distilasi, air laut dipanaskan sampai {airnya menguap|garamnya menguap|airnya membeku|garamnya mencair}. || Uap air lalu didinginkan sehingga mengembun menjadi air murni. ~ Zat mana yang titik didihnya lebih rendah: air atau garam? ~ Air menguap lebih dulu, garam tertinggal di labu.
+@ Susun langkah penyaringan air keruh sederhana. ~ Air keruh didiamkan agar kotoran besar mengendap >> Air di atas endapan dituang ke wadah lain >> Air dialirkan melalui saringan pasir dan arang >> Air hasil saringan ditampung >> Air direbus sampai mendidih sebelum diminum ~ Merebus dilakukan sebelum atau sesudah disaring? ~ Kotoran besar dibuang dulu, lalu disaring, dan terakhir direbus untuk membunuh kuman.
+@ Susun proses membuat garam dari air laut. ~ Air laut dialirkan ke tambak >> Air dijemur di bawah matahari >> Air menguap sedikit demi sedikit >> Kristal garam terbentuk >> Garam dikumpulkan ~ Kristal baru terbentuk setelah airnya bagaimana? ~ Air menguap dulu, lalu garam mengkristal dan dipanen.
+# ch-kimia-9-1
+Zat yang ditulis di sebelah kiri tanda panah reaksi disebut {pereaksi|hasil reaksi|katalis|endapan}. ~ Panah berarti "menghasilkan". ~ Pereaksi (reaktan) di kiri, hasil reaksi (produk) di kanan.
+Reaksi yang melepas kalor ke lingkungan disebut {eksoterm|endoterm|fotosintesis|elektrolisis}. ~ Lingkungan terasa lebih panas. ~ Eksoterm melepas kalor, contohnya pembakaran.
+Fotosintesis termasuk reaksi {endoterm|eksoterm|pembakaran|penetralan}. ~ Reaksi ini memerlukan energi cahaya. ~ Endoterm menyerap energi dari lingkungan.
+Larutan yang mengubah lakmus biru menjadi merah bersifat {asam|basa|netral|garam}. ~ Cuka juga mengubahnya menjadi merah. ~ Asam memerahkan lakmus biru, basa membirukan lakmus merah.
+Larutan dengan pH 9 bersifat {basa|asam|netral|asam kuat}. ~ pH netral adalah 7. ~ pH di atas 7 bersifat basa, di bawah 7 bersifat asam.
+Reaksi asam dan basa yang menghasilkan garam dan air disebut {penetralan|pembakaran|penguraian|perkaratan}. ~ Contohnya obat maag menetralkan asam lambung. ~ Asam dan basa saling menetralkan membentuk garam dan air.
+Besi berkarat karena bereaksi dengan {oksigen dan air|nitrogen dan minyak|cahaya saja|karbon dioksida saja}. ~ Mengapa besi yang dicat lebih awet? ~ Oksigen dan air menyebabkan korosi. Cat menghalangi keduanya.
+Memperkecil ukuran zat padat akan {mempercepat reaksi|memperlambat reaksi|menghentikan reaksi|tidak berpengaruh sama sekali}. ~ Tablet yang digerus lebih cepat larut. ~ Luas permukaan yang lebih besar membuat reaksi lebih cepat.
+Zat yang mempercepat reaksi tanpa habis bereaksi disebut {katalis|pereaksi|produk|indikator}. ~ Enzim adalah contohnya di tubuh. ~ Katalis menurunkan energi yang diperlukan reaksi.
+Gas yang dihasilkan pembakaran sempurna metana adalah {karbon dioksida|oksigen|hidrogen|nitrogen}. ~ Metana mengandung karbon. ~ Pembakaran sempurna menghasilkan CO₂ dan air.
+Pembakaran yang kekurangan oksigen menghasilkan gas beracun {karbon monoksida|karbon dioksida|oksigen|uap air}. ~ Gas ini tidak berbau dan rumusnya CO. ~ Karbon monoksida mengikat hemoglobin sehingga tubuh kekurangan oksigen.
+Rumus kimia garam dapur adalah {NaCl|HCl|NaOH|H₂O}. ~ Tersusun dari natrium dan klorin. ~ NaCl adalah natrium klorida, garam dapur.
+Asam yang terdapat di lambung adalah {asam klorida|asam asetat|asam sitrat|asam askorbat}. ~ Asam asetat ada di cuka, asam sitrat di jeruk. ~ Lambung menghasilkan HCl untuk membantu pencernaan protein.
+@ Susun langkah menyetarakan persamaan reaksi. ~ Tulis rumus kimia pereaksi dan hasil reaksi >> Hitung jumlah atom setiap unsur di kedua sisi >> Tambahkan koefisien di depan rumus >> Periksa lagi jumlah atom di kedua sisi ~ Koefisien ditambahkan setelah jumlah atomnya diketahui. ~ Tulis rumus, hitung atom, beri koefisien, lalu periksa kembali.
+# ch-kimia-10-1
+Kimia hijau bertujuan {mengurangi bahan dan limbah berbahaya|mewarnai produk menjadi hijau|menambah jumlah limbah|memakai bahan bakar fosil lebih banyak}. ~ Kata "hijau" berarti ramah lingkungan. ~ Kimia hijau merancang proses yang aman dan minim limbah.
+Prinsip pertama kimia hijau adalah {mencegah limbah|membakar limbah|mengubur limbah|mengirim limbah ke laut}. ~ Lebih baik mencegah atau membersihkan? ~ Mencegah limbah lebih baik daripada mengolahnya setelah terbentuk.
+Ekonomi atom yang tinggi berarti {sebagian besar atom pereaksi menjadi produk|harga atom murah|banyak atom terbuang|reaksi memakai sedikit atom}. ~ Atom yang tidak menjadi produk akan menjadi apa? ~ Ekonomi atom tinggi menghasilkan sedikit produk samping.
+Kimia hijau mendukung tujuan pembangunan berkelanjutan yang disebut {SDGs|WHO|ASEAN|APBN}. ~ Tujuan ini ditargetkan tercapai pada 2030. ~ SDGs adalah 17 tujuan pembangunan berkelanjutan PBB.
+Pelarut yang paling ramah lingkungan adalah {air|benzena|kloroform|karbon tetraklorida}. ~ Mana yang tidak beracun? ~ Air aman, murah, dan tidak beracun, jadi disukai dalam kimia hijau.
+Penggunaan katalis sesuai dengan kimia hijau karena {menghemat energi dan bahan|menambah limbah|memperlambat reaksi|menaikkan suhu reaksi}. ~ Dengan katalis, reaksi bisa berjalan pada suhu lebih rendah. ~ Suhu rendah berarti energi yang dipakai lebih sedikit.
+Bahan baku terbarukan contohnya {minyak nabati|minyak bumi|batu bara|gas alam}. ~ Mana yang bisa ditanam lagi? ~ Minyak nabati berasal dari tanaman yang bisa ditanam terus.
+Plastik biodegradable adalah plastik yang {dapat diurai mikroorganisme|tidak pernah hancur|terbuat dari logam|hanya bisa dibakar}. ~ "Bio" berarti hidup, "degradable" berarti dapat terurai. ~ Mikroorganisme mengurai plastik jenis ini menjadi zat sederhana.
+Biodiesel dibuat dari {minyak nabati atau lemak hewan|batu bara|pasir silika|bijih besi}. ~ Indonesia memakai kelapa sawit. ~ Minyak nabati direaksikan dengan alkohol menghasilkan biodiesel.
+Pemakaian deterjen berfosfat berlebihan menyebabkan {eutrofikasi di perairan|hujan asam|lubang ozon|gempa bumi}. ~ Eceng gondok tumbuh sangat cepat di danau. ~ Fosfat menyuburkan alga dan gulma sehingga oksigen di air berkurang.
+Hujan asam terutama disebabkan oleh gas {SO₂ dan NOₓ|O₂ dan N₂|He dan Ne|H₂O dan O₂}. ~ Gas ini keluar dari pembakaran batu bara dan kendaraan. ~ Oksida belerang dan nitrogen bereaksi dengan air membentuk asam.
+Limbah laboratorium sebaiknya {dikumpulkan menurut jenisnya|dibuang ke wastafel semua|dibakar di halaman|dicampur jadi satu}. ~ Apa risikonya kalau semua limbah dicampur? ~ Limbah dipisah supaya tidak bereaksi berbahaya dan bisa diolah dengan benar.
+Prinsip 3R adalah reduce, reuse, dan {recycle|remove|refill saja|return}. ~ Artinya mendaur ulang. ~ Mengurangi, memakai kembali, dan mendaur ulang.
+Kemasan yang paling sesuai dengan kimia hijau adalah {kemasan yang bisa dipakai berulang|styrofoam sekali pakai|plastik tipis sekali pakai|sedotan plastik}. ~ Mana yang menghasilkan sampah paling sedikit? ~ Kemasan yang dipakai berulang mencegah sampah sejak awal.
+Gas CFC dilarang karena {merusak lapisan ozon|membuat hujan garam|mengurangi gaya gravitasi|menambah oksigen}. ~ Dulu dipakai di kulkas dan penyemprot. ~ CFC mengurai ozon di stratosfer.
+Reaksi pada suhu ruang lebih hijau daripada reaksi pada suhu tinggi karena {memakai energi lebih sedikit|selalu lebih cepat|hasilnya selalu lebih banyak|tidak perlu pereaksi}. ~ Salah satu prinsip kimia hijau adalah efisiensi energi. ~ Tanpa pemanasan, energi yang dipakai lebih sedikit.
+Sebuah pabrik tekstil membuang sisa pewarna ke sungai tanpa diolah. ~ Menurut kimia hijau, langkah terbaik adalah {mengganti dengan pewarna alami yang aman|membuangnya di malam hari|mengencerkannya dengan air sungai|memindahkan pipa ke hilir}. ~ Mana yang mencegah masalah dari sumbernya? ~ Mengganti bahan berbahaya mencegah limbah beracun sejak awal.
+Dua cara membuat obat yang sama: cara A menghasilkan 1 kg limbah, cara B menghasilkan 20 kg limbah. ~ Cara yang lebih sesuai dengan kimia hijau adalah {cara A|cara B|keduanya sama|tidak ada}. ~ Bandingkan jumlah limbahnya. ~ Cara A menghasilkan limbah lebih sedikit untuk produk yang sama.
+Baca catatan tentang prinsip kimia hijau. || Kimia hijau mempunyai {12|3|5|100} prinsip. || Prinsip itu disusun oleh Paul Anastas dan John Warner. ~ Jumlahnya sama dengan jumlah bulan dalam setahun. ~ Ada 12 prinsip kimia hijau, yang pertama adalah mencegah limbah.
+@ Urutkan cara mengelola limbah dari yang paling dianjurkan. ~ Mencegah terbentuknya limbah >> Memakai kembali bahan yang masih baik >> Mendaur ulang menjadi bahan baru >> Mengolah limbah agar aman >> Membuang sisa akhirnya ~ Yang paling baik adalah yang menghasilkan limbah paling sedikit. ~ Pencegahan paling utama, pembuangan adalah pilihan terakhir.
+# ch-kimia-10-2
+Hukum kekekalan massa dikemukakan oleh {Lavoisier|Proust|Dalton|Avogadro}. ~ Ia dijuluki bapak kimia modern dari Prancis. ~ Lavoisier: massa zat sebelum dan sesudah reaksi sama.
+Hukum perbandingan tetap dikemukakan oleh {Proust|Lavoisier|Gay-Lussac|Bohr}. ~ Air dari mana pun punya perbandingan H dan O yang sama. ~ Proust: perbandingan massa unsur dalam senyawa selalu tetap.
+Gas pada volume, suhu, dan tekanan yang sama mempunyai jumlah molekul yang sama. Ini hipotesis {Avogadro|Dalton|Proust|Thomson}. ~ Namanya juga dipakai untuk bilangan 6,02 × 10²³. ~ Avogadro menghubungkan volume gas dengan jumlah molekulnya.
+Kayu yang dibakar tampak kehilangan massa karena {gas hasil reaksinya lepas ke udara|massanya musnah|atomnya hilang|gravitasinya berkurang}. ~ Bagaimana kalau pembakarannya di wadah tertutup? ~ CO₂ dan uap air lepas ke udara. Massa totalnya tetap.
+Hukum perbandingan berganda berlaku untuk {dua unsur yang membentuk lebih dari satu senyawa|satu unsur saja|campuran apa pun|semua logam}. ~ Contohnya CO dan CO₂. ~ Dalton: perbandingan massa salah satu unsurnya bilangan bulat sederhana.
+# ch-kimia-10-3
+Partikel atom yang bermuatan positif adalah {proton|elektron|neutron|foton}. ~ Partikel ini berada di inti. ~ Proton positif, elektron negatif, neutron tidak bermuatan.
+Ukuran nanomaterial berada pada kisaran {1 sampai 100 nanometer|1 sampai 100 sentimeter|1 sampai 100 meter|1 sampai 100 milimeter}. ~ "Nano" berarti sepermiliar. ~ Nanomaterial punya ukuran 1-100 nm.
+Atom dengan nomor atom sama tetapi nomor massa berbeda disebut {isotop|isobar|isoton|isomer}. ~ "Top" berarti tempat: tempatnya sama di tabel periodik. ~ Isotop berbeda jumlah neutronnya.
+Jumlah elektron pada atom netral sama dengan jumlah {protonnya|neutronnya|kulitnya|nomor massanya}. ~ Muatan totalnya harus nol. ~ Muatan positif proton diimbangi muatan negatif elektron.
+Tabung karbon nano terkenal karena sifatnya yang {kuat dan ringan|berat dan rapuh|cair pada suhu ruang|tidak bisa menghantarkan listrik}. ~ Bahan ini dipakai pada raket dan elektronik. ~ Tabung karbon nano sangat kuat, ringan, dan menghantarkan listrik.
+Partikel perak nano pada kain berfungsi {menghambat bakteri|membuat kain berat|menambah panas|membuat kain larut}. ~ Kaos kaki antibau memakainya. ~ Perak nano menghambat pertumbuhan bakteri penyebab bau.
+Kulit M (kulit ketiga) dapat menampung maksimum {18|8|2|32} elektron. ~ Rumusnya 2n². ~ 2 × 3² = 18 elektron.
+Sifat bahan berukuran nano berbeda dari bahan biasa karena {luas permukaannya jauh lebih besar|massanya lebih besar|atomnya berbeda jenis|warnanya selalu putih}. ~ Bayangkan satu kubus dipotong menjadi banyak kubus kecil. ~ Luas permukaan yang besar membuat bahan nano lebih reaktif.
+# ch-kimia-11-1
+Orbital yang berbentuk bola adalah orbital {s|p|d|f}. ~ Orbital p berbentuk seperti balon terpilin. ~ Orbital s berbentuk bola simetris.
+Subkulit p dapat menampung maksimum {6|2|10|14} elektron. ~ Subkulit ini punya 3 orbital. ~ 3 orbital × 2 elektron = 6 elektron.
+Bilangan kuantum utama (n) menunjukkan {kulit atau tingkat energi|bentuk orbital|arah orbital|arah putaran elektron}. ~ n = 1, 2, 3 sama dengan K, L, M. ~ n menunjukkan kulit, l bentuk orbital, m arahnya, s spinnya.
+Konfigurasi elektron ₁₁Na adalah {1s² 2s² 2p⁶ 3s¹|1s² 2s² 2p⁷|1s² 2s² 3s² 2p⁵|1s² 2p⁶ 2s² 3p¹}. ~ Subkulit 2p penuh dengan 6 elektron. ~ 2 + 2 + 6 + 1 = 11 elektron.
+Konfigurasi elektron ₂₆Fe berakhir dengan {3d⁶ 4s²|3d⁸|4s² 4p⁶|3d⁵ 4s³}. ~ 4s terisi sebelum 3d. ~ [Ar] 3d⁶ 4s² berjumlah 18 + 6 + 2 = 26.
+Satu orbital paling banyak diisi dua elektron dengan spin berlawanan. Ini larangan {Pauli|Hund|Aufbau|Bohr}. ~ Aturan Hund mengatur pengisian orbital setingkat. ~ Pauli: tidak ada dua elektron dengan empat bilangan kuantum yang sama.
+Elektron mengisi orbital setingkat satu per satu dulu sebelum berpasangan. Ini aturan {Hund|Pauli|Aufbau|Dalton}. ~ Seperti penumpang bus yang memilih kursi kosong dulu. ~ Aturan Hund membuat susunan elektron lebih stabil.
+Unsur dalam satu golongan mempunyai {jumlah elektron valensi yang sama|jumlah kulit yang sama|massa yang sama|jumlah neutron yang sama}. ~ Karena itu sifat kimianya mirip. ~ Golongan ditentukan elektron valensi, periode ditentukan jumlah kulit.
+Unsur dalam satu periode mempunyai {jumlah kulit yang sama|elektron valensi yang sama|sifat yang sama persis|jumlah proton yang sama}. ~ Periode adalah baris mendatar. ~ Na sampai Ar sama-sama punya 3 kulit.
+Dalam satu periode dari kiri ke kanan, jari-jari atom {makin kecil|makin besar|tetap|berubah acak}. ~ Muatan inti bertambah tetapi kulitnya sama. ~ Tarikan inti makin kuat sehingga atom mengecil.
+Dalam satu golongan dari atas ke bawah, jari-jari atom {makin besar|makin kecil|tetap|menjadi nol}. ~ Jumlah kulitnya bertambah. ~ Kulit yang lebih banyak membuat atom lebih besar.
+Unsur dengan keelektronegatifan terbesar adalah {fluorin|sesium|natrium|neon}. ~ Letaknya di kanan atas tabel periodik, selain gas mulia. ~ Fluorin paling kuat menarik elektron ikatan.
+Golongan VIIIA disebut {gas mulia|halogen|alkali|alkali tanah}. ~ Unsurnya sukar bereaksi, contohnya helium. ~ Gas mulia punya konfigurasi elektron yang stabil.
+Golongan VIIA disebut {halogen|gas mulia|alkali|logam transisi}. ~ Contohnya klorin dan iodin. ~ Halogen punya 7 elektron valensi dan mudah menerima 1 elektron.
+Energi untuk melepas satu elektron dari atom gas disebut {energi ionisasi|afinitas elektron|keelektronegatifan|energi ikatan}. ~ Setelah dilepas, atomnya menjadi ion positif. ~ Afinitas elektron berkaitan dengan menerima elektron.
+Unsur ₁₇Cl terletak di golongan {VIIA|VIIIA|VIA|IA} dan periode 3. ~ Konfigurasinya 2, 8, 7. ~ Tujuh elektron valensi berarti golongan VIIA, tiga kulit berarti periode 3.
+Unsur ₁₂Mg terletak di golongan {IIA|IA|IIIA|VIIIA} dan periode 3. ~ Konfigurasinya 2, 8, 2. ~ Dua elektron valensi berarti golongan IIA.
+Sifat logam paling kuat berada di bagian tabel periodik {kiri bawah|kanan atas|kanan bawah|tengah atas}. ~ Sesium dan fransium berada di mana? ~ Logam mudah melepas elektron, paling mudah di kiri bawah.
+Jumlah orbital pada subkulit d adalah {5|3|1|7}. ~ s punya 1, p punya 3. ~ Subkulit d punya 5 orbital dan menampung 10 elektron.
+@ Urutkan pengisian subkulit menurut aturan Aufbau. ~ 1s >> 2s >> 2p >> 3s >> 3p >> 4s >> 3d ~ Energi 4s lebih rendah atau lebih tinggi dari 3d? ~ Subkulit 4s terisi sebelum 3d karena energinya lebih rendah.
+# ch-kimia-11-2
+Ikatan yang terbentuk karena serah terima elektron adalah ikatan {ion|kovalen|logam|hidrogen}. ~ Contohnya NaCl. ~ Logam memberi elektron, nonlogam menerima, lalu keduanya tarik-menarik.
+Ikatan yang terbentuk karena pemakaian bersama pasangan elektron adalah ikatan {kovalen|ion|logam|van der Waals}. ~ Biasanya antara nonlogam dan nonlogam. ~ Kovalen: pasangan elektron dipakai bersama.
+Senyawa yang berikatan ion adalah {KCl|H₂O|CO₂|CH₄}. ~ Cari gabungan logam dan nonlogam. ~ K logam dan Cl nonlogam. Yang lain gabungan nonlogam.
+Senyawa yang berikatan kovalen adalah {NH₃|NaCl|MgO|CaCl₂}. ~ Cari gabungan nonlogam dan nonlogam. ~ N dan H sama-sama nonlogam.
+Molekul N₂ mempunyai ikatan rangkap {tiga|dua|satu|empat}. ~ Atom N punya 5 elektron valensi dan butuh 3 lagi. ~ Tiga pasang elektron dipakai bersama agar oktet.
+Molekul O₂ mempunyai ikatan rangkap {dua|tiga|satu|empat}. ~ Atom O punya 6 elektron valensi, kurang berapa? ~ O kurang 2 elektron, jadi ada 2 pasang elektron ikatan.
+Atom cenderung memiliki 8 elektron valensi seperti gas mulia. Ini aturan {oktet|duplet|Hund|Pauli}. ~ "Okto" berarti delapan. ~ Aturan oktet: 8 elektron valensi. Duplet: 2 elektron seperti helium.
+Bentuk molekul CH₄ adalah {tetrahedral|linear|segitiga datar|bengkok}. ~ Ada 4 pasang elektron ikatan dan tidak ada pasangan bebas. ~ Empat pasang ikatan saling menjauh membentuk tetrahedral.
+Bentuk molekul H₂O adalah {bengkok|linear|tetrahedral|segitiga datar}. ~ Oksigen punya 2 pasang elektron bebas. ~ Pasangan bebas menekan ikatan sehingga molekul membengkok.
+Bentuk molekul CO₂ adalah {linear|bengkok|tetrahedral|piramida}. ~ Atom C tidak punya pasangan elektron bebas. ~ Dua ikatan rangkap saling berseberangan, jadi bentuknya lurus.
+Titik didih air tinggi karena adanya ikatan {hidrogen|ion|logam|kovalen rangkap tiga} antarmolekul. ~ Ikatan ini terjadi pada H yang terikat ke F, O, atau N. ~ Ikatan hidrogen antarmolekul air sulit diputus.
+Molekul H₂O bersifat {polar|nonpolar|ionik|logam}. ~ Bentuknya bengkok, jadi muatannya tidak seimbang. ~ Momen dipolnya tidak saling meniadakan.
+Molekul CO₂ bersifat nonpolar karena {bentuknya linear dan simetris|tidak punya ikatan|berisi logam|mudah larut dalam air}. ~ Kedua ikatan C=O menarik ke arah berlawanan. ~ Momen dipolnya saling meniadakan.
+Logam menghantarkan listrik dengan baik karena {elektron valensinya bergerak bebas|intinya bergerak|atomnya jauh berjauhan|tidak punya elektron}. ~ Ikatan logam sering disebut "lautan elektron". ~ Elektron bebas membawa muatan listrik.
+NaCl padat tidak menghantarkan listrik karena {ion-ionnya tidak dapat bergerak|tidak punya ion|mengandung air|berwarna putih}. ~ Bandingkan dengan larutan garam. ~ Dalam kristal, ion terkunci di tempat. Dalam larutan, ion bergerak bebas.
+Senyawa ion umumnya mempunyai titik leleh yang {tinggi|rendah|nol|sama dengan air}. ~ Garam dapur tidak meleleh di wajan. ~ Gaya tarik antarion sangat kuat sehingga butuh suhu tinggi.
+Ikatan kovalen yang pasangan elektronnya berasal dari satu atom saja disebut ikatan kovalen {koordinasi|polar|rangkap dua|nonpolar}. ~ Contohnya pada NH₄⁺. ~ Satu atom menyumbang kedua elektronnya.
+Rumus senyawa dari ion Ca²⁺ dan Cl⁻ adalah {CaCl₂|CaCl|Ca₂Cl|Ca₂Cl₂}. ~ Muatan totalnya harus nol. ~ Satu Ca²⁺ memerlukan dua Cl⁻.
+Rumus senyawa dari ion Al³⁺ dan O²⁻ adalah {Al₂O₃|AlO|Al₃O₂|AlO₃}. ~ Cari jumlah ion supaya muatannya nol. ~ 2 × (+3) + 3 × (-2) = 0.
+@ Susun proses terbentuknya ikatan pada NaCl. ~ Atom Na melepas satu elektron >> Na menjadi ion Na⁺ >> Elektron diterima atom Cl >> Cl menjadi ion Cl⁻ >> Kedua ion tarik-menarik membentuk NaCl ~ Ion Cl⁻ baru terbentuk setelah menerima apa? ~ Na melepas elektron, Cl menerimanya, lalu ion berlawanan muatan tarik-menarik.
+# ch-kimia-11-3
+Satu mol zat berisi {6,02 × 10²³|3,14 × 10²³|6,02 × 10⁻²³|22,4} partikel. ~ Bilangan ini disebut bilangan Avogadro. ~ 1 mol = 6,02 × 10²³ partikel.
+Massa molekul relatif (Mr) CO₂ adalah {44|28|32|12}. (Ar C = 12, O = 16) ~ Ada berapa atom O? ~ 12 + 2 × 16 = 44.
+Pereaksi pembatas adalah pereaksi yang {habis lebih dulu|jumlahnya paling besar|tersisa paling banyak|ditambahkan terakhir}. ~ Kalau roti habis, sandwich tidak bisa dibuat lagi. ~ Reaksi berhenti saat pereaksi pembatas habis.
+Rumus empiris dari C₆H₁₂O₆ adalah {CH₂O|C₂H₄O₂|C₆H₁₂O₆|CHO}. ~ Bagi semua angkanya dengan faktor persekutuan terbesar. ~ Semua dibagi 6 menjadi CH₂O.
+Volume 1 mol gas pada keadaan STP (0 °C, 1 atm) adalah {22,4 L|24 L|2,24 L|1 L}. ~ Angka 24 L dipakai pada keadaan RTP (25 °C). ~ STP: 22,4 L/mol.
+# ch-kimia-11-4
+Hidrokarbon adalah senyawa yang hanya tersusun dari {karbon dan hidrogen|karbon dan oksigen|hidrogen dan oksigen|karbon dan nitrogen}. ~ Lihat namanya: hidro + karbon. ~ Hidrokarbon hanya mengandung C dan H.
+Rumus umum alkana adalah {CₙH₂ₙ₊₂|CₙH₂ₙ|CₙH₂ₙ₋₂|CₙHₙ}. ~ Coba dengan metana, CH₄. ~ Untuk n = 1: H = 2 × 1 + 2 = 4.
+Rumus umum alkena adalah {CₙH₂ₙ|CₙH₂ₙ₊₂|CₙH₂ₙ₋₂|CₙHₙ₊₂}. ~ Coba dengan etena, C₂H₄. ~ Alkena punya satu ikatan rangkap dua, H-nya berkurang 2 dari alkana.
+Rumus umum alkuna adalah {CₙH₂ₙ₋₂|CₙH₂ₙ|CₙH₂ₙ₊₂|C₂ₙHₙ}. ~ Coba dengan etuna, C₂H₂. ~ Untuk n = 2: H = 2 × 2 - 2 = 2.
+Hidrokarbon dengan ikatan rangkap dua termasuk golongan {alkena|alkana|alkuna|alkohol}. ~ Akhiran namanya -ena. ~ Alkana tunggal, alkena rangkap dua, alkuna rangkap tiga.
+Senyawa C₃H₈ bernama {propana|butana|etana|pentana}. ~ Awalan prop- berarti berapa atom C? ~ Met-1, et-2, prop-3, but-4, pent-5.
+Senyawa C₄H₁₀ bernama {butana|propana|pentana|butena}. ~ Empat atom C dan rumusnya CₙH₂ₙ₊₂. ~ But- berarti 4 atom C, akhiran -ana untuk alkana.
+Dua senyawa dengan rumus molekul sama tetapi struktur berbeda disebut {isomer|isotop|polimer|homolog}. ~ Contohnya butana dan isobutana. ~ Isomer punya rumus molekul sama, susunan atomnya berbeda.
+Atom karbon yang terikat pada dua atom karbon lain disebut karbon {sekunder|primer|tersier|kuarterner}. ~ Primer mengikat satu atom C. ~ Primer 1, sekunder 2, tersier 3, kuarterner 4.
+Reaksi pemutusan ikatan rangkap oleh penambahan atom disebut reaksi {adisi|eliminasi|substitusi|pembakaran}. ~ Contohnya etena ditambah H₂ menjadi etana. ~ Adisi mengubah ikatan rangkap menjadi tunggal.
+Penggantian atom H pada alkana dengan atom Cl disebut reaksi {substitusi|adisi|eliminasi|polimerisasi}. ~ "Substitusi" berarti penggantian. ~ Alkana jenuh hanya bisa mengalami penggantian atom, bukan penambahan.
+Fraksi minyak bumi dipisahkan dengan {distilasi bertingkat|filtrasi|kristalisasi|kromatografi kertas}. ~ Setiap fraksi punya titik didih berbeda. ~ Fraksi menguap dan mengembun pada ketinggian berbeda di menara.
+Angka oktan menunjukkan {kemampuan bensin menahan ketukan|jumlah atom C|warna bensin|harga bensin}. ~ Pertamax angkanya lebih tinggi daripada Pertalite. ~ Angka oktan tinggi berarti bensin tidak mudah terbakar sendiri sebelum waktunya.
+Makin panjang rantai karbon alkana, titik didihnya makin {tinggi|rendah|tetap|nol}. ~ Metana berupa gas, sedangkan parafin padat. ~ Gaya tarik antarmolekul lebih besar pada molekul yang lebih panjang.
+Komponen utama LPG adalah {propana dan butana|metana dan etana|oktana|hidrogen}. ~ Gas alam (LNG) terutama berisi metana. ~ LPG berisi campuran propana dan butana.
+Nama CH₃-CH(CH₃)-CH₃ adalah {2-metilpropana|n-butana|3-metilpropana|2-metilbutana}. ~ Hitung rantai terpanjangnya. ~ Rantai utama 3 C (propana) dengan cabang metil di nomor 2.
+Penomoran rantai utama alkena dimulai dari ujung yang {paling dekat dengan ikatan rangkap|paling jauh dari ikatan rangkap|paling banyak H-nya|sebelah kiri selalu}. ~ Nomor letak ikatan rangkap harus sekecil mungkin. ~ Ikatan rangkap diutamakan dalam penomoran.
+Pembakaran sempurna C₃H₈ menghasilkan {CO₂ dan H₂O|CO dan H₂|C dan H₂|CO₂ dan H₂}. ~ Semua C dan H bereaksi dengan oksigen yang cukup. ~ C menjadi CO₂ dan H menjadi H₂O.
+Gugus alkil dari metana (-CH₃) disebut {metil|etil|propil|butil}. ~ Akhiran -ana diganti -il. ~ Metana kehilangan satu H menjadi metil.
+@ Susun langkah memberi nama alkana bercabang. ~ Tentukan rantai karbon terpanjang >> Beri nomor dari ujung yang terdekat dengan cabang >> Tentukan nama dan letak cabang >> Tulis nama cabang, lalu nama rantai utama ~ Nomor baru bisa diberikan setelah apa ditentukan? ~ Rantai utama dulu, lalu penomoran, cabang, dan terakhir penulisan nama.
+# ch-kimia-11-5
+Reaksi dengan ΔH negatif adalah reaksi {eksoterm|endoterm|setimbang|katalitik}. ~ Sistem kehilangan energi. ~ ΔH < 0 berarti kalor dilepas ke lingkungan.
+Pada reaksi endoterm, suhu lingkungan {turun|naik|tetap|menjadi nol}. ~ Sistem menyerap kalor dari mana? ~ Kalor lingkungan diserap sistem sehingga suhunya turun.
+ΔH reaksi hanya bergantung pada keadaan awal dan akhir. Ini hukum {Hess|Boyle|Proust|Faraday}. ~ Hukum ini dipakai untuk menjumlahkan beberapa reaksi. ~ Hess: jalan reaksinya tidak memengaruhi ΔH total.
+Jika suatu reaksi dibalik, tanda ΔH-nya {berubah menjadi lawannya|tetap|menjadi nol|menjadi dua kali}. ~ Membentuk es melepas kalor, melelehkannya bagaimana? ~ Reaksi yang dibalik mempunyai ΔH sama besar dengan tanda berlawanan.
+Alat untuk mengukur kalor reaksi di laboratorium adalah {kalorimeter|termometer|barometer|buret}. ~ Termometer hanya mengukur suhu. ~ Kalorimeter mengukur kalor yang dilepas atau diserap reaksi.
+Perubahan entalpi pembentukan standar unsur bebas seperti O₂ bernilai {nol|satu|-286|tak tentu}. ~ O₂ sudah dalam bentuk paling stabilnya. ~ Unsur dalam keadaan standar tidak perlu dibentuk lagi, jadi ΔHf = 0.
+Contoh reaksi endoterm dalam kehidupan adalah {fotosintesis|pembakaran kayu|kapur tohor dan air|respirasi}. ~ Mana yang memerlukan energi dari luar? ~ Fotosintesis menyerap energi cahaya.
+Memutus ikatan kimia merupakan proses yang {memerlukan energi|melepas energi|tidak melibatkan energi|menghasilkan elektron}. ~ Membentuk ikatan sebaliknya. ~ Energi diserap saat ikatan putus dan dilepas saat ikatan terbentuk.
+# ch-kimia-11-6
+Reaksi terjadi jika partikel pereaksi bertumbukan dengan {energi cukup dan arah yang tepat|kecepatan rendah|warna yang sama|massa yang sama}. ~ Tidak semua tumbukan menghasilkan reaksi. ~ Tumbukan efektif perlu energi aktivasi dan arah yang tepat.
+Katalis mempercepat reaksi dengan cara {menurunkan energi aktivasi|menaikkan energi aktivasi|menambah pereaksi|menaikkan ΔH}. ~ Seperti membuat jalan pintas melewati gunung. ~ Lebih banyak partikel yang energinya cukup untuk bereaksi.
+Kenaikan suhu mempercepat reaksi karena {energi kinetik partikel bertambah|energi aktivasi hilang|jumlah partikel bertambah|partikel membesar}. ~ Apa yang terjadi pada gerak partikel saat panas? ~ Partikel bergerak lebih cepat sehingga tumbukan efektif lebih sering.
+Serbuk marmer bereaksi lebih cepat daripada bongkahannya karena {luas permukaannya lebih besar|massanya lebih besar|jenis zatnya berbeda|suhunya lebih tinggi}. ~ Asam menyentuh bagian mana dari marmer? ~ Permukaan yang luas memberi tempat tumbukan lebih banyak.
+Makanan disimpan di kulkas agar reaksi pembusukan {berjalan lebih lambat|berjalan lebih cepat|berubah arah|menghasilkan gas}. ~ Suhu rendah memengaruhi laju reaksi. ~ Suhu rendah memperlambat reaksi dan pertumbuhan mikroorganisme.
+Orde reaksi ditentukan dari {data percobaan|koefisien reaksi selalu|warna larutan|massa zat}. ~ Orde tidak selalu sama dengan koefisien. ~ Orde reaksi hanya bisa dipastikan lewat percobaan.
+Jika reaksi berorde nol terhadap A, menggandakan [A] membuat laju {tetap|dua kali|empat kali|setengahnya}. ~ Berapa hasil 2 pangkat 0? ~ 2⁰ = 1, jadi lajunya tidak berubah.
+Satuan laju reaksi adalah {M/s|M × s|mol|s/M}. ~ Laju = perubahan konsentrasi setiap satuan waktu. ~ Konsentrasi dalam M dibagi waktu dalam s.
+Menambah konsentrasi pereaksi mempercepat reaksi karena {tumbukan menjadi lebih sering|energi aktivasi turun|suhu naik|partikel menjadi berat}. ~ Bayangkan ruangan yang makin penuh orang. ~ Partikel lebih rapat, jadi lebih sering bertumbukan.
+Grafik konsentrasi pereaksi terhadap waktu akan {menurun|naik|mendatar sejak awal|naik lalu tetap}. ~ Pereaksi dipakai atau dihasilkan? ~ Pereaksi habis bereaksi sehingga konsentrasinya turun.
+Enzim dalam tubuh berperan sebagai {katalis|pereaksi|produk|pelarut}. ~ Enzim tidak habis setelah reaksi. ~ Enzim adalah biokatalis yang mempercepat reaksi dalam sel.
+Dalam percobaan, pita magnesium direaksikan dengan HCl 1 M dan HCl 2 M. ~ Gelembung gas lebih cepat muncul pada HCl {2 M|1 M|yang lebih encer|keduanya sama} karena konsentrasinya lebih besar. ~ Konsentrasi lebih tinggi berarti tumbukan lebih banyak. ~ HCl 2 M punya partikel lebih rapat sehingga reaksinya lebih cepat.
+# ch-kimia-11-7
+Pada keadaan setimbang, laju reaksi ke kanan {sama dengan|lebih besar dari|lebih kecil dari|tidak berhubungan dengan} laju reaksi ke kiri. ~ Konsentrasinya tetap walaupun reaksi berjalan terus. ~ Kesetimbangan dinamis: kedua reaksi berjalan dengan laju sama.
+Jika konsentrasi pereaksi ditambah, kesetimbangan bergeser ke arah {hasil reaksi|pereaksi|yang sama|tekanan rendah}. ~ Sistem berusaha mengurangi zat yang ditambahkan. ~ Menurut Le Chatelier, pereaksi tambahan dipakai untuk membentuk hasil.
+Jika tekanan diperbesar, kesetimbangan bergeser ke arah jumlah mol gas yang {lebih kecil|lebih besar|sama|nol}. ~ Sistem ingin mengurangi tekanannya. ~ Mol gas yang lebih sedikit menghasilkan tekanan lebih kecil.
+Pada reaksi eksoterm, menaikkan suhu menggeser kesetimbangan ke arah {pereaksi|hasil reaksi|mana saja|katalis}. ~ Kalor pada reaksi eksoterm berada di sisi hasil. ~ Kenaikan suhu menggeser ke arah reaksi yang menyerap kalor, yaitu ke kiri.
+Katalis pada reaksi setimbang {mempercepat tercapainya kesetimbangan|menggeser kesetimbangan ke kanan|memperbesar Kc|menghentikan reaksi}. ~ Katalis mempercepat kedua arah sekaligus. ~ Katalis tidak mengubah letak kesetimbangan atau nilai Kc.
+Nilai Kc hanya berubah jika {suhunya berubah|konsentrasinya berubah|volumenya berubah|katalis ditambahkan}. ~ Faktor lain hanya menggeser kesetimbangan. ~ Tetapan kesetimbangan bergantung pada suhu.
+Zat yang tidak ditulis dalam rumus Kc adalah zat berwujud {padat dan cair murni|gas|larutan|ion terlarut}. ~ Konsentrasinya dianggap tetap. ~ Hanya gas (g) dan larutan (aq) yang masuk rumus Kc.
+Nilai Kc yang sangat besar berarti pada saat setimbang {hasil reaksinya lebih banyak|pereaksinya lebih banyak|reaksinya tidak terjadi|suhunya rendah}. ~ Hasil reaksi berada di pembilang Kc. ~ Pembilang besar berarti hasil reaksinya banyak.
+Pembuatan amonia dalam industri memakai proses {Haber-Bosch|Kontak|Solvay|Bessemer}. ~ Proses Kontak dipakai untuk asam sulfat. ~ Haber-Bosch: N₂ + 3H₂ ⇌ 2NH₃ dengan katalis besi.
+Kesetimbangan disebut dinamis karena {reaksi ke kanan dan kiri tetap berlangsung|reaksinya berhenti|zatnya berpindah wadah|suhunya selalu naik}. ~ "Dinamis" berarti bergerak. ~ Reaksi tidak berhenti, hanya lajunya sama.
+Perhatikan reaksi N₂ + 3H₂ ⇌ 2NH₃ yang eksoterm. ~ Hasil NH₃ bertambah jika {tekanan dinaikkan dan suhu diturunkan|tekanan diturunkan dan suhu dinaikkan|suhu dan volume dinaikkan|NH₃ ditambahkan terus}. ~ Hitung mol gas di kiri dan kanan. ~ Kanan punya mol gas lebih sedikit dan reaksinya melepas kalor.
+# ch-kimia-12-1
+Asam menurut Arrhenius adalah zat yang dalam air menghasilkan ion {H⁺|OH⁻|Na⁺|Cl⁻}. ~ Basa menghasilkan ion yang lainnya. ~ Arrhenius: asam menghasilkan H⁺, basa menghasilkan OH⁻.
+Asam menurut Bronsted-Lowry adalah {pemberi proton|penerima proton|pemberi pasangan elektron|penerima neutron}. ~ Proton sama dengan ion H⁺. ~ Asam donor proton, basa akseptor proton.
+Larutan yang mempertahankan pH saat ditambah sedikit asam atau basa disebut larutan {penyangga|jenuh|garam|koloid}. ~ Darah termasuk larutan ini. ~ Larutan penyangga (buffer) berisi asam lemah dan basa konjugasinya.
+Garam dari asam kuat dan basa lemah bersifat {asam|basa|netral|amfoter}. ~ Sifatnya mengikuti yang kuat. ~ Contohnya NH₄Cl, larutannya bersifat asam.
+Penghamburan cahaya oleh partikel koloid disebut {efek Tyndall|gerak Brown|koagulasi|dialisis}. ~ Terlihat pada sorot lampu mobil di kabut. ~ Partikel koloid cukup besar untuk menghamburkan cahaya.
+Gerak acak partikel koloid disebut {gerak Brown|efek Tyndall|elektroforesis|adsorpsi}. ~ Diberi nama menurut ahli botani yang mengamatinya. ~ Partikel koloid bergerak zig-zag karena tertumbuk molekul pelarut.
+Kabut termasuk koloid jenis {aerosol cair|emulsi|sol|buih}. ~ Titik air tersebar di udara. ~ Aerosol cair: zat cair terdispersi dalam gas.
+Susu termasuk koloid jenis {emulsi|sol|aerosol|gel}. ~ Lemak cair tersebar di dalam air. ~ Emulsi: zat cair terdispersi dalam zat cair lain.
+# ch-kimia-12-2
+Oksidasi adalah peristiwa {pelepasan elektron|penerimaan elektron|penurunan biloks|pelepasan oksigen}. ~ Reduksi adalah kebalikannya. ~ Oksidasi melepas elektron dan menaikkan biloks.
+Pada sel volta, oksidasi terjadi di {anode|katode|jembatan garam|voltmeter}. ~ Ingat singkatan KRAO: katode reduksi, anode oksidasi. ~ Anode selalu menjadi tempat oksidasi.
+Zat yang mengalami reduksi disebut {oksidator|reduktor|katalis|elektrolit}. ~ Zat ini membuat zat lain teroksidasi. ~ Oksidator menerima elektron sehingga tereduksi.
+Fungsi jembatan garam pada sel volta adalah {menjaga kenetralan muatan larutan|mengalirkan elektron|menambah tegangan|melarutkan logam}. ~ Elektron mengalir lewat kawat, lalu ion lewat mana? ~ Ion dari jembatan garam menyeimbangkan muatan kedua larutan.
+Sel elektrolisis mengubah energi {listrik menjadi kimia|kimia menjadi listrik|panas menjadi listrik|cahaya menjadi kimia}. ~ Sel volta bekerja sebaliknya. ~ Elektrolisis memerlukan sumber listrik untuk menjalankan reaksi.
+Penyepuhan logam menempatkan benda yang akan dilapisi di {katode|anode|jembatan garam|larutan jenuh}. ~ Ion logam tereduksi dan menempel di mana? ~ Reduksi terjadi di katode sehingga logam pelapis mengendap di sana.
+Melapisi besi dengan seng mencegah karat karena seng {lebih mudah teroksidasi|lebih sulit teroksidasi|menyerap air|berwarna perak}. ~ Seng berada di kiri besi pada deret volta. ~ Seng teroksidasi lebih dulu, jadi besinya terlindungi.
+Contoh sel sekunder yang bisa diisi ulang adalah {aki|baterai kering seng-karbon|baterai alkalin|lampu}. ~ Dipakai pada motor dan mobil. ~ Reaksi pada aki bisa dibalik dengan arus listrik.
+Biloks oksigen pada umumnya adalah {-2|+2|-1|0}. ~ Dalam H₂O, biloks H adalah +1. ~ 2 × (+1) + (-2) = 0.
+Unsur bebas seperti Fe dan O₂ mempunyai biloks {0|+2|-2|+1}. ~ Tidak ada elektron yang diserahkan atau diterima. ~ Biloks unsur bebas selalu nol.
+Deret volta: logam di sebelah kiri bersifat {lebih mudah teroksidasi|lebih mudah tereduksi|tidak reaktif|selalu cair}. ~ Kalium dan natrium berada di kiri. ~ Logam di kiri lebih reaktif dan mudah melepas elektron.
+# ch-kimia-12-3
+Gugus fungsi alkohol adalah {-OH|-COOH|-CHO|-O-}. ~ Contohnya etanol, C₂H₅OH. ~ Alkohol punya gugus hidroksil (-OH).
+Gugus fungsi asam karboksilat adalah {-COOH|-CO-|-OH|-COO-}. ~ Contohnya asam cuka, CH₃COOH. ~ Gugus karboksil memberi sifat asam.
+Gugus fungsi aldehida adalah {-CHO|-CO-|-COOH|-O-}. ~ Contohnya formaldehida, HCHO. ~ Aldehida punya gugus karbonil di ujung rantai.
+Gugus fungsi keton adalah {-CO-|-CHO|-OH|-COO-}. ~ Contohnya aseton, CH₃-CO-CH₃. ~ Karbonil keton berada di antara dua atom karbon.
+Nama CH₃-CH₂-OH adalah {etanol|metanol|propanol|etanal}. ~ Hitung atom C-nya. ~ Dua atom C dan gugus -OH: etanol.
+Nama CH₃-O-CH₃ menurut IUPAC adalah {metoksimetana|etanol|etanal|metil etanoat}. ~ Gugus -O- menunjukkan eter. ~ Eter diberi nama alkoksialkana.
+Reaksi asam karboksilat dengan alkohol menghasilkan {ester dan air|aldehida dan air|eter dan hidrogen|keton dan asam}. ~ Reaksinya disebut esterifikasi. ~ Contohnya etil etanoat, berbau seperti balon tiup.
+Senyawa berbau harum buah yang dipakai sebagai perasa makanan adalah {ester|eter|keton|alkana}. ~ Contohnya oktil asetat berbau jeruk. ~ Banyak ester berbau harum seperti buah.
+Oksidasi alkohol primer menghasilkan {aldehida lalu asam karboksilat|keton|eter|alkana}. ~ Alkohol sekunder menghasilkan keton. ~ Etanol teroksidasi menjadi etanal, lalu asam etanoat (cuka).
+Oksidasi alkohol sekunder menghasilkan {keton|aldehida|asam karboksilat|ester}. ~ Contohnya 2-propanol menjadi aseton. ~ Alkohol sekunder menjadi keton, tersier tidak teroksidasi.
+Pereaksi Tollens dipakai untuk membedakan {aldehida dan keton|alkohol dan eter|alkana dan alkena|asam dan basa}. ~ Salah satunya membentuk cermin perak. ~ Aldehida membentuk cermin perak, keton tidak bereaksi.
+Alkohol berwujud cair yang beracun dan dapat menyebabkan kebutaan adalah {metanol|etanol|gliserol|glukosa}. ~ Alkohol dengan satu atom C. ~ Metanol diubah tubuh menjadi asam format yang merusak saraf mata.
+Titik didih alkohol lebih tinggi daripada eter dengan Mr sama karena alkohol punya {ikatan hidrogen|ikatan ion|ikatan rangkap|cincin benzena}. ~ H terikat langsung pada O. ~ Ikatan hidrogen antarmolekul alkohol perlu energi lebih besar untuk diputus.
+Etanol dan dimetil eter sama-sama C₂H₆O. Keduanya disebut {isomer fungsi|isotop|isomer geometri|polimer}. ~ Gugus fungsinya berbeda. ~ Rumus molekul sama, gugus fungsinya berbeda.
+Asam yang terdapat pada semut merah adalah {asam format|asam asetat|asam sitrat|asam laktat}. ~ Nama lainnya asam metanoat. ~ Formica berarti semut; asam format punya satu atom C.
+Senyawa CH₃COOC₂H₅ termasuk golongan {ester|asam karboksilat|eter|keton}. ~ Perhatikan gugus -COO- di tengah rantai. ~ Gugus -COO- diapit dua gugus alkil: ester.
+Benzena mempunyai rumus molekul {C₆H₆|C₆H₁₂|C₆H₁₄|C₅H₆}. ~ Setiap atom C mengikat satu atom H. ~ Enam C membentuk cincin, masing-masing mengikat satu H.
+Alkohol 70% dipakai untuk {membunuh kuman pada kulit|melapisi logam|membuat garam|menghitamkan rambut}. ~ Dipakai sebelum suntik. ~ Etanol 70% merusak protein dan membran kuman.
+Senyawa CH₃-CH₂-CHO bernama {propanal|propanol|propanon|asam propanoat}. ~ Akhiran untuk aldehida adalah -al. ~ Tiga atom C dan gugus -CHO: propanal.
+@ Urutkan hasil oksidasi bertahap dari etanol. ~ Etanol >> Etanal >> Asam etanoat ~ Alkohol primer berubah menjadi aldehida dulu. ~ Etanol menjadi etanal (aldehida), lalu asam etanoat.
+# ch-kimia-12-4
+Monomer dari protein adalah {asam amino|glukosa|asam lemak|nukleotida}. ~ Kedelai dan telur kaya zat ini. ~ Asam amino bergabung lewat ikatan peptida membentuk protein.
+Ikatan antara asam amino dalam protein disebut ikatan {peptida|glikosidik|hidrogen saja|ion}. ~ Ikatan glikosidik ada pada karbohidrat. ~ Gugus -COOH dan -NH₂ bergabung membentuk ikatan peptida.
+Monomer dari amilum (pati) adalah {glukosa|fruktosa|asam amino|gliserol}. ~ Nasi yang dikunyah lama terasa manis. ~ Pati tersusun dari banyak glukosa.
+Uji pati dengan larutan iodin menghasilkan warna {biru kehitaman|merah bata|ungu|kuning}. ~ Merah bata untuk uji Fehling, ungu untuk biuret. ~ Amilum dan iodin membentuk warna biru kehitaman.
+Uji biuret dipakai untuk mengenali {protein|lemak|glukosa|amilum}. ~ Hasil positifnya berwarna ungu. ~ Ikatan peptida protein bereaksi dengan biuret menjadi ungu.
+Uji Fehling atau Benedict yang positif untuk gula pereduksi menghasilkan {endapan merah bata|warna biru tua|warna ungu|gas berbau}. ~ Tembaga(II) direduksi menjadi Cu₂O. ~ Glukosa mereduksi Cu²⁺ menjadi Cu₂O yang merah bata.
+Sukrosa jika dihidrolisis menghasilkan {glukosa dan fruktosa|glukosa dan galaktosa|dua glukosa|fruktosa dan galaktosa}. ~ Laktosa menghasilkan galaktosa, maltosa dua glukosa. ~ Sukrosa adalah disakarida dari glukosa dan fruktosa.
+Laktosa terdapat dalam {susu|gula tebu|nasi|madu}. ~ "Lakto" berhubungan dengan susu. ~ Laktosa adalah gula susu, tersusun dari glukosa dan galaktosa.
+Lemak tersusun dari gliserol dan {asam lemak|asam amino|glukosa|nukleotida}. ~ Satu gliserol mengikat tiga molekul ini. ~ Trigliserida terbentuk dari gliserol dan tiga asam lemak.
+Reaksi minyak dengan NaOH menghasilkan {sabun dan gliserol|plastik dan air|alkohol dan gas|protein dan garam}. ~ Reaksinya disebut penyabunan. ~ Saponifikasi mengubah lemak menjadi sabun dan gliserol.
+Polimer yang terbentuk secara adisi contohnya {polietena|nilon|protein|poliester}. ~ Monomernya punya ikatan rangkap dan tidak ada molekul yang lepas. ~ Etena bergabung membentuk polietena tanpa melepas molekul kecil.
+Polimerisasi kondensasi melepas molekul kecil seperti {air|karbon|logam|gas mulia}. ~ Contohnya pembentukan nilon dan protein. ~ Setiap ikatan baru melepaskan satu molekul kecil, biasanya H₂O.
+Karet alam adalah polimer dari {isoprena|etena|vinil klorida|glukosa}. ~ Nama polimernya poliisoprena. ~ Karet alam tersusun dari banyak isoprena.
+PVC untuk pipa air dibuat dari monomer {vinil klorida|etena|propena|stirena}. ~ Lihat kepanjangan PVC. ~ PVC = polivinil klorida.
+Proses menambahkan belerang pada karet disebut {vulkanisasi|saponifikasi|hidrogenasi|fermentasi}. ~ Ban menjadi lebih kuat dan elastis. ~ Belerang membentuk ikatan silang antarrantai karet.
+Rusaknya struktur protein karena panas disebut {denaturasi|vulkanisasi|kondensasi|esterifikasi}. ~ Putih telur menjadi padat saat digoreng. ~ Panas merusak struktur ruang protein tanpa memutus ikatan peptida.
+Selulosa tidak bisa dicerna manusia karena {tubuh tidak punya enzim selulase|selulosa beracun|selulosa terlalu manis|selulosa berupa lemak}. ~ Sapi bisa mencernanya dengan bantuan bakteri. ~ Manusia tidak menghasilkan enzim pemecah selulosa.
+Margarin dibuat dari minyak nabati lewat proses {hidrogenasi|vulkanisasi|penyulingan|fermentasi}. ~ Minyak cair dijadikan lebih padat dengan menambah hidrogen. ~ Ikatan rangkap diubah menjadi tunggal sehingga minyak memadat.
+Plastik jenis termoset {tidak bisa dilelehkan kembali|mudah dilelehkan berulang|larut dalam air|berbentuk cair}. ~ Contohnya gagang panci. ~ Ikatan silang termoset membuatnya tidak meleleh saat dipanaskan.
+@ Urutkan karbohidrat dari yang paling sederhana. ~ Glukosa (monosakarida) >> Sukrosa (disakarida) >> Amilum (polisakarida) ~ Mono berarti satu, di berarti dua, poli berarti banyak. ~ Monosakarida, disakarida, lalu polisakarida.

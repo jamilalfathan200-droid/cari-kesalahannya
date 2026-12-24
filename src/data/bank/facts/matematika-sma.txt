@@ -1,0 +1,95 @@
+# ch-matematika-10-1
+Bentuk logaritma dari 2³ = 8 adalah {²log 8 = 3|³log 8 = 2|⁸log 2 = 3|²log 3 = 8}. ~ Logaritma menanyakan pangkatnya. Pangkatnya berapa? ~ Basis tetap 2, bilangan 8, dan pangkat 3 menjadi hasil logaritma.
+Nilai log 1 adalah {0|1|10|tidak ada}. ~ 10 pangkat berapa yang hasilnya 1? ~ 10⁰ = 1, jadi log 1 = 0.
+Bilangan a^(1/2) sama dengan {√a|a/2|2a|1/a²}. ~ Kuadratkan a^(1/2). Berapa pangkatnya sekarang? ~ (a^(1/2))² = a, jadi a^(1/2) adalah akar kuadrat a.
+Grafik fungsi y = 2ˣ selalu {berada di atas sumbu x|melewati titik (0, 0)|berada di bawah sumbu x|berupa garis lurus}. ~ Bisakah 2 pangkat suatu bilangan bernilai nol atau negatif? ~ 2ˣ selalu positif, jadi grafiknya selalu di atas sumbu x.
+Logaritma hanya terdefinisi untuk bilangan yang {positif|negatif|nol|genap}. ~ Adakah pangkat yang membuat 10ˣ bernilai negatif? ~ Bilangan positif dipangkatkan berapa pun hasilnya positif, jadi yang dilogaritmakan harus positif.
+# ch-matematika-10-2
+Barisan 3, 6, 12, 24 adalah barisan {geometri|aritmetika|kuadrat|acak}. ~ Apakah selisihnya tetap, atau perbandingannya yang tetap? ~ Setiap suku dikali 2, jadi rasionya tetap dan barisannya geometri.
+Deret geometri tak hingga punya jumlah jika nilai rasionya {antara -1 dan 1|lebih dari 1|sama dengan 1|kurang dari -1}. ~ Agar jumlahnya berhenti di satu nilai, sukunya harus makin kecil. ~ Suku mengecil menuju nol hanya jika rasio berada di antara -1 dan 1.
+# ch-matematika-10-3
+Besaran yang punya nilai dan arah disebut {vektor|skalar|konstanta|satuan}. ~ Contohnya perpindahan dan gaya. ~ Vektor punya nilai dan arah, skalar hanya punya nilai.
+Vektor -u dibanding vektor u {sama panjang dan berlawanan arah|lebih pendek dan searah|lebih panjang dan searah|sama panjang dan searah}. ~ Tanda minus mengubah panjang atau arah? ~ Tanda minus hanya membalik arah. Panjangnya tetap.
+Vektor satuan adalah vektor yang panjangnya {1|0|10|100}. ~ Kata "satuan" menunjuk ke bilangan apa? ~ Vektor satuan panjangnya 1 dan dipakai untuk menunjukkan arah.
+Dua vektor sama jika {panjang dan arahnya sama|panjangnya saja sama|arahnya saja sama|titik awalnya sama}. ~ Vektor punya dua hal: nilai dan arah. ~ Titik awal boleh berbeda, asalkan panjang dan arahnya sama.
+Metode menjumlahkan vektor dengan menyambung ujung ke pangkal disebut metode {segitiga|jajargenjang|eliminasi|substitusi}. ~ Bentuk apa yang terjadi saat dua vektor disambung lalu ditutup? ~ Metode segitiga menyambung pangkal vektor kedua ke ujung vektor pertama.
+# ch-matematika-10-4
+Nilai sin 30° adalah {1/2|√3/2|1|√2/2}. ~ Pada segitiga 30°-60°-90°, sisi depan 30° adalah setengah sisi miring. ~ Sisi depan sudut 30° setengah sisi miring, jadi sin 30° = 1/2.
+Nilai tan 45° adalah {1|0|1/2|√3}. ~ Pada segitiga siku-siku sama kaki, sisi depan dan samping sama panjang. ~ Depan sama dengan samping, jadi perbandingannya 1.
+Nilai cos 60° sama dengan {sin 30°|sin 60°|tan 30°|cos 30°}. ~ cos suatu sudut sama dengan sin sudut penyikunya. ~ Penyiku 60° adalah 30°, jadi cos 60° = sin 30° = 1/2.
+Identitas dasar trigonometri adalah sin² A + cos² A = {1|0|2|tan A}. ~ Coba dengan A = 30°: 1/4 + 3/4. ~ Dari teorema Pythagoras, jumlah kuadrat sin dan cos selalu 1.
+Sudut elevasi diukur dari garis mendatar ke arah {atas|bawah|belakang|dalam}. ~ Bayangkan kamu melihat puncak pohon. ~ Elevasi melihat ke atas, sedangkan depresi melihat ke bawah.
+tan A sama dengan {sin A / cos A|cos A / sin A|sin A × cos A|1 / sin A}. ~ Tulis sin sebagai depan/miring dan cos sebagai samping/miring, lalu bagi. ~ (depan/miring) : (samping/miring) = depan/samping = tan A.
+Sisi miring pada segitiga siku-siku selalu {paling panjang|paling pendek|sama dengan sisi depan|sama dengan sisi samping}. ~ Sisi miring berada di depan sudut terbesar. ~ Sisi di depan sudut 90° selalu yang terpanjang.
+Nilai sinus sudut lancip selalu {antara 0 dan 1|lebih dari 1|kurang dari 0|sama dengan 1}. ~ Sisi depan dibagi sisi miring. Mana yang lebih panjang? ~ Sisi miring selalu lebih panjang, jadi hasil baginya kurang dari 1.
+# ch-matematika-10-5
+Sistem persamaan linear tiga variabel memerlukan paling sedikit {tiga|satu|dua|enam} persamaan agar punya satu penyelesaian. ~ Bandingkan dengan dua variabel yang butuh dua persamaan. ~ Banyak persamaan minimal sama dengan banyak variabel yang dicari.
+Garis batas pertidaksamaan 2x + y < 6 digambar {putus-putus|tebal penuh|melengkung|berupa titik}. ~ Apakah titik pada garis ikut menjadi penyelesaian? ~ Tanda < tidak memuat garisnya, jadi garisnya putus-putus.
+Daerah penyelesaian sistem pertidaksamaan adalah {irisan semua daerah|gabungan semua daerah|daerah terbesar saja|garis batasnya saja}. ~ Titik penyelesaian harus memenuhi berapa pertidaksamaan? ~ Semua pertidaksamaan harus dipenuhi sekaligus, jadi diambil irisannya.
+Metode menghilangkan satu variabel dengan menjumlahkan atau mengurangkan persamaan disebut {eliminasi|substitusi|grafik|faktorisasi}. ~ Kata itu berarti menghilangkan. ~ Eliminasi menghilangkan variabel, substitusi menggantinya.
+Syarat x ≥ 0 dan y ≥ 0 berarti penyelesaiannya berada di {kuadran I|kuadran II|kuadran III|kuadran IV}. ~ Di kuadran mana x dan y sama-sama positif? ~ Kuadran I berisi titik dengan x dan y positif.
+# ch-matematika-10-6
+Grafik y = ax² terbuka ke bawah jika {a < 0|a > 0|a = 0|a > 1}. ~ Coba hitung y untuk y = -x² dengan x = 1 dan x = 2. ~ Jika a negatif, nilai y makin turun saat menjauhi puncak.
+Jika D < 0, persamaan kuadrat {tidak punya akar real|punya dua akar real berbeda|punya satu akar real|akarnya selalu nol}. ~ Rumus akar memuat √D. Bagaimana kalau isinya negatif? ~ Akar dari bilangan negatif bukan bilangan real.
+Jika D = 0, grafik fungsi kuadrat {menyinggung sumbu x|memotong sumbu x di dua titik|tidak menyentuh sumbu x|berupa garis lurus}. ~ D = 0 berarti hanya ada satu akar. ~ Satu akar berarti grafik menyentuh sumbu x di satu titik.
+Grafik fungsi kuadrat berbentuk {parabola|garis lurus|lingkaran|elips}. ~ Lintasan bola yang dilempar punya bentuk yang sama. ~ Fungsi kuadrat selalu bergrafik parabola.
+Titik potong grafik y = x² + 3x + 7 dengan sumbu y adalah {(0, 7)|(7, 0)|(0, 3)|(3, 0)}. ~ Di sumbu y, nilai x berapa? ~ Masukkan x = 0: y = 7, jadi titiknya (0, 7).
+# ch-matematika-10-7
+Pada data berkelompok, titik tengah kelas 60-64 adalah {62|60|64|124}. ~ Rata-ratakan batas bawah dan batas atas. ~ (60 + 64) / 2 = 62.
+Simpangan baku kecil berarti datanya {mengumpul di dekat rata-rata|tersebar jauh dari rata-rata|semuanya nol|jumlahnya sedikit}. ~ Simpangan mengukur jarak data dari rata-rata. ~ Jarak yang kecil berarti data berada dekat rata-rata.
+Diagram batang untuk data berkelompok yang batangnya berimpit disebut {histogram|piktogram|diagram lingkaran|boxplot}. ~ Batangnya menempel karena kelasnya bersambung. ~ Histogram menampilkan frekuensi kelas yang bersambung.
+Persentil ke-50 sama dengan {median|mean|modus|kuartil atas}. ~ Setengah data berada di bawahnya. ~ Persentil ke-50 berada tepat di tengah data, sama dengan median.
+Kotak pada boxplot membentang dari {Q1 sampai Q3|data terkecil sampai terbesar|Q1 sampai Q2|nol sampai Q3}. ~ Kotak itu memuat setengah data di bagian tengah. ~ Kotak dimulai dari Q1 dan berakhir di Q3, dengan median di dalamnya.
+# ch-matematika-10-8
+Dua kejadian saling lepas jika {tidak bisa terjadi bersamaan|selalu terjadi bersamaan|peluangnya sama|salah satunya pasti terjadi}. ~ Contoh: muncul angka 1 dan angka 6 pada satu dadu. ~ Kejadian saling lepas tidak punya anggota yang sama.
+Melempar koin lalu melempar dadu adalah contoh kejadian {saling bebas|saling lepas|bersyarat|mustahil}. ~ Apakah hasil koin memengaruhi hasil dadu? ~ Hasil koin tidak memengaruhi dadu, jadi keduanya saling bebas.
+Jika A dan B saling lepas, P(A dan B) bernilai {0|1|P(A)|P(A) + P(B)}. ~ Bisakah keduanya terjadi sekaligus? ~ Keduanya tidak bisa terjadi bersama, jadi peluangnya 0.
+Tabel yang memuat semua pasangan hasil dua dadu punya {36|12|6|18} hasil. ~ Dadu pertama punya 6 hasil, dan tiap hasil dipasangkan dengan 6 hasil dadu kedua. ~ 6 × 6 = 36.
+Peluang jumlah dua mata dadu 1 adalah {0|1/36|1/6|1/12}. ~ Berapa jumlah terkecil dari dua dadu? ~ Jumlah terkecil adalah 2, jadi jumlah 1 mustahil dan peluangnya 0.
+Diagram pohon dipakai untuk {mendaftar semua hasil percobaan bertahap|menghitung rata-rata data|menggambar grafik fungsi|mengukur sudut}. ~ Setiap cabang menunjukkan satu kemungkinan. ~ Diagram pohon membantu mendaftar ruang sampel tahap demi tahap.
+Peluang dadu tidak menunjukkan angka 6 adalah {5/6|1/6|6/5|1/5}. ~ Kurangi 1 dengan peluang muncul 6. ~ 1 - 1/6 = 5/6.
+# ch-matematika-11-1
+Fungsi yang punya invers berupa fungsi harus {satu-satu dan pada|konstan|kuadrat|bernilai positif}. ~ Setiap hasil harus kembali ke tepat satu asal. ~ Hanya fungsi bijektif (satu-satu dan pada) yang inversnya juga fungsi.
+Grafik f dan f⁻¹ simetris terhadap garis {y = x|y = -x|sumbu x|sumbu y}. ~ Invers menukar x dan y. ~ Menukar x dan y sama dengan mencerminkan terhadap garis y = x.
+Komposisi f dengan inversnya, f(f⁻¹(x)), menghasilkan {x|1|0|f(x)}. ~ Invers mengembalikan apa yang dilakukan f. ~ Keduanya saling membatalkan, jadi hasilnya x lagi.
+Pada umumnya (f ∘ g)(x) dan (g ∘ f)(x) {tidak sama|selalu sama|selalu nol|saling berlawanan}. ~ Coba dengan f(x) = 2x dan g(x) = x + 1. ~ f(g(x)) = 2x + 2, sedangkan g(f(x)) = 2x + 1. Urutannya berpengaruh.
+Notasi f⁻¹(x) berarti {fungsi invers dari f|1 dibagi f(x)|f(x) bernilai negatif|f(x) dikurangi 1}. ~ Angka -1 di sini bukan pangkat. ~ f⁻¹ adalah lambang fungsi invers, bukan kebalikan bilangan.
+# ch-matematika-11-2
+Sudut keliling yang menghadap diameter besarnya {90°|180°|45°|60°}. ~ Sudut pusat pada diameter 180°. Setengahnya berapa? ~ Sudut keliling setengah sudut pusat: 180° : 2 = 90°.
+Ruas garis yang menghubungkan dua titik pada lingkaran disebut {tali busur|jari-jari|garis singgung|apotema}. ~ Kalau melewati pusat, namanya diameter. ~ Tali busur menghubungkan dua titik pada lingkaran.
+Garis singgung lingkaran {tegak lurus|sejajar|berimpit|membentuk 45°} dengan jari-jari di titik singgungnya. ~ Bayangkan roda yang menyentuh jalan datar. ~ Garis singgung selalu tegak lurus jari-jari di titik singgung.
+Daerah yang dibatasi dua jari-jari dan satu busur disebut {juring|tembereng|apotema|tali busur}. ~ Bentuknya seperti potongan pizza. ~ Juring dibatasi dua jari-jari, tembereng dibatasi tali busur dan busur.
+Dua garis singgung dari satu titik di luar lingkaran panjangnya {sama|berbeda|selalu dua kali jari-jari|sama dengan diameter}. ~ Gambar kedua segitiga siku-siku yang terbentuk. ~ Kedua segitiga itu kongruen, jadi garis singgungnya sama panjang.
+# ch-matematika-11-3
+Diagram yang menunjukkan hubungan dua variabel numerik dengan titik-titik disebut {diagram pencar|diagram batang|histogram|diagram lingkaran}. ~ Titik-titiknya terpencar. ~ Diagram pencar menempatkan tiap pasangan data sebagai satu titik.
+Koefisien korelasi r = -0,95 berarti hubungannya {kuat dan negatif|kuat dan positif|lemah dan negatif|tidak ada}. ~ Lihat jaraknya dari 0 untuk kekuatan, dan tandanya untuk arah. ~ -0,95 dekat dengan -1, jadi hubungan negatifnya kuat.
+Nilai koefisien korelasi selalu berada di antara {-1 dan 1|0 dan 100|-10 dan 10|1 dan 2}. ~ Hubungan positif sempurna bernilai 1. ~ r paling kecil -1 dan paling besar 1.
+Penjualan es krim dan kasus tenggelam sama-sama naik di musim panas. Ini menunjukkan {korelasi, belum tentu sebab-akibat|es krim menyebabkan tenggelam|tenggelam menyebabkan penjualan es krim|tidak ada hubungan data sama sekali}. ~ Ada faktor lain yang memengaruhi keduanya: cuaca panas. ~ Korelasi tidak otomatis berarti sebab-akibat. Cuaca panas menaikkan keduanya.
+Variabel yang dipakai untuk memprediksi disebut variabel {independen|dependen|acak|kualitatif}. ~ Variabel yang diprediksi bergantung pada variabel ini. ~ Variabel independen (x) dipakai memprediksi variabel dependen (y).
+Garis regresi y = 40 + 5x, x lama belajar (jam). Setiap tambahan 1 jam, nilai prediksi naik {5|40|45|1}. ~ Angka mana yang menempel pada x? ~ Koefisien x adalah kemiringan garis, yaitu 5.
+Metode kuadrat terkecil mencari garis dengan jumlah {kuadrat residu paling kecil|titik paling sedikit|nilai x paling besar|kemiringan paling kecil}. ~ Apa yang dikuadratkan? Jarak titik ke garis. ~ Garis terbaik membuat jumlah kuadrat residunya sekecil mungkin.
+Korelasi bernilai mendekati 0 berarti {hampir tidak ada hubungan linear|hubungannya sangat kuat|hubungannya negatif sempurna|datanya salah}. ~ Titik-titiknya menyebar tanpa pola garis. ~ r dekat 0 berarti titik tidak mengikuti pola garis lurus.
+# ch-matematika-12-1
+Pertambahan jumlah penduduk dengan persentase tetap setiap tahun mengikuti barisan {geometri|aritmetika|konstan|ganjil}. ~ Persentase tetap berarti dikali bilangan yang sama setiap tahun. ~ Dikali dengan rasio tetap berarti barisan geometri.
+Menabung dengan tambahan Rp10.000 setiap minggu membentuk barisan {aritmetika|geometri|kuadrat|tak beraturan}. ~ Tambahannya tetap atau berlipat? ~ Selisih antarsuku tetap, jadi barisannya aritmetika.
+Notasi Σ dibaca {sigma dan berarti penjumlahan|sigma dan berarti perkalian|delta dan berarti selisih|pi dan berarti keliling}. ~ Σ dipakai menulis deret dengan singkat. ~ Σ (sigma) adalah lambang penjumlahan.
+Jika rasio deret geometri tak hingga 2, jumlahnya {tidak punya nilai tertentu|sama dengan 2|sama dengan 0|sama dengan 1}. ~ Suku-sukunya makin besar terus. ~ Rasio lebih dari 1 membuat jumlahnya terus membesar.
+Suku tengah dari 3, x, 11 pada barisan aritmetika adalah {7|8|14|33}. ~ Suku tengah barisan aritmetika adalah rata-rata kedua tetangganya. ~ (3 + 11) / 2 = 7.
+# ch-matematika-12-2
+Bunga yang dihitung dari modal awal saja disebut bunga {tunggal|majemuk|berbunga|efektif}. ~ Modal awal tidak berubah, jadi bunganya sama setiap periode. ~ Bunga tunggal selalu dihitung dari modal awal.
+Untuk waktu lebih dari satu periode, bunga majemuk menghasilkan nilai akhir {lebih besar|lebih kecil|sama|nol} dibanding bunga tunggal dengan suku bunga sama. ~ Bunga majemuk menghitung bunga dari bunga. ~ Bunga ikut berbunga, sehingga nilai akhirnya lebih besar.
+Pada pinjaman anuitas, besar pembayaran setiap periode {tetap|selalu naik|selalu turun|nol di akhir}. ~ Yang berubah adalah komposisi angsuran dan bunganya. ~ Anuitas adalah pembayaran yang sama besar setiap periode.
+Pada anuitas, makin lama bagian bunga dalam cicilan makin {kecil|besar|tetap|tidak menentu}. ~ Bunga dihitung dari sisa pinjaman. Sisa pinjaman makin apa? ~ Sisa pinjaman mengecil, jadi bunganya ikut mengecil.
+Sebelum meminjam uang secara daring, periksa dulu apakah layanannya {terdaftar dan berizin OJK|paling cepat cair|paling banyak iklannya|meminta akses kontak}. ~ Lembaga apa yang mengawasi jasa keuangan di Indonesia? ~ Pinjaman daring yang legal berizin dan diawasi Otoritas Jasa Keuangan (OJK).
+# ch-matematika-12-3
+Nilai 0! adalah {1|0|10|tidak ada}. ~ Hitung 1!/1 dengan rumus n! = n × (n - 1)!. ~ 1! = 1 × 0!, jadi 0! = 1.
+Memilih 3 warna cat untuk dicampur termasuk {kombinasi|permutasi|permutasi siklis|faktorial}. ~ Apakah urutan memilih warna mengubah campurannya? ~ Urutan tidak berpengaruh, jadi memakai kombinasi.
+Menyusun nomor PIN dari angka berbeda termasuk {permutasi|kombinasi|peluang|barisan aritmetika}. ~ Apakah 1234 sama dengan 4321? ~ Urutan angka berpengaruh, jadi memakai permutasi.
+Nilai C(8, 3) sama dengan {C(8, 5)|C(3, 8)|P(8, 3)|C(5, 3)}. ~ Memilih 3 orang sama dengan menentukan siapa yang tidak dipilih. ~ Memilih 3 dari 8 sama banyaknya dengan menyisihkan 5 dari 8.
+Bilangan dua angka yang disusun dari 1, 2, 3 dengan angka boleh berulang ada {9|6|3|12}. ~ Puluhan punya 3 pilihan. Satuan juga masih 3 pilihan. ~ 3 × 3 = 9 karena angka boleh berulang.
+# ch-matematika-12-4
+Distribusi binomial dipakai untuk percobaan yang hasilnya {dua kemungkinan|tiga kemungkinan|selalu sama|tidak bisa dihitung}. ~ Contohnya berhasil atau gagal. ~ Setiap percobaan binomial hanya punya dua hasil: berhasil atau gagal.
+Jumlah semua peluang pada satu distribusi peluang adalah {1|0|100|banyak kejadian}. ~ Salah satu hasil pasti terjadi. ~ Salah satu hasil pasti terjadi, jadi jumlah peluangnya 1.
+Pengambilan dengan pengembalian membuat peluang pengambilan kedua {tetap sama|selalu mengecil|selalu membesar|menjadi nol}. ~ Isi kotak setelah dikembalikan berubah atau tidak? ~ Isi kotak kembali seperti semula, jadi peluangnya tidak berubah.
+P(A | B) dibaca {peluang A dengan syarat B terjadi|peluang A atau B|peluang A dikali B|peluang A tanpa B}. ~ Garis tegak dibaca "dengan syarat". ~ P(A | B) adalah peluang A jika B sudah diketahui terjadi.
+Nilai harapan satu lemparan dadu adil adalah {3,5|3|6|21}. ~ Rata-ratakan angka 1 sampai 6. ~ (1 + 2 + 3 + 4 + 5 + 6) / 6 = 3,5.

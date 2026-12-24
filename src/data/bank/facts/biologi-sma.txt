@@ -1,0 +1,347 @@
+# ch-biologi-10-1
+Perbedaan warna pada bunga mawar yang sama jenisnya adalah keanekaragaman tingkat {gen|spesies|ekosistem|kelas}. ~ Semuanya masih mawar. Yang berbeda apanya? ~ Variasi dalam satu spesies disebabkan perbedaan gen.
+Kelapa, aren, dan pinang menunjukkan keanekaragaman tingkat {spesies|gen|ekosistem|populasi}. ~ Ketiganya satu famili, tetapi berbeda apa? ~ Ketiganya spesies berbeda dalam famili yang sama.
+Hutan hujan, padang rumput, dan terumbu karang menunjukkan keanekaragaman tingkat {ekosistem|gen|spesies|genus}. ~ Ketiganya adalah lingkungan yang berbeda. ~ Setiap ekosistem punya komponen biotik dan abiotik yang berbeda.
+Hewan bertipe Asiatis contohnya {gajah dan harimau|kanguru dan kasuari|anoa dan babirusa|komodo dan maleo}. ~ Hidup di Indonesia bagian barat. ~ Fauna Asiatis bertubuh besar dan hidup di Sumatra, Jawa, dan Kalimantan.
+Garis yang memisahkan fauna Asiatis dan peralihan adalah garis {Wallace|Weber|khatulistiwa|bujur}. ~ Garis Weber memisahkan peralihan dan Australis. ~ Garis Wallace berada di antara Kalimantan dan Sulawesi, Bali dan Lombok.
+Hewan endemik Sulawesi adalah {anoa|orangutan|badak jawa|cenderawasih}. ~ Bentuknya seperti kerbau kecil. ~ Anoa hanya hidup alami di Sulawesi.
+Burung cenderawasih termasuk fauna bertipe {Australis|Asiatis|peralihan|Oriental}. ~ Burung ini berasal dari Papua. ~ Fauna Papua mirip fauna Australia.
+Spesies endemik adalah spesies yang {hanya ditemukan di satu wilayah|hidup di seluruh dunia|sudah punah|dibawa dari luar negeri}. ~ Contohnya komodo di NTT. ~ Endemik berarti sebarannya terbatas di satu daerah.
+Pelestarian di cagar alam termasuk pelestarian {in situ|ex situ|buatan|laboratorium}. ~ Makhluk hidupnya tetap di tempat asalnya. ~ In situ berarti di habitat asli.
+Kebun raya dan kebun binatang termasuk pelestarian {ex situ|in situ|alami|tradisional}. ~ Makhluk hidupnya dipindahkan dari habitat aslinya. ~ Ex situ berarti di luar habitat asli.
+Penyebab utama berkurangnya keanekaragaman hayati adalah {rusaknya habitat|bertambahnya hutan|hujan yang cukup|penanaman bibit lokal}. ~ Apa yang hilang ketika hutan dijadikan kebun? ~ Hilangnya habitat membuat makhluk hidup kehilangan tempat tinggal dan makanan.
+Dalam sistem tiga domain, makhluk hidup dibagi menjadi Bacteria, Archaea, dan {Eukarya|Fungi|Virus|Animalia}. ~ Domain ini berisi makhluk dengan inti sel sejati. ~ Eukarya mencakup protista, jamur, tumbuhan, dan hewan.
+Penulisan nama ilmiah harimau sumatra yang benar adalah {Panthera tigris sumatrae|panthera Tigris sumatrae|Panthera Tigris Sumatrae|PANTHERA tigris sumatrae}. ~ Hanya genus yang diawali huruf besar. ~ Nama genus berhuruf awal besar, sisanya huruf kecil.
+Kladogram dipakai untuk menunjukkan {hubungan kekerabatan|jumlah individu|berat tubuh|rantai makanan}. ~ Bentuknya seperti pohon bercabang. ~ Kladogram menggambarkan nenek moyang bersama dan ciri yang diwariskan.
+Monokultur dapat menurunkan keanekaragaman karena {hanya satu jenis tanaman yang ditanam|banyak jenis tanaman tumbuh bersama|tanah menjadi lebih subur|hama menghilang}. ~ "Mono" berarti satu. ~ Satu jenis tanaman mengganti banyak jenis asli dan rentan diserang hama.
+Mendatangkan spesies asing ke suatu daerah berisiko karena {bisa mengalahkan spesies asli|selalu cepat mati|tidak butuh makanan|menambah spesies endemik}. ~ Ingat ikan sapu-sapu di sungai kita. ~ Spesies invasif berkembang cepat tanpa pemangsa alami.
+Bioma dengan pohon tinggi, hujan sepanjang tahun, dan banyak spesies adalah {hutan hujan tropis|tundra|gurun|taiga}. ~ Bioma ini ada di Kalimantan. ~ Suhu hangat dan curah hujan tinggi mendukung banyak kehidupan.
+[cause_effect] Hutan bakau di sebuah pantai ditebang untuk tambak. ~ Akibatnya {pantai mudah terkikis ombak|ikan bertambah banyak|air laut menjadi tawar|tanah pantai bertambah luas}. ~ Apa fungsi akar bakau? ~ Akar bakau menahan ombak dan menjadi tempat ikan berkembang biak.
+Manfaat keanekaragaman hayati sebagai sumber obat contohnya {kunyit dan temulawak|kayu jati dan meranti|padi dan jagung|kapas dan rami}. ~ Mana yang dibuat jamu? ~ Kunyit dan temulawak dipakai dalam obat tradisional.
+@ Urutkan wilayah fauna Indonesia dari barat ke timur. ~ Fauna Asiatis >> Garis Wallace >> Fauna peralihan >> Garis Weber >> Fauna Australis ~ Garis Wallace berada di dekat Kalimantan. ~ Asiatis di barat, peralihan di tengah, Australis di timur.
+# ch-biologi-10-2
+Virus tersusun dari asam nukleat dan {selubung protein (kapsid)|sitoplasma|ribosom|mitokondria}. ~ Virus tidak punya organel. ~ Tubuh virus hanya berisi DNA atau RNA yang dibungkus kapsid.
+Virus hanya dapat memperbanyak diri di dalam {sel hidup|air mendidih|tanah kering|udara bebas}. ~ Virus tidak punya mesin pembuat protein sendiri. ~ Virus memakai ribosom dan enzim sel inang.
+Virus yang menyerang bakteri disebut {bakteriofag|provirus|prion|viroid}. ~ "Fag" berarti memakan. ~ Bakteriofag menyuntikkan materi genetiknya ke dalam bakteri.
+Virus pertama kali ditemukan pada tanaman {tembakau|padi|mawar|pisang}. ~ Namanya disingkat TMV. ~ TMV (Tobacco Mosaic Virus) menyebabkan bercak pada daun tembakau.
+Siklus litik berakhir dengan {pecahnya sel inang|sel inang membelah normal|virus menjadi bakteri|virus menghilang}. ~ "Lisis" berarti pecah. ~ Virus baru keluar dengan memecahkan sel inang.
+Pada siklus lisogenik, DNA virus {bergabung dengan DNA inang|langsung memecah sel|keluar dari sel|dicerna sel}. ~ Gabungannya disebut profag. ~ DNA virus ikut diperbanyak setiap kali sel inang membelah.
+Penyakit yang disebabkan virus adalah {influenza|TBC|tifus|panu}. ~ TBC dan tifus disebabkan bakteri, panu oleh jamur. ~ Influenza disebabkan virus influenza.
+Antibiotik tidak bisa mengobati flu karena antibiotik {hanya membunuh bakteri|membuat virus bertambah|merusak darah|hanya untuk jamur}. ~ Penyebab flu itu apa? ~ Flu disebabkan virus, sedangkan antibiotik bekerja pada bagian sel bakteri.
+Vaksin bekerja dengan {merangsang tubuh membentuk antibodi|membunuh semua virus langsung|menambah sel darah merah|menurunkan suhu tubuh}. ~ Tubuh belajar mengenali virus sebelum sakit. ~ Vaksin berisi virus lemah, mati, atau bagiannya sehingga tubuh membentuk kekebalan.
+Demam berdarah ditularkan oleh nyamuk {Aedes aegypti|Anopheles|Culex|lalat tsetse}. ~ Anopheles menularkan malaria. ~ Aedes aegypti berkaki belang putih dan menggigit di siang hari.
+HIV termasuk retrovirus karena {mengubah RNA menjadi DNA|tidak punya asam nukleat|menyerang tumbuhan|berkembang di luar sel}. ~ Virus ini punya enzim transkriptase balik. ~ Enzim itu menyalin RNA virus menjadi DNA di dalam sel inang.
+Cara mencegah penularan virus lewat udara adalah {memakai masker saat sakit|minum antibiotik|berbagi alat makan|menutup jendela rapat}. ~ Virus keluar bersama percikan batuk. ~ Masker menahan percikan yang membawa virus.
+Peran virus yang menguntungkan contohnya {pembawa gen dalam terapi gen|membuat tempe|mengurai sampah|menyuburkan tanah}. ~ Virus pandai memasukkan gen ke dalam sel. ~ Virus yang dilemahkan dipakai sebagai vektor gen.
+Ukuran virus pada umumnya {lebih kecil dari bakteri|lebih besar dari bakteri|sama dengan sel telur|bisa dilihat mata telanjang}. ~ Untuk melihatnya perlu mikroskop elektron. ~ Virus berukuran sekitar 20-300 nm.
+Penyakit rabies ditularkan melalui {gigitan hewan yang terinfeksi|udara|makanan basi|gigitan nyamuk}. ~ Contohnya anjing gila. ~ Virus rabies terdapat di air liur hewan yang terinfeksi.
+Virus dapat dikristalkan. Sifat ini menunjukkan bahwa virus mirip {benda tak hidup|hewan|tumbuhan|jamur}. ~ Bisakah makhluk hidup dijadikan kristal? ~ Kristal adalah sifat benda mati, sedangkan memperbanyak diri adalah sifat makhluk hidup.
+Seseorang positif COVID-19 tanpa gejala. ~ Orang itu {tetap dapat menularkan virus|tidak bisa menularkan virus|pasti kebal selamanya|tidak perlu menjaga jarak}. ~ Virusnya masih ada di tubuh atau tidak? ~ Orang tanpa gejala tetap bisa mengeluarkan virus lewat napas dan percikan.
+@ Urutkan siklus litik bakteriofag. ~ Virus menempel pada bakteri >> Virus menyuntikkan DNA >> Bagian-bagian virus dibuat >> Virus dirakit >> Sel bakteri pecah ~ Virus dirakit setelah bagiannya apa? ~ Adsorpsi, penetrasi, sintesis, perakitan, lalu lisis.
+@ Urutkan langkah mencuci tangan yang benar. ~ Membasahi tangan dengan air mengalir >> Memakai sabun >> Menggosok seluruh tangan sekitar 20 detik >> Membilas sampai bersih >> Mengeringkan tangan ~ Sabun dipakai sebelum atau sesudah menggosok? ~ Basahi, beri sabun, gosok, bilas, lalu keringkan.
+Baca catatan tentang virus. || Materi genetik virus berupa {DNA atau RNA|DNA dan RNA sekaligus selalu|protein saja|lemak}. || Materi itu dibungkus oleh kapsid. ~ Virus hanya punya salah satu asam nukleat. ~ Setiap virus membawa DNA saja atau RNA saja.
+# ch-biologi-10-3
+Bioteknologi adalah pemanfaatan {makhluk hidup untuk menghasilkan barang atau jasa|mesin untuk membuat logam|batu untuk membangun rumah|listrik untuk penerangan}. ~ "Bio" berarti hidup. ~ Bioteknologi memakai makhluk hidup atau bagiannya, seperti enzim.
+Mikroba yang dipakai membuat roti mengembang adalah {Saccharomyces cerevisiae|Rhizopus oligosporus|Acetobacter xylinum|Lactobacillus bulgaricus}. ~ Nama umumnya ragi roti. ~ Ragi menghasilkan CO₂ yang membuat adonan mengembang.
+Nata de coco dibuat dengan bantuan {Acetobacter xylinum|Saccharomyces cerevisiae|Rhizopus oryzae|Penicillium}. ~ Bakteri ini membentuk serat selulosa. ~ Bakteri itu mengubah gula air kelapa menjadi selulosa.
+Penisilin adalah antibiotik yang dihasilkan oleh {jamur Penicillium|bakteri E. coli|virus|ganggang}. ~ Ditemukan oleh Alexander Fleming. ~ Jamur Penicillium menghasilkan zat yang membunuh bakteri.
+Insulin manusia kini diproduksi dengan menyisipkan gen insulin ke dalam {bakteri E. coli|jamur tempe|virus flu|sel tumbuhan padi}. ~ Makhluk ini cepat membelah dan mudah dipelihara. ~ Bakteri dengan DNA rekombinan menghasilkan insulin dalam jumlah besar.
+Enzim yang memotong DNA pada urutan tertentu adalah enzim {restriksi|ligase|amilase|lipase}. ~ Enzim ini disebut juga gunting DNA. ~ Enzim restriksi memotong, ligase menyambung.
+Enzim yang menyambung potongan DNA adalah {ligase|restriksi|pepsin|katalase}. ~ Enzim ini disebut juga lem DNA. ~ Ligase menyambungkan gen ke dalam plasmid.
+DNA lingkaran kecil pada bakteri yang dipakai sebagai pembawa gen disebut {plasmid|kromosom|ribosom|kapsid}. ~ Letaknya di luar kromosom utama. ~ Plasmid mudah keluar masuk sel bakteri sehingga cocok menjadi vektor.
+Kultur jaringan memanfaatkan sifat tumbuhan yang disebut {totipotensi|etiolasi|dormansi|fotoperiodisme}. ~ Satu sel bisa tumbuh menjadi tanaman utuh. ~ Totipotensi adalah kemampuan sel tumbuh menjadi individu lengkap.
+Keuntungan kultur jaringan adalah {menghasilkan banyak bibit yang seragam|menghasilkan tanaman yang berbeda-beda|tidak perlu laboratorium|hasilnya selalu kebal hama}. ~ Bibitnya berasal dari satu induk. ~ Bibit punya sifat sama dengan induk dan bisa dibuat banyak dalam waktu singkat.
+Teknologi CRISPR dipakai untuk {mengedit gen|mengukur suhu|menyaring air|memotret sel}. ~ Teknologi ini sering disebut gunting genetik yang teliti. ~ CRISPR memotong dan mengubah bagian DNA yang dituju.
+Biogas mengandung banyak gas {metana|oksigen|helium|klorin}. ~ Rumusnya CH₄ dan mudah terbakar. ~ Mikroba mengurai bahan organik tanpa oksigen dan menghasilkan metana.
+Bioremediasi adalah pemakaian mikroorganisme untuk {membersihkan pencemaran|membuat minuman|menambah limbah|memotong DNA}. ~ Contohnya bakteri pemakan minyak di laut. ~ Mikroba mengurai zat pencemar menjadi zat yang tidak berbahaya.
+Golden rice direkayasa supaya mengandung {beta-karoten|kafein|nikotin|alkohol}. ~ Warnanya kuning, seperti wortel. ~ Beta-karoten adalah bahan pembentuk vitamin A.
+Kecap dan tauco dibuat dengan bantuan jamur {Aspergillus|Penicillium|Candida|Amanita}. ~ Jamur ini tumbuh pada kedelai. ~ Aspergillus memecah protein kedelai sehingga rasanya gurih.
+Pembuatan tapai mengubah {amilum menjadi gula lalu alkohol|protein menjadi lemak|lemak menjadi sabun|gula menjadi garam}. ~ Tapai terasa manis dan sedikit beralkohol. ~ Kapang memecah pati menjadi gula, lalu khamir mengubah gula menjadi alkohol.
+Masyarakat mempertanyakan kloning manusia. ~ Alasannya terutama menyangkut masalah {etika|harga kain|cuaca|selera makan}. ~ Pikirkan soal hak dan martabat manusia. ~ Kloning manusia menimbulkan persoalan moral, agama, dan hukum.
+@ Urutkan pembuatan insulin dengan rekayasa genetika. ~ Gen insulin manusia dipotong >> Plasmid bakteri dibuka >> Gen insulin disambung ke plasmid >> Plasmid dimasukkan ke bakteri >> Bakteri berkembang biak dan menghasilkan insulin ~ Gen disambung sebelum atau sesudah plasmid dibuka? ~ Potong gen, buka plasmid, sambungkan, masukkan ke bakteri, lalu biakkan.
+@ Urutkan pembuatan tempe. ~ Kedelai direndam dan direbus >> Kulit kedelai dibuang >> Kedelai didinginkan >> Ragi tempe ditaburkan >> Kedelai dibungkus dan didiamkan ~ Ragi mati kalau kedelainya masih apa? ~ Ragi ditabur setelah kedelai dingin, lalu dibungkus untuk fermentasi.
+Baca catatan tentang yoghurt. || Bakteri mengubah laktosa susu menjadi {asam laktat|alkohol|garam|minyak}. || Asam ini membuat susu mengental dan terasa asam. ~ Rasa yoghurt itu asam atau pahit? ~ Asam laktat menggumpalkan protein susu.
+# ch-biologi-10-4
+Tempat hidup suatu makhluk hidup disebut {habitat|nisia|bioma|populasi}. ~ Nisia adalah perannya, bukan tempatnya. ~ Habitat adalah alamat, nisia adalah pekerjaan.
+Peran suatu organisme dalam ekosistem disebut {nisia|habitat|komunitas|ekoton}. ~ Bukan tempat tinggalnya. ~ Nisia mencakup cara makan, waktu aktif, dan hubungannya dengan makhluk lain.
+Hubungan harimau dan rusa adalah {predasi|kompetisi|komensalisme|mutualisme}. ~ Salah satunya memangsa yang lain. ~ Harimau sebagai pemangsa, rusa sebagai mangsa.
+Dua jenis burung yang memperebutkan buah yang sama mengalami {kompetisi|mutualisme|predasi|parasitisme}. ~ Keduanya butuh hal yang sama dan jumlahnya terbatas. ~ Kompetisi terjadi saat kebutuhan yang sama terbatas.
+Hanya sekitar {10%|50%|90%|100%} energi yang berpindah ke tingkat trofik berikutnya. ~ Sebagian besar energi hilang sebagai panas. ~ Inilah sebabnya rantai makanan jarang lebih dari lima tingkat.
+Piramida energi selalu {mengerucut ke atas|terbalik|berbentuk kotak|datar}. ~ Energi berkurang di setiap tingkat. ~ Energi tidak mungkin bertambah di tingkat trofik yang lebih tinggi.
+Bakteri yang mengubah amonium menjadi nitrit dan nitrat melakukan {nitrifikasi|denitrifikasi|amonifikasi|fiksasi}. ~ Hasil akhirnya nitrat. ~ Nitrosomonas dan Nitrobacter mengubah amonium menjadi nitrat.
+Denitrifikasi mengubah nitrat menjadi {gas nitrogen|amonia|protein|asam nukleat}. ~ Nitrogen kembali ke mana? ~ Bakteri denitrifikasi mengembalikan nitrogen ke udara.
+Dalam daur karbon, CO₂ diambil dari udara oleh {tumbuhan lewat fotosintesis|hewan lewat pernapasan|pembakaran|pabrik}. ~ Siapa yang memakai CO₂ untuk membuat makanan? ~ Fotosintesis mengikat CO₂ menjadi zat organik.
+Suksesi yang dimulai dari lahan tanpa kehidupan disebut suksesi {primer|sekunder|tersier|akhir}. ~ Contohnya pulau baru dari letusan gunung. ~ Suksesi primer mulai dari batuan kosong, sekunder dari lahan yang masih punya tanah.
+Tumbuhan perintis pada batuan gundul biasanya {lumut kerak|pohon jati|padi|kelapa}. ~ Tumbuhan ini tahan kering dan menempel di batu. ~ Lumut kerak melapukkan batu sehingga tanah mulai terbentuk.
+Ikan remora yang menempel pada hiu adalah contoh {komensalisme|parasitisme|kompetisi|predasi}. ~ Hiu tidak dirugikan. ~ Remora mendapat sisa makanan, hiu tidak terpengaruh.
+Daur yang tidak melewati atmosfer dalam bentuk gas adalah daur {fosfor|karbon|nitrogen|air}. ~ Unsur ini berasal dari batuan. ~ Fosfor bergerak dari batuan ke tanah, tumbuhan, hewan, dan kembali ke tanah.
+Kacang-kacangan menyuburkan tanah karena akarnya bersimbiosis dengan {Rhizobium|E. coli|Salmonella|Plasmodium}. ~ Bakterinya hidup di bintil akar. ~ Rhizobium mengikat nitrogen bebas menjadi senyawa yang bisa diserap.
+[cause_effect] Di sebuah danau, jumlah ikan pemakan plankton turun tajam. ~ Akibat langsungnya {plankton bertambah banyak|plankton habis|ikan pemangsa bertambah|air menjadi asin}. ~ Siapa yang memakan plankton? ~ Berkurangnya pemakan membuat plankton bertambah.
+Energi pada produsen 10.000 kkal. ~ Menurut hukum 10%, energi di konsumen I sekitar {1.000 kkal|100 kkal|9.000 kkal|10.000 kkal}. ~ Hitung 10% dari 10.000. ~ 10% × 10.000 = 1.000 kkal.
+Energi pada produsen 50.000 kkal. ~ Menurut hukum 10%, energi di konsumen II sekitar {500 kkal|5.000 kkal|50 kkal|45.000 kkal}. ~ Konsumen II berjarak berapa tingkat dari produsen? ~ 50.000 menjadi 5.000 di konsumen I, lalu 500 di konsumen II.
+@ Urutkan suksesi primer. ~ Batuan gundul >> Lumut kerak tumbuh >> Rumput dan paku tumbuh >> Semak tumbuh >> Hutan klimaks ~ Pohon besar baru tumbuh kalau tanahnya sudah tebal. ~ Perintis membentuk tanah, lalu tumbuhan yang makin besar bisa hidup.
+@ Urutkan daur nitrogen mulai dari udara. ~ Nitrogen di udara diikat bakteri >> Amonium terbentuk di tanah >> Nitrifikasi menghasilkan nitrat >> Tumbuhan menyerap nitrat >> Denitrifikasi mengembalikan nitrogen ke udara ~ Tumbuhan menyerap nitrogen dalam bentuk apa? ~ Fiksasi, nitrifikasi, penyerapan, lalu denitrifikasi.
+Baca catatan tentang jaring makanan. || Jaring makanan adalah {gabungan beberapa rantai makanan|satu rantai makanan yang panjang|urutan daur air|susunan tubuh hewan}. || Jaring makanan yang rumit membuat ekosistem lebih stabil. ~ Satu hewan bisa memakan lebih dari satu jenis makanan. ~ Rantai makanan yang saling berhubungan membentuk jaring makanan.
+# ch-biologi-10-5
+Zat yang mencemari lingkungan disebut {polutan|enzim|nutrisi|katalis}. ~ Pencemaran dalam bahasa Inggris disebut pollution. ~ Polutan adalah zat atau energi yang merusak lingkungan pada kadar tertentu.
+Gas penyebab hujan asam adalah {SO₂ dan NO₂|O₂ dan N₂|CO₂ dan O₂|H₂ dan He}. ~ Gas ini berasal dari pembakaran batu bara dan minyak. ~ SO₂ dan NO₂ bereaksi dengan air membentuk asam sulfat dan asam nitrat.
+Karbon monoksida berbahaya karena {mengikat hemoglobin lebih kuat daripada oksigen|membuat kulit kering|menyebabkan hujan|berbau menyengat}. ~ Akibatnya sel tubuh kekurangan oksigen. ~ CO mengambil tempat oksigen di hemoglobin.
+Nilai BOD yang tinggi pada air menunjukkan bahwa {air banyak mengandung bahan organik|air sangat bersih|air banyak oksigen|air bebas bakteri}. ~ BOD adalah oksigen yang dibutuhkan bakteri pengurai. ~ Bahan organik banyak membuat bakteri memakai banyak oksigen.
+Menipisnya lapisan ozon menyebabkan {sinar ultraviolet lebih banyak sampai ke Bumi|suhu kutub turun|hujan berhenti|oksigen habis}. ~ Apa fungsi ozon di stratosfer? ~ Ozon menyerap ultraviolet yang bisa merusak kulit dan mata.
+Reduce berarti {mengurangi pemakaian|memakai kembali|mendaur ulang|membuang}. ~ Contohnya memakai air secukupnya. ~ Reduce mengurangi, reuse memakai lagi, recycle mendaur ulang.
+Membuat tas dari bungkus kopi bekas adalah contoh {upcycle atau daur ulang kreatif|reduce|pembakaran|penimbunan}. ~ Barang bekas menjadi barang yang lebih bernilai. ~ Bungkus bekas diubah menjadi produk baru yang bernilai.
+Penanaman kembali hutan yang gundul disebut {reboisasi|intensifikasi|irigasi|deforestasi}. ~ Deforestasi adalah kebalikannya. ~ Reboisasi mengembalikan fungsi hutan.
+Sampah elektronik berbahaya karena mengandung {logam berat|vitamin|zat gula|serat alami}. ~ Contohnya timbal dan merkuri. ~ Logam berat meracuni tanah dan air tanah.
+Amdal adalah kajian tentang {dampak suatu kegiatan terhadap lingkungan|harga tanah|jumlah penduduk|hasil panen}. ~ Kepanjangannya Analisis Mengenai Dampak Lingkungan. ~ Amdal dibuat sebelum proyek besar dimulai.
+Pertanian organik ramah lingkungan karena {tidak memakai pestisida kimia sintetis|memakai pupuk kimia lebih banyak|membakar lahan|memakai plastik lebih banyak}. ~ Apa yang dipakai sebagai pengganti pupuk kimia? ~ Pertanian organik memakai kompos dan pengendalian hama alami.
+Pembangunan berkelanjutan adalah pembangunan yang {memenuhi kebutuhan sekarang tanpa merugikan generasi mendatang|menghabiskan sumber daya secepatnya|hanya membangun gedung|berhenti memakai teknologi}. ~ Pikirkan anak cucu kita. ~ Sumber daya dipakai hemat supaya generasi berikutnya tetap kebagian.
+[cause_effect] Limbah pabrik yang mengandung merkuri dibuang ke teluk. ~ Kadar merkuri tertinggi akan ditemukan pada {ikan pemangsa besar|plankton|air laut|rumput laut}. ~ Racun makin pekat di tingkat trofik mana? ~ Biomagnifikasi membuat racun menumpuk pada pemangsa puncak.
+[cause_effect] Kota yang padat bangunan dan sedikit pohon terasa lebih panas daripada desa sekitarnya. ~ Peristiwa ini disebut {pulau panas perkotaan|efek Tyndall|hujan asam|eutrofikasi}. ~ Kota menjadi seperti pulau yang suhunya lebih tinggi. ~ Beton dan aspal menyimpan panas, sedangkan pohon yang mendinginkan sedikit.
+Kendaraan listrik mengurangi polusi udara kota karena {tidak mengeluarkan gas buang saat berjalan|tidak memakai energi|berukuran kecil|memakai bensin lebih banyak}. ~ Kendaraan ini tidak punya knalpot. ~ Tidak ada pembakaran di dalam kendaraan.
+Penangkapan ikan dengan bom merusak lingkungan karena {menghancurkan terumbu karang|membuat ikan lebih besar|menambah plankton|menjernihkan air}. ~ Di mana ikan bertelur dan berlindung? ~ Terumbu karang yang hancur butuh puluhan tahun untuk pulih.
+Sampah yang ditimbun terbuka di TPA menghasilkan gas {metana|oksigen|ozon|neon}. ~ Gas ini bisa terbakar dan termasuk gas rumah kaca. ~ Penguraian tanpa oksigen menghasilkan metana.
+@ Urutkan langkah melakukan aksi lingkungan di sekolah. ~ Mengamati masalah lingkungan di sekolah >> Mengumpulkan data masalahnya >> Merancang solusi >> Melaksanakan aksi >> Mengevaluasi hasil aksi ~ Solusi dirancang setelah ada apa? ~ Data dikumpulkan dulu supaya solusinya tepat.
+@ Urutkan pengolahan sampah organik menjadi biogas. ~ Sampah organik dikumpulkan >> Sampah dimasukkan ke tangki kedap udara >> Bakteri mengurai sampah tanpa oksigen >> Gas metana terkumpul >> Gas dipakai untuk memasak ~ Tangkinya kedap udara supaya bakteri apa yang bekerja? ~ Bakteri anaerob menghasilkan metana di tangki tertutup.
+Baca catatan tentang pencemaran tanah. || Plastik yang tertimbun di tanah {menghalangi resapan air|menyuburkan tanah|menambah humus|mempercepat tumbuhnya akar}. || Plastik juga sulit diuraikan mikroorganisme. ~ Bisakah air menembus plastik? ~ Plastik kedap air dan menghambat akar serta resapan.
+# ch-biologi-11-1
+Organel tempat respirasi sel dan penghasil energi adalah {mitokondria|ribosom|lisosom|badan Golgi}. ~ Organel ini dijuluki pembangkit listrik sel. ~ Mitokondria menghasilkan ATP lewat respirasi aerob.
+Organel tempat sintesis protein adalah {ribosom|mitokondria|vakuola|sentriol}. ~ Bentuknya butiran kecil, sering menempel di RE kasar. ~ Ribosom merangkai asam amino menjadi protein.
+Organel yang hanya terdapat pada sel tumbuhan adalah {kloroplas|mitokondria|ribosom|inti sel}. ~ Organel ini berwarna hijau. ~ Kloroplas berisi klorofil untuk fotosintesis.
+Organel yang terdapat pada sel hewan tetapi tidak pada sel tumbuhan tingkat tinggi adalah {sentriol|dinding sel|kloroplas|ribosom}. ~ Berperan saat pembelahan sel. ~ Sentriol membentuk benang spindel pada sel hewan.
+Dinding sel tumbuhan tersusun terutama dari {selulosa|kitin|protein|lemak}. ~ Kitin ada pada dinding sel jamur. ~ Selulosa membuat sel tumbuhan kaku dan kuat.
+Perbedaan utama sel prokariotik dan eukariotik adalah ada tidaknya {membran inti|membran sel|ribosom|sitoplasma}. ~ Bakteri termasuk prokariotik. ~ Prokariotik tidak punya membran inti, materi genetiknya di sitoplasma.
+Perpindahan zat dari konsentrasi tinggi ke rendah tanpa energi disebut {difusi|transpor aktif|endositosis|pompa ion}. ~ Contohnya bau parfum menyebar di kamar. ~ Difusi termasuk transpor pasif.
+Perpindahan air melalui membran semipermeabel disebut {osmosis|difusi terbantu|eksositosis|fagositosis}. ~ Yang berpindah khusus pelarutnya. ~ Osmosis: air bergerak menuju larutan yang lebih pekat.
+Sel darah merah yang dimasukkan ke air murni akan {mengembang lalu pecah|mengerut|tetap|membelah}. ~ Air masuk atau keluar dari sel? ~ Air masuk ke sel secara osmosis sehingga sel mengembang (hemolisis).
+Sel tumbuhan dalam larutan garam pekat mengalami {plasmolisis|hemolisis|turgor tinggi|pembelahan}. ~ Membran sel lepas dari dinding selnya. ~ Air keluar dari sel sehingga isi sel mengerut.
+Pompa natrium-kalium memerlukan ATP, jadi termasuk transpor {aktif|pasif|osmosis|difusi}. ~ Zat dipindahkan melawan perbedaan konsentrasi. ~ Transpor aktif memerlukan energi.
+Fagositosis adalah proses sel {memasukkan zat padat|mengeluarkan zat cair|membelah diri|membuat protein}. ~ Sel darah putih memakan bakteri. ~ Membran sel melingkupi zat padat dan membawanya masuk.
+Lisosom berisi enzim untuk {mencerna zat di dalam sel|membuat glukosa|menyimpan air|menggerakkan sel}. ~ Organel ini juga menghancurkan organel tua. ~ Lisosom berisi enzim pencernaan (hidrolitik).
+Pembelahan mitosis menghasilkan {dua sel anak identik|empat sel anak berbeda|satu sel anak|delapan sel anak}. ~ Terjadi pada pertumbuhan dan penyembuhan luka. ~ Mitosis: 2 sel anak diploid yang sama dengan induknya.
+Pembelahan meiosis terjadi pada {pembentukan sel kelamin|pertumbuhan kulit|penyembuhan luka|pertambahan tinggi}. ~ Kromosomnya harus menjadi setengah. ~ Meiosis menghasilkan 4 sel haploid untuk sperma atau ovum.
+Tahap mitosis saat kromosom berjajar di tengah sel adalah {metafase|profase|anafase|telofase}. ~ M untuk middle (tengah). ~ Pada metafase, kromosom berada di bidang pembelahan.
+Membran sel tersusun dari {fosfolipid dan protein|selulosa dan kitin|gula dan garam|asam nukleat}. ~ Modelnya disebut mosaik fluida. ~ Dua lapis fosfolipid dengan protein tersebar di dalamnya.
+@ Urutkan tahap mitosis. ~ Profase >> Metafase >> Anafase >> Telofase ~ Ingat singkatan PMAT. ~ Profase, metafase, anafase, telofase.
+@ Urutkan jalan protein dari pembuatan sampai keluar sel. ~ Dibuat di ribosom >> Masuk ke retikulum endoplasma >> Dikemas di badan Golgi >> Dibawa vesikel ke membran >> Keluar secara eksositosis ~ Badan Golgi mengemas protein sebelum atau sesudah RE? ~ Ribosom, RE, badan Golgi, vesikel, lalu membran.
+Baca catatan tentang inti sel. || Inti sel mengatur seluruh kegiatan sel karena berisi {DNA|enzim pencernaan|klorofil|glikogen}. || Inti dibungkus membran ganda yang berpori. ~ Zat ini membawa informasi genetik. ~ DNA berisi perintah untuk membuat protein.
+# ch-biologi-11-2
+Jaringan tumbuhan yang mengangkut air dan mineral adalah {xilem|floem|epidermis|parenkim}. ~ Alirannya dari akar ke daun. ~ Xilem membawa air ke atas, floem membawa hasil fotosintesis.
+Jaringan yang mengangkut hasil fotosintesis adalah {floem|xilem|kolenkim|meristem}. ~ Zat makanan dibuat di daun. ~ Floem mengedarkan glukosa dari daun ke seluruh tubuh.
+Jaringan yang menutupi permukaan daun adalah {epidermis|mesofil|xilem|kambium}. ~ Lapisan terluar. ~ Epidermis melindungi jaringan di bawahnya dan punya stomata.
+Fotosintesis paling banyak terjadi di jaringan {palisade (tiang)|epidermis|xilem|floem}. ~ Jaringan ini paling kaya kloroplas. ~ Jaringan palisade berada di bawah epidermis atas dan penuh kloroplas.
+Kambium menyebabkan batang tumbuhan dikotil bertambah {besar|tinggi|hijau|pendek}. ~ Pertumbuhan ini disebut pertumbuhan sekunder. ~ Kambium membentuk xilem dan floem baru ke arah samping.
+Jaringan hewan yang menutupi permukaan organ adalah jaringan {epitel|otot|saraf|ikat}. ~ Contohnya lapisan luar kulit. ~ Epitel melapisi permukaan luar dan rongga dalam tubuh.
+Otot yang bekerja tanpa kita sadari dan terdapat di usus adalah otot {polos|lurik|rangka|bisep}. ~ Bentuk selnya seperti gelendong. ~ Otot polos bekerja tak sadar pada organ dalam.
+Otot jantung mirip otot lurik tetapi bekerja {tanpa disadari|hanya saat tidur|di bawah perintah kita|hanya saat berlari}. ~ Bisakah kamu menghentikan detak jantung? ~ Otot jantung bergaris melintang dan bekerja otomatis seumur hidup.
+Tendon menghubungkan {otot dengan tulang|tulang dengan tulang|kulit dengan otot|saraf dengan otot}. ~ Ligamen menghubungkan tulang dengan tulang. ~ Tendon meneruskan tarikan otot ke tulang.
+Jaringan yang menghantarkan rangsang adalah jaringan {saraf|epitel|otot|lemak}. ~ Selnya disebut neuron. ~ Neuron membawa impuls listrik ke seluruh tubuh.
+Darah termasuk jaringan {ikat|epitel|otot|saraf}. ~ Sel darah tersebar di dalam plasma. ~ Darah termasuk jaringan ikat cair.
+Jaringan penguat tumbuhan yang selnya mati dan berdinding tebal adalah {sklerenkim|kolenkim|parenkim|meristem}. ~ Contohnya tempurung kelapa. ~ Sklerenkim berdinding lignin dan selnya sudah mati.
+Pertukaran gas pada daun terjadi melalui {stomata|xilem|kutikula|akar}. ~ Celah kecil yang bisa membuka dan menutup. ~ Stomata mengatur keluar masuknya CO₂, O₂, dan uap air.
+Tulang rawan berbeda dari tulang keras karena {lebih lentur|berisi kalsium lebih banyak|tidak punya sel|bisa menghantarkan rangsang}. ~ Coba tekuk daun telingamu. ~ Tulang rawan punya matriks yang lentur (kondrin).
+Fungsi jaringan lemak adalah {menyimpan cadangan energi dan menahan panas|mengangkut oksigen|menghasilkan urine|menerima cahaya}. ~ Letaknya di bawah kulit. ~ Lemak menyimpan energi dan melindungi tubuh dari dingin.
+Jaringan parenkim berfungsi {menyimpan cadangan makanan|menghantarkan rangsang|menahan air hujan|membelah terus}. ~ Umbi kentang berisi jaringan ini. ~ Parenkim menjadi tempat menyimpan makanan, air, dan udara.
+Daun disayat melintang lalu diamati di bawah mikroskop. ~ Urutan jaringan dari atas adalah epidermis atas, palisade, {bunga karang (spons), epidermis bawah|epidermis bawah, spons|xilem, akar|spons, kambium}. ~ Jaringan apa yang berongga di bawah palisade? ~ Epidermis atas, palisade, spons, lalu epidermis bawah.
+@ Urutkan tingkat organisasi kehidupan. ~ Sel >> Jaringan >> Organ >> Sistem organ >> Organisme ~ Kumpulan sel yang sama disebut apa? ~ Sel membentuk jaringan, jaringan membentuk organ, dan seterusnya.
+@ Urutkan jalan air dari tanah ke daun. ~ Rambut akar >> Korteks akar >> Xilem akar >> Xilem batang >> Tulang daun >> Stomata ~ Air keluar sebagai uap di bagian mana? ~ Air masuk lewat rambut akar dan keluar sebagai uap di stomata.
+Baca catatan tentang jaringan meristem. || Jaringan meristem selalu aktif {membelah|menyimpan makanan|menghantarkan listrik|mengeras}. || Letaknya di ujung akar dan ujung batang. ~ Bagian ini membuat tumbuhan bertambah panjang. ~ Sel meristem terus membelah sehingga tumbuhan tumbuh.
+# ch-biologi-11-3
+Katup di antara serambi kiri dan bilik kiri adalah katup {bikuspidalis|trikuspidalis|aorta|pulmonalis}. ~ "Bi" berarti dua. ~ Bikuspidalis (mitral) di kiri, trikuspidalis di kanan.
+Serambi kanan menerima darah dari {vena cava|vena pulmonalis|aorta|arteri pulmonalis}. ~ Darahnya kaya CO₂ dari seluruh tubuh. ~ Vena cava membawa darah kembali dari tubuh ke serambi kanan.
+Arteri yang membawa darah kaya CO₂ adalah arteri {pulmonalis|karotis|koronaria|renalis}. ~ Arteri ini menuju paru-paru. ~ Arteri pulmonalis membawa darah dari bilik kanan ke paru-paru.
+Vena yang membawa darah kaya oksigen adalah vena {pulmonalis|cava|porta|jugularis}. ~ Vena ini datang dari paru-paru. ~ Vena pulmonalis membawa darah kaya O₂ ke serambi kiri.
+Golongan darah O dapat memberi darah kepada {semua golongan|O saja|AB saja|A saja} (dilihat dari sistem ABO). ~ Eritrositnya tidak punya aglutinogen. ~ O tidak punya antigen A atau B sehingga disebut donor universal.
+Golongan darah AB dapat menerima darah dari {semua golongan|AB saja|O saja|A saja} (dilihat dari sistem ABO). ~ Plasmanya tidak punya aglutinin. ~ AB tidak punya anti-A dan anti-B sehingga disebut resipien universal.
+Golongan darah A mempunyai aglutinogen A dan aglutinin {anti-B|anti-A|anti-A dan anti-B|tidak ada}. ~ Aglutininnya tidak boleh menyerang darahnya sendiri. ~ Golongan A punya antigen A dan antibodi anti-B.
+Hemoglobin mengandung unsur {besi|kalsium|magnesium|yodium}. ~ Kekurangan unsur ini menyebabkan anemia. ~ Zat besi dalam hemoglobin mengikat oksigen.
+Tekanan darah 120/80 mmHg: angka 120 adalah tekanan {sistol|diastol|rata-rata|vena}. ~ Terjadi saat bilik berkontraksi. ~ Sistol saat jantung memompa, diastol saat jantung beristirahat.
+Penyumbatan pembuluh koroner menyebabkan {serangan jantung|varises|anemia|hemofilia}. ~ Pembuluh koroner memberi makan otot jantung. ~ Otot jantung kekurangan oksigen dan rusak.
+Penyakit darah sukar membeku yang menurun adalah {hemofilia|leukemia|anemia|talasemia}. ~ Terpaut kromosom X. ~ Penderita hemofilia kekurangan faktor pembekuan darah.
+Leukemia adalah {kanker sel darah putih|kekurangan sel darah merah|penyumbatan pembuluh|kelebihan trombosit saja}. ~ Leukosit bertambah tidak terkendali. ~ Sel darah putih yang tidak normal jumlahnya sangat banyak.
+Cairan limfa beredar melalui pembuluh limfa dan berperan dalam {kekebalan tubuh|mengangkut oksigen|membuat urine|menghasilkan empedu}. ~ Kelenjar getah bening membengkak saat infeksi. ~ Limfa membawa limfosit yang melawan kuman.
+Protein plasma yang menjadi benang penutup luka adalah {fibrinogen|albumin|globulin|hemoglobin}. ~ Protein ini berubah menjadi fibrin. ~ Trombin mengubah fibrinogen menjadi benang fibrin.
+Mineral yang diperlukan dalam pembekuan darah adalah {kalsium|natrium|yodium|fluorin}. ~ Mineral ini juga ada di tulang. ~ Ion Ca²⁺ membantu perubahan protrombin menjadi trombin.
+[cause_effect] Pak Budi sering makan makanan berlemak dan jarang bergerak. ~ Lemak yang mengendap di dinding arteri menyebabkan {aterosklerosis|hemofilia|varises|leukemia}. ~ Pembuluhnya menjadi sempit dan kaku. ~ Aterosklerosis adalah penyempitan arteri karena endapan lemak.
+Darah golongan B ditransfusikan kepada orang bergolongan A. ~ Akibatnya darah akan {menggumpal|menjadi encer|bertambah oksigen|berubah menjadi golongan AB}. ~ Golongan A punya anti-B. ~ Anti-B menyerang eritrosit B sehingga terjadi aglutinasi.
+@ Urutkan proses pembekuan darah. ~ Trombosit pecah di luka >> Trombokinase keluar >> Protrombin menjadi trombin >> Fibrinogen menjadi fibrin >> Luka tertutup ~ Trombin mengubah fibrinogen menjadi apa? ~ Trombokinase mengaktifkan trombin, trombin membentuk benang fibrin.
+@ Urutkan peredaran darah kecil. ~ Bilik kanan >> Arteri pulmonalis >> Paru-paru >> Vena pulmonalis >> Serambi kiri ~ Darah harus mengambil oksigen di mana? ~ Darah dari bilik kanan ke paru-paru, lalu kembali ke serambi kiri.
+Baca catatan tentang jantung. || Dinding bilik kiri lebih tebal karena {memompa darah ke seluruh tubuh|hanya menerima darah|memompa darah ke paru-paru|menyimpan darah}. || Dinding bilik kanan lebih tipis karena hanya memompa ke paru-paru. ~ Bandingkan jarak yang ditempuh darahnya. ~ Jarak yang jauh memerlukan tekanan lebih besar.
+# ch-biologi-11-4
+Enzim ptialin (amilase ludah) mengubah {amilum menjadi maltosa|protein menjadi pepton|lemak menjadi gliserol|sukrosa menjadi laktosa}. ~ Nasi yang dikunyah lama terasa manis. ~ Ptialin memecah pati menjadi gula maltosa.
+Lipase mencerna lemak menjadi {asam lemak dan gliserol|asam amino|glukosa|pepton}. ~ "Lipid" berarti lemak. ~ Lipase dari pankreas memecah trigliserida.
+Tripsin dari pankreas mencerna {protein|lemak|amilum|selulosa}. ~ Kerjanya melanjutkan kerja pepsin. ~ Tripsin memecah protein dan pepton menjadi peptida.
+Fungsi HCl di lambung adalah {membunuh kuman dan mengaktifkan pepsinogen|mengemulsikan lemak|menyerap air|mencerna selulosa}. ~ Suasananya sangat asam. ~ HCl mengubah pepsinogen menjadi pepsin aktif dan mematikan kuman.
+Bagian usus halus tempat penyerapan sari makanan adalah {ileum|duodenum|jejunum|sekum}. ~ Bagian ini paling akhir dan punya banyak vili. ~ Ileum (usus penyerapan) mempunyai jonjot usus.
+Bagian usus halus tempat masuknya getah pankreas dan empedu adalah {duodenum|ileum|kolon|rektum}. ~ Nama lainnya usus dua belas jari. ~ Saluran empedu dan pankreas bermuara di duodenum.
+Asam lemak dan gliserol diserap vili lalu masuk ke pembuluh {limfa (kil)|aorta|arteri|vena cava langsung}. ~ Glukosa dan asam amino masuk ke kapiler darah. ~ Lemak masuk ke pembuluh kil, bagian dari sistem limfa.
+Penyakit karena infeksi dinding lambung sering disebabkan bakteri {Helicobacter pylori|Escherichia coli|Vibrio cholerae|Salmonella typhi}. ~ Bakteri ini tahan asam. ~ H. pylori menyebabkan gastritis dan tukak lambung.
+Radang umbai cacing disebut {apendisitis|gastritis|hepatitis|konstipasi}. ~ Umbai cacing dalam bahasa Latin disebut apendiks. ~ Apendisitis sering ditandai nyeri perut kanan bawah.
+Bakteri di usus besar menghasilkan {vitamin K|insulin|pepsin|amilase}. ~ Vitamin ini membantu pembekuan darah. ~ E. coli membusukkan sisa makanan dan menghasilkan vitamin K.
+Kekurangan vitamin C menyebabkan {sariawan dan skorbut|rabun senja|beri-beri|rakitis}. ~ Vitamin ini banyak di jeruk dan jambu biji. ~ Rabun senja karena kurang vitamin A, beri-beri B1, rakitis D.
+Kekurangan vitamin A menyebabkan {rabun senja|beri-beri|skorbut|anemia}. ~ Wortel mengandung bahan pembentuknya. ~ Vitamin A diperlukan sel batang di retina.
+Sapi dapat mencerna rumput karena lambungnya mempunyai {mikroorganisme penghasil selulase|asam yang sangat kuat|gigi tambahan|enzim pepsin saja}. ~ Selulosa dipecah oleh enzim apa? ~ Bakteri dan protozoa di rumen menghasilkan selulase.
+BMI dihitung dari berat badan dibagi {kuadrat tinggi badan|tinggi badan|umur|lingkar pinggang}. ~ Satuannya kg/m². ~ BMI = kg / (m × m).
+Seorang siswa beratnya 50 kg dan tingginya 1,6 m. ~ BMI-nya sekitar {19,5|31,3|80|12,5}. ~ Tingginya dikuadratkan dulu: 1,6 × 1,6. ~ 50 / 2,56 = 19,5.
+Seorang siswa tidak pernah sarapan dan minum kopi saat perut kosong. ~ Kebiasaan itu dapat menyebabkan {gastritis (maag)|rabun senja|rakitis|gondok}. ~ Asam lambung mengenai dinding lambung yang kosong. ~ Asam lambung mengiritasi dinding lambung.
+Nama gerakan meremas makanan di lambung dan usus adalah {peristaltik|refleks|osmosis|filtrasi}. ~ Ototnya otot polos. ~ Peristaltik mencampur dan mendorong makanan.
+@ Urutkan pencernaan protein. ~ Protein >> Pepton >> Peptida >> Asam amino ~ Hasil akhir pencernaan protein apa? ~ Pepsin membentuk pepton, tripsin peptida, erepsin asam amino.
+@ Urutkan bagian saluran cerna setelah lambung. ~ Duodenum >> Jejunum >> Ileum >> Kolon >> Rektum >> Anus ~ Usus halus punya tiga bagian. Mana yang pertama? ~ Duodenum, jejunum, ileum, kolon, rektum, anus.
+Baca catatan tentang lambung sapi. || Makanan yang sudah dikunyah kedua kali masuk ke {omasum|rumen|retikulum|mulut}. || Setelah itu makanan dicerna secara kimia di abomasum. ~ Rumen dan retikulum dilewati sebelum dikunyah lagi. ~ Urutannya rumen, retikulum, mulut, omasum, abomasum.
+# ch-biologi-11-5
+Pertahanan tubuh lapis pertama adalah {kulit dan lendir|antibodi|sel B|vaksin}. ~ Bagian ini menghalangi kuman masuk. ~ Kulit, lendir, dan air mata menahan kuman dari luar.
+Zat asing yang merangsang tubuh membentuk antibodi disebut {antigen|antibiotik|hormon|enzim}. ~ Contohnya protein di permukaan virus. ~ Antigen dikenali sistem imun sebagai benda asing.
+Antibodi dihasilkan oleh {sel B (sel plasma)|sel darah merah|trombosit|sel saraf}. ~ Sel ini termasuk limfosit. ~ Sel B berubah menjadi sel plasma yang membuat antibodi.
+Sel yang memakan kuman disebut {fagosit|eritrosit|neuron|osteosit}. ~ "Fago" berarti memakan. ~ Makrofag dan neutrofil termasuk fagosit.
+Peradangan (inflamasi) ditandai dengan {merah, panas, bengkak, dan nyeri|pucat dan dingin|gatal tanpa bengkak|rambut rontok}. ~ Ingat saat lututmu terluka. ~ Pembuluh darah melebar sehingga sel darah putih datang ke lokasi infeksi.
+Kekebalan setelah divaksin termasuk kekebalan {aktif buatan|pasif buatan|pasif alami|aktif alami}. ~ Tubuh membuat antibodi sendiri, tetapi antigennya diberikan sengaja. ~ Aktif: tubuh membentuk antibodi. Buatan: melalui vaksin.
+Kekebalan bayi dari ASI termasuk kekebalan {pasif alami|aktif alami|aktif buatan|pasif buatan}. ~ Bayi hanya menerima antibodi jadi. ~ Pasif: antibodinya diterima. Alami: dari ibu.
+Pemberian serum anti bisa ular termasuk kekebalan {pasif buatan|aktif buatan|aktif alami|pasif alami}. ~ Serum berisi antibodi jadi. ~ Antibodi disuntikkan langsung sehingga bekerja cepat.
+Sembuh dari cacar air lalu kebal terhadapnya adalah kekebalan {aktif alami|pasif alami|pasif buatan|aktif buatan}. ~ Tubuhnya pernah terinfeksi. ~ Tubuh membentuk antibodi sendiri karena terinfeksi secara alami.
+Sel yang mengingat antigen sehingga tubuh bereaksi lebih cepat saat terinfeksi lagi adalah {sel memori|makrofag|trombosit|eritrosit}. ~ Inilah alasan vaksin bekerja lama. ~ Sel memori B dan T bertahan lama di tubuh.
+HIV menyerang sel {T helper (CD4)|darah merah|otot|kulit}. ~ Sel ini mengatur kerja sistem imun. ~ Tanpa sel T helper, sistem imun tidak terkoordinasi dan melemah.
+Alergi adalah reaksi sistem imun yang {berlebihan terhadap zat yang tidak berbahaya|terlalu lemah|menyerang virus saja|tidak pernah terjadi}. ~ Contohnya bersin karena debu. ~ Alergen memicu pelepasan histamin.
+Penyakit autoimun terjadi ketika {sistem imun menyerang sel tubuh sendiri|tubuh kekurangan gula|virus masuk ke darah|bakteri usus mati}. ~ "Auto" berarti sendiri. ~ Contohnya lupus dan artritis reumatoid.
+Zat yang menyebabkan bersin dan gatal pada alergi adalah {histamin|insulin|adrenalin|hemoglobin}. ~ Obatnya disebut antihistamin. ~ Histamin melebarkan pembuluh darah dan menimbulkan gatal.
+Demam berguna bagi tubuh karena suhu tinggi {menghambat pertumbuhan kuman|membunuh sel darah putih|mempercepat virus|membuat tubuh lupa kuman}. ~ Banyak kuman tidak tahan suhu tinggi. ~ Demam juga mempercepat kerja sel imun.
+Kekebalan kelompok (herd immunity) tercapai jika {sebagian besar orang sudah kebal|semua orang sakit bersamaan|hanya dokter yang divaksin|virus bermutasi}. ~ Kuman sulit menemukan orang yang bisa ditulari. ~ Penularan terhenti karena banyak orang kebal.
+Kakimu tertusuk paku berkarat dan dokter menyuntikkan serum antitetanus. ~ Suntikan itu bekerja karena berisi {antibodi|bakteri hidup|gula|hormon}. ~ Serum memberi perlindungan segera. ~ Serum berisi antibodi yang langsung menetralkan racun tetanus.
+@ Urutkan proses fagositosis. ~ Fagosit mendekati kuman >> Kuman menempel pada fagosit >> Kuman ditelan >> Kuman dicerna enzim lisosom >> Sisa pencernaan dikeluarkan ~ Kuman dicerna setelah apa? ~ Pendekatan, penempelan, penelanan, pencernaan, lalu pengeluaran.
+@ Urutkan lapis pertahanan tubuh dari yang paling luar. ~ Kulit dan lendir >> Peradangan dan fagositosis >> Limfosit dan antibodi ~ Mana yang bekerja khusus untuk satu jenis kuman? ~ Fisik dan kimia di luar, lalu nonspesifik di dalam, terakhir spesifik.
+Baca catatan tentang air mata. || Air mata mengandung enzim {lisozim|pepsin|tripsin|lipase} yang merusak bakteri. || Karena itu mata tidak mudah terinfeksi. ~ Enzim ini juga ada di air liur. ~ Lisozim merusak dinding sel bakteri.
+# ch-biologi-11-6
+Bagian neuron yang menerima rangsang adalah {dendrit|akson|selubung mielin|sinapsis}. ~ Bentuknya cabang-cabang pendek. ~ Dendrit menerima, akson meneruskan impuls.
+Bagian neuron yang meneruskan impuls ke sel lain adalah {akson|dendrit|badan sel|inti}. ~ Bentuknya panjang seperti kabel. ~ Akson (neurit) membawa impuls menjauhi badan sel.
+Selubung mielin berfungsi {mempercepat hantaran impuls|membuat hormon|menerima cahaya|menyimpan glukosa}. ~ Seperti pembungkus kabel. ~ Mielin mengisolasi akson sehingga impuls melompat dan lebih cepat.
+Celah antara dua neuron disebut {sinapsis|nefron|alveolus|sarkomer}. ~ Impuls dibawa zat kimia di celah ini. ~ Neurotransmiter menyeberangi sinapsis.
+Zat yang meneruskan impuls di sinapsis disebut {neurotransmiter|enzim|antibodi|hemoglobin}. ~ Contohnya asetilkolin. ~ Neurotransmiter dilepas ujung akson dan diterima dendrit berikutnya.
+Kelenjar pemimpin yang mengatur banyak kelenjar lain adalah {hipofisis|tiroid|pankreas|timus}. ~ Letaknya di dasar otak. ~ Hipofisis disebut master of glands.
+Hormon pertumbuhan dihasilkan oleh {hipofisis|tiroid|adrenal|ovarium}. ~ Kelebihannya menyebabkan gigantisme. ~ Hipofisis depan menghasilkan somatotropin.
+Hormon tiroksin mengatur {metabolisme tubuh|kadar gula darah|warna kulit|siklus haid}. ~ Dihasilkan kelenjar gondok. ~ Tiroksin mempercepat metabolisme dan memerlukan yodium.
+Gondok karena pembesaran kelenjar tiroid disebabkan kekurangan {yodium|besi|kalsium|vitamin C}. ~ Garam dapur kita ditambah zat ini. ~ Yodium diperlukan untuk membuat tiroksin.
+Hormon glukagon berfungsi {menaikkan kadar gula darah|menurunkan kadar gula darah|mempercepat haid|membekukan darah}. ~ Kerjanya berlawanan dengan insulin. ~ Glukagon mengubah glikogen menjadi glukosa.
+Saraf simpatik menyebabkan denyut jantung {lebih cepat|lebih lambat|berhenti|tetap}. ~ Bekerja saat kita tegang. ~ Simpatik mempercepat jantung, parasimpatik memperlambat.
+Saraf parasimpatik membuat pupil {mengecil|membesar|menghilang|berubah warna}. ~ Bekerja saat tubuh santai. ~ Parasimpatik mengecilkan pupil, simpatik memperlebar.
+Rabun jauh (miopi) terjadi karena bayangan jatuh {di depan retina|di belakang retina|tepat di retina|di kornea}. ~ Bola matanya terlalu panjang. ~ Miopi dibantu lensa cekung agar bayangan jatuh di retina.
+Rabun dekat (hipermetropi) dibantu dengan lensa {cembung|cekung|datar|silinder}. ~ Bayangannya jatuh di belakang retina. ~ Lensa cembung mengumpulkan cahaya sehingga bayangan maju ke retina.
+Reseptor bunyi terdapat di {koklea|gendang telinga|tulang martil|daun telinga}. ~ Nama lainnya rumah siput. ~ Koklea berisi sel rambut yang mengubah getaran menjadi impuls.
+Alat keseimbangan tubuh terdapat di {telinga dalam|mata|hidung|kulit}. ~ Bentuknya tiga saluran setengah lingkaran. ~ Saluran setengah lingkaran mendeteksi gerak kepala.
+Narkotika jenis stimulan contohnya {kokain|morfin|heroin|obat tidur}. ~ Stimulan membuat kerja saraf lebih cepat. ~ Kokain merangsang saraf pusat, morfin dan heroin menekannya.
+@ Urutkan jalannya impuls pada gerak sadar. ~ Reseptor >> Neuron sensorik >> Otak >> Neuron motorik >> Efektor ~ Gerak sadar diolah di mana? ~ Reseptor, sensorik, otak, motorik, lalu otot.
+@ Urutkan jalan cahaya di mata. ~ Kornea >> Pupil >> Lensa >> Vitreous humor >> Retina ~ Bagian terdepan mata yang bening apa? ~ Cahaya masuk lewat kornea, pupil, lensa, badan bening, lalu retina.
+Baca catatan tentang kelenjar adrenal. || Kelenjar adrenal terletak di atas {ginjal|hati|lambung|jantung}. || Kelenjar ini menghasilkan hormon adrenalin. ~ Nama lainnya anak ginjal. ~ Adrenal atau suprarenal berada di atas ginjal.
+# ch-biologi-11-7
+Sperma dibentuk di dalam {testis|prostat|uretra|epididimis}. ~ Epididimis tempat pematangan sperma. ~ Sperma dibentuk di tubulus seminiferus testis.
+Tempat pematangan dan penyimpanan sementara sperma adalah {epididimis|testis|vas deferens|uretra}. ~ Letaknya di atas testis. ~ Sperma belajar bergerak di epididimis.
+Spermatogenesis dari satu spermatosit primer menghasilkan {4 sperma|1 sperma|2 sperma|8 sperma}. ~ Meiosis menghasilkan berapa sel? ~ Satu spermatosit menghasilkan empat sperma yang berfungsi.
+Oogenesis dari satu oosit primer menghasilkan {1 ovum|4 ovum|2 ovum|8 ovum}. ~ Sisanya menjadi badan polar. ~ Satu ovum fungsional dan tiga badan polar.
+Hormon yang memicu ovulasi adalah {LH|FSH|estrogen saja|testosteron}. ~ Kadarnya melonjak di tengah siklus. ~ Lonjakan LH menyebabkan sel telur dilepas dari folikel.
+Hormon yang mempertahankan dinding rahim selama kehamilan adalah {progesteron|testosteron|insulin|adrenalin}. ~ Dihasilkan korpus luteum. ~ Progesteron menebalkan dan menjaga dinding rahim.
+Embrio menempel pada dinding rahim disebut {implantasi|ovulasi|fertilisasi|menstruasi}. ~ Terjadi sekitar satu minggu setelah pembuahan. ~ Implantasi (nidasi) adalah menempelnya blastosis di endometrium.
+Tes kehamilan mendeteksi hormon {hCG|FSH|testosteron|insulin} dalam urine. ~ Hormon ini dihasilkan plasenta. ~ hCG diproduksi setelah embrio menempel.
+Fungsi air ketuban adalah {melindungi janin dari benturan|memberi makan janin|menghasilkan darah|membentuk tulang}. ~ Janin mengapung di dalamnya. ~ Air ketuban menahan guncangan dan menjaga suhu janin.
+Selama hamil, ibu dilarang merokok karena dapat menyebabkan {berat bayi lahir rendah|bayi lahir lebih cepat pintar|bayi kelebihan oksigen|air ketuban bertambah}. ~ Asap rokok mengurangi oksigen ke janin. ~ CO dan nikotin mengurangi aliran darah dan oksigen ke janin.
+Penyakit menular seksual sifilis disebabkan oleh {bakteri Treponema pallidum|virus HIV|jamur Candida|protozoa}. ~ Penyakit ini juga disebut raja singa. ~ Sifilis disebabkan bakteri dan diobati dengan antibiotik.
+Kondom mencegah kehamilan dengan cara {menghalangi sperma bertemu sel telur|menghentikan ovulasi|mematikan sel telur|menebalkan rahim}. ~ Kontrasepsi ini juga menurunkan risiko penularan penyakit. ~ Kondom adalah penghalang fisik.
+Pil KB mencegah kehamilan dengan {mencegah ovulasi|membunuh sperma|menutup vagina|memotong saluran telur}. ~ Pil berisi hormon. ~ Hormon dalam pil menekan FSH dan LH sehingga ovulasi tidak terjadi.
+ASI yang keluar pertama kali dan kaya antibodi disebut {kolostrum|plasma|limfa|serum}. ~ Warnanya kekuningan. ~ Kolostrum memberi perlindungan pertama bagi bayi.
+Vas deferens berfungsi {menyalurkan sperma dari epididimis|membentuk sperma|menghasilkan testosteron|menampung urine}. ~ Saluran ini dipotong pada vasektomi. ~ Vas deferens membawa sperma menuju uretra.
+Seorang perempuan mempunyai siklus haid 28 hari. ~ Masa suburnya sekitar hari ke-{14|1|28|3} dihitung dari hari pertama haid. ~ Ovulasi terjadi sekitar 14 hari sebelum haid berikutnya. ~ 28 - 14 = hari ke-14.
+Alat reproduksi laki-laki yang juga menjadi saluran urine adalah {uretra|vas deferens|epididimis|testis}. ~ Saluran ini berakhir di luar tubuh. ~ Uretra dilewati urine dan semen, tetapi tidak bersamaan.
+@ Urutkan perjalanan sperma. ~ Testis >> Epididimis >> Vas deferens >> Uretra ~ Setelah dibentuk, sperma dimatangkan di mana? ~ Testis, epididimis, vas deferens, uretra.
+@ Urutkan siklus menstruasi. ~ Fase menstruasi >> Fase praovulasi (folikel) >> Ovulasi >> Fase pascaovulasi (luteal) ~ Hari pertama siklus ditandai apa? ~ Siklus dihitung dari hari pertama haid, lalu folikel matang, ovulasi, dan fase luteal.
+Baca catatan tentang fertilisasi. || Sel telur yang sudah dibuahi disebut {zigot|gamet|folikel|korpus luteum}. || Zigot membelah sambil bergerak menuju rahim. ~ Hasil gabungan sperma dan ovum. ~ Zigot punya 46 kromosom, 23 dari ayah dan 23 dari ibu.
+# ch-biologi-11-8
+Pertumbuhan dapat diukur dengan {angka|perasaan|pendapat|warna}. ~ Contohnya tinggi dan berat badan. ~ Pertumbuhan bersifat kuantitatif, perkembangan kualitatif.
+Alat untuk mengukur kecepatan pertumbuhan tanaman adalah {auksanometer|termometer|barometer|higrometer}. ~ Namanya mirip hormon auksin. ~ Auksanometer mengukur pertambahan panjang batang.
+Hormon yang memecah dormansi biji dan memanjangkan batang adalah {giberelin|asam absisat|etilen|sitokinin}. ~ Hormon ini ditemukan pada padi yang tumbuh terlalu tinggi. ~ Giberelin merangsang perkecambahan dan pemanjangan batang.
+Hormon yang merangsang pembelahan sel tumbuhan adalah {sitokinin|asam absisat|etilen|asam traumalin}. ~ "Sitokinesis" berarti pembelahan sel. ~ Sitokinin memacu pembelahan sel dan menunda penuaan daun.
+Hormon yang menghambat pertumbuhan dan menutup stomata saat kering adalah {asam absisat|auksin|giberelin|sitokinin}. ~ Hormon ini membantu tumbuhan bertahan saat kekurangan air. ~ Asam absisat (ABA) menutup stomata sehingga air tidak banyak menguap.
+Hormon yang membantu menutup luka pada tumbuhan adalah {asam traumalin|etilen|auksin|giberelin}. ~ "Trauma" berarti luka. ~ Asam traumalin merangsang pembentukan kalus di luka.
+Pertumbuhan yang menambah panjang akar dan batang disebut pertumbuhan {primer|sekunder|tersier|melintang}. ~ Terjadi di ujung akar dan batang. ~ Meristem apikal menyebabkan pertumbuhan primer.
+Dominansi apikal terjadi karena auksin di pucuk {menghambat tumbuhnya tunas samping|mempercepat tunas samping|mematikan akar|menghasilkan bunga}. ~ Apa yang terjadi kalau pucuknya dipangkas? ~ Memangkas pucuk mengurangi auksin sehingga cabang samping tumbuh.
+Tahap perkembangan embrio setelah morula adalah {blastula|gastrula|organogenesis|janin}. ~ Tahap ini berbentuk bola berongga. ~ Urutannya zigot, morula, blastula, gastrula, organogenesis.
+Lapisan embrio yang menjadi kulit dan sistem saraf adalah {ektoderm|mesoderm|endoderm|epidermis}. ~ "Ekto" berarti luar. ~ Ektoderm: kulit dan saraf. Mesoderm: otot dan tulang. Endoderm: saluran cerna.
+Lapisan embrio yang menjadi otot dan tulang adalah {mesoderm|ektoderm|endoderm|kutikula}. ~ "Meso" berarti tengah. ~ Mesoderm membentuk otot, rangka, jantung, dan ginjal.
+Metamorfosis katak termasuk metamorfosis {sempurna|tidak sempurna|tanpa berudu|sebagian}. ~ Berudu sangat berbeda dari katak dewasa. ~ Bentuk dan alat pernapasannya berubah total.
+Stunting pada anak adalah {tinggi badan kurang karena kekurangan gizi lama|berat badan berlebih|gangguan penglihatan|gigi berlubang}. ~ Terjadi terutama pada 1.000 hari pertama kehidupan. ~ Kekurangan gizi kronis membuat anak pendek untuk usianya.
+Tahap remaja ditandai dengan {pubertas|menopause|gigi susu tumbuh|belajar berjalan}. ~ Hormon seks mulai aktif. ~ Pubertas menandai organ reproduksi mulai berfungsi.
+Tumbuhan kacang di tempat gelap tumbuh lebih tinggi karena {auksin tidak dirusak cahaya|tanahnya lebih subur|airnya lebih banyak|cahayanya kuat}. ~ Hormon ini rusak oleh cahaya. ~ Auksin bekerja penuh di tempat gelap, batang memanjang cepat (etiolasi).
+Dalam percobaan pengaruh cahaya terhadap pertumbuhan, biji yang dipakai harus sejenis. ~ Alasannya supaya {hanya cahaya yang berbeda|hasilnya lebih banyak|bijinya lebih murah|semua biji mati}. ~ Hanya satu hal yang boleh diubah. ~ Faktor lain dibuat sama (variabel kontrol) agar percobaan adil.
+Hewan yang mengalami metamorfosis sempurna adalah {nyamuk|belalang|kecoak|jangkrik}. ~ Mana yang punya tahap pupa? ~ Nyamuk: telur, jentik, pupa, dewasa.
+@ Urutkan perkembangan embrio hewan. ~ Zigot >> Morula >> Blastula >> Gastrula >> Organogenesis ~ Organ dibentuk paling akhir. ~ Pembelahan, bola padat, bola berongga, tiga lapisan, lalu organ.
+@ Urutkan metamorfosis katak. ~ Telur >> Berudu dengan insang >> Berudu berkaki belakang >> Katak berekor >> Katak dewasa ~ Ekor hilang sebelum atau sesudah kaki tumbuh? ~ Berudu tumbuh kaki, ekornya menyusut, lalu menjadi katak dewasa.
+Baca catatan tentang fotoperiodisme. || Tumbuhan hari pendek berbunga jika malamnya {panjang|pendek|terang|hujan}. || Contohnya krisan dan kedelai. ~ Hari pendek berarti siangnya bagaimana? ~ Siang yang pendek berarti malam yang panjang.
+# ch-biologi-12-1
+Enzim tersusun terutama dari {protein|lemak|karbohidrat|mineral}. ~ Karena itu enzim rusak oleh panas. ~ Bagian utama enzim (apoenzim) adalah protein.
+Bagian enzim tempat substrat menempel disebut {sisi aktif|kofaktor|produk|inhibitor}. ~ Seperti lubang kunci. ~ Bentuk sisi aktif cocok dengan substratnya.
+Enzim mempercepat reaksi dengan {menurunkan energi aktivasi|menaikkan energi aktivasi|menaikkan suhu|menambah substrat}. ~ Enzim adalah biokatalis. ~ Energi yang dibutuhkan untuk memulai reaksi menjadi lebih kecil.
+Pada suhu 90 °C, kebanyakan enzim manusia {rusak (denaturasi)|bekerja paling baik|menjadi dua kali|berubah menjadi lemak}. ~ Suhu terbaiknya sekitar 37 °C. ~ Panas mengubah bentuk protein sehingga sisi aktifnya rusak.
+Zat yang menghambat kerja enzim disebut {inhibitor|aktivator|substrat|koenzim}. ~ "Inhibit" berarti menghambat. ~ Inhibitor kompetitif bersaing dengan substrat di sisi aktif.
+Katabolisme adalah proses {penguraian zat kompleks dan melepas energi|penyusunan zat kompleks|penyerapan cahaya|pembentukan protein}. ~ Contohnya respirasi. ~ Katabolisme memecah zat, anabolisme menyusun zat.
+Fotosintesis termasuk {anabolisme|katabolisme|fermentasi|respirasi}. ~ Zat sederhana disusun menjadi glukosa. ~ Anabolisme menyusun zat kompleks dengan memakai energi.
+Glikolisis terjadi di {sitoplasma|mitokondria|kloroplas|inti sel}. ~ Tahap ini tidak memerlukan oksigen. ~ Glikolisis di sitoplasma, siklus Krebs di matriks mitokondria.
+Hasil glikolisis satu glukosa adalah {2 asam piruvat, 2 ATP, dan 2 NADH|1 asam piruvat dan 36 ATP|2 asetil-KoA dan 4 CO₂|6 CO₂ dan 6 H₂O}. ~ Glukosa (6C) dipecah menjadi dua molekul 3C. ~ Glikolisis bersih menghasilkan 2 ATP.
+Siklus Krebs terjadi di {matriks mitokondria|sitoplasma|membran sel|ribosom}. ~ Tahap ini menghasilkan CO₂. ~ Asetil-KoA diolah di matriks mitokondria.
+Transpor elektron terjadi di {membran dalam mitokondria|sitoplasma|matriks mitokondria|inti sel}. ~ Membran ini berlipat-lipat (krista). ~ Tahap ini menghasilkan ATP paling banyak.
+Reaksi terang fotosintesis menghasilkan {ATP, NADPH, dan O₂|glukosa dan CO₂|asam piruvat|alkohol}. ~ Air dipecah oleh cahaya (fotolisis). ~ Reaksi terang di grana menghasilkan energi untuk reaksi gelap.
+Reaksi gelap (siklus Calvin) terjadi di {stroma|grana|matriks|sitoplasma}. ~ Stroma adalah cairan di dalam kloroplas. ~ CO₂ diikat menjadi glukosa di stroma.
+Oksigen dari fotosintesis berasal dari pemecahan {air|karbon dioksida|glukosa|klorofil}. ~ Prosesnya disebut fotolisis. ~ Air dipecah menjadi H⁺, elektron, dan O₂.
+Fermentasi alkohol oleh ragi menghasilkan etanol dan {CO₂|O₂|asam laktat|N₂}. ~ Gas ini membuat roti mengembang. ~ Piruvat menjadi etanol dan CO₂.
+Otot yang pegal setelah berlari cepat terjadi karena penumpukan {asam laktat|glukosa|oksigen|klorofil}. ~ Otot kekurangan oksigen. ~ Tanpa oksigen, otot melakukan fermentasi asam laktat.
+Enzim katalase mengubah H₂O₂ menjadi {air dan oksigen|air dan hidrogen|glukosa|asam laktat}. ~ Gelembung muncul saat H₂O₂ diteteskan ke luka. ~ Katalase memecah H₂O₂ yang beracun menjadi H₂O dan O₂.
+@ Urutkan tahap respirasi aerob. ~ Glikolisis >> Dekarboksilasi oksidatif >> Siklus Krebs >> Transpor elektron ~ Tahap mana yang menghasilkan ATP paling banyak dan paling akhir? ~ Glikolisis di sitoplasma, lalu tiga tahap berikutnya di mitokondria.
+@ Urutkan fotosintesis. ~ Klorofil menangkap cahaya >> Air dipecah menjadi O₂ dan H⁺ >> ATP dan NADPH terbentuk >> CO₂ diikat di siklus Calvin >> Glukosa terbentuk ~ Reaksi gelap memakai hasil reaksi terang. ~ Reaksi terang dulu, lalu siklus Calvin menghasilkan glukosa.
+Baca catatan tentang enzim. || Kerja enzim bersifat khas, artinya {satu enzim untuk satu jenis substrat|semua enzim untuk semua substrat|enzim habis setelah bekerja|enzim hanya bekerja di darah}. || Contohnya amilase hanya bekerja pada amilum. ~ Bandingkan dengan kunci dan gembok. ~ Bentuk sisi aktif hanya cocok untuk substrat tertentu.
+# ch-biologi-12-2
+Basa nitrogen yang hanya terdapat pada RNA adalah {urasil|timin|adenin|guanin}. ~ Basa ini menggantikan timin. ~ DNA: A, T, G, C. RNA: A, U, G, C.
+Pada DNA, adenin berpasangan dengan {timin|guanin|sitosin|urasil}. ~ Guanin berpasangan dengan sitosin. ~ A dengan T (2 ikatan hidrogen), G dengan C (3 ikatan hidrogen).
+Proses penyalinan DNA menjadi mRNA disebut {transkripsi|translasi|replikasi|mutasi}. ~ Terjadi di inti sel. ~ Transkripsi: DNA ke RNA. Translasi: RNA ke protein.
+Translasi berlangsung di {ribosom|inti sel|mitokondria|membran sel}. ~ Kodon mRNA diterjemahkan menjadi asam amino. ~ Ribosom merangkai asam amino sesuai kodon.
+Satu kodon terdiri dari {3|1|2|4} basa nitrogen. ~ Contohnya AUG. ~ Tiga basa mRNA mengode satu asam amino.
+Kodon start yang memulai translasi adalah {AUG|UAA|UAG|UGA}. ~ Tiga kodon lainnya adalah kodon stop. ~ AUG mengode metionin dan memulai translasi.
+Alel ganda pada golongan darah manusia terdiri dari {IA, IB, dan i|A dan B saja|X dan Y|M dan N}. ~ Golongan O punya genotipe ii. ~ Tiga alel menghasilkan empat golongan darah.
+Ayah bergolongan darah O dan ibu AB. ~ Golongan darah anaknya yang mungkin adalah {A atau B|O atau AB|O saja|AB saja}. ~ Ayah ii hanya memberi alel i. ~ Anak mendapat i dari ayah dan IA atau IB dari ibu.
+Mutasi pada satu basa DNA disebut mutasi {gen|kromosom|aneuploidi|poliploidi}. ~ Contohnya penyakit sel sabit. ~ Mutasi gen (titik) mengubah satu basa saja.
+Sindrom Down terjadi karena kelebihan kromosom nomor {21|13|18|X}. ~ Disebut juga trisomi. ~ Penderitanya punya 47 kromosom.
+# ch-biologi-12-3
+Teori evolusi melalui seleksi alam dikemukakan oleh {Charles Darwin|Lamarck|Mendel|Linnaeus}. ~ Ia mengamati burung finch di Galapagos. ~ Darwin menulis The Origin of Species pada 1859.
+Menurut Lamarck, leher jerapah panjang karena {sering diregangkan dan diwariskan|seleksi alam|mutasi buatan|rekayasa gen}. ~ Ini teori use and disuse. ~ Lamarck: organ yang sering dipakai berkembang dan diwariskan. Teori ini tidak terbukti.
+Menurut Darwin, jerapah berleher pendek punah karena {kalah mendapat makanan|dimakan manusia|lehernya dipotong|berubah menjadi zebra}. ~ Daun di pohon tinggi hanya terjangkau siapa? ~ Yang berleher panjang lebih mampu bertahan dan berkembang biak.
+Organ yang asalnya sama tetapi fungsinya berbeda disebut {homolog|analog|vestigial|identik}. ~ Contohnya tangan manusia dan sayap kelelawar. ~ Homologi menunjukkan nenek moyang bersama.
+Organ yang fungsinya sama tetapi asalnya berbeda disebut {analog|homolog|vestigial|embrionik}. ~ Contohnya sayap burung dan sayap serangga. ~ Analogi terjadi karena lingkungan yang mirip.
+Tulang ekor dan usus buntu manusia termasuk organ {vestigial|analog|reproduksi|aktif}. ~ Organ ini sudah tidak berfungsi seperti semula. ~ Organ sisa menjadi petunjuk evolusi.
+Bukti evolusi berupa sisa makhluk hidup dalam batuan disebut {fosil|mutasi|klon|spora}. ~ Contohnya fosil kuda purba. ~ Fosil menunjukkan perubahan bentuk dari waktu ke waktu.
+Seleksi alam pada ngengat Biston betularia di Inggris terjadi karena {batang pohon menghitam oleh jelaga|ngengatnya berganti makanan|suhu turun|hutan ditebang}. ~ Ngengat cerah mudah terlihat burung. ~ Saat revolusi industri, ngengat gelap lebih mudah bertahan.
+Terbentuknya spesies baru disebut {spesiasi|mutasi|adaptasi|migrasi}. ~ Terjadi karena isolasi yang lama. ~ Populasi terpisah lama tidak bisa kawin lagi dan menjadi spesies berbeda.
+Frekuensi gen suatu populasi tetap jika tidak ada mutasi, seleksi, dan migrasi. Ini hukum {Hardy-Weinberg|Mendel I|Lamarck|Oparin}. ~ Rumusnya p² + 2pq + q² = 1. ~ Hukum Hardy-Weinberg menggambarkan populasi yang tidak berevolusi.
+Dalam populasi, frekuensi alel a adalah 0,4. ~ Frekuensi genotipe aa menurut Hardy-Weinberg adalah {0,16|0,4|0,8|0,48}. ~ aa = q × q. ~ q² = 0,4 × 0,4 = 0,16.
+Dalam populasi, frekuensi alel A adalah 0,7. ~ Frekuensi alel a adalah {0,3|0,49|0,7|0,09}. ~ p + q = 1. ~ 1 - 0,7 = 0,3.
+Percobaan Urey dan Miller menunjukkan bahwa {asam amino bisa terbentuk dari gas purba|sel bisa muncul dari daging busuk|DNA berasal dari luar angkasa|bakteri tidak bisa hidup}. ~ Mereka memberi loncatan listrik pada campuran gas. ~ Percobaan itu mendukung teori evolusi kimia.
+Louis Pasteur membuktikan bahwa {makhluk hidup berasal dari makhluk hidup|makhluk hidup muncul dari benda mati|semua makhluk berasal dari air|kuman muncul dari udara kosong}. ~ Ia memakai labu leher angsa. ~ Percobaannya menggugurkan teori abiogenesis.
+Adaptasi berupa bentuk paruh burung yang berbeda termasuk adaptasi {morfologi|fisiologi|tingkah laku|kimia}. ~ Yang berbeda adalah bentuk tubuhnya. ~ Morfologi: bentuk. Fisiologi: kerja organ. Tingkah laku: perilaku.
+Bakteri menjadi kebal antibiotik karena {bakteri yang tahan bertahan dan berkembang biak|semua bakteri belajar melawan|antibiotik menjadi makanan|bakteri berubah menjadi virus}. ~ Ini contoh seleksi alam yang cepat. ~ Bakteri yang punya gen tahan tidak mati dan mewariskan gennya.
+Dua populasi burung terpisah oleh laut selama ribuan tahun. ~ Peristiwa itu disebut isolasi {geografi|makanan|suhu|warna}. ~ Penghalangnya berupa apa? ~ Isolasi geografi memisahkan populasi sehingga tidak bisa saling kawin.
+@ Urutkan proses seleksi alam. ~ Ada variasi dalam populasi >> Lingkungan berubah >> Individu yang cocok bertahan hidup >> Individu itu berkembang biak >> Ciri yang cocok makin banyak ~ Seleksi hanya terjadi kalau sudah ada variasi. ~ Variasi ada lebih dulu, lalu lingkungan menyeleksi.
+@ Urutkan teori evolusi kimia sampai sel pertama. ~ Gas purba di atmosfer >> Senyawa organik sederhana terbentuk >> Senyawa berkumpul di lautan >> Protobion terbentuk >> Sel pertama muncul ~ Sel muncul setelah ada senyawa organik. ~ Gas menjadi senyawa organik, lalu sup purba, protobion, dan sel.
+Baca catatan tentang embriologi. || Embrio ikan, ayam, dan manusia pada tahap awal {mirip satu sama lain|sangat berbeda|tidak punya sel|sudah punya rambut}. || Kemiripan ini menjadi petunjuk adanya nenek moyang bersama. ~ Pada tahap awal, semuanya punya celah insang. ~ Kemiripan embrio adalah salah satu petunjuk evolusi.
+# ch-biologi-12-4
+Teknik memperbanyak DNA dalam tabung disebut {PCR|kloning domba|fermentasi|hibridoma}. ~ Dipakai pada tes COVID-19. ~ PCR menyalin potongan DNA berjuta kali.
+DNA rekombinan adalah {gabungan DNA dari dua sumber berbeda|DNA yang rusak|DNA tanpa gen|RNA yang dikeringkan}. ~ "Re-kombinasi" berarti penggabungan kembali. ~ Gen yang diinginkan disambungkan ke DNA pembawa.
+Antibodi monoklonal dibuat dengan teknik {hibridoma|kultur jaringan|kloning embrio|stek}. ~ Dua sel digabungkan: sel B dan sel kanker. ~ Sel hibridoma hidup lama dan menghasilkan satu jenis antibodi.
+Teknologi bayi tabung mempertemukan sperma dan ovum di {luar tubuh|dalam lambung|tuba falopi|ovarium}. ~ Istilahnya in vitro. ~ Pembuahan dilakukan di cawan, lalu embrionya ditanam di rahim.
+Tanaman kapas Bt tahan ulat karena disisipi gen dari {bakteri Bacillus thuringiensis|ulat|virus flu|jamur tempe}. ~ Bt adalah singkatan nama bakterinya. ~ Gen itu menghasilkan protein yang beracun bagi ulat.
+Terapi gen bertujuan {mengganti gen yang rusak dengan gen normal|menambah berat badan|mengubah warna rambut saja|membuat vitamin}. ~ Untuk penyakit keturunan. ~ Gen normal dimasukkan ke sel pasien.
+Uji DNA dipakai polisi untuk {mengenali pelaku kejahatan|mengukur kecepatan|menentukan suhu|membuat sidik jari palsu}. ~ DNA setiap orang berbeda, kecuali kembar identik. ~ Pola DNA dari rambut atau darah bisa dicocokkan.
+Teknik memisahkan potongan DNA menurut ukurannya memakai listrik adalah {elektroforesis gel|PCR|sentrifugasi|distilasi}. ~ DNA bermuatan negatif bergerak ke kutub positif. ~ Potongan kecil bergerak lebih jauh di dalam gel.
+Biofuel generasi kedua dibuat dari {limbah pertanian|minyak bumi|batu bara|gas alam}. ~ Bukan dari bahan pangan. ~ Jerami dan tongkol jagung diolah menjadi bahan bakar.
+Sel punca (stem cell) istimewa karena {dapat berubah menjadi berbagai jenis sel|tidak bisa membelah|selalu bersifat kanker|hanya ada pada tumbuhan}. ~ Dipakai untuk memperbaiki jaringan rusak. ~ Sel punca bisa membelah dan berkembang menjadi sel lain.
+Keberatan terhadap tanaman transgenik antara lain {bisa menyebarkan gen ke tanaman liar|selalu beracun|tidak bisa tumbuh|tidak menghasilkan panen}. ~ Serbuk sarinya terbawa angin. ~ Penyebaran gen bisa mengganggu keseimbangan ekosistem.
+Plastik biodegradable bisa dibuat dari bahan yang dihasilkan {bakteri|batu|logam|kaca}. ~ Namanya PHA atau bioplastik. ~ Beberapa bakteri menyimpan energi dalam bentuk polimer yang mirip plastik.
+Vaksin mRNA bekerja dengan memberi tubuh {perintah membuat protein virus|virus hidup utuh|antibodi jadi|antibiotik}. ~ Sel tubuh yang membuat proteinnya. ~ Protein itu dikenali sistem imun sehingga antibodi terbentuk.
+Tanaman hasil kultur jaringan punya sifat {sama dengan induknya|berbeda dari induknya|selalu lebih kecil|tidak bisa berbunga}. ~ Tidak ada penggabungan sel kelamin. ~ Semua sel berasal dari satu induk sehingga gennya sama.
+Pada kloning Dolly, inti sel diambil dari {sel kelenjar susu domba dewasa|sel sperma|sel telur yang dibuahi|sel bakteri}. ~ Inti itu dimasukkan ke sel telur tanpa inti. ~ Dolly identik dengan domba pemberi inti sel.
+Seorang peneliti ingin membuat bakteri penghasil hormon manusia. ~ Alat yang dipakai memotong gen hormon itu adalah enzim {restriksi|ligase|amilase|katalase}. ~ Enzim lain dipakai untuk menyambungkannya. ~ Enzim restriksi memotong DNA pada urutan khusus.
+Urutan kerja mesin PCR adalah denaturasi, {annealing, lalu ekstensi|ekstensi, lalu annealing|transkripsi, lalu translasi|fermentasi, lalu ekstensi}. ~ Primer harus menempel dulu sebelum DNA diperpanjang. ~ DNA dipisah, primer menempel, lalu untai baru dibentuk.
+@ Urutkan pembuatan tanaman transgenik. ~ Mengambil gen yang diinginkan >> Menyambung gen ke plasmid >> Memasukkan plasmid ke sel tanaman >> Menumbuhkan sel lewat kultur jaringan >> Menguji sifat tanaman baru ~ Plasmid masuk ke sel sebelum atau sesudah gennya disambung? ~ Ambil gen, sambung, masukkan ke sel, tumbuhkan, lalu uji.
+@ Urutkan proses bayi tabung. ~ Mengambil sel telur >> Mempertemukan sel telur dan sperma di cawan >> Embrio berkembang beberapa hari >> Embrio ditanam di rahim ~ Embrio ditanam setelah berkembang. ~ Ambil ovum, pembuahan di luar tubuh, embrio berkembang, lalu ditanam.
+Baca catatan tentang Agrobacterium. || Agrobacterium tumefaciens dipakai untuk {memasukkan gen ke sel tumbuhan|mencerna makanan|membuat keju|membunuh virus}. || Bakteri ini punya plasmid Ti yang bisa bergabung dengan DNA tumbuhan. ~ Bakteri ini berperan sebagai kendaraan gen. ~ Plasmid Ti membawa gen asing ke dalam sel tumbuhan.

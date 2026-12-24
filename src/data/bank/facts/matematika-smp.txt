@@ -1,0 +1,79 @@
+# ch-matematika-7-1
+Bilangan -8 {lebih kecil|lebih besar|lebih positif|dua kali lebih besar} dari -3. ~ Di garis bilangan, -8 ada di sebelah kiri atau kanan -3? ~ -8 terletak di kiri -3, jadi nilainya lebih kecil.
+Hasil kali bilangan positif dan bilangan negatif selalu {negatif|positif|nol|ganjil}. ~ Coba dengan contoh 3 × (-2). ~ 3 × (-2) = -2 - 2 - 2 = -6, jadi hasilnya negatif.
+Lawan dari bilangan -15 adalah {15|-15|1/15|0}. ~ Bilangan apa yang jika ditambah -15 hasilnya nol? ~ -15 + 15 = 0, jadi lawan -15 adalah 15.
+# ch-matematika-7-2
+Pecahan {3/4|4/3|7/4|9/4} nilainya kurang dari 1. ~ Bandingkan pembilang dan penyebutnya. ~ Pecahan kurang dari 1 jika pembilangnya lebih kecil daripada penyebutnya.
+Bilangan 0,5 sama nilainya dengan {1/2|1/5|5/100|5/1}. ~ Satu angka di belakang koma artinya per sepuluh. ~ 0,5 = 5/10 = 1/2.
+Bilangan 0,7 {lebih besar|lebih kecil|sama besar|sepuluh kali} dari 0,65. ~ Tulis 0,7 sebagai 0,70, lalu bandingkan. ~ 0,70 lebih besar dari 0,65. Banyaknya angka di belakang koma tidak menentukan besar bilangan.
+Hasil 1/2 × 1/3 adalah {1/6|2/5|1/5|3/2}. ~ Pada perkalian, pembilang dikali pembilang dan penyebut dikali penyebut. ~ 1 × 1 = 1 dan 2 × 3 = 6, jadi hasilnya 1/6.
+Bilangan 25% sama dengan pecahan {1/4|1/25|2/5|1/2}. ~ Persen artinya per seratus. Sederhanakan 25/100. ~ 25/100 dibagi 25 atas dan bawah menjadi 1/4.
+# ch-matematika-7-3
+Rasio 2 : 3 sama dengan rasio {4 : 6|3 : 2|4 : 5|6 : 4}. ~ Kalikan kedua bilangan dengan angka yang sama. ~ 2 × 2 = 4 dan 3 × 2 = 6, jadi 2 : 3 = 4 : 6.
+Makin cepat kendaraan melaju, makin singkat waktu tempuhnya. Ini contoh perbandingan {berbalik nilai|senilai|bertingkat|tetap}. ~ Saat yang satu naik, yang lain naik atau turun? ~ Satu besaran naik dan yang lain turun, jadi perbandingannya berbalik nilai.
+# ch-matematika-7-4
+Pada bentuk 5x + 8, angka 8 disebut {konstanta|koefisien|variabel|faktor}. ~ Angka 8 berdiri sendiri tanpa huruf. ~ Bilangan tanpa variabel disebut konstanta. Koefisiennya 5.
+Pada bentuk 7y, bilangan 7 disebut {koefisien|konstanta|variabel|pangkat}. ~ Angka 7 menempel di depan huruf y. ~ Bilangan yang mengalikan variabel disebut koefisien.
+Suku 3a dan {5a|5b|3a²|3ab} adalah suku sejenis. ~ Suku sejenis punya variabel dan pangkat yang sama. ~ 3a dan 5a sama-sama bervariabel a berpangkat 1.
+Kalimat "umur Ayah 4 tahun lebih tua dari 3 kali umur Dito (d)" ditulis {3d + 4|4d + 3|3(d + 4)|3d - 4}. ~ Kalikan dulu umur Dito, lalu lebih tua berarti ditambah. ~ Tiga kali umur Dito adalah 3d, lalu ditambah 4 menjadi 3d + 4.
+Hasil a × a adalah {a²|2a|a|a + 2}. ~ Bandingkan dengan a + a. ~ a × a = a², sedangkan a + a = 2a.
+# ch-matematika-7-5
+Dua segitiga pasti sebangun jika {dua pasang sudutnya sama besar|luasnya sama|satu sisinya sama panjang|kelilingnya sama}. ~ Kesebangunan dilihat dari bentuknya, bukan ukurannya. ~ Jika dua pasang sudut sama, sudut ketiga pasti sama, sehingga bentuknya sebangun.
+Dua persegi berukuran berbeda {selalu sebangun|tidak pernah sebangun|sebangun hanya jika luasnya sama|selalu kongruen}. ~ Semua sudut persegi 90° dan semua sisinya sama panjang. ~ Sudutnya sama dan perbandingan sisinya tetap, jadi semua persegi sebangun.
+Bangun yang kongruen mempunyai {bentuk dan ukuran yang sama|bentuk sama tetapi ukuran berbeda|luas yang berbeda|sudut yang berbeda}. ~ Kongruen artinya bisa saling menutupi dengan tepat. ~ Kongruen berarti sama bentuk dan sama ukuran. Bentuk sama dengan ukuran berbeda disebut sebangun.
+Sudut yang bertolak belakang besarnya {sama|berjumlah 180°|berjumlah 90°|selalu 90°}. ~ Bayangkan dua garis lurus yang bersilangan seperti gunting. ~ Dua garis berpotongan membentuk pasangan sudut bertolak belakang yang sama besar.
+Dua garis sejajar dipotong garis lain. Sudut sehadapnya {sama besar|berjumlah 180°|berjumlah 90°|berjumlah 360°}. ~ Sudut sehadap berada di posisi yang sama pada kedua garis. ~ Pada garis sejajar, sudut sehadap selalu sama besar.
+# ch-matematika-7-6
+Perubahan suhu selama satu hari paling cocok ditampilkan dengan {diagram garis|diagram lingkaran|piktogram|tabel nama}. ~ Data berubah dari waktu ke waktu. Diagram apa yang menunjukkan naik turun? ~ Diagram garis menunjukkan perubahan data dari waktu ke waktu.
+Bagian tiap jenis buku terhadap seluruh koleksi paling jelas ditampilkan dengan {diagram lingkaran|diagram garis|garis bilangan|peta}. ~ Yang ingin dilihat adalah bagian dari keseluruhan. ~ Diagram lingkaran membagi satu keseluruhan menjadi juring-juring.
+Warna kesukaan siswa termasuk data {kategorik|numerik|diskret|kontinu}. ~ Warna berupa angka atau kelompok? ~ Warna adalah kelompok, bukan angka, jadi termasuk data kategorik.
+Tinggi badan siswa termasuk data {numerik|kategorik|nama|warna}. ~ Tinggi badan ditulis dengan angka hasil pengukuran. ~ Data berupa angka hasil mengukur disebut data numerik.
+@ Susun langkah membuat laporan data. ~ Menentukan pertanyaan yang ingin dijawab >> Mengumpulkan data >> Mengolah data ke dalam tabel >> Menyajikan data dalam diagram >> Menarik kesimpulan ~ Data dikumpulkan untuk menjawab sesuatu. Jadi apa yang lebih dulu ada? ~ Mulai dari pertanyaan, kumpulkan data, olah, sajikan, lalu simpulkan.
+# ch-matematika-8-1
+Nilai 7⁰ adalah {1|0|7|70}. ~ Hitung 7³ : 7³ dengan aturan pangkat. ~ 7³ : 7³ = 7⁰, dan bilangan dibagi dirinya sendiri hasilnya 1.
+Bilangan √2 termasuk bilangan {irasional|rasional|bulat|asli}. ~ Bisakah √2 ditulis sebagai pecahan a/b? ~ √2 tidak bisa ditulis sebagai pecahan, jadi termasuk bilangan irasional.
+# ch-matematika-8-2
+Sisi miring segitiga siku-siku terletak {di depan sudut siku-siku|di samping sudut siku-siku|di alas segitiga|di sisi terpendek}. ~ Sisi miring adalah sisi yang terpanjang. ~ Sisi terpanjang selalu berada di depan sudut terbesar, yaitu sudut 90°.
+Bilangan 7, 24, dan {25|26|31|17} membentuk tripel Pythagoras. ~ Hitung 7² + 24². ~ 49 + 576 = 625 = 25².
+# ch-matematika-8-3
+Penyelesaian x ≥ 3 {memuat angka 3|tidak memuat angka 3|hanya memuat angka 3|memuat semua bilangan kurang dari 3}. ~ Tanda ≥ dibaca lebih dari atau sama dengan. ~ Tanda sama dengan membuat angka 3 ikut termasuk.
+Kalimat "berat tas paling banyak 7 kg" ditulis {b ≤ 7|b ≥ 7|b > 7|b = 7}. ~ Paling banyak 7 artinya boleh 7, boleh kurang. ~ Paling banyak berarti tidak boleh lebih dari 7, jadi b ≤ 7.
+# ch-matematika-8-4
+Himpunan semua anggota daerah asal disebut {domain|kodomain|range|gradien}. ~ Daerah asal adalah tempat x berasal. ~ Domain = daerah asal, kodomain = daerah kawan, range = daerah hasil.
+Pada fungsi, setiap anggota domain dipasangkan dengan {tepat satu|paling sedikit dua|tidak satu pun|semua} anggota kodomain. ~ Satu x boleh punya berapa y? ~ Syarat fungsi: setiap anggota domain punya tepat satu pasangan.
+Himpunan pasangan {(1,2), (2,3), (3,4)|(1,2), (1,3), (2,4)|(4,1), (4,2), (5,3)|(2,5), (2,6), (3,5)} adalah fungsi. ~ Cek apakah ada angka pertama yang muncul dua kali. ~ Pada fungsi, setiap angka pertama hanya muncul sekali.
+Range adalah himpunan {hasil yang benar-benar dipasangkan|semua anggota domain|semua bilangan bulat|anggota yang tidak dipasangkan}. ~ Range disebut juga daerah hasil. ~ Range hanya berisi anggota kodomain yang mendapat pasangan.
+Korespondensi satu-satu terjadi jika banyak anggota kedua himpunan {sama|berbeda|nol|tak hingga}. ~ Setiap anggota harus punya pasangan sendiri, tanpa sisa. ~ Tanpa sisa di kedua sisi hanya mungkin jika banyak anggotanya sama.
+Relasi "ibu kota dari" memasangkan Bandung dengan {Jawa Barat|Jawa Tengah|Jawa Timur|Banten}. ~ Bandung adalah ibu kota provinsi apa? ~ Bandung ibu kota Jawa Barat. Ibu kota Banten adalah Serang.
+Grafik fungsi f(x) = 2x + 1 berbentuk {garis lurus|parabola|lingkaran|titik tunggal}. ~ Pangkat tertinggi x pada fungsi itu berapa? ~ Fungsi linear (pangkat tertinggi 1) grafiknya garis lurus.
+Diketahui fungsi f(x) = x² dan domain {-2, 0, 2}. ~ Range fungsi itu adalah { 0 dan 4|-4, 0, dan 4|0 dan 2|-2, 0, dan 2 }. ~ Kuadrat bilangan negatif hasilnya positif atau negatif? ~ (-2)² = 4, 0² = 0, dan 2² = 4, jadi range-nya 0 dan 4.
+# ch-matematika-8-5
+Garis yang mendatar (sejajar sumbu x) mempunyai gradien {0|1|-1|tak terdefinisi}. ~ Garis mendatar naik, turun, atau tetap? ~ Garis mendatar tidak naik dan tidak turun, jadi gradiennya 0.
+Garis dengan gradien negatif dari kiri ke kanan bergerak {turun|naik|mendatar|tegak}. ~ Bayangkan jalan menurun. ~ Gradien negatif berarti saat x bertambah, y berkurang, sehingga garis turun.
+# ch-matematika-8-6
+Nilai yang paling sering muncul dalam data disebut {modus|median|mean|jangkauan}. ~ Median adalah nilai tengah. Mean adalah rata-rata. ~ Modus adalah nilai dengan frekuensi terbanyak.
+Modus dari data 4, 5, 5, 6, 7, 7, 7 adalah {7|5|6|4}. ~ Hitung berapa kali tiap angka muncul. ~ Angka 7 muncul tiga kali, paling sering dari yang lain.
+Ukuran yang paling mudah terpengaruh oleh satu nilai sangat besar adalah {mean|median|modus|banyak data}. ~ Coba bandingkan data 1, 2, 3 dan 1, 2, 300. ~ Nilai besar ikut dijumlahkan sehingga rata-rata berubah banyak, sedangkan median tetap.
+Kuartil membagi data terurut menjadi {empat|dua|tiga|sepuluh} bagian yang sama banyak. ~ Kuartil berasal dari kata yang berarti seperempat. ~ Tiga kuartil (Q1, Q2, Q3) membagi data menjadi empat bagian.
+Kuartil kedua (Q2) sama dengan {median|mean|modus|jangkauan}. ~ Q2 berada tepat di tengah data. ~ Q2 membagi data menjadi dua bagian sama banyak, sama seperti median.
+# ch-matematika-9-1
+Penyelesaian SPLDV secara grafik adalah {titik potong kedua garis|gradien kedua garis|titik (0, 0)|panjang kedua garis}. ~ Titik mana yang terletak pada kedua garis sekaligus? ~ Titik potong memenuhi kedua persamaan, jadi itulah penyelesaiannya.
+Jika kedua garis pada SPLDV sejajar dan tidak berimpit, sistem itu {tidak punya penyelesaian|punya satu penyelesaian|punya dua penyelesaian|selalu bernilai nol}. ~ Apakah garis sejajar pernah berpotongan? ~ Garis sejajar tidak berpotongan, jadi tidak ada titik yang memenuhi keduanya.
+# ch-matematika-9-2
+Limas dan prisma yang alas dan tingginya sama mempunyai perbandingan volume {1 : 3|1 : 2|1 : 1|3 : 1}. ~ Rumus volume limas memakai pecahan 1/3. ~ Volume limas = 1/3 × luas alas × tinggi, jadi limas : prisma = 1 : 3.
+Luas permukaan bola berjari-jari r adalah {4πr²|πr²|2πr²|4/3πr³}. ~ Luas permukaan bola sama dengan empat kali luas lingkaran besarnya. ~ Luas lingkaran πr², jadi luas permukaan bola 4πr².
+# ch-matematika-9-3
+Transformasi yang mengubah ukuran bangun adalah {dilatasi|translasi|refleksi|rotasi}. ~ Transformasi mana yang memakai faktor skala? ~ Dilatasi memperbesar atau memperkecil. Tiga lainnya menjaga ukuran.
+Menggeser bangun tanpa memutarnya disebut {translasi|rotasi|refleksi|dilatasi}. ~ Kata lain dari pergeseran. ~ Translasi = pergeseran, rotasi = perputaran, refleksi = pencerminan.
+Bangun hasil refleksi dan bangun asalnya {kongruen|berbeda luas|berbeda sudut|berbeda keliling}. ~ Apakah cermin datar mengubah ukuran benda? ~ Refleksi tidak mengubah bentuk dan ukuran, jadi keduanya kongruen.
+Titik (3, 8) dicerminkan terhadap garis y = x menjadi {(8, 3)|(-3, 8)|(3, -8)|(-8, -3)}. ~ Pada garis y = x, koordinatnya saling bertukar. ~ Pencerminan terhadap y = x menukar x dan y.
+Persegi mempunyai simetri putar tingkat {4|2|1|8}. ~ Putar persegi satu lingkaran penuh. Berapa kali ia tampak sama? ~ Persegi tampak sama setiap diputar 90°, jadi 360 : 90 = 4 kali.
+Persegi panjang (bukan persegi) mempunyai {2|4|1|0} sumbu simetri. ~ Lipat kertas persegi panjang lewat diagonalnya. Apakah tepat berimpit? ~ Hanya lipatan mendatar dan tegak yang berimpit. Diagonal bukan sumbu simetri.
+Dilatasi dengan faktor skala 1/2 membuat bangun menjadi {lebih kecil|lebih besar|tetap|terbalik}. ~ Setengah dari ukuran asli itu lebih besar atau lebih kecil? ~ Faktor skala antara 0 dan 1 memperkecil bangun.
+Rotasi 180° dengan pusat (0, 0) mengubah titik (2, 5) menjadi {(-2, -5)|(5, 2)|(-5, 2)|(2, -5)}. ~ Setengah putaran memindahkan titik ke sisi yang berlawanan. ~ Rotasi 180° mengubah tanda kedua koordinat.
+# ch-matematika-9-4
+Kejadian yang pasti terjadi mempunyai peluang {1|0|100|1/2}. ~ Nilai peluang selalu dari 0 sampai 1. ~ Kepastian bernilai 1, kemustahilan bernilai 0.
+Seluruh objek yang ingin diteliti disebut {populasi|sampel|data|ruang}. ~ Sampel hanya sebagian. Keseluruhannya disebut apa? ~ Populasi adalah keseluruhan objek, sampel adalah sebagian yang diambil.
+Peneliti ingin tahu minat baca seluruh siswa sekolah. ~ Sampel yang baik diambil dari {siswa berbagai kelas secara acak|pengunjung perpustakaan saja|teman dekat peneliti|satu kelas unggulan}. ~ Sampel harus mewakili semua siswa. Siapa yang mungkin terlewat? ~ Pengambilan acak dari berbagai kelas membuat setiap siswa punya kesempatan terpilih.
+Makin banyak percobaan dilakukan, peluang empirik makin {mendekati peluang teoretis|menjauhi peluang teoretis|mendekati nol|mendekati dua}. ~ Bandingkan 10 kali dan 10.000 kali lemparan koin. ~ Percobaan yang sangat banyak membuat frekuensi relatif mendekati peluang teoretis.
+Dua koin dilempar bersama. Banyak anggota ruang sampelnya {4|2|3|8}. ~ Tulis semua hasilnya: AA, AG, dan seterusnya. ~ Hasilnya AA, AG, GA, dan GG, jadi ada 4.
