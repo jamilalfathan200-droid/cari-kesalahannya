@@ -20,7 +20,6 @@ export function BackButton({ fallback, tone = 'onLight' }: BackButtonProps) {
       variant="ghost"
       size="icon"
       aria-label="Kembali"
-      data-sfx="back"
       onClick={() => {
         slide(-1)
         if (canGoBack) navigate(-1)

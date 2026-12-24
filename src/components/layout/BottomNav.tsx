@@ -7,7 +7,6 @@ import {
 } from '@phosphor-icons/react'
 import { Link, useLocation } from 'react-router'
 import { slide } from '@/lib/slide'
-import { play } from '@/lib/sound'
 import { cn } from '@/lib/utils'
 
 type NavItem = {
@@ -74,7 +73,6 @@ export function BottomNav() {
                 viewTransition
                 onClick={() => {
                   if (current) return
-                  play('tap')
                   slide(i > now ? 1 : -1)
                 }}
                 className={cn(

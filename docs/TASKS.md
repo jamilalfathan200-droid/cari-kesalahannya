@@ -640,6 +640,18 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Done when: `motion.spec.ts` passes with motion on and with reduced motion; no contrast below AA; every other spec still passes.
 - How to check (for the user): tutup lalu buka lagi app; animasi logo tampil. Geser layar ke samping di Beranda. Tekan tombol dengan suara HP menyala.
 
+### T-46 Suara pilihan pemilik dan suara animasi pembuka
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-45 · Feature: F-19
+- Goal: The sounds are the ones the owner chose, and the opening has its own quiet sound.
+- Do:
+  1. Click, back, step and finish from the owner's four files, trimmed and levelled; remove the uisfx press, open, check, swipe, tap and next cues.
+  2. Sound for a found mistake and for a right guide step, which had none.
+  3. `intro.mp3` mixed from the CC0 uisfx pack; "Putar dengan suara" when the phone blocks sound.
+- Done when: the browser specs record the right file at each moment.
+- How to check (for the user): nyalakan suara HP, buka app, tekan tombol, jawab satu soal sampai akhir.
+- Open: the licence of the owner's four files is unknown; see DESIGN.md "Suara".
+
 ---
 
 ## Phase 6 Deploy

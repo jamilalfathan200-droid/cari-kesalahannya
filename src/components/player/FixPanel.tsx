@@ -185,10 +185,13 @@ export function FixPanel({
   item,
   result,
   onCheck,
+  last,
 }: {
   item: PlayableItem
   result: Checked | null
   onCheck: (answer: string) => void
+  /** Nothing is asked after this answer. */
+  last?: boolean
 }) {
   const [options] = useState(() => shuffle(item.fix_options ?? []))
   const mono = item.item_type === 'code_error'
@@ -202,7 +205,7 @@ export function FixPanel({
             {result.answer}
           </span>
         </p>
-        <ResultNote correct={result.correct}>
+        <ResultNote correct={result.correct} last={last}>
           {!result.correct && item.correct_segment && (
             <>
               Yang benar:{' '}

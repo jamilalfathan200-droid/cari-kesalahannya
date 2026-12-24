@@ -40,9 +40,12 @@ export function HintBox({
 /** Correct or not, always as icon + word + color (DESIGN.md rules). */
 export function ResultNote({
   correct,
+  last,
   children,
 }: {
   correct: boolean
+  /** The last answer of the question: a bigger sound than for a step. */
+  last?: boolean
   children?: ReactNode
 }) {
   const Icon = correct ? CheckCircleIcon : XCircleIcon
@@ -54,7 +57,7 @@ export function ResultNote({
           : 'bg-destructive-soft text-destructive flex gap-3 rounded-[20px] p-4'
       }
     >
-      <Sound cue={correct ? 'correct' : 'wrong'} />
+      <Sound cue={!correct ? 'wrong' : last ? 'done' : 'correct'} />
       {correct && <Burst />}
       <Icon
         aria-hidden="true"

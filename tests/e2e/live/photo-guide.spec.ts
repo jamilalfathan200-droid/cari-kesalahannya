@@ -32,6 +32,14 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   })
   const seen = (s) => received.some((b) => b.includes(s))
 
+  await page.addInitScript(() => {
+    window.__played = []
+    HTMLMediaElement.prototype.play = function () {
+      window.__played.push(this.src.split('/').pop())
+      return Promise.resolve()
+    }
+  })
+  const lastSound = () => page.evaluate(() => window.__played.at(-1))
   await signIn(page, EMAIL)
   await onboard(page)
   await fetch(FAKE + '/mode', {
@@ -185,6 +193,7 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.getByLabel('Jawaban langkah 1').fill('32')
   await page.getByRole('button', { name: 'Periksa jawaban' }).click()
   await page.getByRole('heading', { name: 'Langkah 2' }).waitFor()
+  await expect.poll(lastSound).toBe('correct.mp3')
   await page.getByText('Jawabanmu: 32').waitFor()
 
   // Overview on request.
@@ -216,6 +225,7 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
     .click()
   await page.getByRole('button', { name: 'Lihat jawaban', exact: true }).click()
   await page.getByText('Kamu menyelesaikan soal ini!').waitFor()
+  expectEq('no victory for an opened answer', await lastSound(), 'press.mp3')
   await page.getByText('Jawabannya: x = 2').waitFor()
   expectEq(
     'session solved',

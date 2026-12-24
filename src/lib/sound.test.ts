@@ -4,6 +4,7 @@ import { play, setSoundOn, soundOn } from './sound'
 // Node has no Audio or localStorage: stub both.
 const played: string[] = []
 const store = new Map<string, string>()
+let blocked = false
 class FakeAudio {
   currentTime = 0
   src: string
@@ -12,6 +13,7 @@ class FakeAudio {
   }
   pause() {}
   play() {
+    if (blocked) return Promise.reject(new DOMException('', 'NotAllowedError'))
     played.push(this.src)
     return Promise.resolve()
   }
@@ -30,16 +32,23 @@ describe('sound', () => {
 
   it('is on by default and plays the cue file', () => {
     expect(soundOn()).toBe(true)
-    play('correct')
+    void play('correct')
     expect(played).toEqual(['/sounds/correct.mp3'])
   })
 
   it('stays silent when turned off in Pengaturan', () => {
     setSoundOn(false)
-    play('wrong')
+    void play('wrong')
     expect(played).toEqual([])
     setSoundOn(true)
-    play('wrong')
+    void play('wrong')
     expect(played).toEqual(['/sounds/wrong.mp3'])
+  })
+
+  it('tells the opening screen when the browser refuses sound', async () => {
+    expect(await play('intro')).toBe(true)
+    blocked = true
+    expect(await play('intro')).toBe(false)
+    blocked = false
   })
 })

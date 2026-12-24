@@ -2,7 +2,6 @@ import { ArrowRightIcon } from '@phosphor-icons/react'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { Button } from '@/components/ui/button'
-import { play } from '@/lib/sound'
 
 type NextButtonProps = {
   children: ReactNode
@@ -41,10 +40,7 @@ export function NextButton({
         size="lg"
         className="w-full justify-between pr-2 pl-6"
         disabled={disabled}
-        onClick={() => {
-          play('next')
-          onClick?.()
-        }}
+        onClick={onClick}
         asChild={Boolean(to) && !disabled}
       >
         {to && !disabled ? <Link to={to}>{inner}</Link> : inner}

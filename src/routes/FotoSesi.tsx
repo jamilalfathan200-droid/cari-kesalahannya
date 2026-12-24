@@ -63,6 +63,7 @@ import { useProfile } from '@/lib/session'
 import { live } from '@/lib/supabase'
 import { CoretanCheer } from '@/components/patterns/Coretan'
 import { Sound } from '@/components/patterns/Sound'
+import { play } from '@/lib/sound'
 import type { ItemType, SubjectSlug } from '@/types/domain'
 
 // Prototype progress, mirroring photo_sessions (TECH-PLAN §3).
@@ -512,6 +513,13 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
   const [busy, setBusy] = useState<string | null>(null)
   const [error, setError] = useState('')
   useStageFocus(done ? 'done' : `step-${step}`)
+  // A step answered by the student; the last one is announced by Done.
+  const heard = useRef(step)
+  useEffect(() => {
+    if (!done && step > heard.current && !r.shown?.includes(step - 1))
+      void play('correct')
+    heard.current = step
+  }, [step, done, r.shown])
 
   async function run(kind: string, call: () => Promise<unknown>) {
     if (busy) return
@@ -770,7 +778,10 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
               )}
             </ResultNote>
           )}
-          <Done title="Kamu menyelesaikan soal ini!" />
+          <Done
+            title="Kamu menyelesaikan soal ini!"
+            quiet={r.shown?.includes(tasks.length - 1)}
+          />
         </>
       )}
     </div>
@@ -1232,14 +1243,23 @@ function Confirm({
   )
 }
 
-function Done({ title, text }: { title: string; text?: string }) {
+function Done({
+  title,
+  text,
+  quiet,
+}: {
+  title: string
+  text?: string
+  /** The last answer was opened, not found: no victory sound. */
+  quiet?: boolean
+}) {
   return (
     <div
       id="sesi-done"
       tabIndex={-1}
       className="flex scroll-mt-4 flex-col items-center pt-4 text-center outline-none"
     >
-      <Sound cue="done" />
+      {!quiet && <Sound cue="done" />}
       <CoretanCheer>
         <span
           aria-hidden="true"

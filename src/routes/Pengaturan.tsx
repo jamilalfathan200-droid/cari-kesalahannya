@@ -294,7 +294,7 @@ function SoundSetting() {
           onCheckedChange={(v) => {
             setSoundOn(v === true)
             setOn(v === true)
-            if (v === true) play('correct')
+            if (v === true) void play('correct')
           }}
         />
         <Label htmlFor="field-sound" className="text-base leading-snug">

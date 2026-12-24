@@ -298,6 +298,7 @@ function Climb({
         item={steps[index]}
         subject={subject}
         maxWrong={2}
+        rung
         nextLabel={
           retry
             ? 'Coba lagi anak tangga ini'

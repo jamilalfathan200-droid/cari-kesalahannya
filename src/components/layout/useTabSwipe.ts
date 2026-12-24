@@ -72,7 +72,7 @@ export function useTabSwipe<T extends HTMLElement>() {
       const to = tabs[tab + dir]
       settle()
       if (Math.abs(dx) < FAR_ENOUGH || !to) return
-      play('swipe')
+      void play(to === '/' ? 'back' : 'press')
       slide(dir)
       void navigate(to, { viewTransition: true })
     }

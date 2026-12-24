@@ -1,8 +1,12 @@
+import { SpeakerHighIcon } from '@phosphor-icons/react'
 import { useEffect, useState } from 'react'
+import { play } from '@/lib/sound'
 
 const KEY = 'carikes.splash'
 const PLAY_MS = 3000
 const LEAVE_MS = 460
+/** Where the chime starts in intro.mp3: the moment the dot lands. */
+const CHIME_S = 1.05
 
 /** Only on the two front doors, once per visit, and never for people who asked for less motion. */
 function shouldPlay() {
@@ -20,6 +24,18 @@ export function Splash() {
   const [stage, setStage] = useState<'play' | 'leave' | 'gone'>(() =>
     shouldPlay() ? 'play' : 'gone',
   )
+  const [muted, setMuted] = useState(false)
+  // Goes up when the opening starts over, now with sound.
+  const [run, setRun] = useState(0)
+
+  useEffect(() => {
+    if (stage !== 'play') return
+    let on = true
+    void play('intro').then((ok) => on && setMuted(!ok))
+    return () => {
+      on = false
+    }
+  }, [stage, run])
 
   useEffect(() => {
     const html = document.documentElement
@@ -38,14 +54,19 @@ export function Splash() {
       clearTimeout(timer)
       removeEventListener('keydown', next)
     }
-  }, [stage])
+  }, [stage, run])
 
   if (stage === 'gone') return null
   return (
     <div
       // The sign-in page repeats all of this as real text.
       aria-hidden="true"
-      onClick={() => setStage('leave')}
+      key={run}
+      onClick={() => {
+        if (stage !== 'play') return
+        if (muted) void play('intro', CHIME_S)
+        setStage('leave')
+      }}
       className={`bg-ink bg-kotak text-ink-foreground fixed inset-0 z-50 flex flex-col items-center justify-center overflow-hidden px-8 text-center ${stage === 'leave' ? 'splash-leave' : ''}`}
     >
       <Marks />
@@ -96,6 +117,20 @@ export function Splash() {
       >
         Latihan menemukan dan memperbaiki langkah yang salah, untuk SMP dan SMA.
       </p>
+      {muted && (
+        <button
+          type="button"
+          tabIndex={-1}
+          onClick={(e) => {
+            e.stopPropagation()
+            setRun(run + 1)
+          }}
+          className="bg-ink-foreground/15 absolute bottom-[max(1.5rem,env(safe-area-inset-bottom))] flex min-h-11 items-center gap-2 rounded-full px-5 text-sm font-semibold"
+        >
+          <SpeakerHighIcon className="size-5" />
+          Putar dengan suara
+        </button>
+      )}
     </div>
   )
 }
@@ -106,7 +141,7 @@ const marks = [
   { text: 'She goes', x: '60%', y: '24%', turn: -5, ms: 740 },
   { text: 'a² + b²', x: '8%', y: '76%', turn: 7, ms: 680 },
   { text: 'F = m × a', x: '58%', y: '82%', turn: -9, ms: 560 },
-  { text: 'for i in range(3)', x: '14%', y: '90%', turn: 3, ms: 800 },
+  { text: 'for i in range(3)', x: '10%', y: '84%', turn: 3, ms: 800 },
 ]
 
 /** Scraps from the subjects, like notes on squared paper around the logo. */

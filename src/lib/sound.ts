@@ -1,17 +1,6 @@
-// UI sounds: the "soft" pack of uisfx (CC0), levels baked into the files because
-// iOS ignores HTMLAudioElement.volume (docs/DESIGN.md "Suara").
-const cues = [
-  'press',
-  'open',
-  'check',
-  'back',
-  'swipe',
-  'tap',
-  'next',
-  'correct',
-  'wrong',
-  'done',
-] as const
+// UI sounds. Levels are baked into the files because iOS ignores
+// HTMLAudioElement.volume; where each file comes from is in docs/DESIGN.md "Suara".
+const cues = ['press', 'back', 'correct', 'wrong', 'done', 'intro'] as const
 export type Cue = (typeof cues)[number]
 
 const KEY = 'carikes.suara'
@@ -33,16 +22,23 @@ export function setSoundOn(on: boolean) {
   }
 }
 
-export function play(cue: Cue) {
-  if (typeof Audio === 'undefined' || !soundOn()) return
-  // All load on the first sound, so the first "Betul!" is not late.
-  players ??= new Map(cues.map((c) => [c, new Audio(`/sounds/${c}.mp3`)]))
-  // One sound at a time: "selesai" cuts the "lanjut" tap that opened it.
-  for (const p of players.values()) p.pause()
-  const a = players.get(cue)!
-  a.currentTime = 0
-  // Blocked autoplay or a missing file: stay silent, never break the page.
-  a.play().catch(() => {})
+const load = () =>
+  (players ??= new Map(cues.map((c) => [c, new Audio(`/sounds/${c}.mp3`)])))
+
+/** Resolves to false when the browser refuses sound, as it does before the first tap. */
+export async function play(cue: Cue, from = 0) {
+  if (typeof Audio === 'undefined' || !soundOn()) return true
+  // One sound at a time: a result cuts the click that caused it.
+  for (const p of load().values()) p.pause()
+  const a = load().get(cue)!
+  a.currentTime = from
+  try {
+    await a.play()
+    return true
+  } catch (e) {
+    // A missing file or a cut-off sound stays silent and never breaks the page.
+    return (e as Error).name !== 'NotAllowedError'
+  }
 }
 
 /** The sound a control makes when touched; null for places that are not a control. */
@@ -50,26 +46,32 @@ export function cueFor(target: Element): Cue | null {
   const el = target.closest(
     'button, a[href], summary, label, [role=checkbox], [role=option]',
   )
-  if (!el) return null
-  if (el.getAttribute('aria-current') === 'page') return null
-  if (el instanceof HTMLElement && el.dataset.sfx) return el.dataset.sfx as Cue
-  if (el.matches('label, [role=checkbox], [role=option], [aria-pressed]')) {
-    // A label over a text field only moves the cursor there.
-    const field = el instanceof HTMLLabelElement ? el.control : null
-    const text = field?.matches(
-      'textarea, input:not([type=radio],[type=checkbox])',
-    )
-    return text ? null : 'check'
-  }
-  return el.matches('summary, [aria-expanded]') ? 'open' : 'press'
+  if (!el || el.getAttribute('aria-current') === 'page') return null
+  // A label over a text field only moves the cursor there.
+  const field = el instanceof HTMLLabelElement ? el.control : null
+  if (field?.matches('textarea, input:not([type=radio],[type=checkbox])'))
+    return null
+  const name = el.getAttribute('aria-label') ?? el.textContent.trim()
+  return el.matches('a[href="/"]') || name.startsWith('Kembali')
+    ? 'back'
+    : 'press'
 }
 
-/** Every button and link clicks softly. It runs before the app's own handlers, so a handler's own sound replaces this one. */
+/** Every button and link clicks. It runs before the app's own handlers, so a result's sound replaces this one. */
 export function soundOnPress() {
+  let last = -Infinity
   const onClick = (e: MouseEvent) => {
+    // A label passes its click on to the checkbox: one tap, one sound.
+    if (e.timeStamp - last < 50) return
+    last = e.timeStamp
     const cue = e.target instanceof Element && cueFor(e.target)
-    if (cue) play(cue)
+    if (cue) void play(cue)
   }
   document.addEventListener('click', onClick, true)
-  return () => document.removeEventListener('click', onClick, true)
+  // Ready before the first tap, after the page itself has loaded.
+  const early = setTimeout(() => soundOn() && load(), 1500)
+  return () => {
+    clearTimeout(early)
+    document.removeEventListener('click', onClick, true)
+  }
 }

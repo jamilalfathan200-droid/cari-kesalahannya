@@ -157,21 +157,22 @@ Owner's request (24 Dec 2026). All one-shot, 150 to 450 ms except the opening; n
 
 ## Suara
 
-Owner's requests: sounds for outcomes and pages (17 Dec 2026), then a sound on every button (24 Dec 2026). Files: `public/sounds/*.mp3`, from the uisfx "soft" pack (CC0, "rounded felt, warm and reassuring") inside the owner's real-sfx skill, mono 64 kbps, about 50 KB in all. Levels are baked into the files (iOS ignores `audio.volume`): touches quiet, outcomes clearer.
+Owner's requests: sounds for outcomes and pages (17 Dec 2026), a sound on every button (24 Dec 2026), then the owner's own files for click, back, step and finish, and a quiet sound for the opening (T-46). Files: `public/sounds/*.mp3`, mono 96 kbps, about 90 KB in all. The silence at the start of each file is cut (up to 1 s in the originals), so the sound comes with the tap. Levels are baked into the files (iOS ignores `audio.volume`).
 
-| Cue | File (uisfx soft) | Plays when |
+| Cue | From | Plays when |
 | --- | --- | --- |
-| `press` | press | Any button or link |
-| `check` | check | A choice, checkbox or filter |
-| `open` | open | Something unfolds (`aria-expanded`, `summary`) |
-| `back` | back | The back button |
-| `swipe` | swipe | A sideways swipe to another tab |
-| `tap` | select | A bottom-nav item that is not the current page |
-| `next` | forward | The fixed `NextButton` |
-| `correct` / `wrong` | success / error | A "Betul!" or "Belum tepat" `ResultNote` appears (`correct` also when "Efek suara" is turned on) |
-| `done` | complete | An end screen appears |
+| `press` | owner: "click sound effect" (mouse click) | Any button, link, choice or filter, and a sideways swipe to another tab |
+| `back` | owner: "discoed leave" | The back button, any control whose name starts with "Kembali", and every link or swipe to Beranda |
+| `correct` | owner: "duolingo correct" | A step answered right: the mistake is found, the fix is right, a guide step or a staircase step is right |
+| `done` | owner: "correct answer buzzer right" | The last answer of a question is right, a photo question is finished, a chapter or staircase ends |
+| `wrong` | uisfx "soft" error (CC0) | A "Belum tepat" `ResultNote` appears |
+| `intro` | mixed from uisfx "dreamy" swipe and start and "glass" wake (CC0) | The opening screen: a rising breath while the light draws the ring, three soft notes when the dot lands. About -23 LUFS, quieter than the results |
 
-`soundOnPress` in `src/lib/sound.ts` listens once for the whole app and picks the cue (`cueFor`); a control can name its own with `data-sfx`. One sound at a time: a control's own cue or an outcome replaces the plain press. Typing, scrolling, text fields and the current nav item stay silent, and so does the opening screen (browsers block sound before the first tap). "Efek suara" in Pengaturan (`carikes.suara` in localStorage) turns all sounds off. Sound never carries meaning alone: every cue sits next to an icon and words.
+The four owner files came from the web and their licence is not known; "duolingo correct" and "discoed leave" sound like other companies' brand sounds. Replace them with free ones (the uisfx pack has a match for each) before a wide launch.
+
+`soundOnPress` in `src/lib/sound.ts` listens once for the whole app and picks the cue (`cueFor`). One sound at a time: a result cuts the click that caused it. Typing, scrolling, text fields and the current nav item stay silent. An answer the student opened with "Lihat jawaban" gets no `correct` or `done`. "Efek suara" in Pengaturan (`carikes.suara` in localStorage) turns all sounds off. Sound never carries meaning alone: every cue sits next to an icon and words.
+
+Phones refuse sound before the first tap on a page. When that happens the opening shows "Putar dengan suara": it starts over with sound. A tap elsewhere still skips, with the three notes.
 
 ## Rules
 

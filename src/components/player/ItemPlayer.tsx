@@ -4,6 +4,7 @@ import { Link } from 'react-router'
 import { NextButton } from '@/components/patterns/NextButton'
 import { Button } from '@/components/ui/button'
 import type { PlayableItem, SubjectSlug } from '@/types/domain'
+import { Sound } from '@/components/patterns/Sound'
 import { HintBox, ResultNote } from './Feedback'
 import { AnswerForm, FixPanel } from './FixPanel'
 import {
@@ -29,6 +30,8 @@ type ItemPlayerProps = {
   stairsTo?: string
   /** Wrong taps before the answer is shown (default 3; stepping stones use 2). */
   maxWrong?: number
+  /** One rung of a staircase: its last answer still sounds like a step. */
+  rung?: boolean
   /** Label of the summary's forward button, e.g. "Soal berikutnya". */
   nextLabel: string
   /** Called once, when the summary opens; the page saves the attempt. */
@@ -43,6 +46,7 @@ export function ItemPlayer({
   mistake,
   stairsTo,
   maxWrong,
+  rung,
   nextLabel,
   onDone,
   onNext,
@@ -59,6 +63,7 @@ export function ItemPlayer({
   const isOrder = item.item_type === 'order_error'
   const isChoice = item.item_type === 'multiple_choice'
   const withFix = hasFixStep(item)
+  const lastIsNow = !rung && !item.final_answer
 
   // Move focus to the newest step so keyboard and screen reader users follow along.
   const target =
@@ -231,7 +236,7 @@ export function ItemPlayer({
           tabIndex={-1}
           className="scroll-mt-4 outline-none"
         >
-          <ResultNote correct>
+          <ResultNote correct last={lastIsNow}>
             {isOrder ? 'Urutannya sudah benar.' : 'Pilihanmu tepat.'}
           </ResultNote>
         </div>
@@ -239,11 +244,13 @@ export function ItemPlayer({
 
       {withFix && !looking && (
         <section aria-labelledby={`${id}-fix`}>
+          {state.found && <Sound cue="correct" />}
           {heading('fix', 'Perbaiki bagian ini')}
           <div className="mt-3">
             <FixPanel
               item={item}
               result={state.fix}
+              last={lastIsNow}
               onCheck={(answer) => dispatch({ type: 'checkFix', answer })}
             />
           </div>
@@ -262,7 +269,7 @@ export function ItemPlayer({
                 <span className="text-muted-foreground">Jawabanmu: </span>
                 <span className="font-semibold">{state.final.answer}</span>
               </p>
-              <ResultNote correct={state.final.correct}>
+              <ResultNote correct={state.final.correct} last={!rung}>
                 {!state.final.correct && (
                   <>
                     Yang benar:{' '}

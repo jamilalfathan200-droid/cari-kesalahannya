@@ -194,7 +194,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Animasi pembuka tampil sekali tiap kunjungan di halaman depan, sekitar 3 detik, dan bisa dilewati dengan satu ketukan.
 - Menggeser layar ke samping berpindah antara Beranda, Foto, Buku, dan Profil.
 - HP dengan setelan "kurangi gerakan" melihat semua isi tanpa animasi.
-- Setiap tombol, kartu, dan pilihan berbunyi lembut saat ditekan; Betul!, Belum tepat, dan layar selesai punya suara sendiri yang lebih jelas. Tidak ada suara saat mengetik atau menggulir.
+- Setiap tombol, kartu, dan pilihan berbunyi klik mouse. Tombol kembali, langkah yang benar, jawaban terakhir yang benar, dan jawaban salah punya suara sendiri. Animasi pembuka punya suara pelan; kalau HP menahan suara sebelum ketukan pertama, muncul tombol "Putar dengan suara". Tidak ada suara saat mengetik atau menggulir.
 - Satu suara pada satu waktu; suara "selesai" atau jawaban memotong suara tombol sebelumnya.
 - "Efek suara" di Pengaturan mematikan semua suara di HP itu. Bawaan: menyala.
 - Hiasan coretan (garis bawah, lingkaran, centang) tidak pernah menutupi teks dan tidak bergerak.
