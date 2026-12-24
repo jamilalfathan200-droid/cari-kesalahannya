@@ -575,6 +575,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): foto soal, tekan "Soal sudah benar", lalu "Paparkan rumus soalnya", hitung detiknya.
 - Notes (done 2026-12-24): each plan now costs two AI calls. A student who starts at once works with the fast model's plan, which is more likely to hold a mistake. Not measured in production.
 
+### T-44 Gerakan halus saat konten baru muncul
+- [x] status
+- Phase: 3 Frontend wiring · Depends on: T-43 · Feature: all pages with cards
+- Goal: New steps, hints, results and cards slide in softly.
+- Do: add `motion`, one `Reveal` component on `motion/mini`, use it for guide steps, hint boxes, result notes, "?" explanations, Beranda and Mapel cards.
+- Done when: each element moves once, nothing moves under reduced motion, e2e passes.
+- How to check (for the user): buka Beranda dan geser ke bawah: kartu mapel muncul pelan. Ketuk "?" di halaman foto: penjelasannya naik pelan.
+- Notes (done 2026-12-24): the owner also asked for `sal.js` and `animate-anything`. `sal.js` does what `Reveal` does with `inView`, and has had no release since 2022. `animate-anything` is an AI video model that needs a GPU server; it cannot run in a web app.
+
 ## Phase 5 Testing & polish
 - Note (17 Dec 2026): built and tested locally against a fake Gemini: bank (3rd wrong tap) and photo (after hint 3) both open an AI staircase; a step with a wrong answer is regenerated; progress survives a reload; each step saves an attempt; the end returns to the same problem; reports land in `ai_reports`; the 4th set in a day is refused; when the AI keeps writing wrong steps the student is sent back to the explanation. The step schema in TECH-PLAN §6 gained `correct_segment` and `wrong_options` (the fix step needs them). Real Gemini output is untested until the owner's step 2.
 

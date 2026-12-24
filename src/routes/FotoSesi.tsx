@@ -21,6 +21,7 @@ import { Link, useParams } from 'react-router'
 import { DetailLayout } from '@/components/layout/DetailLayout'
 import { AiBadge, ReportButton } from '@/components/patterns/ai'
 import { FieldError } from '@/components/patterns/form'
+import { Reveal } from '@/components/patterns/Reveal'
 import { WithHelp } from '@/components/patterns/WithHelp'
 import {
   EmptyState,
@@ -576,7 +577,8 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
       <ol className="flex flex-col gap-3">
         {tasks.map((task, i) =>
           !done && i === step ? (
-            <li
+            <Reveal
+              as="li"
               key={i}
               className="bg-card border-primary flex flex-col gap-4 rounded-[20px] border-2 p-4"
             >
@@ -701,9 +703,13 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                   )}
                 </section>
               )}
-            </li>
+            </Reveal>
           ) : (
-            <li key={i} className="bg-card rounded-[20px] border p-4">
+            <Reveal
+              as="li"
+              key={i}
+              className="bg-card rounded-[20px] border p-4"
+            >
               <h2 className="text-muted-foreground text-sm font-medium">
                 Langkah {i + 1}
               </h2>
@@ -738,7 +744,7 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                   </p>
                 </details>
               )}
-            </li>
+            </Reveal>
           ),
         )}
       </ol>

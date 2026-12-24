@@ -5,7 +5,7 @@ Display name is **carikes** (lowercase); "Cari Kesalahannya" is the full name sh
 Mobile-first web app for Indonesian SMP/SMA students (grades 7-12, Kurikulum Merdeka). Students find and fix one planted mistake in a worked answer; they can also photograph their own work and get AI hints that never reveal the answer first.
 
 ## Stack
-React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/`, Phosphor icons), react-router, dnd-kit, KaTeX, mathjs, zod. Supabase (Postgres + RLS, Auth, Storage, Edge Functions in Deno, Cron). Gemini Flash via Edge Functions only. Resend for email. Hosted on Vercel.
+React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/`, Phosphor icons), react-router, dnd-kit, Motion (`motion/mini`, through `src/components/patterns/Reveal.tsx` only), KaTeX, mathjs, zod. Supabase (Postgres + RLS, Auth, Storage, Edge Functions in Deno, Cron). Gemini Flash via Edge Functions only. Resend for email. Hosted on Vercel.
 
 ## Commands
 - `npm run dev`: dev server (http://localhost:5173)

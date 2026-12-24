@@ -4,6 +4,7 @@ import {
   XCircleIcon,
 } from '@phosphor-icons/react'
 import type { ReactNode } from 'react'
+import { Reveal } from '@/components/patterns/Reveal'
 import { Sound } from '@/components/patterns/Sound'
 import { MathText } from './MathText'
 
@@ -19,7 +20,7 @@ export function HintBox({
   pretty?: boolean
 }) {
   return (
-    <div className="bg-hint-soft text-hint-foreground flex gap-3 rounded-[20px] p-4">
+    <Reveal className="bg-hint-soft text-hint-foreground flex gap-3 rounded-[20px] p-4">
       <LightbulbIcon
         aria-hidden="true"
         weight="fill"
@@ -31,7 +32,7 @@ export function HintBox({
           <MathText text={text} pretty={pretty} />
         </p>
       </div>
-    </div>
+    </Reveal>
   )
 }
 
@@ -45,7 +46,7 @@ export function ResultNote({
 }) {
   const Icon = correct ? CheckCircleIcon : XCircleIcon
   return (
-    <div
+    <Reveal
       className={
         correct
           ? 'bg-success-soft text-success flex gap-3 rounded-[20px] p-4'
@@ -62,6 +63,6 @@ export function ResultNote({
         <p className="font-semibold">{correct ? 'Betul!' : 'Belum tepat'}</p>
         {children && <div className="text-foreground mt-0.5">{children}</div>}
       </div>
-    </div>
+    </Reveal>
   )
 }

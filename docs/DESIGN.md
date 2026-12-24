@@ -14,7 +14,7 @@ Checked with the two design skills in `.claude/skills/`:
 | --- | --- | --- |
 | ENERGY | 2 | Bold indigo headers and banners say hello; content areas (questions, answers) stay calm and white so reading is easy |
 | RHYTHM | 2 | Consistent cards and lists, with deliberate breaks: the full-color header card, the photo banner, the detail sheet |
-| MOTION | 2 | Motion only for feedback and place: correct/wrong feedback, sheet slide-in, tab change. Nothing loops, nothing decorates |
+| MOTION | 2 | Motion only for feedback and place: correct/wrong feedback, sheet slide-in, tab change, new content arriving (`Reveal`). Nothing loops, nothing decorates |
 | SOUND | 1 | Soft sounds only at five moments (see "Suara"); off with one switch in Pengaturan |
 
 **Identity motif: the ring.** A thick ring is a magnifying-glass lens: "cari kesalahannya" means "find the mistake". It appears as the faint decorative rings on indigo headers, as the ring drawn around a mistake once the student finds it, and in the placeholder logo. Use it in those places, not as random decoration.
@@ -156,7 +156,7 @@ Owner's request (17 Dec 2026): sounds for moving between pages, correct, wrong a
 - Focus: 3px `primary` ring with a 2px `background` offset on every control. Never remove an outline without this replacement.
 - Correct, wrong and hint states always pair color with an icon and a word ("Betul!", "Belum tepat", "Petunjuk").
 - Every data view has an empty, a loading and an error state, each with one plain sentence and, where useful, one action.
-- Motion: correct = check icon scales in (150ms); wrong = one gentle 200ms shake of the tapped card; sheets slide in (250ms). Nothing loops. Everything stops under `prefers-reduced-motion`.
+- Motion: correct = check icon scales in (150ms); wrong = one gentle 200ms shake of the tapped card; sheets slide in (250ms). New content (a guide step, hint, result, "?" explanation, and cards on Beranda and Mapel when they scroll into view) slides up 12px and fades in once over 250ms with `<Reveal>`, built on `motion/mini` (owner's request, 24 Dec 2026). Reason: it shows where something new appeared. Nothing loops. Everything stops under `prefers-reduced-motion`.
 - Decorative rings are `aria-hidden` CSS shapes, not images.
 - Copy: specific verbs on buttons ("Mulai latihan", "Periksa jawaban", "Soal berikutnya"), never generic ones like "Mulai Sekarang" or "Pelajari lebih lanjut". No em dashes, no emoji, no hype words ("canggih", "revolusioner", "AI Powered").
 - Before delivering any UI task, run the antislop Delivery Gate (`.claude/skills/antislop/SKILL.md`) and report it.

@@ -1,6 +1,7 @@
 import { HourglassMediumIcon, MagnifyingGlassIcon } from '@phosphor-icons/react'
 import { Link, useParams } from 'react-router'
 import { PageHeader } from '@/components/layout/PageHeader'
+import { Reveal } from '@/components/patterns/Reveal'
 import { ListCard } from '@/components/patterns/ListCard'
 import { SubjectIcon } from '@/components/patterns/SubjectIcon'
 import {
@@ -89,7 +90,7 @@ export default function Mapel() {
             const subtitle = `Bab ${chapter.sort_order}`
             if (approvedCount === 0) {
               return (
-                <li key={chapter.id}>
+                <Reveal as="li" key={chapter.id}>
                   <ListCard
                     title={chapter.title}
                     subtitle={subtitle}
@@ -100,7 +101,7 @@ export default function Mapel() {
                       Soal sedang disiapkan
                     </p>
                   </ListCard>
-                </li>
+                </Reveal>
               )
             }
             const done = Math.min(
@@ -108,7 +109,7 @@ export default function Mapel() {
               approvedCount,
             )
             return (
-              <li key={chapter.id}>
+              <Reveal as="li" key={chapter.id}>
                 <ListCard
                   to={`/latihan/${chapter.id}`}
                   title={chapter.title}
@@ -125,7 +126,7 @@ export default function Mapel() {
                     {done} dari {approvedCount} soal
                   </p>
                 </ListCard>
-              </li>
+              </Reveal>
             )
           })}
         </ul>

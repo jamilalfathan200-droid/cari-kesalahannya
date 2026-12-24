@@ -8,6 +8,7 @@ import type { Attempt } from '@/types/domain'
 import { Banner } from '@/components/patterns/Banner'
 import { CoretanUnderline } from '@/components/patterns/Coretan'
 import { HeaderCard } from '@/components/patterns/HeaderCard'
+import { Reveal } from '@/components/patterns/Reveal'
 import { SubjectTile } from '@/components/patterns/SubjectTile'
 import { LoadFailed, LoadingState } from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
@@ -62,9 +63,9 @@ export default function Beranda() {
           <ul className="mt-4 grid grid-cols-2 gap-3">
             {visibleSubjectTiles(profile, subjects, chapters, counts.data).map(
               (t) => (
-                <li key={t.key}>
+                <Reveal as="li" key={t.key}>
                   <SubjectTile tile={t} />
-                </li>
+                </Reveal>
               ),
             )}
           </ul>
