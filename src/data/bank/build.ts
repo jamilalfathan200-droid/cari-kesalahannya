@@ -208,11 +208,12 @@ function factItem(
     ]
     segments.splice(wrong, 0, all[1])
     const name = NAMES[h % NAMES.length]
+    const noun = slug === 'bahasa-inggris' ? 'kalimat' : 'catatan'
     return {
       ...common,
       ...choiceOf(all),
       item_type: 'sentence_error',
-      prompt: `${name} menulis tiga catatan tentang ${chapterById.get(f.chapterId)!.title}. Satu catatan salah.`,
+      prompt: `${name} menulis tiga ${noun} tentang ${chapterById.get(f.chapterId)!.title}. Satu ${noun} salah.`,
       segments,
       wrong_index: wrong,
       hint_1: `Coba cek lagi kalimat ke-${wrong + 1}.`,
@@ -222,11 +223,11 @@ function factItem(
     ...common,
     ...choiceOf(all),
     item_type: 'multiple_choice',
-    prompt: `${f.prompt ? `${f.prompt} ` : ''}Seorang siswa menulis: "${all[1]}" ${slug === 'bahasa-inggris' ? 'Kalimat' : 'Pernyataan'} mana yang benar?`,
+    prompt: `${f.prompt ? `${f.prompt} ` : ''}Seorang siswa menulis: “${all[1]}” ${slug === 'bahasa-inggris' ? 'Kalimat' : 'Pernyataan'} mana yang benar?`,
     segments: [all[1]],
     hint_1:
       planted.length > 1 && planted.length <= 60
-        ? `Perhatikan bagian "${planted}" pada kalimat siswa itu.`
+        ? `Perhatikan bagian “${planted}” pada kalimat siswa itu.`
         : 'Baca ulang kalimat siswa itu pelan-pelan. Ada satu bagian yang keliru.',
   }
 }
