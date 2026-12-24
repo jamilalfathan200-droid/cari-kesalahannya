@@ -165,9 +165,20 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.screenshot({ path: `${OUT}/t38-step1.png`, fullPage: true })
   await audit(page, 'guide step 1')
 
+  // A student faster than the plan: the server plans the later steps itself.
+  const isOpen = () =>
+    sql(
+      `select coalesce(ai_result->>'open', 'whole') from photo_sessions where id='${sid}'`,
+    )
+  await expect.poll(isOpen).toBe('whole')
+  sql(
+    `update photo_sessions set ai_result = ai_result || jsonb_build_object('open', true, 'final_answer', '', 'steps', jsonb_build_array(ai_result->'steps'->0)) where id='${sid}'`,
+  )
+
   // Wrong answer (AI says no), then the formula, then a right answer checked locally.
   await page.getByLabel('Jawaban langkah 1').fill('33')
   await page.getByRole('button', { name: 'Periksa jawaban' }).click()
+  await expect.poll(isOpen).toBe('whole')
   // The tutor answers about this answer; a reply holding the result is refused.
   await page.getByText(/ARAHAN/).waitFor({ timeout: 30000 })
   await page.getByText('2 x 2 x 2 hasilnya berapa?').waitFor()

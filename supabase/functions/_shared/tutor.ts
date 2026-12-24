@@ -86,7 +86,24 @@ export function localVerdict(
 ): boolean | null {
   if ([correct, ...also].some((c) => fixIsCorrect(subject, c, answer)))
     return true
-  return surelyWrong(subject, correct, answer) ? false : null
+  const [c, a] = [choice(correct), choice(answer)]
+  if (c && a) return false
+  // "2^5" also written "5": another whole number is neither. Not when the right
+  // answer has words or a unit, which may change what a number means.
+  const others = MATH_SUBJECTS.has(subject) && sum(correct) ? also : []
+  return [correct, ...others].some((c) => surelyWrong(subject, c, answer))
+    ? false
+    : null
+}
+
+// The letter of a multiple-choice answer: "B", "b.", "(B)".
+const choice = (s: string) => /^\s*\(?([a-e])[.)]?\s*$/i.exec(s)?.[1]
+
+// "x = 12 cm" or "20 m/s": the number and its unit.
+const measured = (s: string) => {
+  const m =
+    /^\s*(?:[a-z]\w*\s*=)?\s*(-?\d+)\s*([a-z°%][a-z°%/²³^\d]*)\s*$/i.exec(s)
+  return m && { n: Number(m[1]), unit: m[2].toLowerCase() }
 }
 
 // "x = 12", "f(2) = 12" or "12": the whole number, else null.
@@ -112,6 +129,8 @@ export function surelyWrong(
   const [c, a] = [wholeNumber(correct), wholeNumber(answer)]
   if (!MATH_SUBJECTS.has(subject)) return false
   if (c && a) return Number(c) !== Number(a)
+  const [cm, am] = [measured(correct), measured(answer)]
+  if (cm && am && cm.unit === am.unit) return cm.n !== am.n
   // A number against a sum stays with the AI: "5" can answer "2 pangkat berapa".
   if (c || a) return false
   const [cs, as] = [sum(correct), sum(answer)]

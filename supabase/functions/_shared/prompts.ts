@@ -78,7 +78,7 @@ export type CheckWorkReply = z.infer<typeof checkWorkReply>
 
 export const checkWorkPrompt = (s: Student, subject: string, codes: string[]) =>
   withShape(
-    `Kamu guru ${subject} ${s.level} yang sabar. Periksa jawaban siswa bagian demi bagian dan temukan bagian PERTAMA yang salah. Jangan memberi jawaban akhir di petunjuk. Pilih jenis kesalahan dari daftar kode ini: ${codes.join(', ')}. Buat tiga petunjuk bertingkat: hint_1 hanya menunjuk bagian ("Coba cek lagi langkah ke-2"), hint_2 pertanyaan pancingan tentang aturannya, hint_3 penjelasan aturan dengan contoh kecil yang BERBEDA dari soal. Tulis singkat: why_wrong paling banyak 15 kata, setiap hint paling banyak 25 kata. Kalau semua benar, isi why_wrong, correct_segment, dan ketiga hint dengan string kosong. Beri confidence 0 sampai 1.`,
+    `Kamu guru ${subject} ${s.level} yang sabar. Periksa jawaban siswa bagian demi bagian dan temukan bagian PERTAMA yang salah. Jangan memberi jawaban akhir di petunjuk. Pilih jenis kesalahan dari daftar kode ini: ${codes.join(', ')}. Buat tiga petunjuk bertingkat: hint_1 hanya menunjuk bagian ("Coba cek lagi langkah ke-2"), hint_2 pertanyaan pancingan tentang aturannya, hint_3 penjelasan aturan dengan contoh kecil yang BERBEDA dari soal. Tulis singkat: why_wrong paling banyak 12 kata, setiap hint paling banyak 18 kata. Kalau semua benar, isi why_wrong, correct_segment, dan ketiga hint dengan string kosong. Beri confidence 0 sampai 1.`,
     '{ "all_correct": boolean, "first_wrong_index": number|null (mulai dari 0), "mistake_type": string (salah satu kode), "why_wrong": string, "correct_segment": string (bagian itu setelah dibetulkan), "final_answer": string|null, "hint_1": string, "hint_2": string, "hint_3": string, "confidence": number }',
   )
 
@@ -92,11 +92,10 @@ export const workText = (question: string, segments: string[]) =>
 export const checkStepReply = z.object({
   feedback: z.string(),
   is_correct: z.boolean(),
-  confidence: z.number().min(0).max(1),
 })
 
 const judgeShape =
-  '{ "feedback": string (paling banyak 10 kata: apa yang sama atau beda), "is_correct": boolean, "confidence": number 0-1 (seberapa yakin kamu pada is_correct) }'
+  '{ "feedback": string (paling banyak 6 kata: nilai siswa dan nilai yang benar), "is_correct": boolean }'
 
 const judgeRules = `Cara menilai:
 - Bandingkan nilai atau maknanya, bukan bentuk tulisannya. Yang setara itu benar.
@@ -215,46 +214,75 @@ const guideStepReply = z.object({
 /** `sub`: a small task made by splitting the step after it (T-50). */
 export type GuideStep = z.infer<typeof guideStepReply> & { sub?: boolean }
 
-export const guidePlanReply = z.object({
-  overview: z.string().max(1500),
-  steps: z.array(guideStepReply).min(1).max(8),
+// The student waits only for the overview and step 1; the other steps are
+// planned while they work on it (T-54).
+export const guideFirstReply = guideStepReply
+  .omit({ clues: true, why: true })
+  .extend({ overview: z.string().max(1500) })
+export const guideRestReply = z.object({
+  first: guideStepReply.pick({ clues: true, why: true }),
+  steps: z.array(guideStepReply).min(1).max(7),
   final_answer: z.string().max(300),
 })
-export type GuidePlan = Omit<z.infer<typeof guidePlanReply>, 'steps'> & {
+export type GuidePlan = {
+  overview: string
   steps: GuideStep[]
+  /** Empty while `open`. */
+  final_answer: string
+  /** The question the plan was made for. */
+  question?: string
+  /** Only step 1 is planned yet. */
+  open?: boolean
   /** Small tasks made ahead for the step with this task (T-53). */
   split?: { task: string; steps: SmallTask[] }
 }
 
-const stepRules = `Isi setiap langkah:
-- task: satu perintah atau pertanyaan pendek yang bisa dijawab siswa dalam satu menit dengan mengetik angka, ekspresi, atau beberapa kata. Sebut bagian soal yang dipakai, misalnya "Lihat 2x + 5 = 13. Supaya 5 hilang dari ruas kiri, kedua ruas dikurangi berapa?" Jangan menggabungkan dua pekerjaan dalam satu task.
-- formula: rumus atau aturan yang dipakai di langkah itu, tanpa hasilnya.
+const taskRules = `- task: satu perintah atau pertanyaan pendek (paling banyak 20 kata) yang dijawab siswa dalam satu menit dengan mengetik angka, ekspresi, atau beberapa kata. Sebut bagian soal yang dipakai, misalnya "Lihat 2x + 5 = 13. Supaya 5 hilang dari ruas kiri, kedua ruas dikurangi berapa?" Jangan menggabungkan dua pekerjaan.
+- formula: rumus atau aturan yang dipakai di langkah itu, tanpa hasilnya, paling banyak 15 kata.
 - answer: hasil langkah itu sesingkat mungkin, tanpa kalimat penjelasan.
-- also: 1 sampai 3 tulisan singkat lain yang juga pasti benar untuk task itu (misalnya answer "2^5" untuk task "2 pangkat berapa": "5"), atau [] kalau tidak ada.
-- clues: tepat 2 petunjuk tanpa menyebut answer. Yang pertama menunjukkan bagian soal mana yang dipasangkan ke bagian rumus mana. Yang kedua contoh cara mengerjakan dengan angka atau kalimat yang BERBEDA dari soal.
-- why: paling banyak 12 kata, dibaca siswa SETELAH langkah ini benar: kenapa langkah ini dilakukan. Jangan menyebut hasil langkah berikutnya.
-Tulis singkat: task paling banyak 25 kata, formula dan setiap clue paling banyak 20 kata.
+- also: paling banyak 2 tulisan singkat lain yang juga pasti benar untuk task itu (misalnya answer "2^5" untuk task "2 pangkat berapa": "5"), atau [] kalau tidak ada.
 Tulis rumus dengan teks biasa seperti 2^(x+3), (a+b)/2, akar(9), H2O; jangan pakai LaTeX atau tanda $.`
 
-const stepShape =
-  '{ "task": string, "formula": string, "answer": string, "also": string[] (0-3), "clues": string[] (2), "why": string }'
+const taskShape =
+  '"task": string, "formula": string, "answer": string, "also": string[] (0-2)'
+const helpShape = '"clues": string[] (2), "why": string'
 
-export const guidePlanPrompt = (s: Student, subject: string) =>
+/** The overview and step 1 only: short, because the student is waiting for it. */
+export const guideFirstPrompt = (s: Student, subject: string) =>
   withShape(
-    `Kamu guru ${subject} ${s.level} kelas ${s.grade} yang sabar. Siswa ingin mengerjakan soal ini sendiri dengan bimbinganmu, sedikit demi sedikit. Kerjakan dulu soalnya sampai selesai dan periksa hitungannya, baru pecah pengerjaannya menjadi langkah-langkah kecil berurutan.
+    `Kamu guru ${subject} ${s.level} kelas ${s.grade} yang sabar. Siswa ingin mengerjakan soal ini sendiri dengan bimbinganmu, sedikit demi sedikit. Tulis rencana besarnya dan langkah PERTAMA saja.
+- overview: rumus yang dipakai dan urutan pengerjaannya, paling banyak 30 kata, tanpa angka hasil.
+- Langkah pertama harus mudah: menemukan satu hal penting di soal (yang diketahui, yang ditanya, jenis soalnya, atau kata kuncinya). Kalau soalnya hanya satu hitungan: menentukan rumus atau operasi hitungnya. Jangan sampai ke jawaban akhir.
+${taskRules}`,
+    `{ "overview": string, ${taskShape} }`,
+  )
+
+/** Everything after step 1, planned while the student works on it. */
+export const guideRestPrompt = (s: Student, subject: string) =>
+  withShape(
+    `Kamu guru ${subject} ${s.level} kelas ${s.grade} yang sabar. Lanjutkan bimbingan soal ini: langkah pertamanya sudah ada. Hitung dengan teliti, lalu tulis langkah-langkah kecil sesudahnya sampai jawaban akhir.
 
 Cara memecah:
-- Soal pendek 2 sampai 4 langkah, soal panjang 4 sampai 7 langkah. Setiap langkah hanya butuh SATU ide baru dan memakai hasil langkah sebelumnya.
-- Langkah pertama harus mudah: menemukan hal penting di soal (yang diketahui, yang ditanya, jenis soalnya, atau kata kuncinya), supaya siswa berani mulai. Lewati kalau soalnya hanya satu hitungan.
+- Soal pendek 1 sampai 3 langkah lagi, soal panjang 3 sampai 5 langkah lagi. Setiap langkah hanya butuh SATU ide baru dan memakai hasil langkah sebelumnya. Jangan mengulang langkah pertama.
 - Sebelum menghitung dengan rumus, ada langkah memilih atau mengisi rumusnya.
-- Mapel bahasa atau hafalan: mulai dari mencari kata kunci atau ciri di soal, lalu aturannya, baru jawabannya.
+- Mapel bahasa atau hafalan: dari kata kunci atau ciri di soal, ke aturannya, baru ke jawabannya.
 - Soal pilihan ganda: tuntun mencari jawabannya dulu, baru langkah terakhir memilih huruf.
 - Langkah terakhir menghasilkan jawaban akhir. Tidak ada langkah sebelumnya yang menyebutkannya.
 
-${stepRules}
-overview: rumus dan rencana besar pengerjaan, paling banyak 40 kata, tanpa angka hasil. final_answer: jawaban akhir.`,
-    `{ "overview": string, "steps": [${stepShape}] (2-7), "final_answer": string }`,
+Isi setiap langkah:
+${taskRules}
+- clues: tepat 2 petunjuk, masing-masing paling banyak 14 kata, tanpa menyebut answer. Yang pertama menunjukkan bagian soal mana yang dipasangkan ke rumus. Yang kedua contoh dengan angka atau kalimat yang BERBEDA dari soal.
+- why: paling banyak 10 kata, dibaca siswa SETELAH langkah ini benar: kenapa langkah ini dilakukan. Jangan menyebut hasil langkah berikutnya.
+first: clues dan why untuk langkah pertama yang sudah ada. final_answer: jawaban akhir.`,
+    `{ "first": { ${helpShape} }, "steps": [{ ${taskShape}, ${helpShape} }] (1-5), "final_answer": string }`,
   )
+
+/** What the AI gets to go on from step 1. */
+export const guideRestText = (plan: GuidePlan) =>
+  `Soal: ${plan.question}
+Rencana: ${plan.overview}
+Langkah pertama: ${plan.steps[0].task}
+Jawaban langkah pertama: ${plan.steps[0].answer}`
 
 // ---- guide-step: coaching after a wrong answer, and splitting a step (T-50) ----
 

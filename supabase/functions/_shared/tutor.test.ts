@@ -179,6 +179,13 @@ Deno.test(
     assertEquals(verdict('2^5', '5'), null)
     // The plan's other spellings count too.
     assertEquals(verdict('2^5', '5', ['5']), true)
+    assertEquals(verdict('2^5', '6', ['5']), false)
+    // A unit can change what the number means.
+    assertEquals(verdict('5 km', '5', ['5000']), null)
+    assertEquals(verdict('20 m/s', '25 m/s'), false)
+    assertEquals(verdict('20 m/s', '20 km/jam'), null)
+    assertEquals(localVerdict('biologi', 'B', 'c'), false)
+    assertEquals(localVerdict('biologi', 'B', 'b'), true)
     assertEquals(localVerdict('biologi', 'mitosis', 'pembelahan mitosis'), null)
     assertEquals(
       localVerdict('biologi', 'mitosis', 'Pembelahan mitosis', [

@@ -746,6 +746,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): di Bimbingan, buka rumus atau jawab salah, tunggu sebentar, tekan "Pecah jadi lebih kecil": tugas kecil langsung muncul.
 - Notes (2026-12-24): tested with a fake AI; the real waiting time is in "Waktu AI" on the photo page (admin only).
 
+### T-54 Langkah 1 dulu, sisanya menyusul
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-53 · Feature: F-05, F-20
+- Goal: "Paparkan rumus soalnya", "Langsung mulai" and "Periksa jawaban" answer sooner (owner's report, 2026-12-24).
+- Do: plan only the overview and step 1 first and the rest in the background; one short AI call per verdict; decide more wrong answers without the AI; ask again beside a slow call; shorter check-work texts.
+- Done when: the student can start before the whole plan exists, and an answer sent before it exists still works.
+- How to check (for the user): kirim foto soal di Bimbingan, tekan "Langsung mulai", lalu jawab langkah 1.
+- Notes (2026-12-24): tested with a fake AI only. Speed and quality with the real model are not measured; the times are in "Waktu AI" on the photo page (admin only).
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

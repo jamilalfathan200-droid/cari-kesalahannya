@@ -55,6 +55,8 @@ export async function callAi<T>(
     system: string
     parts: Part[]
     schema: z.ZodType<T>
+    /** After this many ms without a reply, ask once more beside it and take the first good one. */
+    patience?: number
   },
   { fetch: send = fetch, get = (k) => Deno.env.get(k) }: Deps = {},
 ): Promise<T> {
@@ -87,6 +89,7 @@ export async function callAi<T>(
     json_schema: { name: 'reply', schema: shapeOf(opts.schema) },
   }
 
+  const stop = new AbortController()
   const ask = async (format: object): Promise<T> => {
     const asked = Date.now()
     let result = 'bad reply'
@@ -101,7 +104,7 @@ export async function callAi<T>(
           },
           body: JSON.stringify({ ...body, ...format }),
           // Two tries fit in the 150 s an Edge Function may take.
-          signal: AbortSignal.timeout(60_000),
+          signal: AbortSignal.any([AbortSignal.timeout(60_000), stop.signal]),
         },
       )
       const text = await res.text()
@@ -132,16 +135,36 @@ export async function callAi<T>(
       result = (e as Error).name
       throw aiFailed()
     } finally {
-      const line = `${model} ${result} ${Date.now() - asked}ms`
-      console.log('ai', line)
-      aiTrace.getStore()?.push(line)
+      // The slower of two tries is dropped once the other has answered.
+      if (!stop.signal.aborted) {
+        const line = `${model} ${result} ${Date.now() - asked}ms`
+        console.log('ai', line)
+        aiTrace.getStore()?.push(line)
+      }
     }
   }
 
-  return ask({ response_format }).catch((e) => {
-    // Asking again cannot bring the daily allocation back.
-    if (e.code === 'ai_paused') throw e
-    // The prompt describes the shape too, in case the format was refused.
-    return ask({})
+  const first = ask({ response_format })
+  let timer: ReturnType<typeof setTimeout> | undefined
+  const late = new Promise<'late'>((r) => {
+    timer = setTimeout(() => r('late'), opts.patience ?? 60_000)
   })
+  // The prompt describes the shape too, in case the format was refused.
+  const second = Promise.race([first, late]).then(
+    (r) => (r === 'late' ? ask({}) : first),
+    (e) => {
+      // Asking again cannot bring the daily allocation back.
+      if (e.code === 'ai_paused') throw e
+      return ask({})
+    },
+  )
+  try {
+    return await Promise.any([first, second])
+  } catch (e) {
+    const { errors } = e as AggregateError
+    throw errors.find((x) => x.code === 'ai_paused') ?? errors[0]
+  } finally {
+    clearTimeout(timer)
+    stop.abort()
+  }
 }

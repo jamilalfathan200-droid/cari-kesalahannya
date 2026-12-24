@@ -11,7 +11,7 @@ export function judgeAllowed(db: SupabaseClient): Promise<void> {
   return allowed
 }
 
-/** Is the student's answer right? An unsure "no" gets a second look. */
+/** Is the student's answer right? One short question to the AI: the student is waiting. */
 export async function judge(
   db: SupabaseClient,
   userId: string,
@@ -19,17 +19,15 @@ export async function judge(
   text: string,
   allowed: Promise<void>,
 ): Promise<boolean> {
-  for (const second of [false, true]) {
-    await (second ? judgeAllowed(db) : allowed)
-    const [reply] = await Promise.all([
-      callAi({
-        system,
-        parts: [{ type: 'text', text }],
-        schema: checkStepReply,
-      }),
-      usageStore(db).add(userId, 'check-step'),
-    ])
-    if (reply.is_correct || reply.confidence >= 0.7) return reply.is_correct
-  }
-  return false
+  await allowed
+  const [reply] = await Promise.all([
+    callAi({
+      system,
+      parts: [{ type: 'text', text }],
+      schema: checkStepReply,
+      patience: 8_000,
+    }),
+    usageStore(db).add(userId, 'check-step'),
+  ])
+  return reply.is_correct
 }

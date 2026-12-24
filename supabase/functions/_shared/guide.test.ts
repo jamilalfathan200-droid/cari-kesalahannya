@@ -129,6 +129,17 @@ Deno.test(
   },
 )
 
+Deno.test('an open plan: step 1 is never the last, two clues to come', () => {
+  const open = { ...plan, steps: [plan.steps[0]], final_answer: '', open: true }
+  const start = startGuide(open, 'q', false)
+  let r = withOffers(open, start)
+  assertEquals([r.total, r.last_step, r.clues_left], [undefined, false, 0])
+  r = withOffers(open, openFormula(open, start))
+  assertEquals(r.clues_left, 2)
+  // Once whole, the student goes on to step 2.
+  assertEquals(advance(plan, r, '2^5').step, 1)
+})
+
 Deno.test('a split step comes back after its small tasks', () => {
   const start = missed(startGuide(plan, 'q', false), '10')
   const out = splitStep(plan, start, [

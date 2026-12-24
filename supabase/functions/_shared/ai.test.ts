@@ -98,6 +98,15 @@ Deno.test(
   },
 )
 
+Deno.test('a late reply gets company; the first good one wins', async () => {
+  const f = fake([])
+  let asked = 0
+  const fetch = () => (asked++ ? Promise.resolve(ok()) : new Promise(() => {}))
+  const deps = { ...f.deps, fetch: fetch as unknown as typeof globalThis.fetch }
+  assertEquals(await callAi({ ...ask, patience: 5 }, deps), { ok: true })
+  assertEquals(asked, 2)
+})
+
 Deno.test('wrong shape twice: a friendly 502', async () => {
   const f = fake([message('{"ok":"yes"}'), message('{"nope":1}')])
   const e = await assertRejects(() => callAi(ask, f.deps), HttpError)
@@ -140,7 +149,7 @@ Deno.test(
   'every reply shape can be sent, without the limits Workers AI refuses',
   async () => {
     const shapes = Object.entries(prompts).filter(([n]) => n.endsWith('Reply'))
-    assertEquals(shapes.length, 8)
+    assertEquals(shapes.length, 9)
     for (const [name, shape] of shapes) {
       const f = fake([ok(), ok()])
       await callAi({ ...ask, schema: shape as z.ZodType }, f.deps).catch(

@@ -132,17 +132,18 @@ export const openFormula = (
 })
 
 const isLast = (plan: GuidePlan, r: GuideRevealed) =>
-  r.step === plan.steps.length - 1
+  !plan.open && r.step === plan.steps.length - 1
 
 export const canShow = (plan: GuidePlan, r: GuideRevealed) =>
   isLast(plan, r)
     ? r.formulas[r.step] != null && r.tries >= SHOW_LAST_AFTER
     : r.tries >= SHOW_AFTER
 
-/** Clues the student may still open, once the formula is open or a try was wrong. Older plans have no clues. */
+/** Clues the student may still open, once the formula is open or a try was wrong. An open plan still gets its two; older plans have none. */
 export const cluesLeft = (plan: GuidePlan, r: GuideRevealed) =>
   r.tries > 0 || r.formulas[r.step] != null
-    ? (plan.steps[r.step].clues ?? []).length - (r.clues ?? []).length
+    ? (plan.open ? 2 : (plan.steps[r.step].clues ?? []).length) -
+      (r.clues ?? []).length
     : 0
 
 export const openClue = (plan: GuidePlan, r: GuideRevealed): GuideRevealed => {
@@ -200,7 +201,7 @@ export const withOffers = (
   can_split: canSplit(plan, r),
   last_step: isLast(plan, r),
   labels: labels(plan).slice(0, r.tasks.length),
-  total: plan.steps.filter((s) => !s.sub).length,
+  total: plan.open ? undefined : plan.steps.filter((s) => !s.sub).length,
 })
 
 /** Shows the current step's answer (only when canShow) and moves on. */

@@ -150,17 +150,21 @@ http
       if (system.startsWith('Kamu guru') && system.includes('bimbinganmu')) {
         return reply(res, {
           overview: 'RENCANA: samakan basisnya, lalu samakan pangkatnya.',
+          task: 'Ubah 32 menjadi 2 pangkat berapa.',
+          formula: 'RUMUS-1: 2^n = 2 x 2 x ... (n kali)',
+          answer: '2^5',
+        })
+      }
+      if (system.includes('langkah pertamanya sudah ada')) {
+        return reply(res, {
+          first: {
+            why: 'ALASAN-1: basisnya jadi sama.',
+            clues: [
+              'PETUNJUK-A: 2 x 2 x 2 berapa?',
+              'PETUNJUK-B: contoh lain, 27 = 3^3.',
+            ],
+          },
           steps: [
-            {
-              task: 'Ubah 32 menjadi 2 pangkat berapa.',
-              formula: 'RUMUS-1: 2^n = 2 x 2 x ... (n kali)',
-              answer: '2^5',
-              why: 'ALASAN-1: basisnya jadi sama.',
-              clues: [
-                'PETUNJUK-A: 2 x 2 x 2 berapa?',
-                'PETUNJUK-B: contoh lain, 27 = 3^3.',
-              ],
-            },
             {
               task: 'Samakan pangkatnya, lalu cari x.',
               formula: 'RUMUS-2: a^m = a^n maka m = n',
@@ -198,7 +202,6 @@ http
         return reply(res, {
           is_correct: false,
           feedback: 'Belum.',
-          confidence: 0.9,
         })
       }
       if (system.startsWith('Kamu membaca foto')) {
@@ -237,7 +240,6 @@ http
         return reply(res, {
           is_correct: false,
           feedback: 'Belum.',
-          confidence: 0.9,
         })
       }
       if (system.startsWith('Siswa ')) {

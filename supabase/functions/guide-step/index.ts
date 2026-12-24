@@ -24,8 +24,11 @@ import { aiConfig, checkAiAllowed, usageStore } from '../_shared/limits.ts'
 import {
   guideCheckPrompt,
   guideCoachPrompt,
-  guidePlanPrompt,
-  guidePlanReply,
+  guideFirstPrompt,
+  guideFirstReply,
+  guideRestPrompt,
+  guideRestReply,
+  guideRestText,
   guideSplitPrompt,
   type GuidePlan,
 } from '../_shared/prompts.ts'
@@ -84,14 +87,54 @@ Deno.serve(
       system: string,
       text: string,
       schema: z.ZodType<T>,
+      patience = 10_000,
     ) => {
       const store = usageStore(db)
       await checkAiAllowed(store, user.id, fn, aiConfig())
       const [reply] = await Promise.all([
-        callAi({ system, parts: [{ type: 'text', text }], schema }),
+        callAi({ system, parts: [{ type: 'text', text }], schema, patience }),
         store.add(user.id, fn),
       ])
       return reply
+    }
+
+    /** Plans the steps after step 1 and stores them, unless another request already did. */
+    const finish = async (plan: GuidePlan): Promise<GuidePlan> => {
+      const { first, steps, final_answer } = await askAi(
+        'guide-rest',
+        guideRestPrompt(user, subject.name),
+        guideRestText(plan),
+        guideRestReply,
+        25_000,
+      )
+      const full = {
+        overview: plan.overview,
+        question: plan.question,
+        steps: [{ ...plan.steps[0], ...first }, ...steps],
+        final_answer,
+      }
+      const { data: stored, error } = await db
+        .from('photo_sessions')
+        .update({ ai_result: full })
+        .eq('id', session.id)
+        .eq('ai_result->>open', 'true')
+        .eq('ai_result->>question', plan.question)
+        .select('id')
+      if (error) throw error
+      if (stored.length) return full
+      const { data: now } = await db
+        .from('photo_sessions')
+        .select('ai_result')
+        .eq('id', session.id)
+        .single()
+      // Neither open nor whole: the student changed the question meanwhile.
+      if (!now?.ai_result?.steps || now.ai_result.open) throw badRequest()
+      return now.ai_result as GuidePlan
+    }
+
+    if (action === 'rest') {
+      if (session.ai_result?.open) await finish(session.ai_result as GuidePlan)
+      return { ok: true }
     }
 
     if (action === 'prepare' || action === 'start') {
@@ -108,15 +151,16 @@ Deno.serve(
         session.ai_result?.steps && session.ai_result.question === question
           ? (session.ai_result as GuidePlan)
           : null
-      const makePlan = async () => ({
-        ...(await askAi(
+      const makePlan = async (): Promise<GuidePlan> => {
+        const { overview, ...first } = await askAi(
           'guide-plan',
-          guidePlanPrompt(user, subject.name),
+          guideFirstPrompt(user, subject.name),
           `Soal: ${question}`,
-          guidePlanReply,
-        )),
-        question,
-      })
+          guideFirstReply,
+        )
+        const steps = [{ ...first, clues: [] }]
+        return { overview, steps, final_answer: '', question, open: true }
+      }
 
       // Plans ahead while the student still checks the reading (T-42).
       if (action === 'prepare') {
@@ -152,9 +196,12 @@ Deno.serve(
       if (!claimed?.length) throw badRequest()
       try {
         const plan = ready ?? (await makePlan())
-        return await save(startGuide(plan, question, input.overview === true), {
-          ai_result: plan,
-        })
+        // A prepared plan is stored already, and the later steps may have
+        // joined it since it was read here.
+        return await save(
+          startGuide(plan, question, input.overview === true),
+          ready ? {} : { ai_result: plan },
+        )
       } catch (e) {
         await db
           .from('photo_sessions')
@@ -166,16 +213,17 @@ Deno.serve(
 
     if (session.status !== 'tutoring' || !session.ai_result?.steps)
       throw badRequest()
-    const plan = session.ai_result as GuidePlan
+    let plan = session.ai_result as GuidePlan
     const r = session.revealed as GuideRevealed
     if (isDone(plan, r)) throw badRequest()
 
     if (action === 'overview') return save({ ...r, overview: plan.overview })
     if (action === 'formula') return save(openFormula(plan, r))
-    if (action === 'clue') {
-      if (cluesLeft(plan, r) <= 0) throw badRequest()
-      return save(openClue(plan, r))
-    }
+    // Everything below needs the later steps. The page has them planned already;
+    // this is for the student who was faster, or a page that was reloaded.
+    if (plan.open) session.ai_result = plan = await finish(plan)
+    if (action === 'clue')
+      return save(cluesLeft(plan, r) > 0 ? openClue(plan, r) : r)
     if (action === 'show') {
       if (!canShow(plan, r)) throw badRequest()
       return save(showAnswer(plan, r))

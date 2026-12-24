@@ -251,8 +251,20 @@ export const rereadPhoto = (id: string) =>
 
 /** Lets the AI plan the steps while the student still checks the reading, so starting feels instant (T-42). */
 export function prepareGuide(id: string, question: string): Promise<unknown> {
-  return ahead(`${id} ${question}`, () =>
-    invoke('guide-step', { session_id: id, action: 'prepare', question }),
+  return ahead(`${id} ${question}`, async () => {
+    await invoke('guide-step', { session_id: id, action: 'prepare', question })
+    planRest(id)
+  })
+}
+
+const restKey = (id: string) => `rest ${id}`
+
+/** Plans the steps after step 1 while the student works on it (T-54). On failure the server plans them when they are needed. */
+function planRest(id: string) {
+  const work = invoke('guide-step', { session_id: id, action: 'rest' })
+  early.set(
+    restKey(id),
+    work.catch(() => early.delete(restKey(id))),
   )
 }
 
@@ -266,26 +278,31 @@ export async function guideStep(
     | { action: 'answer'; answer: string },
 ) {
   if (body.action === 'start') await prepareGuide(id, body.question)
+  else if (body.action !== 'overview' && body.action !== 'formula')
+    await early.get(restKey(id))
   if (body.action === 'split') await early.get(splitKey(id, body.task))
   await step(id, invoke('guide-step', { session_id: id, ...body }))
+  if (body.action === 'start' && !early.has(restKey(id))) planRest(id)
 }
 
 const splitKey = (id: string, task: string) => `split ${id} ${task}`
 
 /** Splits a step the student is struggling with before they ask for it (T-53). */
 export function prepareSplit(id: string, task: string) {
-  void ahead(splitKey(id, task), () =>
-    invoke('guide-step', { session_id: id, action: 'prepare-split' }),
-  )
+  void ahead(splitKey(id, task), async () => {
+    await early.get(restKey(id))
+    return invoke('guide-step', { session_id: id, action: 'prepare-split' })
+  })
 }
 
 /** Asks the tutor to look at the newest wrong answer (T-50). Silent on failure: formula, clues and splitting still help. */
 export async function coachGuide(id: string, r: Revealed) {
   const about = (x: Revealed) =>
     JSON.stringify([id, x.tasks?.at(-1), x.answers?.length, x.tries])
-  const out = (await ahead(`coach ${about(r)}`, () =>
-    invoke('guide-step', { session_id: id, action: 'coach' }),
-  )) as { coach?: Coach } | boolean
+  const out = (await ahead(`coach ${about(r)}`, async () => {
+    await early.get(restKey(id))
+    return invoke('guide-step', { session_id: id, action: 'coach' })
+  })) as { coach?: Coach } | boolean
   if (typeof out !== 'object' || !out.coach) return
   const { coach } = out
   // The student may already be on the next try or step.
