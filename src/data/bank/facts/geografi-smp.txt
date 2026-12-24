@@ -1,0 +1,105 @@
+# ch-geografi-7-1
+Letak suatu tempat berdasarkan garis lintang dan garis bujur disebut letak {astronomis|geografis|geologis|sosial}. ~ Dipakai angka derajat. ~ Letak astronomis memakai koordinat lintang dan bujur.
+Letak suatu tempat dilihat dari daerah di sekitarnya disebut letak {geografis|astronomis|geologis|matematis}. ~ Contohnya "di antara dua benua". ~ Letak geografis dilihat dari kenyataan di permukaan bumi.
+Garis khayal yang mengelilingi bumi dari barat ke timur disebut garis {lintang|bujur|kontur|tanggal}. ~ Khatulistiwa adalah salah satunya. ~ Garis lintang sejajar dengan khatulistiwa.
+Garis khayal yang menghubungkan Kutub Utara dan Kutub Selatan disebut garis {bujur|lintang|khatulistiwa|kontur}. ~ Dipakai untuk menentukan waktu. ~ Garis bujur atau meridian memengaruhi pembagian waktu.
+Gambaran permukaan bumi pada bidang datar dengan skala disebut {peta|globe|foto|denah tanpa skala}. ~ Digambar dari atas dan diperkecil. ~ Peta memakai skala dan simbol.
+Bagian peta yang menjelaskan arti simbol disebut {legenda|judul|skala|orientasi}. ~ Biasanya ada di pojok peta. ~ Legenda berisi keterangan simbol peta.
+Perbandingan jarak di peta dengan jarak sebenarnya disebut {skala|legenda|inset|judul}. ~ Ditulis seperti 1 : 50.000. ~ Skala menunjukkan seberapa kecil peta dibuat.
+Pada peta, arah utara biasanya berada di bagian {atas|bawah|kiri|kanan}. ~ Lihat tanda panah orientasi. ~ Peta umumnya dibuat dengan utara di atas.
+Warna biru pada peta umum menunjukkan {perairan|dataran rendah|pegunungan|hutan}. ~ Laut dan danau. ~ Hijau dataran rendah, cokelat pegunungan, biru perairan.
+Warna cokelat pada peta umum menunjukkan {pegunungan|laut|dataran rendah|danau}. ~ Makin tua warnanya, makin tinggi. ~ Cokelat dipakai untuk dataran tinggi dan pegunungan.
+Keluarga adalah tempat sosialisasi yang {pertama|terakhir|kedua|resmi}. ~ Kamu belajar bicara di mana? ~ Anak mengenal nilai dan norma pertama kali dalam keluarga.
+Proses belajar nilai dan norma masyarakat disebut {sosialisasi|migrasi|distribusi|erosi}. ~ Berlangsung sejak kecil sampai tua. ~ Sosialisasi membuat seseorang bisa hidup di masyarakat.
+Norma yang sanksinya berupa hukuman penjara atau denda adalah norma {hukum|kesopanan|kesusilaan|kebiasaan}. ~ Dibuat oleh negara. ~ Norma hukum tertulis dan ditegakkan negara.
+Pada peta berskala 1 : 100.000, dua desa berjarak 3 cm. ~ Jarak sebenarnya adalah {3 km|30 km|300 m|0,3 km}. ~ 1 cm mewakili 100.000 cm atau 1 km. ~ 3 × 100.000 cm = 300.000 cm = 3 km.
+Dina melihat matahari terbit di sebelah kanannya. ~ Dina sedang menghadap ke arah {utara|selatan|timur|barat}. ~ Matahari terbit di timur. ~ Jika timur di kanan, berarti ia menghadap utara.
+Mencium tangan orang tua sebelum berangkat sekolah termasuk norma {kesopanan|hukum|ekonomi|adat perang}. ~ Tidak ada hukuman penjara kalau tidak dilakukan. ~ Norma kesopanan mengatur sopan santun sehari-hari.
+Interaksi sosial terjadi jika ada kontak sosial dan {komunikasi|transaksi uang|perjalanan jauh|pertengkaran}. ~ Kedua orang harus saling menyampaikan pesan. ~ Syarat interaksi sosial: kontak dan komunikasi.
+@ Urutkan lapisan lingkungan sosial dari yang terkecil. ~ Keluarga >> Rukun tetangga (RT) >> Desa atau kelurahan >> Kabupaten atau kota >> Provinsi ~ Mulai dari yang paling dekat denganmu. ~ Keluarga, RT, desa, kabupaten, lalu provinsi.
+@ Urutkan langkah membuat denah sekolah. ~ Menentukan arah utara >> Mengukur jarak antarbangunan >> Menentukan skala >> Menggambar bangunan >> Menulis legenda ~ Skala ditentukan setelah ukurannya diketahui. ~ Arah, ukur, skala, gambar, lalu legenda.
+Baca catatan tentang letak Indonesia. || Secara astronomis, Indonesia terletak di antara 6° LU dan {11° LS|11° LU|23,5° LS|66,5° LS}. || Letak ini membuat Indonesia beriklim tropis. ~ Bagian paling selatan ada di selatan khatulistiwa. ~ Indonesia berada di 6° LU sampai 11° LS dan 95° BT sampai 141° BT.
+# ch-geografi-7-2
+Bentuk permukaan bumi yang datar dengan ketinggian kurang dari 200 m disebut dataran {rendah|tinggi|bergelombang|kutub}. ~ Banyak dipakai untuk sawah dan kota. ~ Dataran rendah berada pada 0 sampai 200 m di atas permukaan laut.
+Iklim Indonesia termasuk iklim {tropis|subtropis|sedang|dingin}. ~ Indonesia dilewati garis khatulistiwa. ~ Daerah sekitar khatulistiwa beriklim tropis dengan suhu hangat sepanjang tahun.
+Indonesia mempunyai musim hujan dan musim {kemarau|semi|dingin|gugur}. ~ Dipengaruhi angin muson. ~ Hanya ada dua musim di daerah tropis Indonesia.
+Angin muson yang membawa hujan ke Indonesia bertiup dari {Asia|Australia|Eropa|Afrika}. ~ Terjadi sekitar Oktober sampai April. ~ Angin muson barat dari Asia melewati laut dan membawa uap air.
+Angin muson timur dari Australia menyebabkan musim {kemarau|hujan|dingin|semi}. ~ Angin ini bersifat kering. ~ Angin dari gurun Australia membawa sedikit uap air.
+Rumah panggung di daerah rawa dibuat untuk {menghindari banjir dan binatang|menghemat kayu|menyimpan ikan|menahan salju}. ~ Lantai rumahnya jauh di atas tanah. ~ Bentuk rumah menyesuaikan kondisi lingkungan.
+Penduduk di daerah pegunungan memakai pakaian tebal karena {suhunya dingin|anginnya panas|hujannya asam|tanahnya kering}. ~ Makin tinggi tempat, makin bagaimana suhunya? ~ Pakaian menyesuaikan suhu lingkungan.
+Interaksi antara manusia dan lingkungannya disebut {adaptasi|urbanisasi|globalisasi|sosialisasi} ketika manusia menyesuaikan diri dengan alam. ~ Contohnya memakai jaket di gunung. ~ Adaptasi adalah penyesuaian diri dengan lingkungan.
+Sawah berundak di lereng gunung disebut {terasering|irigasi|reboisasi|tumpang sari}. ~ Bentuknya seperti tangga. ~ Terasering menahan tanah supaya tidak longsor.
+Penanaman kembali hutan yang gundul disebut {reboisasi|terasering|irigasi|urbanisasi}. ~ "Re" berarti kembali. ~ Reboisasi memulihkan hutan.
+Danau yang terbentuk karena letusan gunung api disebut danau {vulkanik|tektonik|buatan|karst}. ~ Contohnya Danau Kelimutu. ~ Vulkanik berasal dari kegiatan gunung api.
+Danau buatan yang dibangun dengan membendung sungai disebut {waduk|laguna|rawa|teluk}. ~ Dipakai untuk irigasi dan listrik. ~ Contohnya Waduk Jatiluhur.
+Makanan pokok sagu banyak dikonsumsi di daerah {Maluku dan Papua|Jawa Barat|Bali|Sumatra Utara saja}. ~ Pohon sagu tumbuh subur di sana. ~ Ketersediaan bahan memengaruhi makanan pokok.
+Sebuah daerah mempunyai curah hujan tinggi dan lereng curam yang gundul. ~ Bencana yang paling mungkin terjadi adalah {tanah longsor|tsunami|kekeringan|badai salju}. ~ Apa yang menahan tanah di lereng? ~ Tanpa akar pohon, tanah basah di lereng mudah longsor.
+Suku di daerah pesisir banyak bekerja sebagai {nelayan|petani teh|penambang salju|penggembala unta}. ~ Sumber daya terdekatnya laut. ~ Pekerjaan penduduk dipengaruhi lingkungan alamnya.
+Keberagaman budaya di sekitar kita sebaiknya disikapi dengan {saling menghargai|saling mengejek|menjauhi yang berbeda|memaksakan budaya sendiri}. ~ Bagaimana sikap yang membuat semua nyaman? ~ Menghargai perbedaan menjaga kerukunan.
+@ Urutkan terjadinya hujan. ~ Air laut menguap karena panas matahari >> Uap air naik dan mendingin >> Uap mengembun menjadi awan >> Titik air turun sebagai hujan >> Air mengalir kembali ke laut ~ Awan terbentuk sebelum atau sesudah penguapan? ~ Menguap, naik, mengembun, hujan, lalu mengalir.
+@ Urutkan cara mengolah sampah di rumah. ~ Memilah sampah organik dan anorganik >> Memasukkan sampah organik ke komposter >> Menyerahkan sampah plastik ke bank sampah >> Membuang sisanya ke tempat sampah ~ Pemilahan dilakukan paling awal. ~ Pilah dulu, lalu olah, daur ulang, dan buang sisanya.
+Baca catatan tentang lingkungan pantai. || Hutan yang menahan gelombang di pantai adalah hutan {bakau|pinus|musim|lumut}. || Hutan ini juga menjadi tempat ikan bertelur. ~ Akarnya menancap di lumpur asin. ~ Hutan bakau (mangrove) mencegah abrasi dan menjadi rumah ikan.
+Lingkungan yang dibuat manusia, seperti jalan dan jembatan, disebut lingkungan {buatan|alam|sosial|hayati}. ~ Bukan terbentuk sendiri. ~ Jalan dan jembatan dibangun manusia.
+# ch-geografi-8-1
+Indonesia terletak di antara Benua Asia dan Benua {Australia|Afrika|Eropa|Amerika}. ~ Benua di sebelah tenggara Indonesia. ~ Posisi silang: Asia dan Australia, Samudra Hindia dan Pasifik.
+Indonesia diapit Samudra Pasifik dan Samudra {Hindia|Atlantik|Arktik|Selatan}. ~ Samudra di sebelah barat dan selatan. ~ Letak ini menguntungkan jalur pelayaran.
+Sumber daya alam yang bisa diperbarui contohnya {hutan dan air|batu bara|minyak bumi|emas}. ~ Mana yang bisa ditanam kembali? ~ Hutan dan air bisa pulih jika dijaga.
+Sumber daya alam yang tidak bisa diperbarui contohnya {minyak bumi|ikan|padi|kayu jati}. ~ Terbentuknya butuh jutaan tahun. ~ Bahan tambang habis jika terus diambil.
+Lempeng tektonik yang bertemu di Indonesia adalah lempeng Indo-Australia, Eurasia, dan {Pasifik|Afrika|Nazca|Amerika Utara}. ~ Lempeng dari arah timur laut. ~ Pertemuan tiga lempeng membuat Indonesia rawan gempa.
+Indonesia berada di jalur cincin api sehingga mempunyai banyak {gunung api|gurun|gletser|padang salju}. ~ "Ring of fire". ~ Cincin api Pasifik penuh gunung api aktif.
+Abu vulkanik yang mengendap lama membuat tanah menjadi {subur|tandus|asin|beracun selamanya}. ~ Banyak petani menanam di lereng gunung. ~ Abu vulkanik kaya mineral untuk tanaman.
+Garis Wallace memisahkan fauna Asia dan fauna {peralihan|Australia|kutub|Afrika}. ~ Garis Weber memisahkan peralihan dan Australia. ~ Di sebelah timur garis Wallace terdapat fauna peralihan (Wallacea).
+Hewan khas daerah Wallacea adalah {anoa dan komodo|harimau dan gajah|kanguru|beruang kutub}. ~ Hidup di Sulawesi dan Nusa Tenggara. ~ Anoa, babirusa, dan komodo adalah fauna peralihan.
+Burung cenderawasih termasuk fauna tipe {Australia|Asia|peralihan|Eropa}. ~ Hidup di Papua. ~ Fauna Papua mirip Australia: cenderawasih, kasuari, kanguru pohon.
+Pengelolaan sumber daya alam yang tidak merusak masa depan disebut {berkelanjutan|eksploitatif|musiman|sementara}. ~ Generasi berikutnya masih bisa memakainya. ~ Pembangunan berkelanjutan menjaga ketersediaan sumber daya.
+Menangkap ikan dengan bom merugikan karena {terumbu karang rusak|ikannya terlalu banyak|air laut jernih|nelayan untung besar selamanya}. ~ Di mana ikan berkembang biak? ~ Bom merusak rumah ikan sehingga ikan berkurang.
+Hutan lindung berfungsi terutama untuk {menjaga air dan mencegah longsor|menghasilkan kayu industri|membangun perumahan|menambang emas}. ~ Akar pohon menyimpan apa? ~ Hutan lindung menjaga tata air dan mencegah erosi.
+Taman Nasional Ujung Kulon melindungi {badak bercula satu|komodo|orang utan|gajah sumatra}. ~ Letaknya di ujung barat Pulau Jawa. ~ Badak Jawa hanya tersisa di Ujung Kulon.
+Sebuah tambang selesai digali dan meninggalkan lubang besar. ~ Perusahaan sebaiknya {menutup dan menanami kembali lahannya|meninggalkannya begitu saja|membuang limbah di sana|menggali lebih dalam}. ~ Bagaimana supaya lahannya bisa dipakai lagi? ~ Reklamasi mengembalikan fungsi lahan bekas tambang.
+Letak silang Indonesia memberi keuntungan ekonomi berupa {ramainya jalur perdagangan laut|sedikitnya pelabuhan|tidak adanya hujan|jauhnya negara lain}. ~ Kapal dari Asia ke Australia melewati mana? ~ Selat Malaka adalah salah satu jalur laut tersibuk di dunia.
+Batu bara dan nikel banyak dipakai sebagai {bahan bakar dan bahan baterai|makanan|bahan pakaian|obat batuk}. ~ Nikel dipakai di mobil listrik. ~ Batu bara untuk pembangkit listrik, nikel untuk baterai dan baja.
+Kerusakan hutan akibat pembakaran lahan menyebabkan {kabut asap|gempa|gelombang pasang|gerhana}. ~ Mengganggu pernapasan. ~ Asap pembakaran mencemari udara sampai ke negara tetangga.
+@ Urutkan akibat penebangan hutan sembarangan. ~ Pohon ditebang habis >> Tanah tidak tertahan akar >> Hujan mengikis tanah >> Lumpur masuk ke sungai >> Banjir terjadi ~ Mulai dari penebangan. ~ Tanpa akar, tanah terkikis, sungai dangkal, lalu banjir.
+Baca catatan tentang waktu di Indonesia. || Perbedaan waktu WIB dan WIT adalah {2 jam|1 jam|3 jam|30 menit}. || Papua lebih dulu daripada Jakarta. ~ WIB, WITA, lalu WIT. ~ Setiap zona berbeda 1 jam, jadi WIB dan WIT berbeda 2 jam.
+# ch-geografi-9-1
+Perpindahan penduduk dari desa ke kota disebut {urbanisasi|transmigrasi|imigrasi|emigrasi}. ~ Biasanya untuk mencari kerja. ~ Urbanisasi menambah jumlah penduduk kota.
+Perpindahan penduduk dari pulau padat ke pulau yang jarang penduduknya disebut {transmigrasi|urbanisasi|emigrasi|ruralisasi}. ~ Contohnya dari Jawa ke Kalimantan. ~ Transmigrasi meratakan persebaran penduduk.
+Perpindahan penduduk keluar negeri untuk menetap disebut {emigrasi|imigrasi|transmigrasi|remigrasi}. ~ "E" berarti keluar. ~ Emigrasi keluar negara, imigrasi masuk ke negara.
+Kembali ke negara asal setelah lama tinggal di luar negeri disebut {remigrasi|emigrasi|imigrasi|urbanisasi}. ~ "Re" berarti kembali. ~ Remigrasi adalah pulang ke tanah air.
+Jumlah penduduk per satuan luas disebut {kepadatan penduduk|pertumbuhan penduduk|mobilitas penduduk|ledakan penduduk}. ~ Satuannya jiwa per km². ~ Kepadatan = jumlah penduduk dibagi luas wilayah.
+Angka kelahiran disebut juga {natalitas|mortalitas|migrasi|morbiditas}. ~ Mortalitas berarti kematian. ~ Natalitas menambah jumlah penduduk.
+Perubahan sosial yang berlangsung lambat disebut {evolusi|revolusi|reformasi|invasi}. ~ Terjadi sedikit demi sedikit. ~ Evolusi lambat, revolusi cepat dan mendasar.
+Perubahan yang cepat dan mendasar disebut {revolusi|evolusi|difusi|inovasi kecil}. ~ Contohnya Revolusi Industri. ~ Revolusi mengubah kehidupan dalam waktu singkat.
+Revolusi Industri pertama ditandai dengan penggunaan {mesin uap|komputer|internet|robot}. ~ Dimulai di Inggris pada abad ke-18. ~ Mesin uap menggantikan tenaga manusia dan hewan.
+Pembangunan rel kereta dan pabrik di Inggris menarik penduduk desa ke {kota|hutan|pulau terpencil|gunung}. ~ Mereka mencari pekerjaan di mana? ~ Industri mendorong urbanisasi.
+Dampak positif kemajuan transportasi adalah {perpindahan orang dan barang lebih cepat|udara lebih bersih|kemacetan hilang|hutan bertambah}. ~ Bandingkan perjalanan zaman dulu. ~ Transportasi cepat memperlancar perdagangan dan mobilitas.
+Dampak negatif kemajuan teknologi komunikasi adalah {penyebaran berita bohong|komunikasi lebih cepat|informasi mudah didapat|belajar jarak jauh}. ~ Mana yang merugikan? ~ Hoaks mudah menyebar lewat media sosial.
+Sebuah kota penduduknya naik 2% setiap tahun. ~ Keadaan itu menunjukkan {pertumbuhan penduduk|penurunan penduduk|kepadatan nol|bonus harga}. ~ Bertambah atau berkurang? ~ Kenaikan jumlah penduduk disebut pertumbuhan penduduk.
+Desa seluas 20 km² dihuni 4.000 orang. ~ Kepadatannya {200 jiwa/km²|80.000 jiwa/km²|2.000 jiwa/km²|20 jiwa/km²}. ~ Bagi jumlah penduduk dengan luas. ~ 4.000 / 20 = 200 jiwa/km².
+Program yang mengatur jarak dan jumlah kelahiran adalah {Keluarga Berencana|transmigrasi|imunisasi|Bimas}. ~ Singkatannya KB. ~ KB membantu mengendalikan pertumbuhan penduduk.
+Dampak urbanisasi bagi desa adalah {berkurangnya tenaga kerja muda|desa makin padat|sawah bertambah luas|sekolah penuh}. ~ Siapa yang pergi ke kota? ~ Anak muda pindah sehingga desa kekurangan tenaga kerja.
+Masuknya unsur budaya asing lewat internet dan perdagangan disebut {difusi budaya|erosi tanah|isolasi budaya|asimilasi paksa}. ~ "Difusi" berarti menyebar. ~ Difusi adalah penyebaran unsur budaya dari satu masyarakat ke masyarakat lain.
+@ Urutkan perkembangan alat komunikasi. ~ Surat yang diantar manusia >> Telegraf >> Telepon rumah >> Telepon genggam >> Aplikasi pesan di internet ~ Mulai dari yang paling lama. ~ Surat, telegraf, telepon, ponsel, lalu aplikasi pesan.
+@ Urutkan jenis alat angkut dari yang paling lama digunakan. ~ Berjalan kaki >> Pedati yang ditarik kuda >> Kereta uap >> Mobil >> Pesawat jet ~ Kereta uap muncul pada masa Revolusi Industri. ~ Alat angkut berkembang bersama teknologi.
+Baca catatan tentang lingkungan dan perubahan. || Gas dari kendaraan dan pabrik menyebabkan {pemanasan global|musim dingin di Indonesia|gerhana|gempa}. || Akibatnya es di kutub mencair. ~ Gas ini menahan panas matahari. ~ Gas rumah kaca membuat suhu bumi naik.
+# ch-geografi-9-2
+Organisasi negara-negara Asia Tenggara disebut {ASEAN|APEC|Uni Eropa|OPEC}. ~ Didirikan di Bangkok pada 1967. ~ ASEAN singkatan Association of Southeast Asian Nations.
+Deklarasi pendirian ASEAN disebut Deklarasi {Bangkok|Jakarta|Kuala Lumpur|Manila}. ~ Ditandatangani 8 Agustus 1967. ~ Lima negara menandatanganinya di ibu kota Thailand.
+Sekretariat ASEAN berada di kota {Jakarta|Bangkok|Singapura|Hanoi}. ~ Berada di Indonesia. ~ Kantor pusat ASEAN ada di Jakarta Selatan.
+Negara pendiri ASEAN adalah Indonesia, Malaysia, Filipina, Thailand, dan {Singapura|Vietnam|Laos|Brunei}. ~ Vietnam baru masuk tahun 1995. ~ Lima negara pendiri ASEAN pada 1967.
+Tokoh Indonesia yang menandatangani Deklarasi Bangkok adalah {Adam Malik|Mohammad Hatta|Ali Sastroamidjojo|Soebandrio}. ~ Menteri luar negeri saat itu. ~ Adam Malik mewakili Indonesia pada 1967.
+Kerja sama yang dilakukan dua negara disebut kerja sama {bilateral|regional|multilateral|internal}. ~ "Bi" berarti dua. ~ Bilateral dua negara, multilateral banyak negara.
+Kerja sama banyak negara tanpa batas kawasan disebut kerja sama {multilateral|bilateral|regional|lokal}. ~ "Multi" berarti banyak. ~ Contohnya PBB.
+Organisasi PBB yang mengurus anak-anak adalah {UNICEF|WHO|FAO|IMF}. ~ Huruf C berarti Children. ~ UNICEF membantu anak-anak di seluruh dunia.
+Organisasi PBB yang mengurus kesehatan adalah {WHO|UNESCO|ILO|WTO}. ~ H berarti Health. ~ World Health Organization menangani kesehatan dunia.
+Organisasi PBB yang mengurus pendidikan dan kebudayaan adalah {UNESCO|UNICEF|WHO|FAO}. ~ Batik Indonesia diakui badan ini. ~ UNESCO menetapkan batik sebagai warisan budaya tak benda.
+Konferensi Asia Afrika tahun 1955 diadakan di kota {Bandung|Jakarta|Yogyakarta|Bogor}. ~ Gedung Merdeka ada di kota ini. ~ KAA menghasilkan Dasasila Bandung.
+Benua terluas di dunia adalah {Asia|Afrika|Eropa|Australia}. ~ Indonesia berada di benua ini. ~ Asia adalah benua terluas dan paling banyak penduduknya.
+Samudra terluas di dunia adalah Samudra {Pasifik|Atlantik|Hindia|Arktik}. ~ Berada di timur Indonesia. ~ Luas Pasifik lebih dari sepertiga permukaan bumi.
+Markas besar PBB berada di kota {New York|Jenewa|Paris|London}. ~ Berada di Amerika Serikat. ~ Jenewa hanya memiliki kantor PBB cabang Eropa.
+Indonesia mengekspor karet dan mengimpor gandum. ~ Hal itu menunjukkan bahwa {setiap negara saling membutuhkan|gandum tidak berguna|karet tidak laku|semua negara sama}. ~ Bisakah Indonesia menanam gandum dengan baik? ~ Perbedaan sumber daya mendorong kerja sama antarnegara.
+Bantuan antarnegara saat tsunami Aceh 2004 menunjukkan kerja sama di bidang {kemanusiaan|olahraga|militer perang|musik}. ~ Tujuannya menolong korban. ~ Banyak negara mengirim bantuan medis dan makanan.
+Pertukaran pelajar antarnegara termasuk kerja sama di bidang {pendidikan|pertahanan|pertambangan|perikanan}. ~ Siapa yang ikut program itu? ~ Pelajar belajar di negara lain.
+Badan PBB yang bertugas menjaga perdamaian dunia adalah {Dewan Keamanan|Bank Dunia|WTO|UNICEF}. ~ Mengirim pasukan perdamaian. ~ Dewan Keamanan PBB menjaga perdamaian dan keamanan internasional.
+@ Urutkan peristiwa kerja sama dunia. ~ PBB berdiri (1945) >> Konferensi Asia Afrika (1955) >> ASEAN berdiri (1967) >> Indonesia menjadi tuan rumah G20 di Bali (2022) ~ Lihat tahunnya. ~ 1945, 1955, 1967, lalu 2022.
+Baca catatan tentang Gerakan Non-Blok. || Gerakan ini tidak memihak Blok Barat dan Blok {Timur|Selatan|Utara|Tengah}. || Indonesia adalah salah satu pendirinya. ~ Blok ini dipimpin Uni Soviet. ~ Gerakan Non-Blok berdiri tahun 1961 di masa Perang Dingin.

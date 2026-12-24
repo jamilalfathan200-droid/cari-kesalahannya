@@ -1,0 +1,260 @@
+# ch-geografi-10-1
+Kata geografi berasal dari "geo" yang berarti bumi dan "graphein" yang berarti {menulis|menghitung|menggali|melihat}. ~ Geografi berarti tulisan tentang bumi. ~ Graphein artinya menulis atau menggambarkan.
+Orang yang pertama kali memakai istilah geografi adalah {Eratosthenes|Ptolemaeus|Copernicus|Aristoteles}. ~ Ia juga menghitung keliling bumi. ~ Eratosthenes memakai istilah geographika.
+Objek material geografi adalah {geosfer|sejarah|bahasa|ekonomi saja}. ~ Lapisan-lapisan bumi. ~ Geosfer: litosfer, atmosfer, hidrosfer, biosfer, antroposfer.
+Lapisan geosfer yang mempelajari manusia disebut {antroposfer|biosfer|litosfer|atmosfer}. ~ "Antropos" berarti manusia. ~ Antroposfer membahas manusia dan kegiatannya.
+Konsep geografi yang membahas jarak antartempat disebut konsep {jarak|lokasi|pola|morfologi}. ~ Contohnya rumah ke sekolah 2 km. ~ Jarak bisa absolut (km) atau relatif (waktu, biaya).
+Konsep geografi yang membahas bentuk permukaan bumi disebut konsep {morfologi|aglomerasi|interaksi|nilai guna}. ~ Contohnya pegunungan dan lembah. ~ Morfologi adalah bentuk muka bumi.
+Kecenderungan orang berkumpul di satu kawasan disebut konsep {aglomerasi|diferensiasi area|keterjangkauan|morfologi}. ~ Contohnya kawasan industri. ~ Aglomerasi berarti pengelompokan.
+Desa sulit didatangi karena jalannya rusak. Ini berkaitan dengan konsep {keterjangkauan|pola|lokasi absolut|nilai guna}. ~ Mudah atau sulit dicapai? ~ Keterjangkauan melihat kemudahan mencapai suatu tempat.
+Prinsip geografi yang melihat persebaran gejala tidak merata disebut prinsip {persebaran|interelasi|deskripsi|korologi}. ~ Contohnya persebaran hutan di Indonesia. ~ Prinsip persebaran (spreading) melihat gejala menyebar tidak merata.
+Prinsip geografi yang mencari hubungan antargejala disebut prinsip {interelasi|persebaran|deskripsi|lokasi}. ~ "Inter" berarti antar. ~ Contohnya hubungan curah hujan tinggi dengan banjir.
+Prinsip yang menggabungkan persebaran, hubungan, dan penjelasan dalam satu ruang disebut {korologi|deskripsi|interelasi|persebaran}. ~ Prinsip ini paling lengkap. ~ Korologi menganalisis gejala secara menyeluruh dalam ruang.
+Pendekatan yang menekankan ruang dan persebaran disebut pendekatan {keruangan|kelingkungan|kewilayahan|historis}. ~ Istilah lainnya spasial. ~ Pendekatan keruangan melihat lokasi, pola, dan persebaran.
+Pendekatan yang menekankan hubungan manusia dengan alam disebut pendekatan {kelingkungan|keruangan|kewilayahan|statistik}. ~ Istilah lainnya ekologi. ~ Ekologi melihat hubungan makhluk hidup dan lingkungannya.
+Banjir terjadi karena warga membuang sampah ke sungai. ~ Pendekatan yang paling tepat adalah {kelingkungan|keruangan|kewilayahan|astronomi}. ~ Yang dilihat perilaku manusia dan alam. ~ Hubungan perilaku manusia dengan lingkungan dikaji dengan pendekatan ekologi.
+Geografi yang mempelajari fisik bumi seperti cuaca dan batuan disebut geografi {fisik|manusia|regional|ekonomi}. ~ Bukan tentang penduduk. ~ Geografi fisik mempelajari gejala alam.
+Studi kasus tentang satu daerah secara lengkap, misalnya Pulau Jawa, disebut geografi {regional|fisik|sosial|matematis}. ~ Dibahas satu wilayah dari banyak sisi. ~ Geografi regional membahas satu kawasan secara menyeluruh.
+Hasil panen padi melimpah di dataran rendah tetapi sedikit di pegunungan. ~ Fenomena itu menunjukkan konsep {diferensiasi area|aglomerasi|jarak absolut|interaksi}. ~ Setiap wilayah berbeda. ~ Diferensiasi area adalah perbedaan gejala antarwilayah.
+Keterkaitan ruang antara dua fenomena, misalnya gunung dan suhu dingin, disebut konsep {keterkaitan keruangan|nilai guna|pola|lokasi}. ~ Ada hubungan dua gejala di tempat yang sama. ~ Keterkaitan keruangan menunjukkan hubungan satu gejala dengan gejala lain.
+@ Urutkan langkah penelitian geografi sederhana. ~ Menentukan masalah >> Mengumpulkan data di lapangan >> Mengolah data menjadi peta >> Menganalisis peta >> Menarik kesimpulan ~ Kesimpulan ditulis paling akhir. ~ Masalah, data, olah, analisis, lalu kesimpulan.
+Baca catatan tentang nilai guna. || Pantai yang sama bisa dipakai nelayan dan wisatawan dengan cara {berbeda|sama|terlarang|merusak}. || Karena itu nilai guna bersifat relatif. ~ Apakah kebutuhan nelayan dan wisatawan sama? ~ Nilai guna suatu tempat berbeda bagi setiap orang.
+# ch-geografi-10-2
+Ilmu dan seni membuat peta disebut {kartografi|geologi|meteorologi|topologi}. ~ Pembuat peta disebut kartografer. ~ Kartografi berasal dari "charta" dan "graphein".
+Peta yang menampilkan tema tertentu, seperti curah hujan, disebut peta {tematik|umum|topografi|dunia}. ~ Hanya membahas satu tema. ~ Peta tematik menampilkan satu topik khusus.
+Peta yang menampilkan ketinggian tempat dengan garis kontur disebut peta {topografi|tematik|persebaran|jalan}. ~ Garisnya menghubungkan titik berketinggian sama. ~ Peta topografi menunjukkan bentuk permukaan bumi.
+Garis kontur yang rapat menunjukkan lereng yang {curam|landai|datar|berair}. ~ Ketinggian berubah cepat dalam jarak pendek. ~ Kontur rapat berarti curam, renggang berarti landai.
+Proyeksi peta yang cocok untuk daerah kutub adalah proyeksi {azimutal|silinder|kerucut|Mercator}. ~ Bidang datarnya menyentuh kutub. ~ Azimutal kutub, kerucut lintang sedang, silinder khatulistiwa.
+Peta berskala besar menampilkan daerah {sempit dengan rincian lengkap|luas tanpa rincian|seluruh dunia|laut saja}. ~ Contohnya 1 : 5.000. ~ Penyebut skala kecil berarti skala besar.
+Pengindraan jauh adalah cara mendapat data bumi {tanpa menyentuh objek|dengan menggali tanah|lewat wawancara|dengan menimbang batu}. ~ Memakai satelit atau pesawat. ~ Sensor merekam objek dari jauh.
+Unsur citra yang menunjukkan gelap dan terang objek disebut {rona|tekstur|pola|situs}. ~ Air dalam tampak lebih gelap. ~ Rona adalah tingkat kecerahan objek di citra.
+Unsur citra berupa susunan yang teratur, seperti rumah di perumahan, disebut {pola|rona|bayangan|ukuran}. ~ Susunannya rapi berulang. ~ Pola adalah susunan ruang objek.
+SIG adalah singkatan dari {Sistem Informasi Geografis|Satelit Indonesia Global|Sistem Iklim Global|Survei Induk Geologi}. ~ Berupa data berbasis lokasi di komputer. ~ SIG mengelola data yang terikat lokasi.
+Data SIG yang menunjukkan lokasi dan bentuk objek disebut data {spasial|atribut|tabel|naratif}. ~ Berhubungan dengan ruang. ~ Data atribut menjelaskan sifat objeknya, seperti nama dan jumlah penduduk.
+Data vektor dalam SIG terdiri dari titik, garis, dan {area (poligon)|piksel|warna|suara}. ~ Piksel dipakai data raster. ~ Vektor: titik, garis, poligon.
+Menumpuk beberapa peta tematik untuk mencari lokasi yang cocok disebut {overlay|buffer|digitasi|scanning}. ~ "Over" berarti di atas. ~ Overlay menggabungkan beberapa lapisan peta.
+Membuat batas jarak tertentu di sekitar sungai dalam SIG disebut {buffer|overlay|digitasi|editing}. ~ Contohnya zona 100 m dari sungai. ~ Buffer membuat zona penyangga.
+# ch-geografi-10-3
+Langkah pertama penelitian adalah {merumuskan masalah|menarik kesimpulan|mengolah data|menulis laporan}. ~ Apa yang ingin kamu ketahui? ~ Penelitian dimulai dari pertanyaan yang jelas.
+Dugaan sementara yang perlu diuji disebut {hipotesis|kesimpulan|data|teori}. ~ Dibuat sebelum mengumpulkan data. ~ Hipotesis adalah jawaban sementara.
+Seluruh objek yang diteliti disebut {populasi|sampel|variabel|responden}. ~ Sampel adalah sebagian darinya. ~ Populasi adalah keseluruhan objek penelitian.
+Data yang diambil langsung oleh peneliti disebut data {primer|sekunder|kualitatif|atribut}. ~ Contohnya hasil wawancara sendiri. ~ Data primer dikumpulkan langsung dari sumbernya.
+Data dari buku atau laporan BPS termasuk data {sekunder|primer|eksperimen|sampel}. ~ Sudah dikumpulkan pihak lain. ~ Data sekunder diambil dari sumber yang sudah ada.
+Variabel yang memengaruhi variabel lain disebut variabel {bebas|terikat|kontrol|acak}. ~ Penyebabnya. ~ Variabel bebas memengaruhi, variabel terikat dipengaruhi.
+Pengambilan sampel secara undian disebut {acak sederhana|purposive|snowball|sensus}. ~ Semua anggota punya peluang yang sama. ~ Simple random sampling memakai undian atau acak.
+Pengumpulan data dengan mengamati langsung disebut {observasi|wawancara|angket|dokumentasi}. ~ Memakai mata dan catatan. ~ Observasi adalah pengamatan langsung.
+Daftar pertanyaan tertulis untuk responden disebut {angket|observasi|peta|hipotesis}. ~ Nama lainnya kuesioner. ~ Angket diisi oleh responden.
+Penelitian yang memakai angka dan statistik disebut penelitian {kuantitatif|kualitatif|sejarah|fiksi}. ~ "Kuantitas" berarti jumlah. ~ Kuantitatif memakai data angka.
+Penelitian yang menjelaskan makna lewat kata-kata disebut penelitian {kualitatif|kuantitatif|statistik|eksperimen}. ~ "Kualitas" berhubungan dengan mutu dan makna. ~ Kualitatif memakai deskripsi mendalam.
+Bagian laporan yang berisi buku dan sumber yang dipakai disebut {daftar pustaka|abstrak|lampiran|pendahuluan}. ~ Ada di bagian akhir laporan. ~ Daftar pustaka menunjukkan sumber rujukan.
+Mengambil tulisan orang lain tanpa menyebut sumbernya disebut {plagiarisme|observasi|sitasi|parafrasa}. ~ Perbuatan ini tidak jujur. ~ Plagiarisme melanggar etika penelitian.
+Peneliti ingin mengetahui pengaruh jarak rumah terhadap keterlambatan siswa. ~ Variabel terikatnya adalah {keterlambatan siswa|jarak rumah|nama sekolah|jumlah guru}. ~ Yang dipengaruhi, bukan yang memengaruhi. ~ Keterlambatan berubah karena jarak.
+Kesimpulan yang baik {menjawab rumusan masalah|memuat data baru|berisi pendapat tanpa bukti|menyalin teori}. ~ Lihat lagi pertanyaan di awal. ~ Kesimpulan harus sesuai masalah dan data.
+Kuesioner disebar kepada 60 dari 600 siswa. ~ Jumlah 60 siswa itu disebut {sampel|populasi|variabel|hipotesis}. ~ Hanya sebagian siswa. ~ Sebagian populasi yang diteliti disebut sampel.
+Alat untuk menentukan koordinat di lapangan adalah {GPS|termometer|barometer|higrometer}. ~ Ada di ponsel. ~ GPS menentukan posisi lintang dan bujur.
+Penyajian data persebaran penduduk paling tepat memakai {peta tematik|cerita pendek|puisi|foto selfi}. ~ Data berhubungan dengan lokasi. ~ Peta tematik menunjukkan persebaran di ruang.
+@ Urutkan langkah penelitian geografi. ~ Merumuskan masalah >> Menyusun hipotesis >> Mengumpulkan data >> Menganalisis data >> Menarik kesimpulan >> Menulis laporan ~ Hipotesis dibuat sebelum data dikumpulkan. ~ Masalah, hipotesis, data, analisis, kesimpulan, laporan.
+@ Urutkan bagian laporan penelitian. ~ Pendahuluan >> Tinjauan pustaka >> Metode penelitian >> Hasil dan pembahasan >> Kesimpulan >> Daftar pustaka ~ Cara penelitian ditulis sebelum hasilnya. ~ Pendahuluan, pustaka, metode, hasil, kesimpulan, daftar pustaka.
+# ch-geografi-10-4
+Teori yang menyatakan alam semesta berawal dari ledakan besar disebut teori {Big Bang|keadaan tetap|nebula|planetesimal}. ~ Alam semesta terus mengembang. ~ Big Bang terjadi sekitar 13,8 miliar tahun lalu.
+Teori nebula tentang asal tata surya dikemukakan oleh {Kant dan Laplace|Newton|Einstein|Hubble}. ~ Tata surya berasal dari kabut gas berputar. ~ Kant dan Laplace mengemukakan hipotesis nebula.
+Galaksi tempat tata surya kita berada disebut {Bima Sakti|Andromeda|Magellan|Triangulum}. ~ Nama Inggrisnya Milky Way. ~ Matahari berada di Galaksi Bima Sakti.
+Perputaran bumi pada porosnya disebut {rotasi|revolusi|presesi|gravitasi}. ~ Membutuhkan sekitar 24 jam. ~ Rotasi menyebabkan siang dan malam.
+Peredaran bumi mengelilingi matahari disebut {revolusi|rotasi|aberasi|gerhana}. ~ Membutuhkan sekitar 365 hari. ~ Revolusi menyebabkan pergantian musim di lintang sedang.
+Akibat rotasi bumi adalah {pergantian siang dan malam|pergantian musim|gerhana matahari|perubahan rasi bintang}. ~ Terjadi setiap hari. ~ Bumi berputar sehingga sisi yang disinari berganti.
+Pada 21 Juni, matahari tampak di atas garis {23,5° LU|23,5° LS|0°|66,5° LU}. ~ Garis balik utara. ~ Titik balik matahari Juni berada di garis balik utara.
+Satu putaran penuh bumi 360° ditempuh dalam 24 jam, jadi setiap 1 jam bumi berputar {15°|24°|30°|10°}. ~ Hitung 360 dibagi 24. ~ 360 / 24 = 15° per jam.
+Teori yang menyatakan benua-benua dulu bersatu disebut teori {apungan benua|Big Bang|kontraksi|dua benua}. ~ Dikemukakan Alfred Wegener. ~ Benua dulu bersatu sebagai Pangea.
+Dua lempeng yang saling menjauh disebut batas {divergen|konvergen|transform|subduksi}. ~ Terjadi di punggung samudra. ~ Divergen menjauh, konvergen mendekat, transform bergeser.
+Dua lempeng yang saling bertumbukan disebut batas {konvergen|divergen|transform|sesar geser}. ~ Bisa membentuk pegunungan. ~ Lempeng yang bertumbukan bisa membentuk zona subduksi.
+Lapisan bumi paling luar disebut {kerak|mantel|inti luar|inti dalam}. ~ Tempat kita berpijak. ~ Urutan dari luar: kerak, mantel, inti luar, inti dalam.
+Planet terbesar di tata surya adalah {Jupiter|Saturnus|Bumi|Neptunus}. ~ Punya bintik merah besar. ~ Jupiter berdiameter sekitar 11 kali bumi.
+Kota di 120° BT saat pukul 12.00 GMT. ~ Waktu di kota itu adalah pukul {20.00|04.00|12.00|18.00}. ~ 120 dibagi 15, lalu ditambahkan. ~ 120/15 = 8 jam, jadi 12.00 + 8 = 20.00.
+@ Urutkan planet dari yang terdekat dengan matahari. ~ Merkurius >> Venus >> Bumi >> Mars >> Jupiter ~ Bumi adalah planet ketiga. ~ Merkurius, Venus, Bumi, Mars, Jupiter.
+@ Urutkan perkembangan benua menurut Wegener. ~ Semua benua bersatu sebagai Pangea >> Pangea pecah menjadi Laurasia dan Gondwana >> Benua-benua terpisah dan bergeser >> Posisi benua seperti sekarang ~ Dua benua besar muncul setelah satu benua besar pecah. ~ Pangea, lalu Laurasia dan Gondwana, lalu benua sekarang.
+Baca catatan tentang lapisan bumi. || Inti dalam bumi berbentuk padat karena {tekanannya sangat besar|suhunya rendah|terkena air|jauh dari pusat}. || Inti luar berbentuk cair. ~ Suhu tinggi tetapi tetap padat. Apa yang menahannya? ~ Tekanan yang luar biasa besar membuat inti dalam tetap padat.
+# ch-geografi-10-5
+Batuan yang terbentuk dari magma yang membeku disebut batuan {beku|sedimen|metamorf|kapur}. ~ Contohnya granit dan basalt. ~ Magma yang mendingin membentuk batuan beku.
+Batuan yang terbentuk dari endapan disebut batuan {sedimen|beku|metamorf|vulkanik}. ~ Contohnya batu pasir dan batu gamping. ~ Endapan yang memadat menjadi batuan sedimen.
+Batuan yang berubah karena panas dan tekanan disebut batuan {metamorf|beku|sedimen|lava}. ~ Batu gamping berubah menjadi marmer. ~ Metamorf berarti berubah bentuk.
+Marmer berasal dari perubahan {batu gamping|batu pasir|granit|basalt}. ~ Batuannya mengandung kalsium karbonat. ~ Panas dan tekanan mengubah batu gamping menjadi marmer.
+Tenaga dari dalam bumi yang membentuk pegunungan disebut tenaga {endogen|eksogen|gravitasi|angin}. ~ Contohnya tektonisme dan vulkanisme. ~ Endogen dari dalam, eksogen dari luar.
+Pelapukan, erosi, dan sedimentasi termasuk tenaga {eksogen|endogen|tektonik|vulkanik}. ~ Asalnya dari luar bumi. ~ Air, angin, dan es mengikis permukaan bumi.
+Magma yang keluar ke permukaan bumi disebut {lava|lahar|lapili|abu}. ~ Lahar sudah bercampur air. ~ Magma di dalam, lava di permukaan.
+Aliran lumpur bercampur material gunung api disebut {lahar|lava|magma|kawah}. ~ Berbahaya saat hujan deras. ~ Lahar terbentuk saat material gunung api bercampur air.
+Pusat gempa di dalam bumi disebut {hiposenter|episenter|seismograf|kawah}. ~ Episenter ada di permukaan. ~ Hiposenter adalah sumber gempa di dalam bumi.
+Alat pencatat getaran gempa disebut {seismograf|barometer|anemometer|termometer}. ~ "Seismos" berarti getaran. ~ Seismograf merekam gelombang gempa.
+Lipatan yang menjadi puncak disebut {antiklin|sinklin|graben|horst}. ~ Sinklin adalah lembahnya. ~ Antiklin puncak lipatan, sinklin lembah lipatan.
+Bagian kerak yang turun di antara dua patahan disebut {graben|horst|antiklin|lembah lipatan}. ~ Horst adalah bagian yang naik. ~ Graben (slenk) turun, horst naik.
+Pengikisan pantai oleh gelombang laut disebut {abrasi|deflasi|korasi|eksarasi}. ~ Oleh air laut. ~ Abrasi oleh air laut, korasi oleh angin berpasir, eksarasi oleh gletser.
+Tanah yang subur dari abu gunung api disebut tanah {vulkanik|laterit|gambut|kapur}. ~ Banyak di sekitar gunung. ~ Tanah vulkanik kaya mineral.
+Tanah yang terbentuk dari sisa tumbuhan di rawa disebut tanah {gambut|vulkanik|aluvial|podsol}. ~ Mudah terbakar saat kering. ~ Gambut terbentuk dari bahan organik yang menumpuk.
+Lapisan tanah atas yang subur disebut {humus|batuan induk|regolit|lapisan bawah}. ~ Warnanya gelap. ~ Humus berasal dari sisa makhluk hidup yang membusuk.
+Tanah longsor lebih sering terjadi di lereng {curam dan gundul|landai berhutan|datar|berumput rapat}. ~ Apa yang menahan tanah? ~ Akar pohon mencegah tanah bergerak.
+Gempa karena letusan gunung api disebut gempa {vulkanik|tektonik|runtuhan|tumbukan}. ~ Penyebabnya kegiatan magma. ~ Tektonik karena pergeseran lempeng, vulkanik karena gunung api.
+@ Urutkan siklus batuan mulai dari magma. ~ Magma membeku menjadi batuan beku >> Batuan beku lapuk >> Hasil pelapukan terendapkan >> Endapan memadat menjadi batuan sedimen >> Sedimen berubah menjadi metamorf ~ Pelapukan terjadi setelah batuan terbentuk. ~ Membeku, lapuk, mengendap, memadat, lalu berubah.
+@ Urutkan lapisan tanah dari atas ke bawah. ~ Humus >> Lapisan tanah atas >> Lapisan tanah bawah >> Pecahan batuan >> Batuan induk ~ Sisa tumbuhan ada di paling atas. ~ Humus, topsoil, subsoil, regolit, lalu batuan induk.
+# ch-geografi-10-6
+Lapisan atmosfer tempat terjadinya cuaca disebut {troposfer|stratosfer|mesosfer|termosfer}. ~ Lapisan paling dekat dengan bumi. ~ Awan dan hujan ada di troposfer.
+Lapisan ozon berada di {stratosfer|troposfer|mesosfer|eksosfer}. ~ Lapisan kedua dari permukaan. ~ Ozon menyerap sinar ultraviolet.
+Meteor terbakar di lapisan {mesosfer|troposfer|stratosfer|eksosfer}. ~ Lapisan di atas stratosfer. ~ Meteor habis terbakar di mesosfer.
+Gas yang paling banyak di atmosfer adalah {nitrogen|oksigen|argon|karbon dioksida}. ~ Sekitar 78%. ~ Nitrogen 78%, oksigen 21%, sisanya gas lain.
+Alat pengukur kelembapan udara disebut {higrometer|barometer|anemometer|termometer}. ~ "Higro" berarti lembap. ~ Barometer tekanan, anemometer kecepatan angin.
+Alat pengukur tekanan udara disebut {barometer|higrometer|anemometer|ombrometer}. ~ "Baro" berarti berat atau tekanan. ~ Barometer mengukur tekanan udara.
+Udara bergerak dari daerah bertekanan {tinggi ke rendah|rendah ke tinggi|dingin ke panas saja|barat ke timur saja}. ~ Seperti air yang mengalir. ~ Angin bertiup dari tekanan tinggi ke tekanan rendah.
+Angin yang bertiup dari laut ke darat pada siang hari disebut angin {laut|darat|muson|lembah}. ~ Dinamai menurut asalnya. ~ Siang hari darat lebih panas, sehingga angin datang dari laut.
+Hujan yang terjadi karena udara naik di lereng gunung disebut hujan {orografis|konveksi|frontal|asam}. ~ "Oros" berarti gunung. ~ Udara naik, mendingin, lalu hujan di lereng.
+Klasifikasi iklim berdasarkan ketinggian tempat dan jenis tanaman dikemukakan oleh {Junghuhn|Köppen|Schmidt-Ferguson|Oldeman}. ~ Dipakai untuk tanaman di Jawa dan Sumatra. ~ Junghuhn membagi zona panas, sedang, sejuk, dingin.
+Kenaikan suhu rata-rata bumi karena gas rumah kaca disebut {pemanasan global|La Nina|inversi|hujan asam}. ~ Penyebab utamanya CO₂. ~ Gas rumah kaca menahan panas di atmosfer.
+El Niño di Indonesia menyebabkan {kemarau panjang|banjir besar|salju|angin topan setiap hari}. ~ Air laut di Pasifik timur menghangat. ~ Uap air berkurang di Indonesia sehingga hujan sedikit.
+Garis yang menghubungkan tempat bersuhu sama disebut {isoterm|isobar|isohyet|kontur}. ~ "Term" berarti panas. ~ Isobar tekanan sama, isohyet curah hujan sama.
+@ Urutkan lapisan atmosfer dari bawah ke atas. ~ Troposfer >> Stratosfer >> Mesosfer >> Termosfer >> Eksosfer ~ Lapisan ozon ada di lapisan kedua. ~ Troposfer, stratosfer, mesosfer, termosfer, eksosfer.
+# ch-geografi-10-7
+Perputaran air dari laut ke udara dan kembali lagi disebut siklus {hidrologi|karbon|batuan|nitrogen}. ~ "Hidro" berarti air. ~ Air terus berputar lewat penguapan dan hujan.
+Penguapan air dari tumbuhan disebut {transpirasi|evaporasi|infiltrasi|kondensasi}. ~ Lewat stomata daun. ~ Evaporasi dari permukaan air, transpirasi dari tumbuhan.
+Meresapnya air ke dalam tanah disebut {infiltrasi|evaporasi|presipitasi|run off}. ~ Air masuk ke tanah. ~ Infiltrasi mengisi air tanah.
+Turunnya air dari awan ke bumi disebut {presipitasi|transpirasi|evaporasi|infiltrasi}. ~ Bentuknya hujan atau salju. ~ Presipitasi adalah jatuhnya air dari atmosfer.
+Air yang mengalir di permukaan tanah menuju sungai disebut {run off|infiltrasi|kondensasi|perkolasi}. ~ Istilah lainnya limpasan permukaan. ~ Run off besar jika tanah tidak menyerap air.
+Wilayah yang airnya mengalir ke satu sungai utama disebut {daerah aliran sungai|delta|estuari|laguna}. ~ Singkatannya DAS. ~ DAS dibatasi punggung bukit.
+Endapan berbentuk segitiga di muara sungai disebut {delta|meander|gosong|laguna}. ~ Terbentuk saat aliran melambat. ~ Contohnya Delta Mahakam.
+Kelokan pada sungai disebut {meander|delta|estuari|kaskade}. ~ Banyak di dataran rendah. ~ Meander terbentuk di bagian sungai yang landai.
+Kadar garam air laut disebut {salinitas|suhu|densitas|turbiditas}. ~ "Salin" berarti garam. ~ Salinitas rata-rata laut sekitar 35‰.
+Pasang laut tertinggi terjadi saat {bulan purnama dan bulan baru|bulan sabit|kuartal pertama|siang hari}. ~ Matahari, bumi, dan bulan segaris. ~ Pasang purnama terjadi saat ketiganya segaris.
+Laut yang kedalamannya kurang dari 200 m disebut zona {neritik|batial|abisal|hadal}. ~ Cahaya matahari masih masuk. ~ Neritik di atas landas kontinen, banyak ikan.
+Zona laut paling dalam, lebih dari 6.000 m, disebut zona {hadal|neritik|batial|litoral}. ~ Berupa palung. ~ Contohnya Palung Mariana.
+Air tanah yang terjebak di antara dua lapisan kedap air disebut air tanah {dalam (artesis)|dangkal|freatik|permukaan}. ~ Bisa menyembur sendiri. ~ Air artesis tertekan sehingga bisa menyembur.
+Sampah menumpuk dan hutan di hulu gundul. ~ Akibat yang paling mungkin di hilir adalah {banjir|air laut surut|danau kering|gempa}. ~ Air hujan langsung mengalir ke mana? ~ Hulu gundul mengurangi penyerapan air.
+@ Urutkan siklus hidrologi pendek. ~ Air laut menguap >> Uap air mengembun menjadi awan >> Hujan turun di laut ~ Hujan turun setelah awan terbentuk. ~ Evaporasi, kondensasi, presipitasi.
+@ Urutkan siklus hidrologi panjang. ~ Air laut menguap >> Uap membentuk awan >> Awan terbawa angin ke darat >> Hujan atau salju turun di darat >> Air mengalir ke laut ~ Awan bergerak ke darat sebelum hujan. ~ Menguap, mengembun, terbawa angin, hujan, lalu mengalir ke laut.
+Baca catatan tentang laut Indonesia. || Laut teritorial Indonesia selebar {12 mil laut|200 mil laut|24 mil laut|3 mil laut} dari garis pantai. || Zona ekonomi eksklusif selebar 200 mil laut. ~ ZEE jauh lebih lebar. ~ Laut teritorial 12 mil, ZEE 200 mil dari garis dasar.
+# ch-geografi-11-1
+Letak geologis Indonesia berada di pertemuan {tiga lempeng besar|dua benua|dua samudra|dua kutub}. ~ Indo-Australia, Eurasia, Pasifik. ~ Letak geologis dilihat dari struktur batuannya.
+Indonesia negara kepulauan terbesar dengan sekitar {17.000 pulau|1.700 pulau|170 pulau|170.000 pulau}. ~ Lebih dari sepuluh ribu. ~ Indonesia memiliki lebih dari 17.000 pulau.
+Deklarasi yang menyatakan laut di antara pulau termasuk wilayah Indonesia disebut Deklarasi {Djuanda|Bangkok|Linggarjati|Renville}. ~ Diumumkan 13 Desember 1957. ~ Deklarasi Djuanda menjadi dasar negara kepulauan.
+Hak negara untuk mengelola sumber daya sampai 200 mil laut disebut {zona ekonomi eksklusif|laut teritorial|landas benua|laut pedalaman}. ~ Singkatannya ZEE. ~ Di ZEE, negara mengelola sumber dayanya.
+Konferensi hukum laut internasional yang mengakui negara kepulauan disebut {UNCLOS|KAA|KTT Bumi|G20}. ~ Disepakati 1982. ~ UNCLOS 1982 mengatur hukum laut dunia.
+Jalur laut penting di Indonesia bagi kapal dunia adalah {Selat Malaka|Selat Bali|Selat Madura|Danau Toba}. ~ Menghubungkan Samudra Hindia dan Laut Cina Selatan. ~ Selat Malaka salah satu selat tersibuk di dunia.
+Daerah penghasil nikel di Indonesia adalah {Sulawesi Tenggara|Jawa Tengah|Bali|DKI Jakarta}. ~ Contohnya Morowali dan Pomalaa. ~ Nikel banyak ditambang di Sulawesi dan Maluku Utara.
+Daerah penghasil timah utama di Indonesia adalah {Bangka Belitung|Papua|Jawa Timur|Lombok}. ~ Pulau di timur Sumatra. ~ Bangka Belitung penghasil timah sejak zaman Belanda.
+Tambang emas dan tembaga terbesar di Papua disebut {Grasberg|Cepu|Bontang|Arun}. ~ Dikelola PT Freeport Indonesia. ~ Grasberg di Mimika, Papua Tengah.
+Kilang gas alam cair (LNG) besar di Kalimantan Timur berada di {Bontang|Cilacap|Dumai|Balongan}. ~ Kota industri di pantai timur Kalimantan. ~ LNG Badak berada di Bontang.
+Potensi energi panas bumi Indonesia besar karena {banyak gunung api|banyak gurun|lautnya dangkal|suhunya dingin}. ~ Panas dari dalam bumi. ~ Indonesia punya sumber panas bumi besar di jalur gunung api.
+Potensi arus laut dan ikan yang besar terjadi karena {pertemuan arus panas dan dingin|laut yang tertutup|tidak adanya gelombang|airnya tawar}. ~ Tempat plankton berkumpul. ~ Pertemuan arus membawa makanan ikan.
+Pengelolaan hutan dengan menebang pohon tertentu lalu menanam kembali disebut {tebang pilih|tebang habis|ladang berpindah|pembakaran lahan}. ~ Tidak semua ditebang. ~ Tebang pilih menjaga kelestarian hutan.
+Pulau di perbatasan harus dijaga karena {menjadi batas wilayah negara|tidak ada penduduknya|selalu tenggelam|harga tanahnya mahal}. ~ Garis batas laut diukur dari sana. ~ Pulau terluar menentukan luas laut Indonesia.
+Indonesia terletak di jalur silang perdagangan dunia. ~ Keuntungan ekonominya adalah {peluang pelabuhan dan jasa pelayaran|harga ikan jatuh|berkurangnya wisatawan|laut tertutup}. ~ Kapal singgah membutuhkan apa? ~ Kapal yang lewat memerlukan pelabuhan, bahan bakar, dan jasa.
+Poros maritim dunia adalah gagasan menjadikan Indonesia {pusat kegiatan laut dunia|negara tanpa laut|penghasil salju|pusat tambang batu}. ~ "Maritim" berarti laut. ~ Gagasan ini memanfaatkan letak dan laut Indonesia.
+Lahan bekas tambang yang dipulihkan disebut {reklamasi|eksplorasi|eksploitasi|intensifikasi}. ~ Mengembalikan fungsi lahan. ~ Reklamasi menata dan menanami kembali lahan.
+Kelapa sawit banyak ditanam di Sumatra dan Kalimantan karena {iklimnya lembap dan hangat|iklimnya bersalju|tanahnya berpasir kering|tidak ada hujan}. ~ Sawit butuh hujan sepanjang tahun. ~ Sawit tumbuh baik di daerah tropis basah.
+@ Urutkan kegiatan pertambangan. ~ Mencari lokasi (eksplorasi) >> Mengurus izin dan AMDAL >> Mengambil bahan tambang (eksploitasi) >> Mengolah hasil tambang >> Mereklamasi lahan ~ Izin diurus sebelum penggalian. ~ Cari, izin, gali, olah, lalu pulihkan lahan.
+Baca catatan tentang garis dasar. || Laut teritorial diukur dari garis {pangkal kepulauan|khatulistiwa|bujur|tanggal internasional}. || Garis ini menghubungkan titik terluar pulau. ~ Garis yang menghubungkan pulau terluar. ~ Garis pangkal kepulauan menjadi dasar pengukuran laut Indonesia.
+# ch-geografi-11-2
+Persebaran hewan dan tumbuhan di bumi dipelajari dalam ilmu {biogeografi|geologi|meteorologi|kartografi}. ~ "Bio" berarti hidup. ~ Biogeografi membahas persebaran makhluk hidup.
+Bioma dengan pohon tinggi dan hujan sepanjang tahun disebut {hutan hujan tropis|tundra|gurun|taiga}. ~ Ada di Kalimantan. ~ Hutan hujan tropis paling kaya jenis.
+Bioma di daerah kutub yang ditumbuhi lumut disebut {tundra|taiga|sabana|gurun}. ~ Tanahnya membeku. ~ Tundra bersuhu sangat rendah dengan lumut.
+Bioma padang rumput dengan pohon yang jarang disebut {sabana|tundra|taiga|hutan bakau}. ~ Contohnya di Nusa Tenggara. ~ Sabana padang rumput dengan pohon tersebar.
+Hutan berdaun jarum di daerah dingin disebut {taiga|sabana|hutan musim|stepa}. ~ Contohnya pohon pinus di Siberia. ~ Taiga adalah hutan konifer.
+Garis Wallace memisahkan wilayah fauna {Asia dan peralihan|peralihan dan Australia|Afrika dan Asia|Eropa dan Asia}. ~ Melewati Selat Lombok. ~ Garis Weber memisahkan peralihan dan Australia.
+Garis yang membatasi fauna peralihan dan Australia adalah garis {Weber|Wallace|khatulistiwa|bujur nol}. ~ Berada di sebelah barat Papua. ~ Garis Weber di timur, garis Wallace di barat.
+Harimau, gajah, dan orang utan termasuk fauna tipe {Asia|Australia|peralihan|kutub}. ~ Hidup di Sumatra dan Kalimantan. ~ Fauna Asia di barat garis Wallace.
+Tumbuhan yang hanya hidup di satu daerah disebut {endemik|eksotis|invasif|langka saja}. ~ Contohnya matoa di Papua. ~ Endemik berarti hanya ada di daerah tertentu.
+Bunga Rafflesia arnoldii terdapat di {Bengkulu|Papua|Bali|Maluku}. ~ Bunga terbesar di dunia. ~ Rafflesia arnoldii ditemukan di Bengkulu, Sumatra.
+Perlindungan satwa di habitat aslinya disebut pelestarian {in situ|ex situ|budidaya|hibridisasi}. ~ "In" berarti di dalam. ~ In situ contohnya taman nasional, ex situ contohnya kebun binatang.
+Penangkaran komodo di kebun binatang termasuk pelestarian {ex situ|in situ|liar|alami}. ~ Di luar habitat aslinya. ~ Ex situ berarti di luar tempat asal.
+Taman Nasional Way Kambas melindungi {gajah sumatra|komodo|cenderawasih|anoa}. ~ Letaknya di Lampung. ~ Way Kambas pusat konservasi gajah.
+Faktor iklim yang memengaruhi persebaran tumbuhan adalah {curah hujan dan suhu|jumlah kota|jenis jalan|harga tanah}. ~ Mana yang termasuk cuaca? ~ Suhu dan hujan menentukan jenis tumbuhan.
+Keanekaragaman hayati Indonesia tinggi karena {letak tropis dan banyak pulau|wilayah kecil|iklim kutub|sedikit hutan}. ~ Setiap pulau punya lingkungan berbeda. ~ Iklim tropis dan pulau terpisah melahirkan banyak jenis.
+Pembukaan hutan untuk perkebunan menyebabkan orang utan {kehilangan habitat|bertambah banyak|berpindah ke laut|menjadi hewan peliharaan}. ~ Di mana orang utan tinggal? ~ Hilangnya hutan mengancam satwa.
+Suatu daerah mempunyai suhu tinggi, hujan sangat sedikit, dan kaktus. ~ Bioma daerah itu adalah {gurun|tundra|hutan hujan tropis|taiga}. ~ Tumbuhannya tahan kering. ~ Kaktus menyimpan air di gurun.
+Komodo hanya hidup liar di {Nusa Tenggara Timur|Aceh|Jawa Barat|Kalimantan}. ~ Pulau Komodo, Rinca, dan Flores. ~ Komodo adalah fauna endemik NTT.
+@ Urutkan zona tumbuhan di gunung dari bawah ke atas. ~ Padi dan kelapa >> Kopi dan teh >> Pohon cemara >> Lumut dan edelweis ~ Suhu makin rendah ke atas. ~ Zona panas, sedang, sejuk, lalu dingin.
+Baca catatan tentang hutan mangrove. || Hutan mangrove tumbuh di {pantai berlumpur|puncak gunung|gurun|tepi sungai deras}. || Akarnya menahan abrasi. ~ Airnya payau. ~ Mangrove tumbuh di pantai berlumpur yang terkena pasang surut.
+# ch-geografi-11-3
+Ilmu tentang kependudukan disebut {demografi|geologi|ekologi|kartografi}. ~ "Demos" berarti penduduk. ~ Demografi mempelajari jumlah dan perubahan penduduk.
+Piramida penduduk berbentuk kerucut menunjukkan {kelahiran tinggi|penduduk lansia banyak|jumlah tetap|kematian rendah sekali}. ~ Bagian bawahnya lebar. ~ Bentuk ekspansif berarti banyak anak.
+Teori yang menyatakan penduduk bertambah menurut deret ukur dan pangan menurut deret hitung dikemukakan oleh {Thomas Malthus|Adam Smith|Karl Marx|David Ricardo}. ~ Penduduk bertambah lebih cepat daripada pangan. ~ Malthus memperingatkan risiko kelaparan.
+Pengumpulan data penduduk setiap 10 tahun oleh BPS disebut {sensus penduduk|registrasi|survei kecil|jajak pendapat}. ~ Seluruh penduduk didata. ~ Sensus mendata semua penduduk secara serentak.
+Bonus demografi terjadi saat penduduk usia {15-64 tahun lebih banyak|0-14 tahun paling banyak|65 tahun ke atas paling banyak|25-30 tahun saja}. ~ Usia produktif. ~ Rasio ketergantungan rendah adalah tanda bonus demografi.
+AMDAL adalah kajian tentang {dampak kegiatan terhadap lingkungan|jumlah penduduk|harga tanah|cuaca harian}. ~ Dibuat sebelum proyek dimulai. ~ Analisis mengenai dampak lingkungan menilai pengaruh proyek.
+Kualitas penduduk diukur antara lain dari {pendidikan dan kesehatan|jumlah pulau|luas wilayah|jenis tanah}. ~ Sama seperti IPM. ~ Kualitas SDM dilihat dari pendidikan, kesehatan, dan pendapatan.
+# ch-geografi-11-4
+Gempa kuat di dasar laut dapat menimbulkan {tsunami|angin topan|kebakaran hutan|kekeringan}. ~ Gelombang laut besar. ~ Gempa di laut menggeser air dan membentuk gelombang besar.
+Langkah mengurangi risiko sebelum bencana terjadi disebut {mitigasi|evakuasi|rehabilitasi|tanggap darurat}. ~ Dilakukan sebelum bencana. ~ Mitigasi contohnya membangun rumah tahan gempa.
+Saat gempa di dalam gedung, tindakan pertama adalah {berlindung di bawah meja kuat|berlari ke lift|berdiri dekat kaca|berteriak di tangga}. ~ Lindungi kepala dari benda jatuh. ~ Drop, cover, hold on: berlindung sampai guncangan berhenti.
+Setelah gempa kuat di pantai dan air laut surut tiba-tiba, kita harus {lari ke tempat tinggi|mendekat ke laut|menunggu di pantai|berenang}. ~ Tanda apa itu? ~ Air surut mendadak adalah tanda tsunami.
+Lembaga yang menangani bencana di Indonesia adalah {BNPB|BMKG|BPS|BPN}. ~ Kepanjangannya Badan Nasional Penanggulangan Bencana. ~ BMKG memantau cuaca, gempa, dan peringatan dini.
+Lembaga yang mengeluarkan peringatan dini gempa dan tsunami adalah {BMKG|BNPB|PMI|Basarnas}. ~ Lembaga meteorologi. ~ BMKG memantau gempa dan mengeluarkan peringatan tsunami.
+Rumah tradisional yang tahan gempa biasanya memakai {kayu yang lentur dengan sambungan pasak|beton tanpa besi|bata tanpa semen|kaca}. ~ Bahan yang bisa ikut bergoyang. ~ Kayu yang lentur tidak mudah roboh.
+Kebakaran hutan dan lahan paling sering disebabkan oleh {manusia membuka lahan dengan membakar|petir saja|gempa|hujan}. ~ Banyak terjadi di musim kemarau. ~ Pembakaran untuk membuka lahan memicu kebakaran besar.
+Banjir di kota dapat dikurangi dengan {membuat sumur resapan dan membersihkan saluran|menutup selokan|membuang sampah ke sungai|membangun di bantaran sungai}. ~ Ke mana air hujan harus pergi? ~ Sumur resapan membantu air masuk ke tanah.
+Tahap memperbaiki rumah dan sekolah setelah bencana disebut {rehabilitasi dan rekonstruksi|mitigasi|kesiapsiagaan|peringatan dini}. ~ Dilakukan setelah keadaan darurat. ~ Memulihkan dan membangun kembali.
+Wilayah lereng gunung api yang rawan letusan disebut {kawasan rawan bencana|zona wisata aman|pusat kota|dataran rendah}. ~ Singkatannya KRB. ~ KRB dibagi menurut tingkat bahayanya.
+Status gunung api yang paling berbahaya adalah {awas|siaga|waspada|normal}. ~ Tingkat IV. ~ Normal, waspada, siaga, awas.
+Longsor dapat dicegah dengan {menanam pohon berakar kuat di lereng|menggali kaki lereng|menebang semua pohon|membuat kolam di atas lereng}. ~ Apa yang mengikat tanah? ~ Akar pohon mengikat tanah di lereng.
+Sebuah desa berada di dekat sungai yang sering meluap. ~ Tindakan paling tepat sebelum musim hujan adalah {membersihkan sungai dan menyiapkan tempat evakuasi|menunggu banjir datang|membangun rumah lebih dekat|menutup jalan evakuasi}. ~ Mana yang mengurangi risiko? ~ Persiapan sebelum banjir mengurangi korban.
+Tas siaga bencana sebaiknya berisi {air, obat, senter, dan dokumen penting|mainan dan hiasan|buku pelajaran semua|kursi}. ~ Apa yang dibutuhkan saat mengungsi? ~ Tas siaga berisi kebutuhan 3 hari pertama.
+Skala yang mengukur kekuatan gempa disebut skala {magnitudo|Beaufort|Fujita|Celsius}. ~ Contohnya magnitudo 6,5. ~ Skala Beaufort untuk angin, Fujita untuk tornado.
+Kearifan lokal Simeulue yang menyelamatkan warga dari tsunami disebut {smong|subak|sasi|awig-awig}. ~ Diceritakan turun-temurun di Aceh. ~ Smong mengajarkan lari ke bukit setelah gempa besar.
+Kekeringan dapat dikurangi dengan {membuat embung dan menghemat air|menebang hutan|membuang air bersih|mengecor semua lahan}. ~ Air hujan perlu disimpan. ~ Embung menampung air hujan untuk musim kemarau.
+@ Urutkan siklus penanggulangan bencana. ~ Mitigasi >> Kesiapsiagaan >> Tanggap darurat >> Rehabilitasi >> Rekonstruksi ~ Tanggap darurat dilakukan saat bencana terjadi. ~ Sebelum, saat, lalu setelah bencana.
+@ Urutkan tindakan saat ada gempa di sekolah. ~ Berlindung di bawah meja >> Menunggu guncangan berhenti >> Keluar dengan tertib lewat jalur evakuasi >> Berkumpul di titik kumpul >> Guru memeriksa jumlah siswa ~ Keluar dilakukan setelah guncangan berhenti. ~ Berlindung, tunggu, keluar, berkumpul, lalu hitung.
+# ch-geografi-12-1
+Wilayah yang punya keseragaman ciri, misalnya sama-sama penghasil padi, disebut wilayah {formal|fungsional|administratif|khusus saja}. ~ Nama lainnya homogen. ~ Wilayah formal punya ciri yang sama.
+Wilayah yang bagian-bagiannya saling bergantung dengan satu pusat disebut wilayah {fungsional|formal|alami|homogen}. ~ Nama lainnya nodal. ~ Contohnya Jakarta dan kota-kota sekitarnya.
+Teori lokasi yang membahas letak industri dengan biaya angkut terkecil dikemukakan oleh {Alfred Weber|Walter Christaller|Von Thünen|Perroux}. ~ Segitiga lokasi industri. ~ Weber mencari lokasi dengan biaya paling rendah.
+Teori tempat sentral dikemukakan oleh {Walter Christaller|Alfred Weber|Von Thünen|Myrdal}. ~ Bentuk wilayahnya segi enam. ~ Christaller membahas pusat pelayanan kota.
+Teori kutub pertumbuhan dikemukakan oleh {Francois Perroux|Von Thünen|Christaller|Weber}. ~ Pertumbuhan dimulai dari satu titik. ~ Growth pole menyebar dari pusat ke sekitarnya.
+Teori yang membagi lahan pertanian berdasarkan jarak ke kota dikemukakan oleh {Von Thünen|Weber|Christaller|Perroux}. ~ Sayur ditanam paling dekat dengan kota. ~ Von Thünen membuat lingkaran penggunaan lahan pertanian.
+Dokumen yang mengatur penggunaan lahan di suatu wilayah disebut {RTRW|APBD|AMDAL|KTP}. ~ Rencana Tata Ruang Wilayah. ~ RTRW mengatur letak perumahan, industri, dan kawasan hijau.
+Ruang terbuka hijau di kota menurut undang-undang minimal {30%|10%|50%|5%} dari luas kota. ~ Hampir sepertiga. ~ UU Penataan Ruang menetapkan minimal 30% RTH.
+Kawasan yang dijaga untuk melindungi lingkungan disebut kawasan {lindung|budidaya|industri|perdagangan}. ~ Contohnya hutan di hulu sungai. ~ Kawasan lindung tidak boleh dibangun sembarangan.
+Pola desa yang memanjang mengikuti jalan atau sungai disebut pola {linear|terpusat|menyebar|radial}. ~ "Linear" berarti garis. ~ Rumah berjajar di sepanjang jalan.
+Kota yang tumbuh terlalu cepat ke pinggiran tanpa rencana disebut {urban sprawl|desa wisata|kota satelit|aglomerasi pasar}. ~ Pinggiran kota makin padat. ~ Urban sprawl memicu kemacetan dan hilangnya sawah.
+Kota kecil di sekitar kota besar yang dihubungkan jalan disebut kota {satelit|mati|bawah tanah|terapung}. ~ Contohnya Bekasi dan Depok. ~ Kota satelit mengurangi beban kota besar.
+Indeks kebahagiaan BPS dilihat dari {kepuasan hidup, perasaan, dan makna hidup|jumlah mobil|luas rumah|jumlah hotel}. ~ Bukan hanya uang. ~ BPS mengukur kebahagiaan dari tiga dimensi.
+Pertumbuhan yang menyedot tenaga kerja dari desa ke kota disebut efek {backwash|trickle down|domino|rumah kaca}. ~ Daerah pinggiran dirugikan. ~ Backwash effect (Myrdal) membuat pinggiran tertinggal.
+Efek yang menyebarkan kemajuan dari pusat ke daerah sekitar disebut efek {trickle down|backwash|rumah kaca|domino}. ~ Seperti air yang menetes. ~ Trickle down membawa manfaat ke pinggiran.
+Pabrik gula sebaiknya dibangun dekat kebun tebu karena {tebu cepat turun kadar gulanya|gula mudah pecah|tenaga kerja mahal|tanahnya gratis}. ~ Bahan baku ini cepat rusak. ~ Bahan baku yang cepat rusak perlu diolah di dekatnya.
+@ Urutkan langkah menyusun rencana tata ruang. ~ Mengumpulkan data wilayah >> Menganalisis potensi dan masalah >> Menyusun rancangan peta tata ruang >> Meminta masukan masyarakat >> Menetapkan peraturan daerah ~ Peraturan ditetapkan paling akhir. ~ Data, analisis, rancangan, masukan, lalu penetapan.
+# ch-geografi-12-2
+Pembangunan wilayah bertujuan {mengurangi kesenjangan antardaerah|membuat semua orang pindah ke kota|menutup desa|menambah kemacetan}. ~ Semua daerah harus maju. ~ Pembangunan wilayah meratakan kesejahteraan.
+Revolusi Industri 4.0 ditandai dengan {internet, robot, dan kecerdasan buatan|mesin uap|listrik pertama|roda kayu}. ~ Mesin saling terhubung. ~ 4.0 memakai internet dan otomatisasi.
+Revolusi Industri 2.0 ditandai dengan {listrik dan produksi massal|mesin uap|komputer|internet}. ~ Terjadi akhir abad ke-19. ~ Listrik dan ban berjalan memungkinkan produksi massal.
+Revolusi Industri 3.0 ditandai dengan {komputer dan otomatisasi|mesin uap|listrik pertama|kecerdasan buatan}. ~ Mulai sekitar 1970-an. ~ Komputer mulai mengendalikan mesin pabrik.
+Kawasan khusus dengan kemudahan pajak untuk menarik investasi disebut {kawasan ekonomi khusus|hutan lindung|cagar alam|kawasan militer}. ~ Singkatannya KEK. ~ Contohnya KEK Mandalika.
+Ibu kota negara baru, Nusantara, berada di provinsi {Kalimantan Timur|Kalimantan Barat|Sulawesi Selatan|Papua}. ~ Di antara Balikpapan dan Samarinda. ~ IKN berada di Penajam Paser Utara dan Kutai Kartanegara.
+Jalan tol antarpulau di Sumatra yang membentang dari Lampung ke Aceh disebut {Trans Sumatra|Trans Jawa|Trans Papua|jalur Pantura}. ~ Namanya sesuai pulaunya. ~ Tol Trans Sumatra menghubungkan Bakauheni sampai Banda Aceh.
+Program tol laut bertujuan {menurunkan perbedaan harga antarpulau|menutup pelabuhan|memindahkan pulau|membangun jembatan di semua laut}. ~ Harga barang di Papua lebih mahal. Mengapa? ~ Kapal terjadwal menurunkan biaya kirim.
+Kota yang memakai teknologi untuk melayani warganya disebut {kota pintar|kota tua|kota mati|kota industri berat}. ~ Istilahnya smart city. ~ Smart city memakai data dan teknologi.
+Otomatisasi pabrik dapat menghilangkan sebagian pekerjaan, sehingga pekerja perlu {belajar keterampilan baru|berhenti belajar|menghancurkan mesin|menghindari internet}. ~ Pekerjaan apa yang akan muncul? ~ Keterampilan baru membuka pekerjaan baru.
+Kesejahteraan penduduk bisa dilihat dari IPM, pendapatan, dan {akses pendidikan dan kesehatan|jumlah pulau|jenis batuan|arah angin}. ~ Bukan soal kekayaan saja. ~ Layanan dasar menentukan kesejahteraan.
+Pembangunan yang memusat di Pulau Jawa menyebabkan {kesenjangan dengan daerah lain|semua pulau sama maju|penduduk Jawa berkurang|harga barang sama di mana-mana}. ~ Di mana pabrik paling banyak? ~ Pemusatan membuat daerah lain tertinggal.
+Ekonomi kreatif seperti film dan gim bisa berkembang di daerah karena {bisa dikerjakan lewat internet|butuh pelabuhan besar|harus dekat tambang|tidak perlu keterampilan}. ~ Di mana karyawan bisa bekerja? ~ Ekonomi kreatif tidak bergantung pada lokasi tertentu.
+Sebuah kabupaten punya pantai indah tetapi jalannya rusak dan tidak ada sinyal. ~ Prioritas pembangunan wisatanya adalah {memperbaiki jalan dan jaringan internet|membangun pabrik semen|menutup pantai|menaikkan tarif}. ~ Mengapa wisatawan belum datang? ~ Akses dan informasi menjadi syarat wisata berkembang.
+Energi terbarukan yang cocok di Nusa Tenggara karena panas matahari adalah tenaga {surya|air terjun|batu bara|nuklir}. ~ Kemarau di sana panjang. ~ Panel surya cocok di daerah yang cerah sepanjang tahun.
+Pembangunan berkelanjutan harus menyeimbangkan ekonomi, sosial, dan {lingkungan|militer|olahraga|hiburan}. ~ Hutan dan air harus dijaga. ~ Tiga pilar pembangunan berkelanjutan.
+Pendapatan per kapita naik tetapi sungai makin kotor. ~ Artinya pembangunan itu {belum berkelanjutan|sudah sempurna|gagal di bidang ekonomi|tidak perlu dilanjutkan}. ~ Pilar mana yang terabaikan? ~ Lingkungan rusak berarti belum berkelanjutan.
+Contoh dampak positif kawasan industri bagi warga adalah {terbukanya lapangan kerja|sungai tercemar|harga tanah naik|kemacetan}. ~ Siapa yang bekerja di pabrik? ~ Industri memerlukan banyak pekerja.
+@ Urutkan tahap revolusi industri. ~ Mesin uap >> Listrik dan produksi massal >> Komputer dan otomatisasi >> Internet dan kecerdasan buatan ~ Komputer muncul setelah listrik. ~ 1.0, 2.0, 3.0, lalu 4.0.
+Baca catatan tentang konektivitas. || Jembatan Suramadu menghubungkan Surabaya dan Pulau {Madura|Bali|Lombok|Bawean}. || Ekonomi Madura diharapkan ikut tumbuh. ~ Namanya singkatan dua tempat. ~ Suramadu singkatan dari Surabaya dan Madura.
+# ch-geografi-12-3
+Kerja sama antara dua negara disebut {bilateral|multilateral|regional|internal}. ~ Contohnya Indonesia dan Jepang. ~ Bilateral melibatkan dua negara.
+Kerja sama negara-negara dalam satu kawasan disebut {regional|bilateral|multilateral|global}. ~ Contohnya ASEAN. ~ Regional berarti satu kawasan.
+Kelompok 20 negara dengan ekonomi besar di dunia disebut {G20|ASEAN|OPEC|G7}. ~ Bali menjadi tuan rumah tahun 2022. ~ G20 membahas ekonomi dunia.
+Organisasi negara pengekspor minyak disebut {OPEC|APEC|WTO|IMF}. ~ P berarti Petroleum. ~ Indonesia pernah menjadi anggota OPEC.
+Lembaga PBB yang memberi pinjaman saat krisis keuangan adalah {IMF|WHO|UNESCO|FAO}. ~ Dana Moneter Internasional. ~ IMF membantu negara dengan masalah keuangan.
+Ketahanan nasional adalah kemampuan bangsa untuk {menghadapi ancaman dari dalam dan luar|menyerang negara lain|menutup diri|menghapus perbatasan}. ~ "Tahan" berarti mampu bertahan. ~ Ketahanan nasional menjaga keutuhan negara.
+Konsep yang memandang Indonesia sebagai satu kesatuan wilayah disebut {Wawasan Nusantara|geostrategi asing|politik etis|desentralisasi}. ~ Laut dianggap pemersatu. ~ Wawasan Nusantara memandang darat, laut, udara satu kesatuan.
+Garis batas laut yang memberi hak penuh kepada negara adalah laut {teritorial|ZEE|landas benua|lepas}. ~ Lebarnya 12 mil laut. ~ Di laut teritorial, negara berdaulat penuh.
+Wilayah perbatasan darat Indonesia dengan Papua Nugini berada di pulau {Papua|Kalimantan|Timor|Sumatra}. ~ Kota Jayapura dekat perbatasannya. ~ Papua berbatasan langsung dengan Papua Nugini.
+Indonesia berbatasan darat dengan Malaysia di pulau {Kalimantan|Sumatra|Timor|Papua}. ~ Provinsi Sarawak dan Sabah. ~ Kalimantan dibagi tiga negara.
+Indonesia berbatasan darat dengan Timor Leste di pulau {Timor|Papua|Kalimantan|Flores}. ~ Provinsi NTT. ~ Pulau Timor dibagi Indonesia dan Timor Leste.
+Kerja sama ekonomi Asia Pasifik disebut {APEC|OPEC|NATO|AFTA}. ~ Anggotanya negara di sekitar Samudra Pasifik. ~ APEC singkatan Asia-Pacific Economic Cooperation.
+Menghargai kedaulatan negara lain dalam kerja sama berarti {tidak mencampuri urusan dalam negerinya|mengatur undang-undangnya|memindahkan perbatasannya|mengambil sumber dayanya}. ~ Prinsip ini ada dalam Dasasila Bandung. ~ Kerja sama harus saling menghormati.
+Penangkapan ikan oleh kapal asing tanpa izin merugikan Indonesia karena {sumber daya laut diambil tanpa izin|ikan bertambah banyak|nelayan lebih kaya|laut menjadi dalam}. ~ Siapa yang kehilangan ikan? ~ Illegal fishing mengurangi hasil nelayan dan pendapatan negara.
+Pos perbatasan yang baik di Entikong menunjukkan {kedaulatan dan perdagangan resmi|hilangnya batas|perang|penyelundupan}. ~ Orang dan barang diperiksa di sana. ~ Pos lintas batas mengatur lalu lintas resmi.
+Dua negara berselisih tentang batas laut. ~ Cara terbaik menyelesaikannya adalah {perundingan atau pengadilan internasional|mengirim kapal perang|membakar kapal|menutup semua pelabuhan}. ~ Pilih cara damai. ~ Perundingan mencegah konflik.
+Kerja sama Selatan-Selatan dilakukan antara {negara berkembang|negara maju saja|negara di kutub selatan|dua benua}. ~ Saling membantu sesama negara berkembang. ~ Contohnya pelatihan pertanian antarnegara berkembang.
+Kerja sama Indonesia, Malaysia, dan Singapura menjaga {Selat Malaka|Laut Jawa|Laut Banda|Selat Sunda}. ~ Jalur pelayaran yang rawan perompak. ~ Patroli bersama menjaga keamanan Selat Malaka.
+@ Urutkan langkah kerja sama dagang antarnegara. ~ Mengenali kebutuhan kedua negara >> Berunding >> Menandatangani perjanjian >> Meratifikasi perjanjian >> Melaksanakan perdagangan ~ Ratifikasi dilakukan setelah penandatanganan. ~ Kenali, runding, tanda tangan, ratifikasi, lalu laksanakan.
+Baca catatan tentang Dasasila Bandung. || Dasasila Bandung lahir dari {Konferensi Asia Afrika|KTT G20|Sidang PBB pertama|Perjanjian Versailles}. || Isinya antara lain menghormati kedaulatan semua bangsa. ~ Diadakan di Bandung tahun 1955. ~ KAA 1955 menghasilkan sepuluh prinsip perdamaian.
