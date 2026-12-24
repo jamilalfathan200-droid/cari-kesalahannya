@@ -718,6 +718,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Done when: backup workflow runs once successfully; doc written.
 - How to check (for the user): di GitHub **Actions → backup**, jalankan manual, lihat centang hijau.
 
+### T-51 AI yang boleh dipakai siswa di bawah 18 tahun
+- [ ] status
+- Phase: 4 Integration · Depends on: T-50 · Feature: F-05, F-06, F-20 · **Waits for the owner's decision**
+- Goal: The AI provider's terms allow an app made for students under 18.
+- Why (found 2026-12-24): Google's Gemini API Additional Terms (https://ai.google.dev/gemini-api/terms) do not allow use in an app directed at, or likely to be used by, people under 18. Read through search results; the page itself is not reachable from the build environment.
+- Do: owner picks a provider whose terms allow minors with safeguards; replace the call in `_shared/ai.ts`, keep the zod schemas and limits; meet the provider's safeguards; update Privasi, the owner steps and the settings check. Until then, trials run with `AI_ENABLED=false` (the question bank keeps working).
+- Done when: reading, checking, guide, coaching, stairs and drafts work with the new provider; no call goes to Gemini.
+- How to check (for the user): Foto PR berjalan seperti biasa, dan halaman Privasi menyebut layanan AI yang baru.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

@@ -113,8 +113,9 @@ export default function Privasi() {
         <ul>
           <li>Supabase: menyimpan data dan mengurus login.</li>
           <li>
-            Google Gemini: membaca foto PR dan menyusun petunjuk. Yang dikirim
-            hanya foto dan teks soal, tanpa nama atau email.
+            Google Gemini: membaca foto PR, memeriksa jawaban, dan menyusun
+            petunjuk. Yang dikirim hanya foto, teks soal, jawaban yang kamu
+            ketik, jenjang, dan kelas, tanpa nama atau email.
           </li>
           <li>Vercel: tempat aplikasi ini berjalan.</li>
           <li>
