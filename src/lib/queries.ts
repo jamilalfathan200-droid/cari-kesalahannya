@@ -82,6 +82,15 @@ export async function refetch(key: string) {
   await e.pending
 }
 
+/** Puts a reply that already holds the new rows into the cache, saving a second request. */
+export function patch<T>(key: string, change: (data: T) => T) {
+  const e = cache.get(key)
+  if (!e?.data) return false
+  e.data = change(e.data as T)
+  notify()
+  return true
+}
+
 /** Cached read; key null (the prototype) skips it. */
 export function useQuery<T>(
   key: string | null,

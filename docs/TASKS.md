@@ -548,6 +548,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): Foto PR → "Bimbing aku mengerjakan" → foto soal baru → jawab langkah 1 dengan salah. Muncul "Minta petunjuk lanjutan" dan "Lihat jawaban langkah ini".
 - Notes (done 2026-12-24): sessions started before this change have no clues, so only the answer button shows there. Also fixed: answers written as `f(2) = ...` failed the local check even when identical to the right answer (`dropLabels` in `tutor.ts`, tested).
 
+### T-41 AI lebih cepat dan lebih paham
+- [x] status
+- Phase: 4 Integration · Depends on: T-39, T-40 · Feature: F-05, F-20
+- Goal: Reading a photo and judging an answer come back quickly, with better verdicts.
+- Do: fast model for the first reading and answer checks, thinking levels the models accept, hand-over when a model is busy or slow, side-by-side requests, wrong whole numbers judged without AI, rewritten reading and judging prompts, one request less per answer.
+- Done when: tests cover the model order and hand-over; the owner times both on a phone.
+- How to check (for the user): foto soal, hitung detik sampai Papan soal muncul. Jawab satu langkah, hitung detik sampai hasilnya muncul.
+- Notes (done 2026-12-24): T-39 sent settings that Google's current Flash docs say are refused, so each call was probably sent up to three times and then ran with default thinking. Not measured in production: there is no log access from the build environment. `gemini ok <model> <setting> <ms>` in Supabase > Edge Functions > Logs shows the real time.
+
 ## Phase 5 Testing & polish
 - Note (17 Dec 2026): built and tested locally against a fake Gemini: bank (3rd wrong tap) and photo (after hint 3) both open an AI staircase; a step with a wrong answer is regenerated; progress survives a reload; each step saves an attempt; the end returns to the same problem; reports land in `ai_reports`; the 4th set in a day is refused; when the AI keeps writing wrong steps the student is sent back to the explanation. The step schema in TECH-PLAN §6 gained `correct_segment` and `wrong_options` (the fix step needs them). Real Gemini output is untested until the owner's step 2.
 

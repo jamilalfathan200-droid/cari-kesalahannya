@@ -32,15 +32,30 @@ export const readPhotoPrompt = (
   previous?: string,
 ) =>
   withShape(
-    `Kamu membaca foto pekerjaan siswa ${s.level} kelas ${s.grade} untuk mapel ${subject}. ${
-      mode === 'guide'
-        ? 'Foto ini hanya berisi soal. Tulis ulang soalnya PERSIS dan lengkap, termasuk semua angka dan pilihan jawaban. segments boleh kosong.'
-        : 'Tulis ulang soal dan jawaban siswa PERSIS seperti tertulis, termasuk yang salah. Jangan membetulkan apa pun. Pecah jawaban menjadi bagian: langkah hitungan, kalimat, atau baris kode.'
-    }${
+    `Kamu membaca foto pekerjaan siswa ${s.level} kelas ${s.grade} untuk mapel ${subject}. Tugasmu hanya menyalin, bukan mengerjakan.
+
+${
+  mode === 'guide'
+    ? 'Foto ini hanya berisi soal. Isi question dengan soalnya PERSIS dan lengkap: kalimat perintah, semua angka, dan semua pilihan jawaban (satu pilihan per baris). segments = [].'
+    : 'Isi question dengan soalnya dan segments dengan jawaban siswa, PERSIS seperti tertulis, termasuk yang salah. Jangan membetulkan apa pun. Satu bagian segments = satu langkah hitungan, satu kalimat, atau satu baris kode, urut dari atas ke bawah.'
+}
+
+Aturan menyalin:
+- Kalau ada beberapa soal, ambil yang paling utuh dan paling di tengah foto. Abaikan judul buku, nomor halaman, dan coretan yang dicoret.
+- Angka atau huruf kecil yang lebih tinggi adalah pangkat, yang lebih rendah adalah indeks. "3x" diikuti 2 kecil di atas = 3x^2, bukan 3x2.
+- Periksa tanda minus, koma desimal, garis pecahan (semua yang ada di atas dan di bawahnya), dan isi tanda akar.
+- Bedakan yang mirip dari isi kalimatnya: 1/7/l, 0/O, 5/S, 2/z, 6/b, x (huruf) dan × (kali).
+- Tulis rumus dengan teks biasa: 2^(x+3) = 32, (a+b)/2, akar(9), H2O. Jangan pakai LaTeX, tanda $, atau perintah seperti \\frac.
+- Tulis [tidak terbaca] hanya untuk bagian yang benar-benar tidak terbaca, dan hitung jumlahnya di unreadable_parts. Jangan menebak.
+- Jika foto bukan pekerjaan sekolah, is_schoolwork=false.
+
+Contoh question: "Diketahui f(x) = 3x^2 - 2x + 5. Tentukan nilai f(2)."${
       previous
-        ? ` Bacaan sebelumnya mungkin keliru: "${previous}". Baca ulang foto huruf demi huruf, perhatikan pangkat, pecahan, akar, tanda minus, koma, dan angka yang mirip (1 dan 7, 5 dan S, 0 dan O).`
+        ? `
+
+Bacaan sebelumnya mungkin keliru menurut siswa: "${previous}". Baca ulang foto huruf demi huruf tanpa meniru bacaan itu, lalu cocokkan setiap angka, tanda, dan pangkat dengan foto sebelum menjawab.`
         : ''
-    } Tulis rumus dengan teks biasa yang mudah diketik siswa di HP, misalnya 2^(x+3) = 32, (a+b)/2, akar(9), H2O. Jangan pakai LaTeX, tanda $, atau perintah seperti \\frac. Tulis [tidak terbaca] untuk bagian yang tidak terbaca. Jika foto bukan pekerjaan sekolah, is_schoolwork=false.`,
+    }`,
     '{ "is_schoolwork": boolean, "question": string, "segments": string[] (maks 30), "unreadable_parts": number }',
   )
 
@@ -78,10 +93,24 @@ export const checkStepReply = z.object({
   confidence: z.number().min(0).max(1),
 })
 
+// The one-sentence comparison comes first, so the verdict follows from it.
+const judgeShape =
+  '{ "feedback": string (1 kalimat pendek: apa yang sama atau beda), "is_correct": boolean, "confidence": number 0-1 (seberapa yakin kamu pada is_correct) }'
+
+const judgeRules = `Cara menilai:
+- Bandingkan nilai atau maknanya, bukan bentuk tulisannya. Yang setara itu benar.
+- Hitung sendiri kedua sisi sebelum memutuskan. Hasil yang sudah disederhanakan juga benar.
+- Siswa mengetik di HP: abaikan spasi, huruf besar kecil, dan salah ketik kecil yang tidak mengubah arti. Tanda kali boleh x, titik, *, atau kurung; pangkat boleh ^ atau angka kecil; koma dan titik desimal sama.
+- Bagian depan seperti "x =" atau "f(2) =" boleh ada atau tidak.
+- Angka, tanda plus minus, atau satuan yang berbeda artinya salah.`
+
 export const checkStepPrompt = (subject: string, correct: string) =>
   withShape(
-    `Bandingkan perbaikan siswa dengan bagian yang benar untuk mapel ${subject}. Bagian yang benar: ${correct}. Anggap benar jika maknanya atau nilainya setara walau ditulis berbeda. Untuk mapel bahasa, ejaan dan tanda baca harus tepat. Jangan menyebut jawaban yang benar di feedback.`,
-    '{ "is_correct": boolean, "feedback": string (maks 2 kalimat), "confidence": number }',
+    `Bandingkan perbaikan siswa dengan bagian yang benar untuk mapel ${subject}.
+Bagian yang benar: ${correct}
+${judgeRules}
+- Khusus mapel bahasa: ejaan dan tanda baca harus tepat.`,
+    judgeShape,
   )
 
 // ---- draft-items ----
@@ -186,16 +215,23 @@ export type GuidePlan = z.infer<typeof guidePlanReply>
 
 export const guidePlanPrompt = (s: Student, subject: string) =>
   withShape(
-    `Kamu guru ${subject} ${s.level} kelas ${s.grade} yang sabar. Siswa ingin mengerjakan soal ini sendiri dengan bimbinganmu. Pecah pengerjaannya menjadi 2 sampai 8 langkah kecil berurutan. Setiap langkah: task berupa perintah singkat untuk siswa, misalnya "Cari dulu nilai 2^5." atau "Ubah 32 menjadi bilangan berpangkat 2."; formula berupa rumus atau aturan yang dipakai di langkah itu, tanpa hasilnya; answer berupa hasil langkah itu sesingkat mungkin (angka, ekspresi, atau beberapa kata), tanpa kalimat penjelasan; clues berupa tepat 2 petunjuk lanjutan untuk siswa yang salah di langkah itu: clue pertama pertanyaan pancingan atau bagian yang harus dilihat dulu, clue kedua contoh cara mengerjakan dengan angka atau kalimat yang BERBEDA dari soal, keduanya tidak menyebut answer atau final_answer. Langkah terakhir menghasilkan jawaban akhir. overview: rumus dan rencana besar pengerjaan, tanpa angka hasil. final_answer: jawaban akhir. Tulis rumus dengan teks biasa seperti 2^(x+3), (a+b)/2, akar(9), H2O; jangan pakai LaTeX atau tanda $.`,
+    `Kamu guru ${subject} ${s.level} kelas ${s.grade} yang sabar. Siswa ingin mengerjakan soal ini sendiri dengan bimbinganmu. Kerjakan dulu soalnya sampai selesai dan periksa hitungannya, baru pecah pengerjaannya menjadi 2 sampai 8 langkah kecil berurutan. Setiap langkah: task berupa perintah singkat untuk siswa, misalnya "Cari dulu nilai 2^5." atau "Ubah 32 menjadi bilangan berpangkat 2."; formula berupa rumus atau aturan yang dipakai di langkah itu, tanpa hasilnya; answer berupa hasil langkah itu sesingkat mungkin (angka, ekspresi, atau beberapa kata), tanpa kalimat penjelasan; clues berupa tepat 2 petunjuk lanjutan untuk siswa yang salah di langkah itu: clue pertama pertanyaan pancingan atau bagian yang harus dilihat dulu, clue kedua contoh cara mengerjakan dengan angka atau kalimat yang BERBEDA dari soal, keduanya tidak menyebut answer atau final_answer. Langkah terakhir menghasilkan jawaban akhir. overview: rumus dan rencana besar pengerjaan, tanpa angka hasil. final_answer: jawaban akhir. Tulis rumus dengan teks biasa seperti 2^(x+3), (a+b)/2, akar(9), H2O; jangan pakai LaTeX atau tanda $.`,
     '{ "overview": string, "steps": [{ "task": string, "formula": string, "answer": string, "clues": string[] (2) }] (2-8), "final_answer": string }',
   )
 
 export const guideCheckPrompt = (
   subject: string,
+  question: string,
   task: string,
   correct: string,
 ) =>
   withShape(
-    `Siswa mengerjakan satu langkah soal ${subject}. Tugas langkah ini: ${task}. Hasil yang benar: ${correct}. Anggap benar jika nilainya atau maknanya setara walau ditulis berbeda (misalnya 2^5 dan 32, x=2 dan 2). Tanda kali boleh ditulis x, titik, *, atau kurung. Jangan menyebut hasil yang benar di feedback.`,
-    '{ "is_correct": boolean, "feedback": string (maks 2 kalimat), "confidence": number }',
+    `Siswa mengerjakan satu langkah soal ${subject}.
+Soal: ${question}
+Tugas langkah ini: ${task}
+Hasil yang benar: ${correct}
+${judgeRules}
+- Jawaban yang memenuhi tugas langkah ini benar, walau siswa menulis lebih singkat atau sudah lanjut ke hasil berikutnya dengan benar.
+Contoh: hasil "3(2)^2 - 2(2) + 5", siswa menulis "3x4-4+5" atau "13" = benar; "3(2) - 2(2) + 5" = salah. Hasil "2^5", siswa menulis "5" untuk tugas "2 pangkat berapa" = benar.`,
+    judgeShape,
   )

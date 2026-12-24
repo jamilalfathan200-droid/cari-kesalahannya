@@ -63,14 +63,15 @@ export async function assertAiAllowed(
   now = new Date(),
 ) {
   if (!config.enabled) throw new HttpError(503, 'ai_paused', pausedMessage)
-  if ((await store.count(jakartaMonthStart(now))) >= config.monthlyLimit) {
+  const daily = DAILY_LIMITS[fn]
+  const [month, today] = await Promise.all([
+    store.count(jakartaMonthStart(now)),
+    daily === undefined ? 0 : store.count(jakartaDayStart(now), { userId, fn }),
+  ])
+  if (month >= config.monthlyLimit) {
     throw new HttpError(503, 'ai_paused', pausedMessage)
   }
-  const daily = DAILY_LIMITS[fn]
-  if (
-    daily !== undefined &&
-    (await store.count(jakartaDayStart(now), { userId, fn })) >= daily
-  ) {
+  if (daily !== undefined && today >= daily) {
     throw new HttpError(429, 'daily_limit', dailyMessages[fn])
   }
   await store.add(userId, fn)

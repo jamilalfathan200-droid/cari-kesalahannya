@@ -71,6 +71,20 @@ export function fixIsCorrect(
   ).correct
 }
 
+// "x = 12", "f(2) = 12" or "12": the whole number, else null.
+const wholeNumber = (s: string) =>
+  /^\s*(?:[a-z]\w*\s*(?:\([^()=]*\))?\s*=)?\s*(-?\d+)\s*$/i.exec(s)?.[1]
+
+/** Two different whole numbers need no AI to be told apart. Anything else might. */
+export function surelyWrong(
+  subject: string,
+  correct: string,
+  answer: string,
+): boolean {
+  const [c, a] = [wholeNumber(correct), wholeNumber(answer)]
+  return MATH_SUBJECTS.has(subject) && !!c && !!a && Number(c) !== Number(a)
+}
+
 /** The mistake type id for the AI's code, else the subject's "other". */
 export function mistakeIdFor(
   code: string,

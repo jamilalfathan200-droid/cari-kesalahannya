@@ -28,18 +28,36 @@ export async function requireAuthId(
   return user.id
 }
 
+const NOBODY = '00000000-0000-0000-0000-000000000000'
+
+function claimedId(req: Request): string {
+  try {
+    const payload = req.headers.get('Authorization')!.split('.')[1]
+    const { sub } = JSON.parse(
+      atob(payload.replace(/-/g, '+').replace(/_/g, '/')),
+    )
+    return typeof sub === 'string' && /^[0-9a-f-]{36}$/.test(sub) ? sub : NOBODY
+  } catch {
+    return NOBODY
+  }
+}
+
 /** The signed-in caller from the Authorization header, with their profile. */
 export async function requireUser(
   req: Request,
   db: SupabaseClient,
 ): Promise<Caller> {
-  const id = await requireAuthId(req, db)
-  const { data: profile } = await db
-    .from('profiles')
-    .select('id, level, grade, role')
-    .eq('id', id)
-    .maybeSingle()
-  if (!profile) {
+  // The unverified id only saves waiting: the profile counts once Auth confirms it.
+  const claimed = claimedId(req)
+  const [id, { data: profile }] = await Promise.all([
+    requireAuthId(req, db),
+    db
+      .from('profiles')
+      .select('id, level, grade, role')
+      .eq('id', claimed)
+      .maybeSingle(),
+  ])
+  if (!profile || profile.id !== id) {
     throw new HttpError(403, 'no_profile', 'Lengkapi profilmu dulu, ya.')
   }
   return profile as Caller

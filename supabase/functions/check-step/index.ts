@@ -1,9 +1,8 @@
-import { callAi } from '../_shared/ai.ts'
 import { requireUser, serviceClient } from '../_shared/auth.ts'
 import { badRequest, handler, HttpError } from '../_shared/cors.ts'
-import { aiConfig, assertAiAllowed, usageStore } from '../_shared/limits.ts'
-import { checkStepPrompt, checkStepReply } from '../_shared/prompts.ts'
-import { fixIsCorrect } from '../_shared/tutor.ts'
+import { judge } from '../_shared/judge.ts'
+import { checkStepPrompt } from '../_shared/prompts.ts'
+import { fixIsCorrect, surelyWrong } from '../_shared/tutor.ts'
 
 // F-05: checks the student's fix of the marked part. A wrong fix gets only
 // "Belum tepat"; the final answer is returned once the fix is right.
@@ -48,14 +47,13 @@ Deno.serve(
     const correct = String(session.ai_result?.correct_segment ?? '')
 
     let isCorrect = fixIsCorrect(subject.slug, correct, answer)
-    if (!isCorrect) {
-      await assertAiAllowed(usageStore(db), user.id, 'check-step', aiConfig())
-      const reply = await callAi({
-        system: checkStepPrompt(subject.name, correct),
-        parts: [{ text: `Perbaikan siswa: ${answer.trim()}` }],
-        schema: checkStepReply,
-      })
-      isCorrect = reply.is_correct
+    if (!isCorrect && !surelyWrong(subject.slug, correct, answer)) {
+      isCorrect = await judge(
+        db,
+        user.id,
+        checkStepPrompt(subject.name, correct),
+        `Perbaikan siswa: ${answer.trim()}`,
+      )
     }
 
     const revealed = session.revealed ?? {}

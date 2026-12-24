@@ -7,6 +7,7 @@ const schema = z.object({ ok: z.boolean() })
 const env: Record<string, string> = {
   GEMINI_API_KEY: 'test-key',
   AI_MODEL: 'm',
+  AI_FAST_MODEL: 'm-lite',
 }
 const get = (k: string) => env[k]
 
@@ -44,7 +45,7 @@ Deno.test(
   },
 )
 
-Deno.test('bad JSON, then a valid reply: one retry', async () => {
+Deno.test('bad JSON, then a valid reply from the other model', async () => {
   const g = fakeGemini(['not json', '{"ok":false}'])
   assertEquals(
     await callAi({ system: 's', parts: [], schema }, { fetch: g.fetch, get }),
@@ -76,47 +77,65 @@ Deno.test('no API key: fails without calling out', async () => {
   assertEquals(g.calls.length, 0)
 })
 
-Deno.test('thinking is capped; photo reading can turn it off', async () => {
-  const g = fakeGemini(['{"ok":true}', '{"ok":true}'])
-  await callAi({ system: 's', parts: [], schema }, { fetch: g.fetch, get })
-  await callAi(
-    { system: 's', parts: [], schema, thinkingBudget: 0 },
-    { fetch: g.fetch, get },
-  )
-  const budgets = g.calls.map(
-    (c) =>
-      JSON.parse(String(c.init.body)).generationConfig.thinkingConfig
-        .thinkingBudget,
-  )
-  assertEquals(budgets, [1024, 0])
+/** Replies with each status in turn (200 = a good reply); records model and thinking. */
+function scripted(statuses: number[]) {
+  const seen: unknown[] = []
+  const fetch = (url: string | URL | Request, init?: RequestInit) => {
+    const status = statuses[seen.length]
+    seen.push([
+      /models\/(.+):/.exec(String(url))![1],
+      JSON.parse(String(init!.body)).generationConfig.thinkingConfig,
+    ])
+    if (status === 0) {
+      return Promise.reject(new DOMException('slow', 'TimeoutError'))
+    }
+    return Promise.resolve(
+      status === 200
+        ? Response.json({
+            candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }],
+          })
+        : new Response('no', { status }),
+    )
+  }
+  return { deps: { fetch: fetch as typeof globalThis.fetch, get }, seen }
+}
+
+Deno.test('each effort starts with a setting its model accepts', async () => {
+  const s = scripted([200, 200, 200])
+  const ask = { system: 's', parts: [], schema }
+  await callAi({ ...ask, effort: 'fast' }, s.deps)
+  await callAi(ask, s.deps)
+  await callAi({ ...ask, effort: 'careful' }, s.deps)
+  assertEquals(s.seen, [
+    ['m-lite', { thinkingLevel: 'minimal' }],
+    ['m', { thinkingLevel: 'low' }],
+    ['m', { thinkingLevel: 'medium' }],
+  ])
 })
 
 Deno.test(
-  'a model that rejects a thinking setting gets thinkingLevel, then none',
+  'a refused thinking setting moves to the next one, same model',
   async () => {
-    const bodies: string[] = []
-    const fetch = (_url: string | URL | Request, init?: RequestInit) => {
-      bodies.push(String(init!.body))
-      return Promise.resolve(
-        bodies.length <= 2
-          ? new Response('thinking not supported', { status: 400 })
-          : Response.json({
-              candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }],
-            }),
-      )
-    }
-    const out = await callAi(
-      { system: 's', parts: [], schema, thinkingBudget: 0 },
-      { fetch: fetch as typeof globalThis.fetch, get },
-    )
-    assertEquals(out, { ok: true })
-    const configs = bodies.map(
-      (b) => JSON.parse(b).generationConfig.thinkingConfig,
-    )
-    assertEquals(configs, [
-      { thinkingBudget: 0 },
-      { thinkingLevel: 'minimal' },
-      undefined,
+    const s = scripted([400, 400, 200])
+    await callAi({ system: 's', parts: [], schema }, s.deps)
+    assertEquals(s.seen, [
+      ['m', { thinkingLevel: 'low' }],
+      ['m', { thinkingBudget: 1024 }],
+      ['m', undefined],
     ])
+  },
+)
+
+Deno.test(
+  'a busy or slow model hands over to the other one at once',
+  async () => {
+    for (const status of [429, 503, 404, 0]) {
+      const s = scripted([status, 200])
+      await callAi({ system: 's', parts: [], schema, effort: 'fast' }, s.deps)
+      assertEquals(s.seen, [
+        ['m-lite', { thinkingLevel: 'minimal' }],
+        ['m', { thinkingLevel: 'low' }],
+      ])
+    }
   },
 )

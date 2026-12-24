@@ -258,6 +258,7 @@ Vercel SPA rewrite: `vercel.json` with `{"rewrites":[{"source":"/(.*)","destinat
 
 All in `supabase/functions/`. Shared code in `supabase/functions/_shared/`:
 - `ai.ts`: `callGemini({ system, parts, schema })`: Gemini REST `generateContent`, `responseMimeType: application/json`, temperature 0.2, parse + zod-validate, retry once on invalid JSON, throw typed error after.
+- Speed (T-41): `callAi` takes `effort` `fast` | `normal` | `careful`, which picks the model and the thinking level. New Flash models refuse `minimal` and may refuse `thinkingBudget` (HTTP 400), so each model starts with a level it accepts. A busy, missing, slow (10 s on the fast model, 60 s on the other) or confused model hands over to the other one. No `temperature`: Gemini 3 can loop below its default. Login, profile, limit counts and the photo download run side by side.
 - `limits.ts`: `assertAiAllowed(userId, fn)`: checks `AI_ENABLED`, monthly total in `ai_usage` < `AI_MONTHLY_CALL_LIMIT`, per-user daily limits (day boundary in `Asia/Jakarta`). Inserts the `ai_usage` row on success.
 - `auth.ts`: get user from the `Authorization` header; reject if missing.
 - `tutor.ts`: imports the app's checker from `src/lib/check` (one copy; `math.test.ts` runs `tests/fixtures/math-cases.json` under Deno): `needsReview`, `fixIsCorrect` (local check before AI), `mistakeIdFor` (unknown code → `other`). `drafts.ts`: AI draft → `ItemDraft`, then `validateItem` from `src/lib/schemas/item.ts`.
@@ -272,8 +273,8 @@ Daily limits: `read-photo` 5 (counts as one photo session; re-reads use `read-ph
 | Function | Input | Output | Notes |
 | --- | --- | --- | --- |
 | `read-photo` | `{ subject_id, image_path }` | `{ session_id, is_schoolwork, question, segments[], unreadable_parts }` | Creates `photo_sessions`; downloads image with service role; sends inline base64 |
-| `read-photo` (T-37/38) | `{ subject_id, image_path, mode? }` or `{ session_id, reread: true }` | same | `mode` `'guide'` reads only the question. A re-read needs status `confirming` and the photo; max 2 per session (`revealed.rereads`), counted as `read-photo-retry` (monthly cap only); sends the previous reading as "may be wrong" and thinks longer (`thinkingBudget` 2048). The first read uses `thinkingBudget` 0 for speed |
-| `guide-step` (T-38) | `{ session_id, action: 'start', question, overview: boolean }` · `{ session_id, action: 'formula' \| 'overview' \| 'clue' \| 'show' }` · `{ session_id, action: 'answer', answer }` | `{ ok, is_correct? }` (the page re-reads `revealed`) | `start` claims `confirming` → `tutoring` (double tap pays once) and calls the AI once (`guide-plan`, daily 5). `answer`: local check (`fixIsCorrect`) first, AI (`check-step` prompt, thinking 0) only when it fails; 20 checks per session (`check_step_count`). `clue` (no AI call, stored in the plan) and `show` from the first wrong try; on the last step `show` needs the formula open and `tries >= 3` |
+| `read-photo` (T-37/38) | `{ subject_id, image_path, mode? }` or `{ session_id, reread: true }` | same | `mode` `'guide'` reads only the question. A re-read needs status `confirming` and the photo; max 2 per session (`revealed.rereads`), counted as `read-photo-retry` (monthly cap only); sends the previous reading as "may be wrong" and thinks longer (effort `careful`). The first read uses the fast model; gaps (`unreadable_parts`, no question, not schoolwork) get a second look by the stronger one, counted as `read-photo-retry` |
+| `guide-step` (T-38) | `{ session_id, action: 'start', question, overview: boolean }` · `{ session_id, action: 'formula' \| 'overview' \| 'clue' \| 'show' }` · `{ session_id, action: 'answer', answer }` | `{ ok, is_correct? }` (the page re-reads `revealed`) | `start` claims `confirming` → `tutoring` (double tap pays once) and calls the AI once (`guide-plan`, daily 5). `answer`: local check (`fixIsCorrect`) first, then two different whole numbers are simply wrong (`surelyWrong`), else AI (`judge.ts`: fast model, an unsure "no" is judged again by the stronger one); the reply carries `status` and `revealed`, so the page needs no second request; 20 checks per session (`check_step_count`). `clue` (no AI call, stored in the plan) and `show` from the first wrong try; on the last step `show` needs the formula open and `tries >= 3` |
 | `check-work` | `{ session_id, confirmed_segments[], question }` | `{ all_correct, first_wrong_index, mistake_type_id, hint_1, needs_review }` | Claims the session (`confirming` → `tutoring`) so a double tap pays once. Stores the full AI result in `ai_result` (not readable by students: column grants); returns only hint_1. Inserts the `attempts` row (`source='photo'`, `found_mistake = fix_correct = all_correct`) |
 | `next-hint` | `{ session_id }` | `{ hint_level, hint }` | No AI call; reads stored `hint_2`/`hint_3` |
 | `check-step` | `{ session_id, answer }` | `{ is_correct, feedback, final_answer? }` | Local check first, AI only when it fails. A wrong fix gets only "Belum tepat."; `final_answer` only when correct (then the attempt gets `fix_correct = true`). 10 checks per session (`step_limit`) |
@@ -307,7 +308,7 @@ Balas hanya JSON sesuai skema.
 ### read-photo
 System:
 ```
-Kamu membaca foto pekerjaan siswa {jenjang} kelas {kelas} untuk mapel {mapel}. Tulis ulang soal dan jawaban siswa PERSIS seperti tertulis, termasuk yang salah. Jangan membetulkan apa pun. Pecah jawaban menjadi bagian: langkah hitungan, kalimat, atau baris kode. Pakai LaTeX untuk rumus dan rumus kimia. Tulis [tidak terbaca] untuk bagian yang tidak terbaca. Jika foto bukan pekerjaan sekolah, is_schoolwork=false.
+(teks terbaru: readPhotoPrompt di supabase/functions/_shared/prompts.ts)
 ```
 Schema: `{ is_schoolwork: boolean, question: string, segments: string[] (max 30), unreadable_parts: number }`.
 
@@ -332,7 +333,7 @@ Post-processing: map `mistake_type` to `mistake_types.id` of that subject, else 
 ### check-step
 System:
 ```
-Bandingkan perbaikan siswa dengan bagian yang benar untuk mapel {mapel}. Bagian yang benar: {correct_segment}. Anggap benar jika maknanya atau nilainya setara walau ditulis berbeda. Untuk mapel bahasa, ejaan dan tanda baca harus tepat. Jangan menyebut jawaban yang benar di feedback.
+(teks terbaru: checkStepPrompt dan guideCheckPrompt di supabase/functions/_shared/prompts.ts)
 ```
 Schema: `{ is_correct: boolean, feedback: string (max 2 sentences), confidence: number }`.
 Before calling AI: if `mathEqual(answer, correct_segment)` or `listMatch`, return correct without AI (saves cost).
@@ -360,7 +361,8 @@ Never commit real values. `.env.example` lists the frontend ones.
 | `VITE_SUPABASE_URL` | Vercel, `.env.local` | no | Supabase project URL |
 | `VITE_SUPABASE_PUBLISHABLE_KEY` | Vercel, `.env.local` | no (public by design, RLS protects data) | Supabase publishable (anon) key |
 | `GEMINI_API_KEY` | Supabase function secrets | **yes** | Gemini API |
-| `AI_MODEL` | Supabase function secrets | no | Current Gemini Flash model id |
+| `AI_MODEL` | Supabase function secrets | no | Stronger Gemini model (default `gemini-flash-latest`): plans, checking work, careful re-reads |
+| `AI_FAST_MODEL` | Supabase function secrets | no | Quick Gemini model (default `gemini-flash-lite-latest`): first reading, judging one answer |
 | `AI_ENABLED` | Supabase function secrets | no | `true`/`false` kill switch |
 | `AI_MONTHLY_CALL_LIMIT` | Supabase function secrets | no | Default 5000; tune after checking Gemini pricing vs Rp 300.000 |
 | `RESEND_API_KEY` | Supabase function secrets + Auth SMTP settings | **yes** | Email |

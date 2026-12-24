@@ -19,13 +19,35 @@ type Deps = {
   get?: (key: string) => string | undefined
 }
 
+/**
+ * fast: the student is waiting on a short reply (reading, judging one answer).
+ * careful: the student said the first reading was wrong.
+ */
+type Effort = 'fast' | 'normal' | 'careful'
+
+// Google's newest Flash models refuse "minimal" and thinkingBudget with a 400;
+// Flash-Lite takes "minimal". Starting with a refused setting costs a round trip.
+function thinkingSettings(model: string, effort: Effort) {
+  const [level, budget] =
+    effort === 'careful'
+      ? ['medium', 2048]
+      : effort === 'fast' && model.includes('lite')
+        ? ['minimal', 0]
+        : ['low', effort === 'fast' ? 0 : 1024]
+  return [
+    { thinkingLevel: level },
+    ...(level === 'minimal' ? [{ thinkingLevel: 'low' }] : []),
+    { thinkingBudget: budget },
+    null,
+  ]
+}
+
 export async function callAi<T>(
   opts: {
     system: string
     parts: Part[]
     schema: z.ZodType<T>
-    /** Thinking tokens: 0 for plain copying (photo reading), more for judging. */
-    thinkingBudget?: number
+    effort?: Effort
   },
   { fetch: send = fetch, get = (k) => Deno.env.get(k) }: Deps = {},
 ): Promise<T> {
@@ -34,59 +56,65 @@ export async function callAi<T>(
   // GEMINI_BASE_URL only points tests at a fake server.
   const base =
     get('GEMINI_BASE_URL') ?? 'https://generativelanguage.googleapis.com'
-  const model = get('AI_MODEL') ?? 'gemini-flash-latest'
-  // Flash models think by default, which made a photo take tens of seconds.
-  // Older models take thinkingBudget, Gemini 3 takes thinkingLevel; some take neither.
-  const budget = opts.thinkingBudget ?? 1024
-  const settings = [
-    { thinkingBudget: budget },
-    { thinkingLevel: budget === 0 ? 'minimal' : 'low' },
-    null,
-  ]
-  let setting = 0
+  const effort = opts.effort ?? 'normal'
+  const smart = get('AI_MODEL') ?? 'gemini-flash-latest'
+  const lite = get('AI_FAST_MODEL') ?? 'gemini-flash-lite-latest'
   const started = Date.now()
-  const body = () =>
-    JSON.stringify({
-      systemInstruction: { parts: [{ text: opts.system }] },
-      contents: [{ role: 'user', parts: opts.parts }],
-      generationConfig: {
-        responseMimeType: 'application/json',
-        temperature: 0.2,
-        ...(settings[setting] && { thinkingConfig: settings[setting] }),
-      },
-    })
 
-  for (let attempt = 0; attempt < 2; attempt++) {
-    const res = await send(`${base}/v1beta/models/${model}:generateContent`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
-      body: body(),
-    })
-    if (!res.ok) {
-      console.error('gemini', res.status, (await res.text()).slice(0, 300))
-      // A model that rejects this thinking setting gets a free retry with the next one.
-      if (res.status === 400 && setting < settings.length - 1) {
-        setting++
-        attempt--
+  // The second model answers when the first is busy, slow, missing or confused.
+  for (const model of effort === 'fast' ? [lite, smart] : [smart, lite]) {
+    for (const thinkingConfig of thinkingSettings(model, effort)) {
+      try {
+        const res = await send(
+          `${base}/v1beta/models/${model}:generateContent`,
+          {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'x-goog-api-key': key,
+            },
+            // No temperature: Gemini 3 can loop (and stall) below its default.
+            body: JSON.stringify({
+              systemInstruction: { parts: [{ text: opts.system }] },
+              contents: [{ role: 'user', parts: opts.parts }],
+              generationConfig: {
+                responseMimeType: 'application/json',
+                ...(thinkingConfig && { thinkingConfig }),
+              },
+            }),
+            signal: AbortSignal.timeout(model === lite ? 10_000 : 60_000),
+          },
+        )
+        if (!res.ok) {
+          console.error(
+            'gemini',
+            model,
+            res.status,
+            (await res.text()).slice(0, 300),
+          )
+          if (res.status === 400) continue // try the next thinking setting
+          break
+        }
+        const data = await res.json()
+        const text = (data?.candidates?.[0]?.content?.parts ?? [])
+          .map((p: { text?: string }) => p.text ?? '')
+          .join('')
+        const parsed = opts.schema.safeParse(JSON.parse(text))
+        if (parsed.success) {
+          console.log(
+            'gemini ok',
+            model,
+            JSON.stringify(thinkingConfig),
+            `${Date.now() - started}ms`,
+          )
+          return parsed.data
+        }
+        console.error('gemini reply does not match the schema', model)
+      } catch (e) {
+        // Timeout, network, or a reply that is not JSON.
+        console.error('gemini', model, (e as Error).name)
       }
-      continue
-    }
-    const data = await res.json()
-    const text = (data?.candidates?.[0]?.content?.parts ?? [])
-      .map((p: { text?: string }) => p.text ?? '')
-      .join('')
-    try {
-      const parsed = opts.schema.safeParse(JSON.parse(text))
-      if (parsed.success) {
-        console.log('gemini ok', model, `${Date.now() - started}ms`)
-        return parsed.data
-      }
-      console.error(
-        'gemini reply does not match the schema',
-        parsed.error.message,
-      )
-    } catch {
-      console.error('gemini reply is not JSON')
+      break
     }
   }
   throw aiFailed()

@@ -13,15 +13,15 @@ import {
   withOffers,
   type GuideRevealed,
 } from '../_shared/guide.ts'
+import { judge } from '../_shared/judge.ts'
 import { aiConfig, assertAiAllowed, usageStore } from '../_shared/limits.ts'
 import {
-  checkStepReply,
   guideCheckPrompt,
   guidePlanPrompt,
   guidePlanReply,
   type GuidePlan,
 } from '../_shared/prompts.ts'
-import { fixIsCorrect } from '../_shared/tutor.ts'
+import { fixIsCorrect, surelyWrong } from '../_shared/tutor.ts'
 
 // F-20 guide mode (T-38): the AI plans the question's steps once; the student
 // gets one task at a time and opens formulas, never the answers up front.
@@ -137,24 +137,25 @@ Deno.serve(
     }
     const step = plan.steps[r.step]
     let isCorrect = fixIsCorrect(subject.slug, step.answer, answer)
-    if (!isCorrect) {
-      await assertAiAllowed(usageStore(db), user.id, 'check-step', aiConfig())
-      const reply = await callAi({
-        system: guideCheckPrompt(subject.name, step.task, step.answer),
-        parts: [{ text: `Jawaban siswa: ${answer}` }],
-        schema: checkStepReply,
-        thinkingBudget: 0,
-      })
-      isCorrect = reply.is_correct
+    if (!isCorrect && !surelyWrong(subject.slug, step.answer, answer)) {
+      isCorrect = await judge(
+        db,
+        user.id,
+        guideCheckPrompt(subject.name, r.question, step.task, step.answer),
+        `Jawaban siswa: ${answer}`,
+      )
     }
     const next = isCorrect
       ? advance(plan, r, answer)
       : { ...r, tries: r.tries + 1 }
+    const status = isDone(plan, next) ? 'solved' : 'tutoring'
+    const revealed = withOffers(plan, next)
     await save({
       check_step_count: session.check_step_count + 1,
-      revealed: withOffers(plan, next),
-      status: isDone(plan, next) ? 'solved' : 'tutoring',
+      revealed,
+      status,
     })
-    return { ok: true, is_correct: isCorrect }
+    // The page shows this at once instead of reading the row again.
+    return { ok: true, is_correct: isCorrect, status, revealed }
   }),
 )

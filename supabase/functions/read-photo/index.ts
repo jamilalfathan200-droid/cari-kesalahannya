@@ -1,5 +1,5 @@
 import { encodeBase64 } from '@std/encoding/base64'
-import { callAi } from '../_shared/ai.ts'
+import { callAi, type Part } from '../_shared/ai.ts'
 import { requireUser, serviceClient, type Caller } from '../_shared/auth.ts'
 import { badRequest, handler, HttpError } from '../_shared/cors.ts'
 import { aiConfig, assertAiAllowed, usageStore } from '../_shared/limits.ts'
@@ -33,25 +33,19 @@ Deno.serve(
         : undefined
     if (!id || typeof subject_id !== 'string') throw badRequest()
 
-    const { data: subject } = await db
-      .from('subjects')
-      .select('id, name')
-      .eq('id', subject_id)
-      .maybeSingle()
-    if (!subject) throw badRequest()
-    const { data: existing } = await db
-      .from('photo_sessions')
-      .select('id')
-      .eq('id', id)
-      .maybeSingle()
-    if (existing) throw badRequest()
+    const [{ data: subject }, { data: existing }, photo] = await Promise.all([
+      db.from('subjects').select('id, name').eq('id', subject_id).maybeSingle(),
+      db.from('photo_sessions').select('id').eq('id', id).maybeSingle(),
+      loadPhoto(db, image_path as string),
+    ])
+    if (!subject || existing) throw badRequest()
 
     await assertAiAllowed(usageStore(db), user.id, 'read-photo', aiConfig())
-    const reply = await read(
+    const reply = await readFirst(
       db,
-      image_path as string,
+      user.id,
+      photo,
       readPhotoPrompt(user, subject.name, mode),
-      0,
     )
 
     const { error } = await db.from('photo_sessions').insert({
@@ -70,12 +64,7 @@ Deno.serve(
 
 type Db = ReturnType<typeof serviceClient>
 
-async function read(
-  db: Db,
-  path: string,
-  system: string,
-  thinkingBudget: number,
-) {
+async function loadPhoto(db: Db, path: string): Promise<Part> {
   const { data: file } = await db.storage.from('homework-photos').download(path)
   if (!file) {
     throw new HttpError(
@@ -84,19 +73,37 @@ async function read(
       'Fotonya belum terkirim. Coba kirim lagi.',
     )
   }
-  return callAi({
-    system,
-    parts: [
-      {
-        inlineData: {
-          mimeType: 'image/jpeg',
-          data: encodeBase64(new Uint8Array(await file.arrayBuffer())),
-        },
-      },
-    ],
-    schema: readPhotoReply,
-    thinkingBudget,
-  })
+  return {
+    inlineData: {
+      mimeType: 'image/jpeg',
+      data: encodeBase64(new Uint8Array(await file.arrayBuffer())),
+    },
+  }
+}
+
+/** Fast reading; when it has gaps or sees no homework, the stronger model reads the photo too. */
+async function readFirst(db: Db, userId: string, photo: Part, system: string) {
+  const ask = (effort: 'fast' | 'normal') =>
+    callAi({ system, parts: [photo], schema: readPhotoReply, effort })
+  const quick = await ask('fast')
+  if (
+    quick.is_schoolwork &&
+    quick.unreadable_parts === 0 &&
+    quick.question.trim()
+  ) {
+    return quick
+  }
+  try {
+    await assertAiAllowed(
+      usageStore(db),
+      userId,
+      'read-photo-retry',
+      aiConfig(),
+    )
+    return await ask('normal')
+  } catch {
+    return quick // The student can still fix the gaps on the question board.
+  }
 }
 
 async function reread(db: Db, user: Caller, sessionId: unknown) {
@@ -125,16 +132,22 @@ async function reread(db: Db, user: Caller, sessionId: unknown) {
       'Aku sudah membaca ulang 2 kali. Ketik sendiri bagian yang keliru, ya.',
     )
   }
+  const photo = await loadPhoto(db, session.image_path)
   // Monthly cap only: a re-read fixes the same photo, it is not a new one.
   await assertAiAllowed(usageStore(db), user.id, 'read-photo-retry', aiConfig())
   const subject = session.subjects as unknown as { name: string }
   const previous = String(session.transcription?.question ?? '')
-  const reply = await read(
-    db,
-    session.image_path,
-    readPhotoPrompt(user, subject.name, session.mode as PhotoMode, previous),
-    2048,
-  )
+  const reply = await callAi({
+    system: readPhotoPrompt(
+      user,
+      subject.name,
+      session.mode as PhotoMode,
+      previous,
+    ),
+    parts: [photo],
+    schema: readPhotoReply,
+    effort: 'careful',
+  })
   // A careful re-read of a photo already accepted as schoolwork keeps it in confirming.
   const { error } = await db
     .from('photo_sessions')

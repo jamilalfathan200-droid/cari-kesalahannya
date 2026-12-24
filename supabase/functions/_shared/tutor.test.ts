@@ -2,7 +2,12 @@ import { assertEquals } from '@std/assert'
 import { validateItem } from '../../../src/lib/schemas/item.ts'
 import { toDraft } from './drafts.ts'
 import type { CheckWorkReply } from './prompts.ts'
-import { fixIsCorrect, mistakeIdFor, needsReview } from './tutor.ts'
+import {
+  fixIsCorrect,
+  mistakeIdFor,
+  needsReview,
+  surelyWrong,
+} from './tutor.ts'
 
 const reply = (r: Partial<CheckWorkReply>): CheckWorkReply => ({
   all_correct: false,
@@ -135,3 +140,18 @@ Deno.test('function notation: f(2) = ... compares by value', () => {
   assertEquals(fixIsCorrect('matematika', right, 'f(2) = 12'), false)
   assertEquals(fixIsCorrect('matematika', right, 'f(3) = 13'), false)
 })
+
+Deno.test(
+  'different whole numbers are wrong without the AI; other forms are not',
+  () => {
+    const wrong = (c: string, a: string) => surelyWrong('matematika', c, a)
+    assertEquals(wrong('x = 2', '3'), true)
+    assertEquals(wrong('13', 'f(2) = 12'), true)
+    assertEquals(wrong('x = 2', '2'), false)
+    // The task may have asked for the exponent only, or the unit may matter.
+    assertEquals(wrong('2^5', '5'), false)
+    assertEquals(wrong('5 km', '5000'), false)
+    assertEquals(wrong('1.5', '15'), false)
+    assertEquals(surelyWrong('bahasa-inggris', '2', '3'), false)
+  },
+)

@@ -1,6 +1,6 @@
 import { appId, dbId } from './ids'
 import type { Stone } from './steppingStones'
-import { refetch, refresh, useQuery, type Loaded } from './queries'
+import { patch, refetch, refresh, useQuery, type Loaded } from './queries'
 import { currentUserId } from './session'
 import { supabase } from './supabase'
 
@@ -143,20 +143,25 @@ export const rereadPhoto = (id: string) =>
   after(id, invoke('read-photo', { session_id: id, reread: true }))
 
 /** Guide mode (T-38): plan the steps, open formulas, check a step's answer. */
-export const guideStep = (
+export async function guideStep(
   id: string,
   body:
     | { action: 'start'; question: string; overview: boolean }
     | { action: 'overview' | 'formula' | 'clue' | 'show' }
     | { action: 'answer'; answer: string },
-) =>
-  after(
-    id,
-    invoke<{ ok: true; is_correct?: boolean }>('guide-step', {
-      session_id: id,
-      ...body,
-    }),
-  )
+) {
+  const out = await invoke<{
+    ok: true
+    status?: string
+    revealed?: Revealed
+  }>('guide-step', { session_id: id, ...body })
+  const { status, revealed } = out
+  const shown =
+    status &&
+    revealed &&
+    patch<PhotoSession>(`photo:${id}`, (s) => ({ ...s, status, revealed }))
+  if (!shown) await refetch(`photo:${id}`)
+}
 
 export const nextHint = (id: string) =>
   after(id, invoke('next-hint', { session_id: id }))
