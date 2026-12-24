@@ -13,10 +13,13 @@ import { MathText } from './MathText'
 export function HintBox({
   title,
   text,
+  ask,
   pretty,
 }: {
   title: string
   text: string
+  /** A question for the student to think about, under the text. */
+  ask?: string
   /** Raise typed exponents such as 2^(x+3). */
   pretty?: boolean
 }) {
@@ -32,6 +35,11 @@ export function HintBox({
         <p className="mt-0.5">
           <MathText text={text} pretty={pretty} />
         </p>
+        {ask && (
+          <p className="mt-2 font-semibold">
+            <MathText text={ask} pretty={pretty} />
+          </p>
+        )}
       </div>
     </Reveal>
   )

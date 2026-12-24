@@ -688,6 +688,19 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): buka mapel apa saja; setiap bab bertuliskan "0 dari 20 soal" atau lebih.
 - Note: the 56 Python questions were run with python3 (the right version prints what the question says, the wrong ones do not). Calculations are computed by the generator. Facts were written and checked by Claude Code, not by a teacher.
 
+### T-50 Bimbingan yang membaca jawaban siswa
+- [x] status
+- Phase: 4 Integration · Depends on: T-43, T-48 · Feature: F-20
+- Goal: The AI leads the student bit by bit, based on what they typed (owner's request, 2026-12-24).
+- Do:
+  1. Smaller plan steps with an easy first one, and a reason after each finished step.
+  2. `guide-step` `coach`: a reply to each wrong answer with one smaller question.
+  3. `guide-step` `split`: "Pecah jadi lebih kecil".
+  4. Server check that keeps answers out of both; unit and e2e tests.
+- Done when: tests show that coaching or small tasks holding an answer never reach the browser, and that a split step comes back.
+- How to check (for the user): Foto PR → "Bimbing aku mengerjakan" → foto soal baru → jawab langkah 1 dengan salah. Muncul kotak kuning "Dari jawabanmu". Tekan "Pecah jadi lebih kecil".
+- Notes (done 2026-12-24): tested with a fake Gemini only; the wording and speed of the real AI need the owner's check on a phone. Each wrong answer now costs one more AI call. The leak check finds the answer as written, not in other words. "Periksa jawabanku" is unchanged.
+
 ---
 
 ## Phase 6 Deploy

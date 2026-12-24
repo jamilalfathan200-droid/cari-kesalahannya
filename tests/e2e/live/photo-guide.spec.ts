@@ -177,7 +177,12 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   // Wrong answer (AI says no), then the formula, then a right answer checked locally.
   await page.getByLabel('Jawaban langkah 1').fill('33')
   await page.getByRole('button', { name: 'Periksa jawaban' }).click()
-  await page.getByText('Coba lagi, atau buka rumus langkah ini.').waitFor()
+  // The tutor answers about this answer; a reply holding the result is refused.
+  await page.getByText(/ARAHAN/).waitFor({ timeout: 30000 })
+  await page.getByText('2 x 2 x 2 hasilnya berapa?').waitFor()
+  expectEq('leaky coaching never sent', seen('BOCOR'), false)
+  await page.screenshot({ path: `${OUT}/t50-coach.png`, fullPage: true })
+  await audit(page, 'guide coaching')
   await page
     .getByRole('button', { name: 'Lihat jawaban', exact: true })
     .waitFor()
@@ -210,6 +215,31 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await expect.poll(lastSound).toBe('correct.mp3')
   await page.getByText('Jawabanmu: 32').waitFor()
 
+  await page.getByText(/ALASAN-1/).waitFor()
+
+  // The last step splits into small tasks, then comes back.
+  await page
+    .getByRole('button', { name: 'Pecah jadi lebih kecil', exact: true })
+    .click()
+  await page.getByRole('heading', { name: 'Langkah 2a' }).waitFor()
+  await page.getByText(/KECIL-1/).waitFor()
+  expectEq('the small task with the answer is dropped', seen('BOCOR'), false)
+  expectEq('the next small task stays hidden', seen('KECIL-2'), false)
+  expectEq(
+    'a small task cannot be split again',
+    await page
+      .getByRole('button', { name: 'Pecah jadi lebih kecil', exact: true })
+      .count(),
+    0,
+  )
+  await page.screenshot({ path: `${OUT}/t50-split.png`, fullPage: true })
+  await audit(page, 'guide split')
+  await page.getByLabel('Jawaban langkah 2a').fill('8')
+  await page.getByRole('button', { name: 'Periksa jawaban' }).click()
+  await page.getByLabel('Jawaban langkah 2b').fill('32')
+  await page.getByRole('button', { name: 'Periksa jawaban' }).click()
+  await page.getByText('Sekarang pakai hasil langkah kecil di atas.').waitFor()
+
   // Overview on request.
   await page
     .getByRole('button', { name: 'Paparkan rumus soalnya', exact: true })
@@ -218,7 +248,9 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
 
   // Step 2 is the last: its answer can be shown only after the formula and 3 tries.
   for (let i = 0; i < 3; i++) {
-    await page.getByLabel('Jawaban langkah 2').fill(`x = ${9 + i}`)
+    await page
+      .getByLabel('Jawaban langkah 2', { exact: true })
+      .fill(`x = ${9 + i}`)
     await page.getByRole('button', { name: 'Periksa jawaban' }).click()
     await expect
       .poll(() =>

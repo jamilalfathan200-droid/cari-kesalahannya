@@ -48,6 +48,7 @@ import {
   aiTimings,
   checkStep,
   checkWork,
+  coachGuide,
   guideStep,
   nextHint,
   prepareGuide,
@@ -529,10 +530,26 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
   const step = r.step ?? 0
   const tries = r.tries ?? 0
   const done = row.status === 'solved'
+  // Sessions from before T-50 have no labels.
+  const label = (i: number) => r.labels?.[i] ?? `${i + 1}`
+  const small = (i: number) => /[a-z]$/.test(label(i))
   const justDone = useJustDone(done)
   const [busy, setBusy] = useState<string | null>(null)
   const [error, setError] = useState('')
-  useStageFocus(done ? 'done' : `step-${step}`)
+  useStageFocus(done ? 'done' : `step-${label(step)}`)
+  // Every wrong answer gets a look from the tutor; the verdict does not wait for it.
+  const thisTry = `${label(step)}-${tries}`
+  const [coached, setCoached] = useState('')
+  const needsCoach = !done && tries > 0 && !r.coach
+  const coaching = needsCoach && coached !== thisTry
+  useEffect(() => {
+    if (!coaching) return
+    let here = true
+    void coachGuide(row.id, r).then(() => here && setCoached(thisTry))
+    return () => {
+      here = false
+    }
+  }, [coaching, row.id, r, thisTry])
   // A step answered by the student; the last one is announced by Done.
   const heard = useRef(step)
   useEffect(() => {
@@ -554,7 +571,7 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
     }
   }
 
-  const help = (action: 'overview' | 'formula' | 'clue' | 'show') =>
+  const help = (action: 'overview' | 'formula' | 'clue' | 'show' | 'split') =>
     void run(action, () => guideStep(row.id, { action }))
 
   return (
@@ -607,17 +624,28 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
           !done && i === step ? (
             <Reveal
               as="li"
-              key={i}
+              key={label(i)}
               className="bg-card border-primary flex flex-col gap-4 rounded-[20px] border-2 p-4"
             >
               <div>
                 <h2
-                  id={`sesi-step-${i}`}
+                  id={`sesi-step-${label(i)}`}
                   tabIndex={-1}
                   className="text-primary scroll-mt-4 font-semibold outline-none"
                 >
-                  Langkah {i + 1}
+                  Langkah {label(i)}
+                  {r.total && !small(i) && (
+                    <span className="text-muted-foreground font-medium">
+                      {' '}
+                      dari {r.total}
+                    </span>
+                  )}
                 </h2>
+                {i > 0 && small(i - 1) && !small(i) && (
+                  <p className="text-muted-foreground mt-1 text-sm">
+                    Sekarang pakai hasil langkah kecil di atas.
+                  </p>
+                )}
                 <p className="mt-1 text-lg">
                   <MathText text={task} pretty />
                 </p>
@@ -628,7 +656,7 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
               >
                 {formulas[i] && (
                   <HintBox
-                    title={`Rumus langkah ${i + 1}`}
+                    title={`Rumus langkah ${label(i)}`}
                     text={formulas[i]}
                     pretty
                   />
@@ -643,8 +671,8 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                 ))}
               </div>
               <AnswerForm
-                key={i}
-                label={`Jawaban langkah ${i + 1}`}
+                key={label(i)}
+                label={`Jawaban langkah ${label(i)}`}
                 busy={busy === 'answer'}
                 onStart={() => wake('guide-step')}
                 onSubmit={(answer) =>
@@ -653,7 +681,10 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                   )
                 }
               />
-              <div aria-live="polite" className="empty:hidden">
+              <div
+                aria-live="polite"
+                className="flex flex-col gap-2.5 empty:hidden"
+              >
                 {error ? (
                   <div role="alert">
                     <FieldError id="sesi-guide-error">{error}</FieldError>
@@ -661,9 +692,13 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                 ) : (
                   tries > 0 && (
                     <ResultNote key={tries} correct={false}>
-                      {formulas[i]
-                        ? 'Coba pakai rumus di atas, lalu tulis lagi.'
-                        : 'Coba lagi, atau buka rumus langkah ini.'}
+                      {coaching
+                        ? 'Sebentar, aku lihat dulu jawabanmu...'
+                        : r.coach
+                          ? 'Baca arahan di bawah, lalu tulis lagi.'
+                          : formulas[i]
+                            ? 'Coba pakai rumus di atas, lalu tulis lagi.'
+                            : 'Coba lagi, atau buka rumus langkah ini.'}
                       {r.last_step && !r.can_show && (
                         <p className="mt-1">
                           Ini langkah terakhir. Jawabannya bisa dibuka setelah
@@ -673,13 +708,43 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                     </ResultNote>
                   )
                 )}
+                {r.coach && (
+                  <HintBox
+                    key={`coach-${thisTry}`}
+                    title="Dari jawabanmu"
+                    text={r.coach.look}
+                    ask={r.coach.ask}
+                    pretty
+                  />
+                )}
               </div>
-              {(!formulas[i] || (r.clues_left ?? 0) > 0 || r.can_show) && (
+              {(r.can_split ||
+                !formulas[i] ||
+                (r.clues_left ?? 0) > 0 ||
+                r.can_show) && (
                 <section
-                  aria-label={`Bantuan langkah ${i + 1}`}
+                  aria-label={`Bantuan langkah ${label(i)}`}
                   className="flex flex-col gap-2 border-t pt-4"
                 >
                   <h3 className="text-sm font-semibold">Butuh bantuan?</h3>
+                  {r.can_split && (
+                    <WithHelp
+                      name="Pecah jadi lebih kecil"
+                      help="Langkah ini dibagi menjadi 2 atau 3 tugas kecil yang lebih mudah. Setelah itu kamu kembali ke langkah ini."
+                    >
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        disabled={busy !== null}
+                        onClick={() => help('split')}
+                      >
+                        <StairsIcon aria-hidden="true" />
+                        {busy === 'split'
+                          ? 'Memecah langkah...'
+                          : 'Pecah jadi lebih kecil'}
+                      </Button>
+                    </WithHelp>
+                  )}
                   {!formulas[i] && (
                     <WithHelp
                       name="Rumus langkah ini"
@@ -736,11 +801,11 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
           ) : (
             <Reveal
               as="li"
-              key={i}
+              key={label(i)}
               className="bg-card rounded-[20px] border p-4"
             >
               <h2 className="text-muted-foreground text-sm font-medium">
-                Langkah {i + 1}
+                Langkah {label(i)}
               </h2>
               <p className="mt-1">
                 <MathText text={task} pretty />
@@ -762,6 +827,11 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                   <MathText text={answers[i] ?? ''} pretty />
                 </span>
               </p>
+              {r.whys?.[i] && (
+                <p className="text-muted-foreground mt-1 text-sm">
+                  <MathText text={r.whys[i]} pretty />
+                </p>
+              )}
               {formulas[i] && (
                 <details className="mt-1">
                   <summary className="text-muted-foreground flex min-h-11 cursor-pointer items-center gap-2 text-sm">

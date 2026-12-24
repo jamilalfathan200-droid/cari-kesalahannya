@@ -2,11 +2,17 @@ import { assert, assertEquals } from '@std/assert'
 import {
   advance,
   canShow,
+  canSplit,
   cluesLeft,
   isDone,
+  leaks,
+  missed,
   openClue,
   openFormula,
+  safeCoach,
+  safeSubs,
   showAnswer,
+  splitStep,
   startGuide,
   withOffers,
 } from './guide.ts'
@@ -100,4 +106,123 @@ Deno.test('a plan saved before clues existed simply offers none', () => {
   } as unknown as typeof plan
   const r = { ...startGuide(old, 'q', false), tries: 1 }
   assertEquals(withOffers(old, r).clues_left, 0)
+})
+
+const small = (task: string, answer: string) => ({
+  task,
+  answer,
+  formula: '',
+  clues: [],
+  why: '',
+})
+
+Deno.test(
+  'a wrong answer is kept for the tutor and clears old coaching',
+  () => {
+    let r = missed(startGuide(plan, 'q', false), '2^4')
+    assertEquals([r.tries, r.wrong], [1, ['2^4']])
+    r = missed({ ...r, coach: { look: 'L', ask: 'A' } }, '2^6')
+    assertEquals([r.tries, r.coach, r.asked], [2, undefined, ['A']])
+    r = advance(plan, r, '2^5')
+    assertEquals([r.tries, r.wrong, r.asked], [0, [], []])
+  },
+)
+
+Deno.test('a split step comes back after its small tasks', () => {
+  const start = missed(startGuide(plan, 'q', false), '10')
+  const out = splitStep(plan, start, [
+    small('2 x 2?', '4'),
+    small('4 x 2?', '8'),
+  ])
+  let r = withOffers(out.plan, out.revealed)
+  assertEquals([r.tasks, r.labels, r.total], [['2 x 2?'], ['1a'], 2])
+  assertEquals([r.tries, r.can_split, r.last_step], [0, false, false])
+  assertEquals(JSON.stringify(r).includes('4 x 2?'), false)
+  r = withOffers(out.plan, advance(out.plan, r, '4'))
+  r = withOffers(out.plan, advance(out.plan, r, '8'))
+  assertEquals(r.labels, ['1a', '1b', '1'])
+  assertEquals(r.tasks.at(-1), plan.steps[0].task)
+  assertEquals(canSplit(out.plan, r), false)
+  r = withOffers(out.plan, advance(out.plan, r, '2^5'))
+  assertEquals([r.labels?.at(-1), r.last_step, r.can_split], ['2', true, true])
+  assert(isDone(out.plan, advance(out.plan, r, 'x = 2')))
+})
+
+Deno.test('splitting the last step keeps its answer locked', () => {
+  const at = advance(plan, startGuide(plan, 'q', false), '2^5')
+  const out = splitStep(plan, at, [small('5 - 3 ditulis apa?', '5 - 3')])
+  let r = showAnswer(out.plan, { ...out.revealed, tries: 1 })
+  assertEquals(r.final_answer, undefined)
+  r = { ...r, tries: 1 }
+  assertEquals(canShow(out.plan, r), false)
+})
+
+Deno.test('leaks finds an unseen answer, not every small number', () => {
+  const secrets = ['2^5', 'x = 2']
+  const q = ['2^(x+3) = 32']
+  for (const bad of [
+    'Hasilnya 2^5.',
+    'jadi 2 ^ 5 ya',
+    'Maka x = 2.',
+    'x=2',
+    'Jawabannya 2, kan?',
+  ])
+    assert(leaks(bad, secrets, q), bad)
+  for (const fine of [
+    'Lihat 2^(x+3) lagi. Ada 2 bagian.',
+    '2 x 2 x 2 hasilnya berapa?',
+    'Contoh: 3^2 = 9.',
+    'x = 2,5 belum pas.',
+    'Kamu menulis 2^50.',
+  ])
+    assertEquals(leaks(fine, secrets, q), false, fine)
+  assert(leaks('Pakai kata goes.', ['goes'], ['She go to school.']))
+  assertEquals(
+    leaks('Lihat kata goes.', ['goes'], ['go / goes / going']),
+    false,
+  )
+  assertEquals(leaks('apa saja', ['', 'x ='], q), false)
+})
+
+Deno.test('coaching and small tasks with the answer are refused', () => {
+  const r = missed(startGuide(plan, '2^(x+3) = 32', false), '2^4')
+  const coach = safeCoach(plan, r)
+  assertEquals(
+    coach.safeParse({ look: 'Bukan 2^4, tapi 2^5.', ask: 'Ya?' }).success,
+    false,
+  )
+  assert(
+    coach.safeParse({
+      look: '2^4 baru 16. Basisnya sudah benar.',
+      ask: '16 dikali berapa supaya 32?',
+    }).success,
+  )
+  const subs = safeSubs(plan, r)
+  const kept = subs.safeParse({
+    steps: [
+      small('2 x 2 x 2?', '8'),
+      small('32 = ?', '2^5'),
+      small('Tulis 2^5.', '1'),
+    ],
+  })
+  assertEquals(
+    kept.data?.map((s) => s.answer),
+    ['8'],
+  )
+  assertEquals(
+    subs.safeParse({ steps: [small('32 = ?', '2^5')] }).success,
+    false,
+  )
+})
+
+Deno.test('the reason after a step does not give the next answer away', () => {
+  const steps = plan.steps.map((s, i) => ({
+    ...s,
+    why: i ? 'Selesai.' : 'Supaya x = 2.',
+  }))
+  const p = { ...plan, steps }
+  let r = advance(p, startGuide(p, 'q', false), '2^5')
+  assertEquals(r.whys, [''])
+  r = advance(p, r, 'x = 2')
+  assertEquals(r.whys, ['', 'Selesai.'])
 })

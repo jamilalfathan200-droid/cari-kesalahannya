@@ -150,6 +150,7 @@ http
               task: 'Ubah 32 menjadi 2 pangkat berapa.',
               formula: 'RUMUS-1: 2^n = 2 x 2 x ... (n kali)',
               answer: '2^5',
+              why: 'ALASAN-1: basisnya jadi sama.',
               clues: [
                 'PETUNJUK-A: 2 x 2 x 2 berapa?',
                 'PETUNJUK-B: contoh lain, 27 = 3^3.',
@@ -162,6 +163,30 @@ http
             },
           ],
           final_answer: 'x = 2',
+        })
+      }
+      if (system.startsWith('Kamu tutor')) {
+        // The first coaching gives the answer away: the server must drop it.
+        const slip = !calls.some((c) => c.coached)
+        calls.at(-1).coached = true
+        return reply(
+          res,
+          slip
+            ? { look: 'BOCOR: hasilnya 2^5.', ask: 'Tulis 2^5, ya?' }
+            : {
+                look: 'ARAHAN: kamu menulis angka, padahal yang dicari pangkatnya.',
+                ask: '2 x 2 x 2 hasilnya berapa?',
+              },
+        )
+      }
+      if (system.startsWith('Kamu memecah satu langkah')) {
+        const small = { formula: '', also: [], clues: [], why: '' }
+        return reply(res, {
+          steps: [
+            { ...small, task: 'KECIL-1: 2 x 2 x 2 berapa?', answer: '8' },
+            { ...small, task: 'KECIL-2: 8 x 2 x 2 berapa?', answer: '32' },
+            { ...small, task: 'BOCOR: tulis x = 2.', answer: 'x = 2' },
+          ],
         })
       }
       if (system.startsWith('Siswa mengerjakan satu langkah')) {

@@ -59,7 +59,8 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 2. Siswa memilih "Paparkan rumus soalnya" (rumus dan rencana pengerjaan tampil dulu) atau "Langsung mulai".
 3. AI memberi tugas langkah 1, misalnya "Cari dulu nilai 2^5." Siswa mengetik hasilnya.
 4. Kalau belum bisa: "Rumus langkah ini". Benar → tugas langkah berikutnya. Begitu seterusnya sampai jawaban akhir.
-5. Setelah sekali salah, siswa boleh memilih "Minta petunjuk" (2 petunjuk per langkah) atau "Lihat jawaban". Khusus langkah terakhir, karena isinya jawaban akhir, jawabannya baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
+5. Setiap jawaban salah dibaca AI: ia menunjuk bagian yang perlu dilihat lagi di jawaban siswa itu, lalu memberi satu pertanyaan kecil (T-50). Kalau langkahnya masih terlalu sulit, "Pecah jadi lebih kecil" membaginya menjadi 1 sampai 3 tugas yang lebih mudah, lalu siswa kembali ke langkah itu.
+6. Setelah sekali salah, siswa boleh memilih "Minta petunjuk" (2 petunjuk per langkah) atau "Lihat jawaban". Khusus langkah terakhir, karena isinya jawaban akhir, jawabannya baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
 
 **Siswa, latihan kelemahan**
 1. Beranda → kartu "Kesalahan yang sering kamu lewatkan" → "Latih ini" → 5 soal dengan jenis kesalahan itu.
@@ -157,6 +158,9 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - "Rumus langkah ini" hanya membuka rumus langkah itu, bukan jawabannya.
 - Jawaban langkah yang salah dibalas "Belum tepat" tanpa menyebut jawaban benar. Setelah sekali salah muncul dua pilihan: "Minta petunjuk" (petunjuk tidak menyebut jawabannya) dan "Lihat jawaban". Jawaban langkah terakhir baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
 - Jawaban yang setara dianggap benar (misalnya 2^5 dan 32).
+- Jawaban salah yang berbeda mendapat arahan yang berbeda, tanpa menyebut jawabannya. Jawaban siswa langsung dinilai; arahannya menyusul (T-50).
+- "Pecah jadi lebih kecil" memunculkan Langkah 2a, 2b, lalu kembali ke Langkah 2. Tugas kecil yang memuat jawaban langkah itu dibuang. Satu langkah hanya bisa dipecah sekali (T-50).
+- Setelah langkah benar, muncul satu kalimat alasan kenapa langkah itu dilakukan (T-50).
 - Setelah langkah terakhir benar, app memberi selamat dan menampilkan jawaban akhir.
 - Bisa meminta petunjuk begitu rumus langkahnya dibuka, atau setelah sekali salah (T-42)
 - Bisa mengetuk tombol bulat "?" di samping tombol penting untuk membaca penjelasan tombol itu dengan bahasa mudah (T-42)

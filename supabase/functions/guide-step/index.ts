@@ -1,14 +1,20 @@
+import type { z } from 'zod'
 import { callAi } from '../_shared/ai.ts'
 import { requireUser, serviceClient } from '../_shared/auth.ts'
 import { badRequest, handler } from '../_shared/cors.ts'
 import {
   advance,
   canShow,
+  canSplit,
   cluesLeft,
   isDone,
+  missed,
   openClue,
   openFormula,
+  safeCoach,
+  safeSubs,
   showAnswer,
+  splitStep,
   startGuide,
   withOffers,
   type GuideRevealed,
@@ -17,14 +23,18 @@ import { judge, judgeAllowed } from '../_shared/judge.ts'
 import { aiConfig, checkAiAllowed, usageStore } from '../_shared/limits.ts'
 import {
   guideCheckPrompt,
+  guideCoachPrompt,
   guidePlanPrompt,
   guidePlanReply,
+  guideSplitPrompt,
   type GuidePlan,
 } from '../_shared/prompts.ts'
 import { localVerdict } from '../_shared/tutor.ts'
 
 // F-20 guide mode (T-38): the AI plans the question's steps once; the student
-// gets one task at a time and opens formulas, never the answers up front.
+// gets one task at a time and opens formulas, never the answers up front. A
+// wrong answer gets coaching about that answer, and a step can be split into
+// smaller tasks (T-50).
 
 // Supabase keeps the function alive for work handed to waitUntil.
 declare const EdgeRuntime: { waitUntil(work: Promise<unknown>): void }
@@ -70,6 +80,22 @@ Deno.serve(
       return { ok: true, status, revealed: shown }
     }
 
+    const askAi = async <T>(
+      fn: string,
+      system: string,
+      text: string,
+      schema: z.ZodType<T>,
+      effort: 'quick' | 'normal' = 'quick',
+    ) => {
+      const store = usageStore(db)
+      await checkAiAllowed(store, user.id, fn, aiConfig())
+      const [reply] = await Promise.all([
+        callAi({ system, parts: [{ text }], schema, effort }),
+        store.add(user.id, fn),
+      ])
+      return reply
+    }
+
     if (action === 'prepare' || action === 'start') {
       const question =
         typeof input.question === 'string' ? input.question.trim() : ''
@@ -87,20 +113,16 @@ Deno.serve(
       const makePlan = async (
         effort: 'quick' | 'normal',
         fn = 'guide-plan',
-      ) => {
-        const store = usageStore(db)
-        await checkAiAllowed(store, user.id, fn, aiConfig())
-        const [plan] = await Promise.all([
-          callAi({
-            system: guidePlanPrompt(user, subject.name),
-            parts: [{ text: `Soal: ${question}` }],
-            schema: guidePlanReply,
-            effort,
-          }),
-          store.add(user.id, fn),
-        ])
-        return { ...plan, question }
-      }
+      ) => ({
+        ...(await askAi(
+          fn,
+          guidePlanPrompt(user, subject.name),
+          `Soal: ${question}`,
+          guidePlanReply,
+          effort,
+        )),
+        question,
+      })
 
       // Plans ahead while the student still checks the reading (T-42).
       if (action === 'prepare') {
@@ -174,6 +196,53 @@ Deno.serve(
       if (!canShow(plan, r)) throw badRequest()
       return save(showAnswer(plan, r))
     }
+    const facts = {
+      student: user,
+      subject: subject.name,
+      question: r.question,
+      done: r.answers.map((a, i) => `${r.tasks[i]}: ${a}`),
+      step: plan.steps[r.step],
+    }
+    if (action === 'split') {
+      if (!canSplit(plan, r)) throw badRequest()
+      const subs = await askAi(
+        'guide-split',
+        guideSplitPrompt(facts),
+        `Jawaban siswa yang belum tepat: ${r.wrong?.join(' | ') || 'belum mencoba'}`,
+        safeSubs(plan, r),
+      )
+      const next = splitStep(plan, r, subs)
+      return save(next.revealed, { ai_result: next.plan })
+    }
+    if (action === 'coach') {
+      if (!r.wrong?.length) throw badRequest()
+      if (r.coach) return { ok: true, coach: r.coach }
+      const coach = await askAi(
+        'guide-coach',
+        guideCoachPrompt({ ...facts, tries: r.tries, asked: r.asked ?? [] }),
+        `Jawaban siswa: ${r.wrong.join(' | lalu: ')}`,
+        safeCoach(plan, r),
+      )
+      // The student may have moved on while the AI was thinking: take the
+      // newest state and add the coaching only if it is still about this try.
+      const { data: now } = await db
+        .from('photo_sessions')
+        .select('revealed')
+        .eq('id', session.id)
+        .single()
+      const fresh = now?.revealed as GuideRevealed | undefined
+      if (fresh?.tries === r.tries && fresh.tasks.at(-1) === r.tasks.at(-1)) {
+        const { error } = await db
+          .from('photo_sessions')
+          .update({ revealed: { ...fresh, coach } })
+          .eq('id', session.id)
+          .eq('status', 'tutoring')
+          .eq('revealed->>step', String(r.step))
+          .eq('revealed->>tries', String(r.tries))
+        if (error) throw error
+      }
+      return { ok: true, coach }
+    }
     if (action !== 'answer') throw badRequest()
 
     const answer = typeof input.answer === 'string' ? input.answer.trim() : ''
@@ -188,9 +257,8 @@ Deno.serve(
         `Jawaban siswa: ${answer}`,
         allowed!,
       ))
-    return save(
-      isCorrect ? advance(plan, r, answer) : { ...r, tries: r.tries + 1 },
-      { check_step_count: session.check_step_count + 1 },
-    )
+    return save(isCorrect ? advance(plan, r, answer) : missed(r, answer), {
+      check_step_count: session.check_step_count + 1,
+    })
   }),
 )

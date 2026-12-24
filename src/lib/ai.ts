@@ -103,6 +103,9 @@ export async function startPhotoSession(
   return id
 }
 
+/** `look`: where to look in the student's own answer. `ask`: one smaller question. */
+export type Coach = { look: string; ask: string }
+
 export type Revealed = {
   question?: string
   wrong_index?: number | null
@@ -123,6 +126,12 @@ export type Revealed = {
   shown?: number[]
   clues?: string[]
   clues_left?: number
+  /** The tutor's reply to the newest wrong answer (T-50). */
+  coach?: Coach
+  whys?: string[]
+  labels?: string[]
+  total?: number
+  can_split?: boolean
   can_show?: boolean
   last_step?: boolean
 }
@@ -252,11 +261,28 @@ export async function guideStep(
   id: string,
   body:
     | { action: 'start'; question: string; overview: boolean }
-    | { action: 'overview' | 'formula' | 'clue' | 'show' }
+    | { action: 'overview' | 'formula' | 'clue' | 'show' | 'split' }
     | { action: 'answer'; answer: string },
 ) {
   if (body.action === 'start') await prepareGuide(id, body.question)
   await step(id, invoke('guide-step', { session_id: id, ...body }))
+}
+
+/** Asks the tutor to look at the newest wrong answer (T-50). Silent on failure: formula, clues and splitting still help. */
+export async function coachGuide(id: string, r: Revealed) {
+  const about = (x: Revealed) =>
+    JSON.stringify([id, x.tasks?.at(-1), x.answers?.length, x.tries])
+  const out = (await ahead(`coach ${about(r)}`, () =>
+    invoke('guide-step', { session_id: id, action: 'coach' }),
+  )) as { coach?: Coach } | boolean
+  if (typeof out !== 'object' || !out.coach) return
+  const { coach } = out
+  // The student may already be on the next try or step.
+  patch<PhotoSession>(`photo:${id}`, (s) =>
+    about(s.revealed) === about(r)
+      ? { ...s, revealed: { ...s.revealed, coach } }
+      : s,
+  )
 }
 
 export const nextHint = (id: string) =>

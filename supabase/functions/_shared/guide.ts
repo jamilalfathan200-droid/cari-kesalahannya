@@ -1,4 +1,10 @@
-import type { GuidePlan } from './prompts.ts'
+import {
+  guideCoachReply,
+  guideSubsReply,
+  type GuideCoach,
+  type GuidePlan,
+  type GuideStep,
+} from './prompts.ts'
 
 // T-38 guide mode: which parts of the stored plan the student has been shown.
 // The plan stays in ai_result; only `revealed` reaches the browser.
@@ -17,10 +23,22 @@ export type GuideRevealed = {
   tries: number
   /** Clues opened for the current step. */
   clues?: string[]
+  /** Wrong answers for the current step, newest last. */
+  wrong?: string[]
+  /** The tutor's reply to the newest wrong answer, and the questions it asked before (T-50). */
+  coach?: GuideCoach
+  asked?: string[]
+  /** Why each finished step was done. */
+  whys?: string[]
   // What the page may offer now; set by withOffers.
   clues_left?: number
   can_show?: boolean
+  can_split?: boolean
   last_step?: boolean
+  /** "2", or "2a" for a small task on the way to step 2; one per shown task. */
+  labels?: string[]
+  /** Steps without the small tasks. */
+  total?: number
   final_answer?: string
 }
 
@@ -48,6 +66,14 @@ export function startGuide(
 export const isDone = (plan: GuidePlan, r: GuideRevealed) =>
   r.answers.length >= plan.steps.length
 
+const freshStep = {
+  clues: [],
+  tries: 0,
+  wrong: [],
+  coach: undefined,
+  asked: [],
+}
+
 /** Records the current step's answer and opens the next task, or finishes. */
 export function advance(
   plan: GuidePlan,
@@ -55,26 +81,43 @@ export function advance(
   answer: string,
 ): GuideRevealed {
   const answers = [...r.answers, answer]
+  const why = plan.steps[r.step].why ?? ''
+  const whys = [
+    ...(r.whys ?? r.answers.map(() => '')),
+    // The next answers stay hidden, whatever the AI wrote here.
+    leaks(why, secretsFrom(plan, r.step + 1), [r.question, ...answers])
+      ? ''
+      : why,
+  ]
   if (answers.length >= plan.steps.length) {
     return {
       ...r,
+      ...freshStep,
       answers,
-      clues: [],
-      tries: 0,
+      whys,
       final_answer: plan.final_answer,
     }
   }
   const step = r.step + 1
   return {
     ...r,
+    ...freshStep,
     step,
     answers,
+    whys,
     tasks: [...r.tasks, plan.steps[step].task],
     formulas: [...r.formulas, null],
-    clues: [],
-    tries: 0,
   }
 }
+
+/** A wrong answer: counted, kept for the tutor, and the old coaching goes. */
+export const missed = (r: GuideRevealed, answer: string): GuideRevealed => ({
+  ...r,
+  tries: r.tries + 1,
+  wrong: [...(r.wrong ?? []), answer].slice(-4),
+  asked: [...(r.asked ?? []), ...(r.coach ? [r.coach.ask] : [])].slice(-4),
+  coach: undefined,
+})
 
 export const openFormula = (
   plan: GuidePlan,
@@ -107,6 +150,45 @@ export const openClue = (plan: GuidePlan, r: GuideRevealed): GuideRevealed => {
   return { ...r, clues: [...open, plan.steps[r.step].clues[open.length]] }
 }
 
+/** A step can be split once; the small tasks themselves cannot. */
+export const canSplit = (plan: GuidePlan, r: GuideRevealed) =>
+  !plan.steps[r.step].sub && !plan.steps[r.step - 1]?.sub
+
+/** Puts the small tasks in front of the current step, which comes back after them. */
+export function splitStep(
+  plan: GuidePlan,
+  r: GuideRevealed,
+  subs: GuideStep[],
+): { plan: GuidePlan; revealed: GuideRevealed } {
+  const at = r.step
+  return {
+    plan: {
+      ...plan,
+      steps: [
+        ...plan.steps.slice(0, at),
+        ...subs.map((s) => ({ ...s, sub: true })),
+        ...plan.steps.slice(at),
+      ],
+    },
+    revealed: {
+      ...r,
+      ...freshStep,
+      tasks: [...r.tasks.slice(0, at), subs[0].task],
+      formulas: [...r.formulas.slice(0, at), null],
+    },
+  }
+}
+
+function labels(plan: GuidePlan) {
+  let main = 1
+  let small = 0
+  return plan.steps.map((s) => {
+    if (s.sub) return `${main}${'abcd'[small++]}`
+    small = 0
+    return `${main++}`
+  })
+}
+
 /** Tells the page which buttons to offer, without sending the hidden plan. */
 export const withOffers = (
   plan: GuidePlan,
@@ -115,7 +197,10 @@ export const withOffers = (
   ...r,
   clues_left: cluesLeft(plan, r),
   can_show: canShow(plan, r),
+  can_split: canSplit(plan, r),
   last_step: isLast(plan, r),
+  labels: labels(plan).slice(0, r.tasks.length),
+  total: plan.steps.filter((s) => !s.sub).length,
 })
 
 /** Shows the current step's answer (only when canShow) and moves on. */
@@ -125,4 +210,79 @@ export function showAnswer(plan: GuidePlan, r: GuideRevealed): GuideRevealed {
     { ...r, shown: [...r.shown, r.step] },
     plan.steps[r.step].answer,
   )
+}
+
+// ---- Keeping answers out of what the AI writes (T-50) ----
+
+const compact = (s: string) => s.toLowerCase().replace(/\s+/g, '')
+const resultOf = (s: string) => s.split('=').pop()!
+
+/** Answers of this step and all later ones, in every accepted spelling. */
+export const secretsFrom = (plan: GuidePlan, step: number) => [
+  ...plan.steps.slice(step).flatMap((s) => [s.answer, ...(s.also ?? [])]),
+  plan.final_answer,
+]
+
+/**
+ * Does the text give away a secret the student has not seen yet? One character
+ * ("2") is too common to ban, so it counts only as a result: "= 2", "adalah 2".
+ * shortcut: an answer said in other words ("dua pangkat lima") passes; the
+ * prompt forbids it, and this check catches the plain slip.
+ */
+export function leaks(text: string, secrets: string[], seen: string[]) {
+  const values = new Set(secrets.flatMap((s) => [s, resultOf(s)]).map(compact))
+  return [...values].some((v) => {
+    if (!v) return false
+    const chars = [...v]
+      .map((c) => c.replace(/[\\^$.*+?()[\]{}|/-]/g, '\\$&'))
+      .join('\\s*')
+    const alone = `(?<![\\p{L}\\p{N}^])${chars}(?![\\p{L}\\p{N}^]|[.,]\\p{N})`
+    if (seen.some((s) => new RegExp(alone, 'iu').test(s))) return false
+    const found =
+      v.length > 1
+        ? alone
+        : `(?:=|adalah|hasilnya|jawabannya|yaitu|jadi)\\s*${chars}(?![\\p{L}\\p{N}^]|[.,]\\p{N})`
+    return new RegExp(found, 'iu').test(text)
+  })
+}
+
+const seenBy = (r: GuideRevealed) => [
+  r.question,
+  r.overview ?? '',
+  ...r.tasks,
+  ...r.formulas.map((f) => f ?? ''),
+  ...r.answers,
+  ...(r.clues ?? []),
+  ...(r.wrong ?? []),
+]
+
+/** Coaching that gives the answer away counts as a bad reply, so the next model is asked. */
+export const safeCoach = (plan: GuidePlan, r: GuideRevealed) =>
+  guideCoachReply.refine(
+    (c) => !leaks(`${c.look} ${c.ask}`, secretsFrom(plan, r.step), seenBy(r)),
+  )
+
+/** Small tasks that do not hold the step's answer; at least one has to be left. */
+export const safeSubs = (plan: GuidePlan, r: GuideRevealed) => {
+  const secrets = secretsFrom(plan, r.step)
+  const same = new Set(
+    [plan.steps[r.step].answer, plan.final_answer].map((s) =>
+      compact(resultOf(s)),
+    ),
+  )
+  return guideSubsReply
+    .transform(({ steps }) =>
+      steps
+        .filter(
+          (s) =>
+            !same.has(compact(resultOf(s.answer))) &&
+            !leaks(
+              [s.task, s.formula, s.why ?? '', ...s.clues].join(' \n '),
+              secrets,
+              seenBy(r),
+            ),
+        )
+        .slice(0, 3),
+    )
+    .refine((steps) => steps.length > 0)
 }
