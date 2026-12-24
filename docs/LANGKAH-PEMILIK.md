@@ -224,6 +224,8 @@ Login Google tetap jalan. Langkah ini butuh biaya domain dan waktu tunggu, jadi 
 
 ### 6D. Email ke orang tua
 
+**Sudah selesai dan diuji pada 24 Des 2026.** Alamat pengirim `halo@carikes.my.id` tidak bisa menerima email; kontak di halaman Privasi memakai Gmail khusus carikes.
+
 1. Buka https://supabase.com/dashboard/project/_/functions/secrets. Tambahkan tiga baris (pakai **Add another**), lalu **Save**:
    - `RESEND_API_KEY` = kunci API Resend dari 6B
    - `EMAIL_FROM` = `carikes <halo@domain-anda>`
@@ -306,5 +308,5 @@ Cara melihat error, biaya AI, dan memulihkan cadangan: [OPERASIONAL.md](OPERASIO
 
 ## Belum ada di versi ini
 
-Semua fitur sudah dibuat. Yang tersisa: domain dan email (langkah 6A–6D), uji 15 foto PR sungguhan (T-32, langkah 7C), lalu pemeriksaan akhir bersama siswa (T-34).
+Semua fitur sudah dibuat. Yang tersisa: uji 15 foto PR sungguhan (T-32, langkah 7C), lalu pemeriksaan akhir bersama siswa (T-34).
 
