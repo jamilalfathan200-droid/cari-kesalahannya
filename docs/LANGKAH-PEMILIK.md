@@ -226,6 +226,8 @@ Login Google tetap jalan. Langkah ini butuh biaya domain dan waktu tunggu, jadi 
 
 ### 6E. Penghapus foto otomatis
 
+**Sudah selesai dan diuji pada 24 Des 2026.** Ulangi hanya kalau pindah ke proyek Supabase baru.
+
 Setiap hari pukul 03.00 WIB, Supabase menghapus foto PR yang sudah lebih dari 7 hari. Hasil bacaan soalnya tetap tersimpan. Penghapus ini butuh satu kata sandi.
 
 1. Buka https://supabase.com/dashboard/project/_/sql/new → tempel baris di bawah. Ganti `REF` dengan project ref (1B) → **Run**. Supabase membuat kata sandinya sendiri:
@@ -244,7 +246,15 @@ Setiap hari pukul 03.00 WIB, Supabase menghapus foto PR yang sudah lebih dari 7 
 - Di HP, keluar dari app → masuk lewat link email memakai alamat lain (misalnya email keluarga): emailnya sampai (cek juga folder Spam).
 - Buat akun uji dengan link email dan isi **Email orang tua atau wali** dengan email Anda sendiri. Email "Anak Anda mendaftar di carikes" masuk. Klik **hapus data** di email itu → centang → **Hapus semua data** → muncul "Data sudah dihapus". Masuk lagi dengan email akun uji: app meminta data awal dari nol.
 - Kalau email orang tua gagal, Beranda siswa menampilkan kotak "Email ke orang tuamu belum terkirim" dengan tombol **Kirim lagi**. Biasanya artinya secret di 6D belum lengkap.
-- Buka https://supabase.com/dashboard/project/_/integrations/cron/jobs → ada job `cleanup-photos`. Besok pagi, job itu berstatus **succeeded** di riwayatnya.
+- Penghapus foto: jalankan SQL ini **dua kali** dengan jeda 10 detik di https://supabase.com/dashboard/project/_/sql/new. Kolom `hasil` harus **BERHASIL**. (Status "succeeded" di halaman Cron tidak cukup: itu hanya berarti panggilannya terkirim.)
+  ```sql
+  select net.http_post(
+    url := (select decrypted_secret from vault.decrypted_secrets where name = 'project_url') || '/functions/v1/cleanup-photos',
+    headers := jsonb_build_object('Content-Type', 'application/json', 'x-cron-secret', (select decrypted_secret from vault.decrypted_secrets where name = 'cron_secret')),
+    body := '{}'::jsonb);
+  select case when status_code = 200 then 'BERHASIL' when status_code = 401 then 'KATA SANDI BEDA' else 'GAGAL ' || coalesce(status_code::text, error_msg) end as hasil
+  from net._http_response order by id desc limit 1;
+  ```
 
 ---
 
@@ -290,5 +300,5 @@ Cara melihat error, biaya AI, dan memulihkan cadangan: [OPERASIONAL.md](OPERASIO
 
 ## Belum ada di versi ini
 
-Semua fitur sudah dibuat. Yang tersisa: domain, email, dan penghapus foto (langkah 6), uji 15 foto PR sungguhan (T-32, langkah 7C), lalu pemeriksaan akhir bersama siswa (T-34).
+Semua fitur sudah dibuat. Yang tersisa: domain dan email (langkah 6A–6D), uji 15 foto PR sungguhan (T-32, langkah 7C), lalu pemeriksaan akhir bersama siswa (T-34).
 
