@@ -27,6 +27,8 @@ Kolom:
 
 ## Ringkasan
 
+Pemilik menghentikan uji ini pada 24 Des 2026 setelah 1 foto. Angka di bawah sengaja kosong karena belum diukur.
+
 - Bacaan benar atau sedikit diedit: \_\_ dari 15
 - Kesalahan ditemukan dengan tepat: \_\_ dari \_\_ PR yang memang ada salahnya
 - Petunjuk bocor: \_\_ kali

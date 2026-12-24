@@ -308,5 +308,5 @@ Cara melihat error, biaya AI, dan memulihkan cadangan: [OPERASIONAL.md](OPERASIO
 
 ## Belum ada di versi ini
 
-Semua fitur sudah dibuat. Yang tersisa: uji 15 foto PR sungguhan (T-32, langkah 7C), lalu pemeriksaan akhir bersama siswa (T-34).
+Semua fitur sudah dibuat. Uji foto (langkah 7C) dihentikan atas keputusan pemilik. Yang tersisa: pemeriksaan akhir dan uji coba bersama siswa (T-34).
 

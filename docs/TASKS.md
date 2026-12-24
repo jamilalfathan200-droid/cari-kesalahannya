@@ -615,9 +615,9 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): buka app di HP murah dengan data seluler; halaman terbuka tanpa terasa macet.
 
 ### T-32 Isi bank soal dan uji foto sungguhan
-- [ ] status
+- [x] status
 - Notes (2026-12-17): bank ready for review: 95 items in the seed, 10 approved + 85 drafts, exactly 5 per subject per level (19 groups). Owner steps written as LANGKAH-PEMILIK step 7; photo log template in `docs/UJI-FOTO.md`. Waiting on the owner: teacher review on the live app and the 15-photo test.
-- Notes (2026-12-24): step 1 done differently, by the owner's order: the owner asked Claude Code to check and approve all 85 drafts and to fill every chapter with at least 20 questions (T-49). All 85 were read one by one and recomputed; no teacher has reviewed them. Step 2 (15 real homework photos) is still open and only the owner can do it.
+- Notes (2026-12-24): step 1 done differently, by the owner's order: the owner asked Claude Code to check and approve all 85 drafts and to fill every chapter with at least 20 questions (T-49). All 85 were read one by one and recomputed; no teacher has reviewed them. Step 2 (15 real homework photos) was stopped by the owner on 2026-12-24 after 1 photo (read right, hint safe): the PRD's 80% reading goal is therefore not measured.
 - Phase: 5 Testing & polish · Depends on: T-26, T-22 · Feature: F-04, F-05 · **Owner: user**
 - Goal: Enough approved items and real-world photo accuracy data.
 - Do:
