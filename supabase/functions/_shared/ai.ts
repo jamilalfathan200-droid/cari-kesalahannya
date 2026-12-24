@@ -32,11 +32,15 @@ type Deps = {
  */
 type Effort = 'fast' | 'quick' | 'normal' | 'careful'
 
-/** How long each model thinks. The stronger one steps in late for fast and quick, so it keeps it short. */
+/**
+ * How long each model thinks. By default both are Haiku (owner's choice, for
+ * the cost), so on normal and careful the longer thinking makes it the stronger
+ * one. For fast and quick it steps in late and keeps it short.
+ */
 const THINKING = {
   fast: { lite: 'low', smart: 'low' },
   quick: { lite: 'medium', smart: 'low' },
-  normal: { lite: 'medium', smart: 'medium' },
+  normal: { lite: 'medium', smart: 'high' },
   careful: { lite: 'high', smart: 'high' },
 } as const
 
@@ -65,7 +69,7 @@ export async function callAi<T>(
   })
   const effort = opts.effort ?? 'normal'
   const models = {
-    smart: get('CLAUDE_MODEL') ?? 'claude-sonnet-5-6',
+    smart: get('CLAUDE_MODEL') ?? 'claude-haiku-5-5',
     lite: get('CLAUDE_FAST_MODEL') ?? 'claude-haiku-5-5',
   }
   const format = betaZodOutputFormat(opts.schema)
@@ -89,7 +93,7 @@ export async function callAi<T>(
           output_config: { effort: thinking, format },
           // A lesson the safety check stops by mistake goes to another model.
           // Haiku does not take this setting.
-          ...(tier === 'smart' && {
+          ...(!model.includes('haiku') && {
             betas: ['server-side-fallback-2026-07-01'],
             fallbacks: 'default' as const,
           }),

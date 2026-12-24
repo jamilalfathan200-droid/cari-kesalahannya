@@ -9,7 +9,7 @@ const schema = z.object({ ok: z.boolean() })
 const env: Record<string, string> = {
   ANTHROPIC_API_KEY: 'test-key',
   CLAUDE_MODEL: 'm',
-  CLAUDE_FAST_MODEL: 'm-lite',
+  CLAUDE_FAST_MODEL: 'haiku',
 }
 const get = (k: string) => env[k]
 const ask = {
@@ -76,14 +76,14 @@ Deno.test('one good reply: right address, key in a header only', async () => {
   assertEquals(body.output_config.format.schema.required, ['ok'])
 })
 
-Deno.test('only the stronger model gets the refusal fallback', async () => {
+Deno.test('Haiku is never sent the refusal fallback', async () => {
   const f = fake([message('', 'refusal'), ok()])
   await callAi(ask, f.deps)
   assertEquals(
     f.calls.map((c) => [c.body.model, c.body.fallbacks]),
     [
       ['m', 'default'],
-      ['m-lite', undefined],
+      ['haiku', undefined],
     ],
   )
   assertEquals(
@@ -127,11 +127,26 @@ Deno.test('each effort picks its model and how long it thinks', async () => {
     await callAi({ ...ask, effort }, f.deps)
   }
   assertEquals(f.asked(), [
-    ['m-lite', 'low'],
-    ['m-lite', 'medium'],
-    ['m', 'medium'],
+    ['haiku', 'low'],
+    ['haiku', 'medium'],
+    ['m', 'high'],
     ['m', 'high'],
   ])
+})
+
+Deno.test('without model settings everything runs on Haiku', async () => {
+  const f = fake([message('not json'), ok()])
+  const onlyKey = (k: string) =>
+    k === 'ANTHROPIC_API_KEY' ? 'test-key' : undefined
+  await callAi(ask, { ...f.deps, get: onlyKey })
+  assertEquals(f.asked(), [
+    ['claude-haiku-5-5', 'high'],
+    ['claude-haiku-5-5', 'medium'],
+  ])
+  assertEquals(
+    f.calls.map((c) => c.body.fallbacks),
+    [undefined, undefined],
+  )
 })
 
 Deno.test('a busy or slow model hands over at once', async () => {
@@ -140,7 +155,7 @@ Deno.test('a busy or slow model hands over at once', async () => {
     const f = fake([bad, ok()])
     await callAi({ ...ask, effort: 'fast' }, f.deps)
     assertEquals(f.asked(), [
-      ['m-lite', 'low'],
+      ['haiku', 'low'],
       ['m', 'low'],
     ])
   }
@@ -154,7 +169,7 @@ Deno.test('a silent fast model does not keep the student waiting', async () => {
   )
   assertEquals(
     f.asked().map(([model]) => model),
-    ['m-lite', 'm'],
+    ['haiku', 'm'],
   )
 })
 

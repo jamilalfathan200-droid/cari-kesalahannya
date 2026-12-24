@@ -726,7 +726,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Do: replace the call in `_shared/ai.ts` with the Claude API (owner's choice, 2026-12-24), keep the zod schemas and limits; meet Anthropic's guidelines for organizations serving minors (https://support.claude.com/en/articles/9307344); update Privasi, the owner steps and the settings check.
 - Done when: reading, checking, guide, coaching, stairs and drafts work with the new provider; no call goes to Gemini.
 - How to check (for the user): Foto PR berjalan seperti biasa, dan halaman Privasi menyebut layanan AI yang baru.
-- Notes (code done 2026-12-24): tested with a fake Claude API only; reading quality, speed and cost with the real one are not measured yet. Sonnet 5.6 is the stronger model to stay near the Rp 300.000 a month in the PRD; set `CLAUDE_MODEL` to `claude-opus-5-6` for a stronger, twice as expensive one. Without the key the AI features rest with a clear message. T-24 describes the old Gemini key.
+- Notes (code done 2026-12-24): tested with a fake Claude API only; reading quality, speed and cost with the real one are not measured yet. The owner chose Haiku 5.5 for everything to keep the cost low; if hints are often wrong on hard questions, set `CLAUDE_MODEL` to `claude-sonnet-5-6` (about 20 times the price per token) without a code change. Without the key the AI features rest with a clear message. T-24 describes the old Gemini key.
 
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
