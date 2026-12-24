@@ -302,7 +302,7 @@ test('Foto PR dengan AI tiruan: petunjuk, tanpa batas harian, batas bulanan, dra
   const calls = await (await fetch(FAKE + '/calls', { method: 'POST' })).json()
   expectEq(
     'the AI got the key in a header',
-    calls.every((c) => c.key === 'Bearer fake-local-key'),
+    calls.every((c) => c.key === 'Bearer fake-local-key-0123456789-0123456789'),
     true,
   )
   log('AI calls:', calls.map((c) => c.system.slice(0, 12)).join(', '))

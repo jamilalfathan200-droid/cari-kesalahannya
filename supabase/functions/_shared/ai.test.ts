@@ -3,11 +3,12 @@ import { z } from 'zod'
 import { callAi } from './ai.ts'
 import { HttpError } from './cors.ts'
 import * as prompts from './prompts.ts'
+import { aiTrace } from './trace.ts'
 
 const schema = z.object({ ok: z.boolean() })
 const env: Record<string, string> = {
-  CLOUDFLARE_ACCOUNT_ID: ' acc ',
-  CLOUDFLARE_API_TOKEN: 'test-key\n',
+  CLOUDFLARE_ACCOUNT_ID: ' 0123456789abcdef0123456789abcdef\u200b',
+  CLOUDFLARE_API_TOKEN: 'test-key-0123456789\n-0123456789',
 }
 const get = (k: string) => env[k]
 const ask = {
@@ -50,9 +51,12 @@ Deno.test('one good reply: right address, key in a header only', async () => {
   const [{ url, headers, body }] = f.calls
   assertEquals(
     url,
-    'https://api.cloudflare.com/client/v4/accounts/acc/ai/v1/chat/completions',
+    'https://api.cloudflare.com/client/v4/accounts/0123456789abcdef0123456789abcdef/ai/v1/chat/completions',
   )
-  assertEquals(headers.get('authorization'), 'Bearer test-key')
+  assertEquals(
+    headers.get('authorization'),
+    'Bearer test-key-0123456789-0123456789',
+  )
   assertEquals((url + JSON.stringify(body)).includes('test-key'), false)
   assertEquals(body.model, '@cf/google/gemma-4-26b-a4b-it')
   assertEquals(body.messages[0], { role: 'system', content: 's' })
@@ -111,14 +115,26 @@ Deno.test('free allocation spent: says so and does not ask again', async () => {
   assertEquals(f.calls.length, 1)
 })
 
-Deno.test('a missing account or token: fails without calling out', async () => {
-  for (const missing of Object.keys(env)) {
-    const f = fake([ok()])
-    const less = (k: string) => (k === missing ? undefined : env[k])
-    await assertRejects(() => callAi(ask, { ...f.deps, get: less }), HttpError)
-    assertEquals(f.calls.length, 0)
-  }
-})
+Deno.test(
+  'a missing or wrongly pasted setting: named to the admin, no call',
+  async () => {
+    for (const name of Object.keys(env)) {
+      for (const value of [undefined, '••••••••', `curl "${env[name]}" -H x`]) {
+        const f = fake([ok()])
+        const trace: string[] = []
+        const pasted = (k: string) => (k === name ? value : env[k])
+        await aiTrace.run(trace, () =>
+          assertRejects(
+            () => callAi(ask, { ...f.deps, get: pasted }),
+            HttpError,
+          ),
+        )
+        assertEquals(trace, [`isian salah: ${name}`])
+        assertEquals(f.calls.length, 0)
+      }
+    }
+  },
+)
 
 Deno.test(
   'every reply shape can be sent, without the limits Workers AI refuses',

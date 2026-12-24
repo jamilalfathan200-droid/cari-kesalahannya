@@ -46,6 +46,10 @@ const shapeOf = (schema: z.ZodType) =>
     ),
   )
 
+/** A copied setting without the line breaks and invisible characters phones add. */
+const clean = (value = '') =>
+  value.replace(/[\s\u200b-\u200f\u2060\ufeff]/g, '')
+
 export async function callAi<T>(
   opts: {
     system: string
@@ -54,9 +58,17 @@ export async function callAi<T>(
   },
   { fetch: send = fetch, get = (k) => Deno.env.get(k) }: Deps = {},
 ): Promise<T> {
-  const account = get('CLOUDFLARE_ACCOUNT_ID')?.trim()
-  const token = get('CLOUDFLARE_API_TOKEN')?.trim()
-  if (!account || !token) throw aiFailed()
+  const account = clean(get('CLOUDFLARE_ACCOUNT_ID'))
+  const token = clean(get('CLOUDFLARE_API_TOKEN'))
+  // Something else was pasted: name the setting for the admin, never its value.
+  const wrong = [
+    !/^[0-9a-f]{32}$/.test(account) && 'CLOUDFLARE_ACCOUNT_ID',
+    !/^[\w-]{30,100}$/.test(token) && 'CLOUDFLARE_API_TOKEN',
+  ].filter(Boolean)
+  if (wrong.length) {
+    aiTrace.getStore()?.push(`isian salah: ${wrong.join(', ')}`)
+    throw aiFailed()
+  }
   // The base URL only points tests at a fake server.
   const base = get('CLOUDFLARE_BASE_URL') ?? 'https://api.cloudflare.com'
   const model = get('CLOUDFLARE_MODEL') ?? '@cf/google/gemma-4-26b-a4b-it'
