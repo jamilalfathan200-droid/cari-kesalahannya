@@ -37,7 +37,6 @@ import { localVerdict } from '../_shared/tutor.ts'
 // smaller tasks (T-50).
 
 // Supabase keeps the function alive for work handed to waitUntil.
-declare const EdgeRuntime: { waitUntil(work: Promise<unknown>): void }
 
 Deno.serve(
   handler(async (body, req) => {
@@ -85,12 +84,11 @@ Deno.serve(
       system: string,
       text: string,
       schema: z.ZodType<T>,
-      effort: 'quick' | 'normal' = 'quick',
     ) => {
       const store = usageStore(db)
       await checkAiAllowed(store, user.id, fn, aiConfig())
       const [reply] = await Promise.all([
-        callAi({ system, parts: [{ type: 'text', text }], schema, effort }),
+        callAi({ system, parts: [{ type: 'text', text }], schema }),
         store.add(user.id, fn),
       ])
       return reply
@@ -110,16 +108,12 @@ Deno.serve(
         session.ai_result?.steps && session.ai_result.question === question
           ? (session.ai_result as GuidePlan)
           : null
-      const makePlan = async (
-        effort: 'quick' | 'normal',
-        fn = 'guide-plan',
-      ) => ({
+      const makePlan = async () => ({
         ...(await askAi(
-          fn,
+          'guide-plan',
           guidePlanPrompt(user, subject.name),
           `Soal: ${question}`,
           guidePlanReply,
-          effort,
         )),
         question,
       })
@@ -129,17 +123,8 @@ Deno.serve(
         if (ready) return { ok: true }
         // Only while the student has not started, and only for the question on
         // the board: a slow plan for an older reading must not replace it.
-        const store = async (plan: GuidePlan & { question: string }) => {
-          const { error } = await db
-            .from('photo_sessions')
-            .update({ ai_result: plan })
-            .eq('id', session.id)
-            .eq('status', 'confirming')
-            .eq('ai_result->>question', question)
-          if (error) throw error
-        }
         const [plan, { error }] = await Promise.all([
-          makePlan('quick'),
+          makePlan(),
           db
             .from('photo_sessions')
             .update({ ai_result: { question } })
@@ -147,14 +132,13 @@ Deno.serve(
             .eq('status', 'confirming'),
         ])
         if (error) throw error
-        await store(plan)
-        // The stronger model plans again in the background (T-43). A student
-        // who is still reading the board gets its plan; nobody waits for it.
-        EdgeRuntime.waitUntil(
-          makePlan('normal', 'guide-plan-second')
-            .then(store)
-            .catch(() => {}),
-        )
+        const { error: unsaved } = await db
+          .from('photo_sessions')
+          .update({ ai_result: plan })
+          .eq('id', session.id)
+          .eq('status', 'confirming')
+          .eq('ai_result->>question', question)
+        if (unsaved) throw unsaved
         return { ok: true }
       }
 
@@ -167,7 +151,7 @@ Deno.serve(
         .select('id')
       if (!claimed?.length) throw badRequest()
       try {
-        const plan = ready ?? (await makePlan('quick'))
+        const plan = ready ?? (await makePlan())
         return await save(startGuide(plan, question, input.overview === true), {
           ai_result: plan,
         })

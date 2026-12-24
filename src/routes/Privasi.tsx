@@ -113,9 +113,11 @@ export default function Privasi() {
         <ul>
           <li>Supabase: menyimpan data dan mengurus login.</li>
           <li>
-            Claude dari Anthropic: membaca foto PR, memeriksa jawaban, dan
-            menyusun petunjuk. Yang dikirim hanya foto, teks soal, jawaban yang
-            kamu ketik, jenjang, dan kelas, tanpa nama atau email.
+            Cloudflare Workers AI: membaca foto PR, memeriksa jawaban, dan
+            menyusun petunjuk. Menurut Cloudflare, kiriman ini tidak disimpan
+            setelah dijawab dan tidak dipakai untuk melatih AI. Yang dikirim
+            hanya foto, teks soal, jawaban yang kamu ketik, jenjang, dan kelas,
+            tanpa nama atau email.
           </li>
           <li>Vercel: tempat aplikasi ini berjalan.</li>
           <li>

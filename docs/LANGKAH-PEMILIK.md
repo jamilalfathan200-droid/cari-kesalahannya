@@ -12,7 +12,7 @@ Kodenya sudah siap. Yang tersisa adalah pengaturan di akun-akun Anda, yang hanya
 
 Selama langkah 3 belum selesai, app di Vercel tetap berjalan sebagai prototipe dengan data contoh. Jadi Anda tidak merusak apa pun dengan mengerjakan langkah 1–2 pelan-pelan.
 
-**Urutan:** 1 Supabase → 2 Login Google → 3 Nyalakan app → 4 Jadi admin → 5 AI Claude → 6 Domain dan email → 7 Periksa soal dan uji foto → 8 Kunci cadangan. Setelah langkah 4, app sudah bisa dipakai dengan login Google. Langkah 5 menyalakan fitur foto. Langkah 6 menyalakan login lewat email dan email ke orang tua.
+**Urutan:** 1 Supabase → 2 Login Google → 3 Nyalakan app → 4 Jadi admin → 5 AI gratis → 6 Domain dan email → 7 Periksa soal dan uji foto → 8 Kunci cadangan. Setelah langkah 4, app sudah bisa dipakai dengan login Google. Langkah 5 menyalakan fitur foto. Langkah 6 menyalakan login lewat email dan email ke orang tua.
 
 ---
 
@@ -161,28 +161,27 @@ Admin bisa memeriksa dan menyetujui soal. Anda harus sudah masuk ke app sekali (
 
 **Cek:** di HP, tutup lalu buka lagi app → **Profil** → muncul tombol **Halaman admin**.
 
-## 5. AI Claude (fitur foto PR)
+## 5. AI gratis dari Cloudflare (fitur foto PR)
 
-Kunci ini menyalakan Foto PR, petunjuk AI, batu loncatan, dan "Buat draf dengan AI". Sebelumnya memakai Google Gemini. Gemini diganti karena syarat Google melarang aplikasi untuk pengguna di bawah 18 tahun.
+Dua isian ini menyalakan Foto PR, petunjuk AI, batu loncatan, dan "Buat draf dengan AI". Paketnya gratis dan tidak perlu kartu. Jatahnya terisi lagi setiap jam 7 pagi WIB. Kalau habis, AI berhenti dengan pesan ramah dan tidak ada tagihan.
 
-Pemakaian dibayar dari saldo yang Anda isi dulu. Kalau saldo habis, AI berhenti dan tidak ada tagihan tambahan, asalkan isi ulang otomatis dimatikan.
-
-1. Buka https://platform.claude.com → daftar atau masuk. Akun ini terpisah dari langganan aplikasi Claude.
-2. Buka https://platform.claude.com/spending/billing → isi saldo 5 dolar (jumlah terkecil). Pastikan **Auto reload** mati.
-3. Buka https://platform.claude.com/keys/api-keys → **Create key** → nama `carikes` → salin kuncinya. Kunci hanya tampil sekali. Jangan kirim ke chat.
+1. Buka https://dash.cloudflare.com/sign-up/workers-and-pages → daftar. Tetap di paket **Free**, jangan tekan Upgrade.
+2. Buka https://dash.cloudflare.com/?to=/:account/ai/workers-ai → **Use REST API**.
+3. Tekan **Create a Workers AI API Token** → **Create API Token** → **Copy API Token**. Jangan kirim ke chat.
 4. Buka https://supabase.com/dashboard/project/_/functions/secrets. Di kartu **Add new secrets**:
-   - **Key** `ANTHROPIC_API_KEY` · **Value**: kunci dari nomor 3
+   - **Key** `CLOUDFLARE_API_TOKEN` · **Value**: token dari nomor 3
+   - **Add another** · **Key** `CLOUDFLARE_ACCOUNT_ID` · **Value**: **Account ID** dari halaman Cloudflare tadi
    - Kalau `AI_ENABLED` belum ada di daftar: **Add another** · **Key** `AI_ENABLED` · **Value** `true`
    - tekan **Save**.
-5. Setelah Foto PR berhasil dengan kunci baru, hapus `GEMINI_API_KEY` dari daftar itu, lalu hapus kunci lamanya di https://aistudio.google.com/apikey.
+5. Setelah Foto PR berhasil, hapus `GEMINI_API_KEY` dan `ANTHROPIC_API_KEY` dari daftar itu, lalu hapus kunci lamanya di https://aistudio.google.com/apikey dan https://platform.claude.com/keys/api-keys.
 
 **Cek:**
-- Di halaman secrets tadi, dua nama itu ada di daftar.
+- Di halaman secrets tadi, ketiga nama itu ada di daftar.
 - Di HP: buka **Foto PR** → foto PR matematika sungguhan → hasil bacaan muncul dan bisa dibetulkan → **Benar, periksa** → muncul petunjuk 1 tanpa jawaban akhir.
 - Foto benda lain (misalnya gelas): muncul "Ini sepertinya bukan PR".
 - Batu loncatan: buka **Latihan** → Matematika → bab persamaan linear (kelas 8). Tekan baris yang benar 3 kali sampai pembahasan muncul → **Naik tangga pelan-pelan**. Tunggu beberapa detik: muncul "Anak tangga 1 dari 3" (bisa 2–4) dengan label "Dibuat oleh AI". Selesaikan semuanya → **Kembali ke soal awal** membuka soal yang tadi.
 
-**Tombol darurat:** kalau biaya AI terasa terlalu besar, buka halaman secrets yang sama dan ubah `AI_ENABLED` menjadi `false`. Fitur foto berhenti dengan pesan ramah, sedangkan latihan bank soal tetap jalan.
+**Tombol darurat:** kalau AI perlu dihentikan, buka halaman secrets yang sama dan ubah `AI_ENABLED` menjadi `false`. Fitur foto berhenti dengan pesan ramah, sedangkan latihan bank soal tetap jalan.
 
 ## 6. Domain dan email
 

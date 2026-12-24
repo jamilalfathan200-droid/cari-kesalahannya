@@ -11,7 +11,7 @@ export function judgeAllowed(db: SupabaseClient): Promise<void> {
   return allowed
 }
 
-/** Is the student's answer right? The fast model decides; an unsure "no" gets a second look by the stronger one. */
+/** Is the student's answer right? A quick verdict decides; an unsure "no" gets a second look with thinking. */
 export async function judge(
   db: SupabaseClient,
   userId: string,
@@ -22,16 +22,12 @@ export async function judge(
   for (const effort of ['fast', 'normal'] as const) {
     await (effort === 'fast' ? allowed : judgeAllowed(db))
     const [reply] = await Promise.all([
-      callAi(
-        {
-          system,
-          parts: [{ type: 'text', text }],
-          schema: checkStepReply,
-          effort,
-        },
-        // A verdict is one short sentence: silence this long means trouble.
-        { backupAfterMs: 1500 },
-      ),
+      callAi({
+        system,
+        parts: [{ type: 'text', text }],
+        schema: checkStepReply,
+        effort,
+      }),
       usageStore(db).add(userId, 'check-step'),
     ])
     if (reply.is_correct || reply.confidence >= 0.7) return reply.is_correct

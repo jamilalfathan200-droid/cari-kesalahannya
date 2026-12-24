@@ -82,12 +82,8 @@ async function jpegBytes(file: File) {
 }
 
 const toPart = (bytes: Uint8Array): Part => ({
-  type: 'image',
-  source: {
-    type: 'base64',
-    media_type: 'image/jpeg',
-    data: encodeBase64(bytes),
-  },
+  type: 'image_url',
+  image_url: { url: `data:image/jpeg;base64,${encodeBase64(bytes)}` },
 })
 
 async function storePhoto(db: Db, path: string, bytes: Uint8Array) {
@@ -109,7 +105,7 @@ async function loadPhoto(db: Db, path: string): Promise<Part> {
   return toPart(new Uint8Array(await file.arrayBuffer()))
 }
 
-/** Fast reading; when it has gaps or sees no homework, the stronger model reads the photo too. */
+/** Fast reading; when it has gaps or sees no homework, a slower reading with thinking follows. */
 async function readFirst(db: Db, userId: string, photo: Part, system: string) {
   const ask = (effort: 'fast' | 'normal') =>
     callAi({ system, parts: [photo], schema: readPhotoReply, effort })
@@ -166,7 +162,6 @@ async function reread(db: Db, user: Caller, sessionId: unknown) {
     ),
     parts: [photo],
     schema: readPhotoReply,
-    effort: 'careful',
   })
   // A careful re-read of a photo already accepted as schoolwork keeps it in confirming.
   const { error } = await db

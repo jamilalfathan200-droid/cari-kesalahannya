@@ -1,5 +1,5 @@
-// Stand-in for the Claude API (/v1/messages) and Resend (/emails) in the live e2e
-// specs. The Edge Functions reach it through ANTHROPIC_BASE_URL and
+// Stand-in for Workers AI (chat completions) and Resend (/emails) in the live e2e
+// specs. The Edge Functions reach it through CLOUDFLARE_BASE_URL and
 // RESEND_BASE_URL (tests/e2e/functions.env). Replies are picked by the start of
 // the system prompt. Test controls: POST /mode {mode: 'school'|'cat'} for
 // read-photo, POST /stones {mode: 'good'|'onebad'|'bad'}, POST /email-fail
@@ -62,12 +62,11 @@ const reply = (res, obj) => {
   res.writeHead(200, { 'Content-Type': 'application/json' })
   res.end(
     JSON.stringify({
-      type: 'message',
-      role: 'assistant',
-      stop_reason: 'end_turn',
-      content: [
-        { type: 'thinking', thinking: '', signature: 'x' },
-        { type: 'text', text: JSON.stringify(obj) },
+      choices: [
+        {
+          finish_reason: 'stop',
+          message: { role: 'assistant', content: JSON.stringify(obj) },
+        },
       ],
     }),
   )
@@ -116,8 +115,8 @@ http
         return
       }
       const b = JSON.parse(body || '{}')
-      const system = b.system ?? ''
-      const user = (b.messages?.[0]?.content ?? [])
+      const system = b.messages?.[0]?.content ?? ''
+      const user = (b.messages?.[1]?.content ?? [])
         .map((p) => p.text ?? '[image]')
         .join('\n')
       calls.push({

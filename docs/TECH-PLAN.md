@@ -16,7 +16,7 @@ Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indones
 | Answer checking | mathjs (lazy-loaded) | Numeric and unit equivalence without AI |
 | Validation | zod | Same schemas for forms and AI output |
 | Backend | Supabase: Postgres + Row Level Security, Auth (magic link + Google), Storage, Edge Functions (Deno), Cron | One managed service, free tier, RLS protects children's data |
-| AI | Claude API: Haiku 5.5 for everything (owner's choice, for the cost; a stronger model is one setting away), official SDK, called only from Edge Functions | Terms allow an app for minors with safeguards (T-51), reads photos, JSON output |
+| AI | Cloudflare Workers AI, free plan, model Gemma 4 26B (`@cf/google/gemma-4-26b-a4b-it`), called only from Edge Functions | Free (owner's choice, T-52), reads photos and handwriting, inputs are not kept or used for training, JSON output |
 | Email | Resend (SMTP for Supabase Auth + API for parent emails) | Supabase's built-in SMTP only reaches project team addresses |
 | Hosting | Vercel (static SPA) | Free, deploys on every push |
 | Tests | Vitest (unit), Playwright (e2e, mobile viewport 360x740) | Vitest fits Vite; Playwright is pre-installed in Claude Code cloud |
@@ -263,15 +263,16 @@ Vercel SPA rewrite: `vercel.json` with `{"rewrites":[{"source":"/(.*)","destinat
 ## 5. Server endpoints (Supabase Edge Functions)
 
 All in `supabase/functions/`. Shared code in `supabase/functions/_shared/`:
-- `ai.ts` (T-51): `callAi({ system, parts, schema, effort })`: Claude Messages API through `@anthropic-ai/sdk`. The zod schema is sent as the output format and the reply is checked with zod again. Only `stop_reason: end_turn` counts. No SDK retries: the other model is the retry, then a typed 502.
-- Speed (T-41): `effort` `fast` | `quick` | `normal` | `careful` picks the first model and how long each thinks (`THINKING` in `ai.ts`). A busy, missing, slow (20 s on the fast model, 60 s on the other) or confused model hands over to the other one. Both are Haiku by default, so the second one is the same model with another thinking level. A larger model in `CLAUDE_MODEL` also gets `fallbacks: "default"`, so a lesson its safety check stops by mistake is answered by another Claude model; Haiku does not take that setting. Login, profile, limit counts and the photo download run side by side.
-- Speed of answer checks (T-48): the cost check starts beside the first queries, a silent fast model gets the stronger one after 1.5 s, judge prompts are short, the guide plan lists other accepted spellings (`also`) so more answers need no AI, step replies carry the new state (no second request), and focusing the answer box wakes the function.
+- `ai.ts` (T-52): `callAi({ system, parts, schema, effort })`: Workers AI chat completions through `fetch`. The zod schema is sent as `response_format` (the model may not follow it, so the shape is also in every prompt) and the reply is checked with zod again. Only `finish_reason: stop` counts. A failed call is tried once more, then a typed 502.
+- Free allocation: 10,000 neurons a day for the whole account, back at 00:00 UTC (07:00 WIB). Gemma 4 costs 9,091 neurons per million input tokens and 27,273 per million output tokens (https://developers.cloudflare.com/workers-ai/platform/pricing/). When it is spent (error 3036) the student gets 503 `ai_paused` with the time it comes back. On the Workers Free plan nothing is billed.
+- Speed (T-41, T-52): `effort: 'fast'` (first reading, judging one answer) turns the model's thinking off, 20 s at most; everything else thinks first, 60 s at most. There is one model, so no second model runs beside a slow one and the guide is planned once: both would spend the free allocation twice. Login, profile, limit counts and the photo download run side by side.
+- Speed of answer checks (T-48): the cost check starts beside the first queries, judge prompts are short, the guide plan lists other accepted spellings (`also`) so more answers need no AI, step replies carry the new state (no second request), and focusing the answer box wakes the function.
 - `limits.ts`: `assertAiAllowed(userId, fn)`: checks `AI_ENABLED`, monthly total in `ai_usage` < `AI_MONTHLY_CALL_LIMIT`, the daily limit of admin drafts (day boundary in `Asia/Jakarta`). Inserts the `ai_usage` row on success.
 - `auth.ts`: get user from the `Authorization` header; reject if missing.
 - `tutor.ts`: imports the app's checker from `src/lib/check` (one copy; `math.test.ts` runs `tests/fixtures/math-cases.json` under Deno): `needsReview`, `fixIsCorrect` (local check before AI), `mistakeIdFor` (unknown code → `other`). `drafts.ts`: AI draft → `ItemDraft`, then `validateItem` from `src/lib/schemas/item.ts`.
 - Gateway `verify_jwt` is off for every function (`supabase/config.jsonc`): it does not understand the new asymmetric signing keys. Each function calls `requireUser` itself.
-- `ANTHROPIC_BASE_URL` (optional) points `ai.ts` at a fake server in local tests; never set it in production.
-- Safeguards for minors (T-51, https://support.claude.com/en/articles/9307344): grade and parent consent at onboarding, content rules in `COMMON_RULES`, a distress rule in the coach prompt, AI labels, Laporkan → `/admin/laporan`, safe-use tips and the privacy law on `/privasi`.
+- `CLOUDFLARE_BASE_URL` (optional) points `ai.ts` at a fake server in local tests; never set it in production.
+- Safeguards for minors (T-51): grade and parent consent at onboarding, content rules in `COMMON_RULES`, a distress rule in the coach prompt, AI labels, Laporkan → `/admin/laporan`, safe-use tips and the privacy law on `/privasi`.
 - Deploy: `.github/workflows/functions.yml` (`supabase functions deploy`, same secrets as the Database workflow). Tests: `npm run test:functions` (Deno check + test); CI job `functions`.
 - `prompts.ts`: system prompts below.
 - `cors.ts`.
@@ -364,11 +365,11 @@ Never commit real values. `.env.example` lists the frontend ones.
 | --- | --- | --- | --- |
 | `VITE_SUPABASE_URL` | Vercel, `.env.local` | no | Supabase project URL |
 | `VITE_SUPABASE_PUBLISHABLE_KEY` | Vercel, `.env.local` | no (public by design, RLS protects data) | Supabase publishable (anon) key |
-| `ANTHROPIC_API_KEY` | Supabase function secrets | **yes** | Claude API; without it the AI features show the "sedang istirahat" message |
-| `CLAUDE_MODEL` | Supabase function secrets | no | Model for the harder work (default `claude-haiku-5-5`): plans, checking work, careful re-reads |
-| `CLAUDE_FAST_MODEL` | Supabase function secrets | no | Quick model (default `claude-haiku-5-5`): first reading, judging one answer |
+| `CLOUDFLARE_ACCOUNT_ID` | Supabase function secrets | no | Workers AI account; without it or the token the AI features show the "sedang istirahat" message |
+| `CLOUDFLARE_API_TOKEN` | Supabase function secrets | **yes** | Workers AI token (Workers AI permissions only) |
+| `CLOUDFLARE_MODEL` | Supabase function secrets | no | Another Workers AI model that reads images (default `@cf/google/gemma-4-26b-a4b-it`) |
 | `AI_ENABLED` | Supabase function secrets | no | `true`/`false` kill switch |
-| `AI_MONTHLY_CALL_LIMIT` | Supabase function secrets | no | Default 5000; the real spending cap is the prepaid balance in the Claude Console (auto-reload off) |
+| `AI_MONTHLY_CALL_LIMIT` | Supabase function secrets | no | Default 5000; the free daily allocation usually stops the AI first |
 | `RESEND_API_KEY` | Supabase function secrets + Auth SMTP settings | **yes** | Email |
 | `EMAIL_FROM` | Supabase function secrets | no | e.g. `carikes <halo@domain.my.id>` |
 | `SITE_URL` | Supabase function secrets | no | Links in emails |
@@ -446,6 +447,6 @@ cari-kesalahannya/
 
 - `prototype` (`npm run e2e`): built with empty Supabase keys, served on port 4173. Onboarding (SMP 8, SMA 10, SMA 11 electives), every item type, checker equivalences in the UI, the sample photo flow and staircase, profile, mistake book filters, settings, delete, admin screens, decoration and sounds.
 - `live` (`npm run e2e:live`, after `npx supabase start -x edge-runtime`, since the specs serve the functions with their own env): built against the local stack, served on 4174, one worker because specs share the database. Magic link via Mailpit, onboarding, admin guard, drafts hidden from students, practice saving attempts, mistake book, "Latih ini", admin review, photo tutoring, limits, AI drafts, stepping stones, parent email, both deletion paths, photo cleanup.
-- AI and email are mocked without a production code path: `tests/e2e/functions.env` points `ANTHROPIC_BASE_URL` and `RESEND_BASE_URL` at `tests/e2e/support/fake-services.mjs` (reached from the edge runtime as `host.docker.internal`). This replaces the `AI_MOCK` flag first planned in T-30. Machine-only settings for `functions serve` (a proxy CA) go in the gitignored `supabase/functions/.local/extra.env`.
+- AI and email are mocked without a production code path: `tests/e2e/functions.env` points `CLOUDFLARE_BASE_URL` and `RESEND_BASE_URL` at `tests/e2e/support/fake-services.mjs` (reached from the edge runtime as `host.docker.internal`). This replaces the `AI_MOCK` flag first planned in T-30. Machine-only settings for `functions serve` (a proxy CA) go in the gitignored `supabase/functions/.local/extra.env`.
 - Users are created through the real sign-in (Mailpit) with unique emails; admin rights and test rows are set with `psql` on the local database only. Keys come from `npx supabase status`, never from a hosted project.
 - Each spec gathers problems (including the `audit` checks: one h1 and main, no sideways scroll, 44px targets, named controls, no em dash) and fails once at the end with the full list. CI runs both projects (`e2e-prototype`, `e2e-live`).

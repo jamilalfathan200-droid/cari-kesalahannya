@@ -3,7 +3,7 @@ import { localKeys } from './tests/e2e/support/live.ts'
 
 // Two projects (docs/TECH-PLAN.md §9):
 // - prototype: the app without Supabase keys, sample data. `npm run e2e`.
-// - live: the app against the local Supabase stack with a fake Claude API and
+// - live: the app against the local Supabase stack with a fake Workers AI and
 //   Resend. Needs `npx supabase start -x edge-runtime` first; `npm run e2e:live`.
 // The app reads its keys at build time, so each project gets its own build.
 

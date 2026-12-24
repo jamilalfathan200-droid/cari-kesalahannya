@@ -27,8 +27,11 @@ export type AiConfig = { enabled: boolean; monthlyLimit: number }
 export function aiConfig(get = (k: string) => Deno.env.get(k)): AiConfig {
   const limit = Number(get('AI_MONTHLY_CALL_LIMIT') ?? 5000)
   return {
-    // Without a key the AI rests with a clear message instead of failing.
-    enabled: get('AI_ENABLED') === 'true' && !!get('ANTHROPIC_API_KEY'),
+    // Without its settings the AI rests with a clear message instead of failing.
+    enabled:
+      get('AI_ENABLED') === 'true' &&
+      !!get('CLOUDFLARE_ACCOUNT_ID') &&
+      !!get('CLOUDFLARE_API_TOKEN'),
     monthlyLimit: Number.isFinite(limit) ? limit : 5000,
   }
 }

@@ -155,15 +155,6 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
     .waitFor({ timeout: 30000 })
   await page.getByText('Ubah 32 menjadi 2 pangkat berapa.').waitFor()
   expectEq('start reuses the prepared plan', plansMade(), before)
-  expectEq(
-    'the stronger model plans in the background',
-    Number(
-      sql(
-        `select count(*) from ai_usage where user_id='${uid()}' and function_name='guide-plan-second'`,
-      ),
-    ) > 0,
-    true,
-  )
   expectEq('overview hidden until asked', seen('RENCANA'), false)
   expectEq('formula hidden until asked', seen('RUMUS-1'), false)
   expectEq(

@@ -5,16 +5,16 @@ Display name is **carikes** (lowercase); "Cari Kesalahannya" is the full name sh
 Mobile-first web app for Indonesian SMP/SMA students (grades 7-12, Kurikulum Merdeka). Students find and fix one planted mistake in a worked answer; they can also photograph their own work and get AI hints that never reveal the answer first.
 
 ## Stack
-React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/`, Phosphor icons), react-router, dnd-kit, Sal (`sal.js`, through `src/components/patterns/Reveal.tsx` only), Motion (`motion/mini`, in `Burst.tsx` only), KaTeX, mathjs, zod. Supabase (Postgres + RLS, Auth, Storage, Edge Functions in Deno, Cron). Claude API (`@anthropic-ai/sdk`) via Edge Functions only. Resend for email. Hosted on Vercel.
+React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/`, Phosphor icons), react-router, dnd-kit, Sal (`sal.js`, through `src/components/patterns/Reveal.tsx` only), Motion (`motion/mini`, in `Burst.tsx` only), KaTeX, mathjs, zod. Supabase (Postgres + RLS, Auth, Storage, Edge Functions in Deno, Cron). Cloudflare Workers AI (free plan, Gemma 4) via Edge Functions only. Resend for email. Hosted on Vercel.
 
 ## Commands
 - `npm run dev`: dev server (http://localhost:5173)
 - `npm test`: Vitest unit tests
 - `npm run lint` (oxlint) / `npm run typecheck` / `npm run format` (Prettier)
 - `npm run build`: production build
-- `npm run e2e`: Playwright on the prototype build · `npm run e2e:live`: Playwright against the local Supabase stack with a fake Claude API and Resend (run `npx supabase start -x edge-runtime` first; the specs start the functions themselves). Mobile viewport, traces off; details in TECH-PLAN §9.1
+- `npm run e2e`: Playwright on the prototype build · `npm run e2e:live`: Playwright against the local Supabase stack with a fake Workers AI and Resend (run `npx supabase start -x edge-runtime` first; the specs start the functions themselves). Mobile viewport, traces off; details in TECH-PLAN §9.1
 - `npx supabase db start` / `npx supabase db reset --local`: local Postgres with the migrations (needs Docker) · `psql "postgresql://postgres:postgres@127.0.0.1:54322/postgres" -v ON_ERROR_STOP=1 -f supabase/tests/schema.sql`: schema checks
-- `npm run test:functions`: Deno type check + tests for `supabase/functions` · local functions: `npx supabase functions serve --env-file supabase/functions/.local/fn.env` (gitignored; for a fake AI set `ANTHROPIC_BASE_URL`)
+- `npm run test:functions`: Deno type check + tests for `supabase/functions` · local functions: `npx supabase functions serve --env-file supabase/functions/.local/fn.env` (gitignored; for a fake AI set `CLOUDFLARE_BASE_URL`)
 - `npm run seed`: regenerate `supabase/seed.sql` and `supabase/bank/*.sql` (all questions) from `src/data` and `supabase/seed/items.json` (a test fails when they are stale) · `node scripts/bank.mjs [chapter] [first|all]`: check and print the question bank (TECH-PLAN "Question bank")
 - Remote migrations: the `Database` GitHub Actions workflow runs `supabase db push` (secrets `SUPABASE_ACCESS_TOKEN`, `SUPABASE_DB_PASSWORD`, `SUPABASE_PROJECT_REF`) · types: `npx supabase gen types typescript --local > src/types/database.ts`
 
@@ -31,7 +31,7 @@ React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/
 - Every reply about a change to the app ends with a clickable link to the live app: [Buka carikes](https://cari-kesalahannya.vercel.app) (owner's request).
 - End every reply about a change to the app with a clickable link to the live app: [Buka carikes](https://cari-kesalahannya.vercel.app) (owner's request, 2026-12-19).
 - All UI text and AI replies to students in Bahasa Indonesia (English subject content stays English). Code, comments, DB names in English.
-- Never commit secrets. Secrets live in Supabase function secrets, Vercel env vars or GitHub Actions secrets. The service role key and `ANTHROPIC_API_KEY` must never reach frontend code.
+- Never commit secrets. Secrets live in Supabase function secrets, Vercel env vars or GitHub Actions secrets. The service role key and `CLOUDFLARE_API_TOKEN` must never reach frontend code.
 - Every table has RLS. Never weaken a policy to make a feature work.
 - AI is called only from Edge Functions, through `_shared/limits.ts` (kill switch + monthly cap; students have no daily or per-photo limits, owner's decision T-48) and `_shared/ai.ts` (zod-validated JSON).
 - AI must never reveal a final answer before the student has tried after hint 3. Hints 2-3 and final answers stay server-side.

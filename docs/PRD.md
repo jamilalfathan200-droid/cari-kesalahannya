@@ -16,7 +16,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Setiap siswa uji coba menyelesaikan minimal 10 soal per minggu.
 - Minimal 60% soal bank selesai tanpa membuka petunjuk ketiga.
 - Minimal 80% hasil bacaan foto disetujui siswa tanpa diedit atau hanya dengan sedikit edit.
-- Biaya AI di bawah Rp 300.000 per bulan.
+- Biaya AI Rp 0 (paket gratis, T-52); tidak pernah di atas Rp 300.000 per bulan.
 - Bank soal berisi minimal 20 soal yang sudah disetujui di **setiap bab** (267 bab, SMP dan SMA). Keputusan pemilik 24 Des 2026, menggantikan target lama 5 soal per mapel per jenjang.
 
 ## 3. Pengguna & peran
@@ -196,7 +196,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Foto lebih dari 7 hari terhapus otomatis. Teks hasil bacaan tetap ada.
 - "Hapus semua dataku" menghapus akun, riwayat, sesi foto, dan foto.
 - Link hapus di email orang tua melakukan hal yang sama setelah dikonfirmasi.
-- Kalau batas biaya AI bulanan tercapai, fitur AI berhenti dengan pesan yang ramah. Latihan bank soal tetap jalan.
+- Kalau jatah AI harian atau batas bulanan habis, fitur AI berhenti dengan pesan yang ramah. Latihan bank soal tetap jalan.
 - Halaman privasi bisa dibuka tanpa login.
 
 **F-19 Efek suara, animasi & hiasan**
@@ -278,7 +278,7 @@ Dipakai karena Anda memilih "ikut saran semua":
 4. Admin: Anda + 1–2 guru. Target awal 5 soal disetujui per mapel per jenjang (±95), lalu naik ke 20 (±400).
 5. Daftar bab (267 bab, kelas 7-12) disusun Claude Code dari daftar isi Buku Siswa Kurikulum Merdeka di `docs/BAB.md`, lalu diperiksa Anda atau guru (bagian "Perlu dicek guru").
 6. Dibangun dengan Claude Code di repo GitHub `cari-kesalahannya`.
-7. AI: Claude dari Anthropic (sejak 24 Desember 2026, T-51), lewat kunci API Anda sendiri. Google Gemini diganti karena syaratnya melarang aplikasi untuk pengguna di bawah 18 tahun.
+7. AI: Cloudflare Workers AI paket gratis dengan model Gemma 4 (sejak 24 Desember 2026, T-52), karena pemilik mau yang gratis. Jatahnya 10.000 neuron per hari untuk seluruh app; perkiraan 20–30 foto PR per hari, belum diukur. Google Gemini tidak dipakai karena syaratnya melarang aplikasi untuk pengguna di bawah 18 tahun.
 8. Biaya: maksimal Rp 300.000/bulan untuk AI. Supabase dan Vercel paket gratis. Siswa tidak dibatasi per hari (T-48).
 9. Alamat web: https://cari-kesalahannya.vercel.app (aktif sejak 17 Desember 2026). **Tambahan:** untuk mengirim email ke alamat siapa pun (link masuk dan email orang tua), layanan email butuh domain yang terverifikasi. Saran: beli domain murah (misalnya `.my.id`, sekitar Rp 15.000–30.000/tahun) khusus untuk email. Alamat web tetap gratis.
 10. Uji coba ke 10–20 siswa dalam 8 minggu. Anda yang merawat, dibantu Claude Code.

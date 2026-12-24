@@ -67,7 +67,9 @@ Deno.test('config: AI is off unless AI_ENABLED is exactly true', () => {
   }
   // No key yet: the AI rests instead of failing.
   assertEquals(aiConfig((k) => env[k]).enabled, false)
-  env.ANTHROPIC_API_KEY = 'k'
+  env.CLOUDFLARE_API_TOKEN = 'k'
+  assertEquals(aiConfig((k) => env[k]).enabled, false)
+  env.CLOUDFLARE_ACCOUNT_ID = 'a'
   assertEquals(
     aiConfig((k) => env[k]),
     { enabled: true, monthlyLimit: 100 },
