@@ -228,13 +228,16 @@ Login Google tetap jalan. Langkah ini butuh biaya domain dan waktu tunggu, jadi 
 
 Setiap hari pukul 03.00 WIB, Supabase menghapus foto PR yang sudah lebih dari 7 hari. Hasil bacaan soalnya tetap tersimpan. Penghapus ini butuh satu kata sandi.
 
-1. Buat kata sandi acak minimal 30 huruf dan angka campur, misalnya dari pengelola kata sandi. Simpan di catatan pribadi, jangan di chat.
-2. Buka https://supabase.com/dashboard/project/_/functions/secrets → **Key** `CRON_SECRET`, **Value** kata sandi itu → **Save**.
-3. Buka https://supabase.com/dashboard/project/_/sql/new → tempel dua baris ini. Ganti `REF` dengan project ref (1B) dan `KATA-SANDI` dengan kata sandi yang sama → **Run**:
+1. Buka https://supabase.com/dashboard/project/_/sql/new → tempel baris di bawah. Ganti `REF` dengan project ref (1B) → **Run**. Supabase membuat kata sandinya sendiri:
    ```sql
-   select vault.create_secret('https://REF.supabase.co', 'project_url');
-   select vault.create_secret('KATA-SANDI', 'cron_secret');
+   select vault.create_secret('https://REF.supabase.co', 'project_url')
+   where not exists (select 1 from vault.secrets where name = 'project_url');
+   select vault.create_secret(encode(extensions.gen_random_bytes(24), 'hex'), 'cron_secret')
+   where not exists (select 1 from vault.secrets where name = 'cron_secret');
+   select decrypted_secret as salin_ini from vault.decrypted_secrets where name = 'cron_secret';
    ```
+2. Salin hasil di kolom `salin_ini`. Jangan ditempel di chat.
+3. Buka https://supabase.com/dashboard/project/_/functions/secrets → **Key** `CRON_SECRET`, **Value** hasil salinan tadi → **Save**.
 
 **Cek langkah 6:**
 - Status domain di https://resend.com/domains **Verified**.
@@ -270,6 +273,8 @@ Kirim fotonya ke Claude Code, satu soal per pesan, atau betulkan sendiri lewat b
 
 ## 8. Kunci cadangan (T-33)
 
+**Sudah selesai pada 24 Des 2026.** Langkah di bawah hanya perlu diulang kalau kunci rahasia hilang atau bocor.
+
 Seminggu sekali data app disalin dan dikunci. Anda memegang kuncinya. Cukup dikerjakan sekali.
 
 1. Buka https://cari-kesalahannya.vercel.app/admin/cadangan → tekan **Buat kunci**.
@@ -285,5 +290,5 @@ Cara melihat error, biaya AI, dan memulihkan cadangan: [OPERASIONAL.md](OPERASIO
 
 ## Belum ada di versi ini
 
-Semua fitur sudah dibuat. Yang tersisa: uji 15 foto PR sungguhan (T-32, langkah 7C di atas), kunci cadangan (T-33, langkah 8 di atas), lalu pemeriksaan akhir bersama siswa (T-34).
+Semua fitur sudah dibuat. Yang tersisa: domain, email, dan penghapus foto (langkah 6), uji 15 foto PR sungguhan (T-32, langkah 7C), lalu pemeriksaan akhir bersama siswa (T-34).
 

@@ -693,8 +693,8 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 ## Phase 6 Deploy
 
 ### T-33 Produksi: pengaturan akhir, cadangan, pemantauan
-- [ ] status
-- Notes (2026-12-24): built `backup.yml`, `settings.yml`, `scripts/check-settings.sh`, `scripts/restore-backup.sh`, `/admin/cadangan` (key pair in the browser) and `docs/OPERASIONAL.md`; privacy page mentions the locked copies. Changed from the plan: no `SUPABASE_DB_URL` (the `Database` secrets are enough) and the public key is a repository file, not a secret. Dump, lock, open and restore were tested on the local database: identical data. Open until the owner sends the public key and the first backup has run (LANGKAH-PEMILIK step 8).
+- [x] status
+- Notes (2026-12-24): built `backup.yml`, `settings.yml`, `scripts/check-settings.sh`, `scripts/restore-backup.sh`, `/admin/cadangan` (key pair in the browser) and `docs/OPERASIONAL.md`; privacy page mentions the locked copies. Changed from the plan: no `SUPABASE_DB_URL` (the `Database` secrets are enough) and the public key is a repository file, not a secret. Dump, lock, open and restore were tested on the local database: identical data. The owner's public key is installed and the first backup ran on 2026-12-24. Still missing in Supabase (named by `settings.yml`): `CRON_SECRET` (step 6E), `RESEND_API_KEY`, `EMAIL_FROM`, `SITE_URL` (step 6D, waits for a domain); `VITE_CONTACT_EMAIL` in Vercel.
 - Phase: 6 Deploy · Depends on: T-30 · Feature: F-10
 - Goal: Production is configured, backed up and observable.
 - Do:
