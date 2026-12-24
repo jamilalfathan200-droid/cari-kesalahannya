@@ -192,10 +192,14 @@ Login Google tetap jalan. Langkah ini butuh biaya domain dan waktu tunggu, jadi 
 
 ### 6A. Beli domain
 
+**Sudah selesai pada 24 Des 2026** (domain `carikes.my.id`, dibeli di Hostinger; perpanjang tiap tahun).
+
 1. Beli domain murah di registrar Indonesia mana pun (misalnya Niagahoster/Hostinger, Rumahweb, Domainesia). Contoh `carikes.my.id`, sekitar Rp 15.000–30.000 per tahun. Domain `.id` biasanya meminta foto KTP.
 2. Di bawah ini, ganti `domain-anda` dengan domain yang Anda beli.
 
 ### 6B. Hubungkan domain ke Resend (layanan pengirim email)
+
+**Sudah selesai dan diuji pada 24 Des 2026.**
 
 1. Buka https://resend.com/signup → daftar.
 2. Buka https://resend.com/domains → **Add Domain** → ketik domain Anda → **Add**.
@@ -204,6 +208,8 @@ Login Google tetap jalan. Langkah ini butuh biaya domain dan waktu tunggu, jadi 
 5. Buka https://resend.com/api-keys → **Create API Key** → nama `carikes` → **Add**. Salin kuncinya (diawali `re_`) ke catatan pribadi.
 
 ### 6C. Pakai Resend untuk email login di Supabase
+
+**Sudah selesai dan diuji pada 24 Des 2026.**
 
 1. Buka https://supabase.com/dashboard/project/_/auth/smtp
 2. Nyalakan sakelar **Enable custom SMTP**. Isi:
