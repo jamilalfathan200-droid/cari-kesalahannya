@@ -9,7 +9,7 @@ Kolom:
 
 | No | Mapel | Jenis (hitungan / kalimat / kode-esai) | Bacaan | Kesalahan | Petunjuk | Catatan |
 | -- | ----- | -------------------------------------- | ------ | --------- | -------- | ------- |
-| 1  |       | hitungan                               |        |           |          |         |
+| 1  |       | hitungan                               | benar  |           |          | 24 Des 2026; kesalahan dan petunjuk belum dilaporkan |
 | 2  |       | hitungan                               |        |           |          |         |
 | 3  |       | hitungan                               |        |           |          |         |
 | 4  |       | hitungan                               |        |           |          |         |
