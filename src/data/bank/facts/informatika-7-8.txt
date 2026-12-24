@@ -1,0 +1,378 @@
+# ch-informatika-7-1
+Informatika adalah ilmu yang mempelajari {pengolahan data dengan komputer|perbaikan kabel listrik|cara merakit ponsel|sejarah komputer saja}. ~ Apa yang diolah oleh komputer? ~ Informatika mempelajari cara mengolah data menjadi informasi secara otomatis.
+Data yang sudah diolah sehingga bermakna disebut {informasi|perangkat|angka acak|program}. ~ Contohnya nilai rata-rata kelas. ~ Data mentah diolah menjadi informasi.
+Keterampilan bekerja bersama teman untuk satu tujuan disebut {kolaborasi|kompetisi|kompilasi|koneksi}. ~ Dilakukan saat kerja kelompok. ~ Kolaborasi berarti bekerja sama.
+Kemampuan menyampaikan ide dengan jelas kepada orang lain disebut {komunikasi|kolaborasi|komputasi|kompresi}. ~ Contohnya presentasi. ~ Komunikasi berarti menyampaikan pesan sampai dipahami.
+Contoh pekerjaan di bidang informatika adalah {pembuat aplikasi|penjahit|petani|sopir}. ~ Siapa yang bekerja dengan program komputer? ~ Pembuat aplikasi menulis program.
+Memecahkan masalah dengan cara berpikir runtut agar bisa dikerjakan komputer disebut {berpikir komputasional|berpikir acak|menghafal|menebak}. ~ Istilahnya memakai kata dari "komputasi". ~ Berpikir komputasional membuat penyelesaian yang runtut.
+Laporan proyek informatika berguna untuk {mencatat proses dan hasil kerja|menghias meja|mengganti program|menghapus data}. ~ Supaya orang lain bisa memahami pekerjaanmu. ~ Laporan mendokumentasikan proses dan hasil.
+Bagian informatika yang membahas dampak teknologi bagi masyarakat adalah {Dampak Sosial Informatika|Sistem Komputer|Analisis Data|Algoritma dan Pemrograman}. ~ Cari kata "sosial". ~ Dampak Sosial Informatika membahas pengaruh teknologi bagi manusia.
+Bagian informatika yang membahas perangkat keras dan lunak adalah {Sistem Komputer|Analisis Data|Dampak Sosial Informatika|Praktik Lintas Bidang}. ~ Yang dibahas adalah komputernya. ~ Sistem Komputer membahas perangkat keras, perangkat lunak, dan penggunanya.
+Bagian informatika yang membahas cara membuat program adalah {Algoritma dan Pemrograman|Jaringan Komputer dan Internet|Sistem Komputer|Dampak Sosial Informatika}. ~ Program disusun dari algoritma. ~ Algoritma dan Pemrograman mengajarkan langkah dan kode program.
+Artefak komputasional contohnya {program Scratch buatan siswa|batu candi|meja belajar|pohon mangga}. ~ Hasil karya yang dibuat dengan komputer. ~ Program, animasi, dan dokumen digital adalah artefak komputasional.
+Sikap yang baik saat menerima masukan untuk proyek adalah {mendengarkan lalu memperbaiki|marah|menghapus proyek|mengabaikan semua saran}. ~ Bagaimana proyekmu bisa lebih baik? ~ Masukan membantu memperbaiki hasil kerja.
+Sebuah kelompok terdiri dari empat siswa, tetapi hanya satu orang yang bekerja. ~ Yang perlu diperbaiki adalah {pembagian tugas|warna laporan|nama kelompok|merek laptop}. ~ Semua anggota harus ikut serta. ~ Pembagian tugas yang adil membuat kolaborasi berjalan.
+Rani memakai gambar dari internet untuk poster kelompoknya. ~ Yang harus dituliskan adalah {sumber gambar|harga laptop|kata sandinya|nomor telepon temannya}. ~ Gambar itu karya orang lain. ~ Menulis sumber menghargai pembuat karya.
+Dina ingin mempresentasikan proyeknya kepada orang yang tidak paham komputer. ~ Bahasa yang sebaiknya dipakai adalah {sederhana dan jelas|penuh istilah teknis|bahasa pemrograman|singkatan rahasia}. ~ Siapa pendengarnya? ~ Penjelasan disesuaikan dengan pendengar.
+Baca catatan tentang data dan informasi. || Suhu 30, 32, dan 34 derajat adalah data. || Rata-rata suhunya, yaitu {32 derajat|34 derajat|30 derajat|96 derajat}, adalah informasi. || Informasi membantu kita mengambil keputusan. ~ Jumlahkan lalu bagi tiga. ~ (30 + 32 + 34) : 3 = 32.
+Baca catatan tentang kerja kelompok. || Setiap anggota mempunyai tugas yang jelas. || Pendapat anggota lain {didengarkan|ditertawakan|dilarang|dihapus}. || Hasil akhirnya diperiksa bersama. ~ Bagaimana menghargai teman? ~ Mendengarkan pendapat adalah dasar kolaborasi.
+Komputer mengerjakan perintah sesuai {instruksi program|perasaannya|cuaca|warna layarnya}. ~ Siapa yang memberi tahu komputer? ~ Komputer hanya menjalankan instruksi yang diberikan.
+@ Urutkan langkah mengerjakan proyek informatika. ~ Menentukan masalah >> Merancang solusi >> Membuat produk >> Menguji produk >> Mempresentasikan hasil ~ Tidak bisa merancang sebelum tahu masalahnya. ~ Masalah, rancangan, pembuatan, pengujian, lalu presentasi.
+@ Urutkan cara mengubah data menjadi informasi. ~ Mengumpulkan data >> Memeriksa data yang salah >> Mengolah data >> Menyajikan informasi ~ Data dikumpulkan paling awal. ~ Kumpulkan, periksa, olah, lalu sajikan.
+# ch-informatika-7-2
+Memecah masalah besar menjadi bagian-bagian kecil disebut {dekomposisi|abstraksi|pengenalan pola|kompilasi}. ~ Contohnya membagi acara menjadi konsumsi, dekorasi, dan lomba. ~ Dekomposisi berarti memecah masalah.
+Mencari kesamaan dari beberapa masalah disebut {pengenalan pola|dekomposisi|abstraksi|enkripsi}. ~ Kesamaan itu berulang. ~ Pengenalan pola menemukan hal yang berulang.
+Mengambil bagian penting dan mengabaikan yang tidak perlu disebut {abstraksi|dekomposisi|pengenalan pola|iterasi}. ~ Seperti peta yang tidak menggambar setiap pohon. ~ Abstraksi berfokus pada hal yang penting.
+Urutan langkah yang jelas untuk menyelesaikan masalah disebut {algoritma|abstraksi|antarmuka|arsip}. ~ Resep masakan adalah contohnya. ~ Algoritma adalah langkah yang runtut dan jelas.
+Bilangan berikutnya dari pola 2, 4, 8, 16 adalah {32|18|24|20}. ~ Setiap bilangan dikali berapa? ~ Setiap bilangan dikali 2: 16 × 2 = 32.
+Bilangan berikutnya dari pola 1, 1, 2, 3, 5, 8 adalah {13|11|16|10}. ~ Jumlahkan dua bilangan terakhir. ~ Pola Fibonacci: 5 + 8 = 13.
+Bilangan berikutnya dari pola 3, 7, 11, 15 adalah {19|18|20|22}. ~ Berapa selisihnya? ~ Selisihnya 4: 15 + 4 = 19.
+Data yang disimpan sehingga yang masuk terakhir keluar pertama disebut {tumpukan (stack)|antrean (queue)|tabel|grafik}. ~ Seperti tumpukan piring. ~ Pada tumpukan, yang terakhir masuk keluar lebih dulu.
+Data yang disimpan sehingga yang masuk pertama keluar pertama disebut {antrean (queue)|tumpukan (stack)|tabel|folder}. ~ Seperti antre membeli tiket. ~ Pada antrean, yang pertama datang dilayani lebih dulu.
+Mencari solusi terbaik dari beberapa pilihan disebut {optimasi|dekorasi|instalasi|duplikasi}. ~ Contohnya mencari jalan paling singkat. ~ Optimasi mencari hasil yang paling baik.
+Bilangan biner hanya memakai angka {0 dan 1|1 dan 2|0 sampai 9|0 sampai 7}. ~ "Bi" berarti dua. ~ Biner memakai dua angka, yaitu 0 dan 1.
+Bilangan biner 101 sama dengan bilangan desimal {5|101|3|6}. ~ Nilai tempatnya 4, 2, 1. ~ 1 × 4 + 0 × 2 + 1 × 1 = 5.
+Piring A diletakkan, lalu piring B di atasnya, lalu piring C di atasnya. ~ Piring yang diambil pertama kali adalah {piring C|piring A|piring B|semua sekaligus}. ~ Ambil dari yang paling atas. ~ Tumpukan: yang terakhir diletakkan diambil pertama.
+Memasak nasi 30 menit dan menggoreng telur 5 menit bisa dikerjakan bersamaan. ~ Waktu tersingkat untuk keduanya adalah {30 menit|35 menit|25 menit|5 menit}. ~ Telur digoreng saat nasi dimasak. ~ Karena bersamaan, waktunya mengikuti yang terlama, yaitu 30 menit.
+Jalan A-B 4 km, B-C 3 km, dan jalan langsung A-C 9 km. ~ Jalur terpendek dari A ke C panjangnya {7 km|9 km|16 km|4 km}. ~ Bandingkan lewat B dan lewat jalan langsung. ~ 4 + 3 = 7 km, lebih pendek daripada 9 km.
+Setiap huruf digeser 1 huruf ke depan, sehingga A menjadi B. ~ Kata "BUKU" menjadi {CVLV|ATJT|DWMW|CULV}. ~ B menjadi C. Lanjutkan huruf demi huruf. ~ B→C, U→V, K→L, U→V.
+Baca catatan tentang membersihkan kelas. || Tugasnya dibagi menjadi menyapu, mengepel, dan menata meja. || Cara membagi tugas itu disebut {dekomposisi|abstraksi|enkripsi|pengurutan}. || Setiap bagian lebih mudah dikerjakan. ~ Masalah besar dipecah. ~ Dekomposisi memecah tugas menjadi bagian kecil.
+Baca catatan tentang antrean kantin. || Ayu datang pertama, lalu Beni, lalu Citra. || Yang dilayani lebih dulu adalah {Ayu|Citra|Beni|Ayu dan Citra}. || Aturan itu disebut first in, first out. ~ Siapa yang datang pertama? ~ Antrean melayani yang datang lebih dulu.
+@ Urutkan algoritma mencuci tangan. ~ Basahi tangan >> Beri sabun >> Gosok semua bagian tangan >> Bilas dengan air >> Keringkan tangan ~ Sabun tidak berbusa kalau tangan kering. ~ Basahi, sabun, gosok, bilas, keringkan.
+@ Urutkan algoritma mencari angka terbesar dari kartu yang ditumpuk. ~ Ambil kartu pertama dan anggap terbesar >> Ambil kartu berikutnya >> Jika lebih besar, ganti yang dianggap terbesar >> Ulangi sampai kartu habis >> Sebutkan angka terbesarnya ~ Mulai dengan satu kartu sebagai pembanding. ~ Bandingkan kartu satu per satu sampai habis.
+# ch-informatika-7-3
+Aplikasi untuk membuka halaman web disebut {peramban (browser)|mesin cetak|pengolah kata|pengolah lembar kerja}. ~ Contohnya Chrome dan Firefox. ~ Browser dipakai untuk membuka situs web.
+Situs untuk mencari informasi dengan kata kunci disebut {mesin pencari|media sosial|surel|peramban}. ~ Contohnya Google Search. ~ Mesin pencari menampilkan halaman sesuai kata kunci.
+Tempat menyimpan dan mengelompokkan berkas di komputer disebut {folder|kursor|keyboard|monitor}. ~ Terjemahannya "map". ~ Folder mengelompokkan berkas.
+Surat yang dikirim melalui internet disebut {surel (email)|SMS|telegram|faks}. ~ Kependekan dari surat elektronik. ~ Surel adalah surat elektronik.
+Berkas yang dikirim bersama email disebut {lampiran|subjek|penerima|tanda tangan}. ~ Terjemahan dari attachment. ~ Lampiran adalah berkas yang disertakan dalam email.
+Alamat email selalu memuat tanda {@|#|%|&}. ~ Dibaca "at". ~ Contohnya nama@contoh.com.
+Kolom Cc pada email dipakai untuk {mengirim salinan kepada orang lain|menulis judul|melampirkan berkas|menghapus email}. ~ Cc singkatan dari carbon copy. ~ Cc mengirim salinan yang terlihat oleh semua penerima.
+Aplikasi untuk membuat dokumen teks disebut {pengolah kata|pengolah lembar kerja|pemutar video|peramban}. ~ Contohnya Microsoft Word dan Google Docs. ~ Pengolah kata dipakai untuk menulis dokumen.
+Aplikasi untuk membuat slide disebut aplikasi {presentasi|pengolah kata|pemutar musik|lembar kerja}. ~ Contohnya PowerPoint. ~ Aplikasi presentasi membuat slide.
+Pintasan keyboard untuk menyalin adalah {Ctrl + C|Ctrl + V|Ctrl + X|Ctrl + Z}. ~ C dari copy. ~ Ctrl + C menyalin, Ctrl + V menempel.
+Pintasan keyboard untuk membatalkan perintah terakhir adalah {Ctrl + Z|Ctrl + S|Ctrl + P|Ctrl + A}. ~ Terjemahan dari undo. ~ Ctrl + Z membatalkan langkah terakhir.
+Antarmuka yang memakai ikon dan tombol disebut {GUI|CLI|CPU|USB}. ~ G dari graphical. ~ GUI adalah antarmuka berbasis gambar.
+Antarmuka yang memakai perintah ketikan disebut {CLI|GUI|RAM|URL}. ~ C dari command. ~ CLI adalah antarmuka berbasis baris perintah.
+Berkas bernama "tugas.docx" adalah berkas {dokumen teks|gambar|video|suara}. ~ Lihat akhiran docx. ~ Akhiran .docx dipakai dokumen Word.
+Seorang siswa ingin memindahkan paragraf ke bagian lain. ~ Pintasan yang dipakai adalah {Ctrl + X lalu Ctrl + V|Ctrl + C lalu Ctrl + Z|Ctrl + S lalu Ctrl + P|Ctrl + V lalu Ctrl + X}. ~ Potong dulu, lalu tempel. ~ Ctrl + X memotong dan Ctrl + V menempel.
+Budi mencari resep dengan kata kunci "makanan" dan hasilnya terlalu banyak. ~ Kata kunci yang lebih baik adalah {"resep sup ayam sederhana"|"makanan enak"|"internet"|"apa itu"}. ~ Kata kunci harus lebih khusus. ~ Kata kunci yang spesifik memberi hasil yang sesuai.
+Baca catatan tentang menulis email kepada guru. || Subjek ditulis {singkat dan sesuai isi|kosong|sangat panjang|dengan kata sandi}. || Email diawali salam. || Nama pengirim ditulis di akhir. ~ Guru membaca subjek lebih dulu. ~ Subjek yang jelas memudahkan penerima.
+Baca catatan tentang menyimpan tugas. || Nama berkas sebaiknya {jelas, seperti "IPA_Bab1_Rani"|"asdfgh"|"1"|"dokumen baru (17)"}. || Berkas disimpan dalam folder mata pelajaran. || Cadangannya disimpan di awan. ~ Bagaimana supaya mudah dicari? ~ Nama yang jelas memudahkan pencarian.
+@ Urutkan langkah mengirim email dengan lampiran. ~ Buka aplikasi email >> Klik tulis pesan baru >> Isi alamat, subjek, dan isi >> Lampirkan berkas >> Klik kirim ~ Tombol kirim diklik terakhir. ~ Buka, tulis, isi, lampirkan, lalu kirim.
+@ Urutkan langkah mencari informasi di internet. ~ Tentukan kata kunci >> Ketik di mesin pencari >> Pilih situs yang tepercaya >> Baca dan catat informasinya >> Tulis sumbernya ~ Kata kunci ditentukan lebih dulu. ~ Kata kunci, cari, pilih, catat, tulis sumber.
+# ch-informatika-7-4
+Bagian komputer yang bisa disentuh disebut {perangkat keras|perangkat lunak|sistem operasi|data}. ~ Istilahnya hardware. ~ Perangkat keras adalah bagian fisik komputer.
+Program yang berjalan di komputer disebut {perangkat lunak|perangkat keras|perangkat masukan|catu daya}. ~ Istilahnya software. ~ Perangkat lunak berisi instruksi untuk komputer.
+Keyboard termasuk perangkat {masukan|keluaran|penyimpanan|pemroses}. ~ Dipakai untuk memasukkan data. ~ Keyboard adalah perangkat masukan (input).
+Printer termasuk perangkat {keluaran|masukan|penyimpanan|pemroses}. ~ Hasilnya berupa kertas tercetak. ~ Printer adalah perangkat keluaran (output).
+Perangkat yang disebut otak komputer adalah {CPU|monitor|mouse|speaker}. ~ Tugasnya memproses instruksi. ~ CPU menjalankan instruksi dan mengolah data.
+Memori yang isinya hilang saat komputer dimatikan adalah {RAM|hard disk|flash disk|SSD}. ~ Disebut memori sementara. ~ RAM bersifat sementara.
+Contoh perangkat penyimpanan adalah {SSD|mouse|monitor|speaker}. ~ Data tetap ada saat komputer mati. ~ SSD menyimpan data secara tetap.
+Perangkat lunak yang mengatur seluruh kerja komputer disebut {sistem operasi|pengolah kata|peramban|gim}. ~ Contohnya Windows dan Android. ~ Sistem operasi mengelola perangkat dan aplikasi.
+Contoh sistem operasi pada ponsel adalah {Android|Microsoft Word|Google Chrome|WhatsApp}. ~ Yang lainnya adalah aplikasi. ~ Android adalah sistem operasi ponsel.
+Satu byte sama dengan {8 bit|10 bit|1.000 bit|2 bit}. ~ Bit adalah satuan data terkecil. ~ 1 byte = 8 bit.
+Satuan yang lebih besar daripada megabyte adalah {gigabyte|kilobyte|byte|bit}. ~ Urutannya KB, MB, lalu ... ~ Setelah megabyte adalah gigabyte.
+Layar sentuh ponsel berfungsi sebagai {masukan dan keluaran|masukan saja|keluaran saja|penyimpanan}. ~ Layar bisa disentuh dan menampilkan gambar. ~ Layar sentuh menerima sentuhan dan menampilkan hasil.
+Mikrofon mengubah suara menjadi {data digital|kertas|cahaya|panas}. ~ Mikrofon adalah perangkat masukan. ~ Suara diubah menjadi data yang bisa diolah.
+Komputer Andi lambat ketika membuka banyak aplikasi sekaligus. ~ Bagian yang mungkin kurang besar adalah {RAM|speaker|keyboard|webcam}. ~ Aplikasi yang sedang berjalan disimpan di mana? ~ Aplikasi yang terbuka memakai RAM.
+Sinta kehilangan tugas yang belum disimpan karena listrik padam. ~ Hal itu terjadi karena tugasnya masih berada di {RAM|hard disk|flash disk|printer}. ~ Memori yang isinya hilang saat mati. ~ RAM kosong saat komputer kehilangan listrik.
+Baca catatan tentang cara kerja komputer. || Data masuk melalui perangkat masukan. || Data diolah oleh {CPU|monitor|printer|kabel}. || Hasilnya ditampilkan di layar. ~ Bagian pemroses. ~ CPU mengolah data.
+Baca catatan tentang flash disk. || Flash disk dihubungkan melalui port {USB|HDMI|VGA|audio}. || Sebelum dicabut, flash disk sebaiknya di-eject. || Isinya tetap ada walaupun komputer dimatikan. ~ Port berbentuk persegi panjang kecil. ~ Flash disk memakai port USB.
+Webcam termasuk perangkat {masukan|keluaran|pemroses|penyimpanan}. ~ Webcam mengambil gambar. ~ Webcam memasukkan gambar ke komputer.
+@ Urutkan alur data dalam komputer. ~ Mengetik angka di keyboard >> CPU menghitung angka >> Hasil ditampilkan di monitor >> Hasil disimpan di SSD ~ Mulai dari masukan. ~ Masukan, proses, keluaran, lalu penyimpanan.
+@ Urutkan dari satuan data terkecil. ~ Bit >> Byte >> Kilobyte >> Megabyte >> Gigabyte ~ 8 bit membentuk 1 byte. ~ Bit, byte, KB, MB, lalu GB.
+# ch-informatika-7-5
+Kumpulan komputer yang saling terhubung disebut {jaringan komputer|perangkat lunak|sistem operasi|folder}. ~ Komputernya bisa bertukar data. ~ Jaringan komputer menghubungkan beberapa perangkat.
+Jaringan yang mencakup satu ruangan atau gedung disebut {LAN|WAN|MAN|GPS}. ~ L dari local. ~ LAN adalah jaringan lokal.
+Jaringan yang mencakup antarkota atau antarnegara disebut {WAN|LAN|PAN|USB}. ~ W dari wide. ~ WAN mencakup wilayah luas.
+Jaringan komputer terbesar di dunia adalah {internet|LAN sekolah|Bluetooth|intranet kantor}. ~ Menghubungkan perangkat di seluruh dunia. ~ Internet menghubungkan jaringan di seluruh dunia.
+Koneksi internet tanpa kabel di rumah biasanya memakai {Wi-Fi|kabel LAN|kabel HDMI|USB}. ~ Dipancarkan oleh router. ~ Wi-Fi adalah koneksi nirkabel.
+Perangkat yang menghubungkan rumah ke internet disebut {router atau modem|printer|scanner|speaker}. ~ Biasanya punya lampu kecil dan antena. ~ Router dan modem menyambungkan jaringan ke internet.
+Perusahaan penyedia layanan internet disebut {ISP|URL|CPU|LAN}. ~ Internet Service Provider. ~ ISP menyediakan sambungan internet.
+Alamat sebuah halaman web disebut {URL|RAM|GUI|USB}. ~ Contohnya https://www.contoh.com. ~ URL adalah alamat halaman web.
+Situs yang aman biasanya diawali {https|http|ftp|www saja}. ~ Huruf s berarti secure. ~ HTTPS mengenkripsi data yang dikirim.
+Kata sandi yang kuat contohnya {R4njang!Biru27|12345678|password|rani2012}. ~ Campuran huruf, angka, dan simbol. ~ Kombinasi panjang dan acak sulit ditebak.
+Pesan yang diubah menjadi kode agar tidak bisa dibaca orang lain disebut {enkripsi|duplikasi|kompresi|instalasi}. ~ Dipakai WhatsApp untuk mengamankan pesan. ~ Enkripsi melindungi isi pesan.
+Bluetooth dipakai untuk menghubungkan perangkat pada jarak {dekat|antarkota|antarnegara|antarplanet}. ~ Contohnya earphone nirkabel. ~ Bluetooth bekerja pada jarak pendek, sekitar 10 meter.
+Kecepatan internet biasanya diukur dalam {Mbps|kg|cm|derajat}. ~ Megabit per ... ~ Mbps berarti megabit per detik.
+Rumah Dodi mendapat sinyal Wi-Fi yang lemah di kamar belakang. ~ Penyebab yang paling mungkin adalah {jarak dan dinding dari router|warna ponsel|jumlah foto di galeri|merek lampu}. ~ Apa yang menghalangi sinyal? ~ Dinding dan jarak melemahkan sinyal Wi-Fi.
+Seseorang menghubungi Rina dan meminta kode OTP. ~ Tindakan Rina yang benar adalah {tidak memberikan kode itu|mengirimnya segera|menulisnya di media sosial|membagikannya kepada teman}. ~ OTP adalah kunci akun. ~ Kode OTP tidak boleh diberikan kepada siapa pun.
+Baca catatan tentang jaringan sekolah. || Komputer di laboratorium saling terhubung. || Jaringan itu termasuk {LAN|WAN|GPS|satelit}. || Guru bisa membagikan berkas kepada semua komputer. ~ Hanya satu ruangan. ~ Jaringan dalam satu gedung disebut LAN.
+Baca catatan tentang Wi-Fi umum. || Wi-Fi umum bisa dipakai banyak orang. || Karena itu, sebaiknya kita {tidak membuka akun bank|membuka akun bank|mengetik kata sandi penting|membagikan PIN}. || Data bisa dicuri orang lain. ~ Apa yang bisa terjadi pada data penting? ~ Wi-Fi umum kurang aman untuk data penting.
+Data yang dikirim melalui internet dipecah menjadi {paket-paket kecil|lembaran kertas|satu potongan besar|gelombang air}. ~ Setiap bagian punya alamat tujuan. ~ Data dikirim sebagai paket.
+@ Urutkan perjalanan saat membuka situs web. ~ Mengetik alamat situs di browser >> Permintaan dikirim melalui router >> Server menerima permintaan >> Server mengirim halaman web >> Halaman tampil di layar ~ Alamat diketik lebih dulu. ~ Ketik, kirim, diterima, dibalas, lalu tampil.
+@ Urutkan langkah menyambungkan ponsel ke Wi-Fi. ~ Buka pengaturan >> Aktifkan Wi-Fi >> Pilih nama jaringan >> Masukkan kata sandi >> Ponsel terhubung ~ Kata sandi diisi setelah jaringan dipilih. ~ Buka, aktifkan, pilih, isi sandi, terhubung.
+# ch-informatika-7-6
+Aplikasi untuk mengolah angka dalam baris dan kolom disebut {pengolah lembar kerja|pengolah kata|peramban|pemutar musik}. ~ Contohnya Microsoft Excel. ~ Lembar kerja (spreadsheet) mengolah data dalam sel.
+Pertemuan baris dan kolom pada lembar kerja disebut {sel|grafik|rumus|folder}. ~ Contohnya B3. ~ Sel adalah kotak tempat data.
+Alamat sel pada kolom C baris 5 adalah {C5|5C|C-5|CC5}. ~ Huruf kolom ditulis lebih dulu. ~ Alamat sel ditulis kolom lalu baris.
+Rumus pada lembar kerja selalu diawali tanda {=|#|?|&}. ~ Dipakai sebelum SUM. ~ Contohnya =SUM(A1:A5).
+Fungsi untuk menjumlahkan angka adalah {SUM|AVERAGE|MAX|COUNT}. ~ Terjemahan dari "jumlah". ~ SUM menjumlahkan angka dalam rentang.
+Fungsi untuk menghitung rata-rata adalah {AVERAGE|SUM|MIN|COUNT}. ~ Terjemahan dari "rata-rata". ~ AVERAGE menghitung rata-rata.
+Fungsi untuk mencari nilai terbesar adalah {MAX|MIN|SUM|AVERAGE}. ~ Kependekan dari maximum. ~ MAX mencari nilai terbesar.
+Fungsi untuk mencari nilai terkecil adalah {MIN|MAX|SUM|COUNT}. ~ Kependekan dari minimum. ~ MIN mencari nilai terkecil.
+Fungsi untuk menghitung banyaknya sel berisi angka adalah {COUNT|SUM|AVERAGE|MAX}. ~ Terjemahan dari "hitung". ~ COUNT menghitung banyak data angka.
+Rentang A1:A4 terdiri dari {4 sel|2 sel|5 sel|8 sel}. ~ Hitung A1, A2, A3, A4. ~ Rentang itu berisi A1 sampai A4.
+Grafik yang cocok untuk menunjukkan perubahan suhu tiap jam adalah grafik {garis|lingkaran|gambar|pohon}. ~ Datanya berubah menurut waktu. ~ Grafik garis menunjukkan perubahan dari waktu ke waktu.
+Grafik yang cocok untuk menunjukkan bagian dari keseluruhan adalah grafik {lingkaran|garis|radar|peta}. ~ Bentuknya seperti pizza yang dipotong. ~ Diagram lingkaran menunjukkan persentase bagian.
+Isi sel A1 adalah 10, A2 adalah 20, dan A3 adalah 30. ~ Hasil =SUM(A1:A3) adalah {60|20|30|3}. ~ Jumlahkan semuanya. ~ 10 + 20 + 30 = 60.
+Isi sel B1 adalah 8, B2 adalah 6, dan B3 adalah 10. ~ Hasil =AVERAGE(B1:B3) adalah {8|24|10|6}. ~ Jumlahkan lalu bagi 3. ~ 24 : 3 = 8.
+Isi sel C1 adalah 7, C2 adalah 12, dan C3 adalah 5. ~ Hasil =MAX(C1:C3) adalah {12|5|24|7}. ~ Cari yang terbesar. ~ Nilai terbesar adalah 12.
+Baca catatan tentang data berat badan kelas. || Rani menulis 45 kg, Doni menulis 420 kg. || Data Doni sebaiknya {diperiksa lagi karena tidak masuk akal|dipakai apa adanya|dihapus tanpa bertanya|dijumlahkan dua kali}. || Data yang salah membuat rata-rata keliru. ~ Mungkinkah berat siswa 420 kg? ~ Data yang janggal perlu diperiksa.
+Baca catatan tentang mengurutkan nilai. || Nilai 90, 70, 85 diurutkan dari terbesar. || Urutan yang benar adalah {90, 85, 70|70, 85, 90|85, 90, 70|90, 70, 85}. || Fitur itu disebut sort. ~ Mulai dari angka terbesar. ~ 90 lalu 85 lalu 70.
+Fitur untuk menampilkan data yang memenuhi syarat saja disebut {filter|sort|merge|print}. ~ Terjemahan dari "saring". ~ Filter menyaring data.
+@ Urutkan langkah membuat grafik di lembar kerja. ~ Masukkan data ke tabel >> Blok data yang akan dipakai >> Pilih menu sisipkan grafik >> Pilih jenis grafik >> Beri judul grafik ~ Datanya harus ada dulu. ~ Data, blok, sisipkan, pilih jenis, lalu judul.
+@ Urutkan langkah menganalisis nilai ulangan. ~ Mengumpulkan nilai >> Memasukkan nilai ke tabel >> Menghitung rata-rata >> Membuat grafik >> Menulis kesimpulan ~ Kesimpulan ditulis terakhir. ~ Kumpulkan, masukkan, hitung, grafik, simpulkan.
+# ch-informatika-7-7
+Bahasa pemrograman visual dengan balok warna yang populer untuk pemula adalah {Scratch|Microsoft Word|Google Maps|Photoshop}. ~ Maskotnya kucing oranye. ~ Scratch menyusun balok menjadi program.
+Tokoh yang diprogram dalam Scratch disebut {sprite|stage|script|sound}. ~ Contohnya kucing. ~ Sprite adalah objek yang bisa digerakkan.
+Area tempat sprite tampil dalam Scratch disebut {stage|sprite|costume|block}. ~ Terjemahannya "panggung". ~ Stage adalah panggung program.
+Kumpulan balok yang disusun menjadi perintah disebut {script|costume|backdrop|stage}. ~ Terjemahannya "naskah". ~ Script berisi urutan balok perintah.
+Balok yang mengulang perintah sepuluh kali adalah {repeat 10|wait 10 secs|if|say}. ~ Terjemahan dari "ulangi". ~ Repeat 10 mengulang sepuluh kali.
+Balok yang mengulang tanpa henti adalah {forever|repeat 10|wait|stop all}. ~ Terjemahannya "selamanya". ~ Forever mengulang terus-menerus.
+Balok yang menjalankan perintah saat bendera hijau diklik adalah {when flag clicked|say hello|move 10 steps|stop all}. ~ Dipakai di awal script. ~ When flag clicked memulai program.
+Balok yang memeriksa syarat adalah {if ... then|repeat|say|move}. ~ Terjemahan dari "jika". ~ If ... then menjalankan perintah kalau syaratnya benar.
+Latar belakang panggung dalam Scratch disebut {backdrop|sprite|script|variable}. ~ Letaknya di belakang sprite. ~ Backdrop adalah gambar latar panggung.
+Tempat menyimpan nilai yang bisa berubah, seperti skor, disebut {variabel|sprite|latar|kostum}. ~ Nilainya bisa bertambah. ~ Variabel menyimpan data yang berubah.
+Kesalahan dalam program disebut {bug|sprite|loop|stage}. ~ Terjemahan harfiahnya "serangga". ~ Bug membuat program tidak berjalan sesuai harapan.
+Mencari dan memperbaiki kesalahan program disebut {debugging|gaming|scrolling|printing}. ~ Kata dasarnya "bug". ~ Debugging memperbaiki bug.
+Seekor kucing Scratch berisi balok repeat 4 dengan isi: move 100 steps, turn 90 degrees. ~ Kucing itu menggambar {persegi|segitiga|lingkaran|garis lurus}. ~ Empat sisi dan sudut 90 derajat. ~ Empat sisi sama dengan sudut siku-siku membentuk persegi.
+Skor awal 0. Setiap apel yang ditangkap menambah skor 5. ~ Setelah menangkap 3 apel, skornya {15|8|5|3}. ~ 5 dikali 3. ~ 5 + 5 + 5 = 15.
+Program menampilkan "Halo" sebanyak 3 kali, padahal seharusnya 5 kali. ~ Bagian yang harus diperbaiki adalah {angka pada balok repeat|warna sprite|nama proyek|suara latar}. ~ Berapa kali program mengulang? ~ Jumlah pengulangan diubah dari 3 menjadi 5.
+$ Program Python ini harus mencetak Halo lalu nama. ~ nama = "Rani"||print("Halo")||{print(nama)|print(namaa)|print("nama")|print nama} ~ Variabelnya bernama apa? Tanpa tanda petik. ~ print(nama) mencetak isi variabel nama.
+$ Program Python ini harus mencetak 12. ~ a = 7||b = 5||{print(a + b)|print(a - b)|print("a + b")|print(b - a)} ~ 7 dan 5 harus diapakan supaya 12? ~ a + b menghasilkan 12.
+$ Program Python ini harus mencetak Halo sebanyak 3 kali. ~ {for i in range(3):|for i in range(2):|for i in range(4):|for i in range(1, 3):}||    print("Halo") ~ range(3) menghasilkan 0, 1, 2. ~ range(3) mengulang tiga kali.
+@ Urutkan balok Scratch agar kucing berjalan lalu berkata halo. ~ when flag clicked >> move 50 steps >> say Halo for 2 secs >> stop all ~ Program dimulai dari bendera hijau. ~ Bendera, bergerak, berkata, lalu berhenti.
+@ Urutkan langkah membuat program sederhana. ~ Memahami masalah >> Menyusun algoritma >> Menulis program >> Menjalankan program >> Memperbaiki bug ~ Algoritma disusun sebelum program ditulis. ~ Pahami, rancang, tulis, jalankan, perbaiki.
+# ch-informatika-7-8
+Dampak positif media sosial adalah {memudahkan komunikasi jarak jauh|kecanduan|penyebaran hoaks|perundungan}. ~ Mana yang bermanfaat? ~ Media sosial menghubungkan orang yang berjauhan.
+Dampak negatif media sosial adalah {kecanduan|memudahkan belajar|mempererat pertemanan|promosi usaha}. ~ Terlalu sering memakainya. ~ Kecanduan mengganggu belajar dan tidur.
+Berita bohong yang sengaja disebarkan disebut {hoaks|spam|blog|vlog}. ~ Harus diperiksa sebelum dibagikan. ~ Hoaks adalah berita palsu.
+Perundungan yang dilakukan melalui internet disebut {cyberbullying|hacking|streaming|phishing}. ~ Gabungan "cyber" dan "bullying". ~ Cyberbullying adalah perundungan di dunia maya.
+Penipuan dengan situs palsu untuk mencuri data disebut {phishing|streaming|editing|coding}. ~ Bunyinya seperti "fishing" (memancing). ~ Phishing memancing korban memberikan data.
+Jejak yang kita tinggalkan di internet disebut jejak {digital|kaki|kertas|karbon}. ~ Contohnya komentar lama. ~ Jejak digital sulit dihapus.
+Data pribadi yang tidak boleh dibagikan sembarangan adalah {alamat rumah|judul buku favorit|warna kesukaan|nama planet}. ~ Mana yang bisa membahayakan? ~ Alamat rumah bisa disalahgunakan orang asing.
+Sebelum membagikan berita, kita sebaiknya {memeriksa sumbernya|langsung membagikannya|mengubah judulnya|menghapus tanggalnya}. ~ Saring sebelum sharing. ~ Pemeriksaan sumber mencegah hoaks.
+Kata-kata sopan saat berkomentar di internet merupakan bagian dari {etika digital|enkripsi|instalasi|pemrograman}. ~ Aturan sopan santun. ~ Etika digital mengatur perilaku di internet.
+Orang yang mengedit artikel Wikipedia dengan sumber yang jelas ikut {berbagi pengetahuan|mencuri data|menyebarkan virus|merusak komputer}. ~ Untuk apa artikel itu dibaca orang? ~ Wikipedia ditulis bersama oleh relawan.
+Usia minimal membuat akun di banyak media sosial adalah {13 tahun|5 tahun|8 tahun|30 tahun}. ~ Umur awal SMP. ~ Banyak media sosial mensyaratkan minimal 13 tahun.
+Terlalu lama menatap layar dapat menyebabkan {mata lelah|tulang bertambah panjang|rambut berubah warna|gigi berlubang}. ~ Apa yang bekerja saat melihat layar? ~ Mata lelah bila terlalu lama melihat layar.
+Doni menerima pesan "Kamu menang mobil! Klik tautan ini." ~ Yang sebaiknya dilakukan Doni adalah {tidak mengeklik tautan itu|langsung mengeklik|mengirim nomor rekening|membagikan pesannya}. ~ Hadiah tanpa ikut undian itu aneh. ~ Pesan itu ciri khas penipuan.
+Seorang teman mengunggah foto Tina tanpa izin. ~ Tina sebaiknya {meminta teman itu menghapusnya|membalas dengan foto memalukan|memaki di kolom komentar|diam walaupun terganggu}. ~ Sampaikan dengan baik. ~ Setiap orang berhak atas foto dirinya.
+Sebuah unggahan berjudul "SEBARKAN SEBELUM DIHAPUS!!!" tanpa sumber. ~ Unggahan itu memiliki ciri {hoaks|berita resmi|buku pelajaran|surat dinas}. ~ Judulnya memaksa dan tidak ada sumber. ~ Judul heboh tanpa sumber adalah ciri hoaks.
+Baca catatan tentang kata sandi. || Setiap akun memakai kata sandi yang {berbeda|sama|mudah ditebak|ditempel di layar}. || Kata sandi tidak dibagikan. || Kata sandi diganti jika bocor. ~ Apa jadinya kalau satu sandi bocor? ~ Sandi berbeda membuat akun lain tetap aman.
+Baca catatan tentang layar ponsel dan tidur. || Cahaya layar membuat otak tetap terjaga. || Karena itu, ponsel sebaiknya {dijauhkan sebelum tidur|dipakai sampai tertidur|diletakkan di bantal|dinyalakan semalaman}. || Tidur cukup membantu belajar. ~ Bagaimana supaya tidur nyenyak? ~ Menjauhkan ponsel membantu tidur.
+Meminta bantuan orang tua saat ada orang asing mengirim pesan aneh adalah tindakan {tepat|berlebihan|memalukan|salah}. ~ Orang tua bisa membantu. ~ Meminta bantuan orang dewasa melindungi kita.
+@ Urutkan langkah memeriksa berita yang meragukan. ~ Baca seluruh isinya >> Periksa sumber dan tanggalnya >> Bandingkan dengan situs berita resmi >> Putuskan untuk membagikan atau tidak ~ Membaca adalah langkah pertama. ~ Baca, periksa, bandingkan, lalu putuskan.
+@ Urutkan tindakan saat mengalami cyberbullying. ~ Jangan membalas >> Simpan bukti pesannya >> Blokir pelaku >> Laporkan kepada orang tua atau guru ~ Bukti disimpan sebelum memblokir. ~ Tenang, simpan bukti, blokir, lalu lapor.
+# ch-informatika-7-9
+Praktik lintas bidang menggabungkan informatika dengan {mata pelajaran atau masalah lain|satu bidang saja|perangkat keras saja|hiburan saja}. ~ "Lintas" berarti melewati. ~ Proyek lintas bidang menyelesaikan masalah nyata.
+Contoh praktik lintas bidang informatika dan biologi adalah {aplikasi pencatat pertumbuhan tanaman|membersihkan papan tulis|membeli laptop|mengganti lampu}. ~ Ada komputer dan ada makhluk hidup. ~ Aplikasi itu memadukan data tanaman dan program.
+Tahap pertama membuat proyek adalah {menemukan masalah|membuat poster|menulis kesimpulan|mencetak sertifikat}. ~ Apa yang ingin diselesaikan? ~ Proyek dimulai dari masalah.
+Rancangan awal tampilan aplikasi disebut {purwarupa (prototype)|laporan akhir|kode sumber|kata sandi}. ~ Dibuat sebelum aplikasi jadi. ~ Purwarupa adalah model awal produk.
+Menguji produk kepada pengguna berguna untuk {mengetahui kekurangannya|menambah biaya|menghapus data|menunda pekerjaan}. ~ Apa yang kamu dapat dari pengguna? ~ Masukan pengguna memperbaiki produk.
+Pembagian peran dalam tim contohnya {perancang, pembuat, dan penguji|semua mengerjakan hal yang sama|satu orang bekerja|tidak ada yang bertugas}. ~ Setiap orang punya tugas. ~ Peran yang jelas membuat tim bekerja lancar.
+Jadwal pengerjaan proyek berguna agar {pekerjaan selesai tepat waktu|biaya bertambah|anggota bingung|proyek dibatalkan}. ~ Ada tenggat waktu. ~ Jadwal mengatur waktu setiap tahap.
+Alat yang cocok untuk membagikan dokumen dan mengerjakannya bersama adalah {Google Docs|kalkulator|senter|stopwatch}. ~ Bisa dibuka dan diedit bersama. ~ Dokumen daring bisa diedit banyak orang.
+Hasil survei kepada 30 siswa untuk proyek kantin termasuk {data|kode program|perangkat keras|antarmuka}. ~ Berisi jawaban siswa. ~ Survei menghasilkan data.
+Dokumentasi proyek sebaiknya berisi {foto, catatan, dan hasil|cerita khayal|kata sandi anggota|daftar belanja pribadi}. ~ Untuk menunjukkan proses. ~ Dokumentasi merekam langkah dan hasil proyek.
+Sebuah tim membuat aplikasi pengingat minum obat untuk kakek. ~ Masalah yang diselesaikan adalah {lupa minum obat|kurang uang|gadget rusak|internet lambat}. ~ Apa fungsi aplikasi itu? ~ Aplikasi pengingat mengatasi lupa.
+Tim lain mengusulkan tombol yang besar untuk pengguna lansia. ~ Usulan itu {membantu karena lansia sulit melihat huruf kecil|tidak berguna|merusak aplikasi|melanggar aturan}. ~ Apa kesulitan lansia melihat layar? ~ Desain harus sesuai pengguna.
+Proyek tim ternyata terlalu besar untuk dikerjakan dua minggu. ~ Tindakan yang tepat adalah {memilih fitur yang paling penting|membatalkan semuanya|menambah fitur|menyalahkan anggota}. ~ Kerjakan yang paling berguna dulu. ~ Fokus pada fitur penting membuat proyek selesai.
+Baca catatan tentang proyek pengingat tugas. || Tim mewawancarai 20 siswa. || Sebanyak 15 siswa sering lupa tugas. || Jadi, {75%|15%|25%|80%} siswa yang ditanya sering lupa. ~ 15 dari 20. ~ 15 : 20 = 0,75 = 75%.
+Baca catatan tentang presentasi proyek. || Tim menunjukkan cara kerja aplikasinya. || Demo sebaiknya {dicoba sebelum presentasi|dilakukan tanpa latihan|dirahasiakan|dilewati}. || Penonton memberi pertanyaan di akhir. ~ Bagaimana kalau aplikasinya error? ~ Latihan mencegah kesalahan saat tampil.
+Animasi tentang daur air yang dibuat dengan Scratch menggabungkan informatika dengan {IPA|bahasa daerah|olahraga|seni tari}. ~ Daur air dipelajari di pelajaran apa? ~ Daur air adalah materi IPA.
+Menulis nama semua anggota dalam proyek adalah bentuk {menghargai kontribusi|pamer|kecurangan|pemborosan}. ~ Mereka semua sudah bekerja. ~ Setiap kontribusi perlu diakui.
+Hasil akhir proyek yang bisa dilihat dan dipakai disebut {produk|masalah|survei|jadwal}. ~ Contohnya aplikasi atau poster. ~ Produk adalah hasil nyata proyek.
+@ Urutkan tahap proyek lintas bidang. ~ Menemukan masalah di sekitar >> Mengumpulkan data >> Merancang solusi >> Membuat purwarupa >> Menguji dan memperbaiki >> Mempresentasikan ~ Purwarupa dibuat setelah dirancang. ~ Masalah, data, rancang, buat, uji, presentasi.
+@ Urutkan langkah membuat survei daring. ~ Menentukan tujuan survei >> Menulis pertanyaan >> Membuat formulir >> Membagikan tautan >> Mengolah jawaban ~ Tujuan ditentukan lebih dulu. ~ Tujuan, pertanyaan, formulir, bagikan, olah.
+# ch-informatika-8-1
+Pembelajaran informatika melatih kemampuan {memecahkan masalah|menghafal merek komputer|mengetik tanpa henti|bermain gim saja}. ~ Bukan hanya memakai komputer. ~ Informatika melatih cara berpikir dan memecahkan masalah.
+Elemen informatika yang membahas pengumpulan dan pengolahan data adalah {Analisis Data|Sistem Komputer|Dampak Sosial Informatika|Jaringan Komputer dan Internet}. ~ Ada kata "data". ~ Analisis Data membahas pengolahan data.
+Elemen informatika yang membahas koneksi antarkomputer adalah {Jaringan Komputer dan Internet|Analisis Data|Algoritma dan Pemrograman|Sistem Komputer}. ~ Yang menghubungkan komputer. ~ Jaringan Komputer dan Internet membahas koneksi.
+Elemen informatika yang membahas penggunaan aplikasi perkantoran adalah {Teknologi Informasi dan Komunikasi|Sistem Komputer|Analisis Data|Dampak Sosial Informatika}. ~ Singkatannya TIK. ~ TIK membahas penggunaan aplikasi dan komunikasi.
+Berpikir kritis terhadap informasi berarti {menilai kebenarannya dengan bukti|menolak semuanya|menerima semuanya|menyebarkannya}. ~ Ada proses memeriksa. ~ Berpikir kritis memakai bukti untuk menilai.
+Kegiatan informatika tanpa komputer disebut kegiatan {unplugged|online|download|upload}. ~ Terjemahan dari "tidak dicolok". ~ Unplugged berarti tanpa komputer.
+Contoh kegiatan unplugged adalah {menyusun kartu langkah menuju kelas|menulis kode di laptop|membuat slide|mengirim email}. ~ Tidak memakai komputer. ~ Menyusun kartu langkah melatih algoritma tanpa komputer.
+Informatika berkaitan dengan matematika karena keduanya memakai {logika|resep|puisi|peta buta}. ~ Dipakai untuk menalar. ~ Logika dipakai dalam matematika dan informatika.
+Hasil kerja informatika yang berupa program, animasi, atau dokumen disebut {artefak komputasional|alat musik|perangkat keras|jaringan}. ~ Artefak berarti hasil buatan. ~ Artefak komputasional adalah produk yang dibuat dengan komputer.
+Komunikasi yang baik dalam tim proyek membuat {kesalahpahaman berkurang|pekerjaan bertambah|anggota bersaing|waktu terbuang}. ~ Apa yang terjadi kalau tidak saling memberi tahu? ~ Komunikasi mencegah salah paham.
+Kamera otomatis di gerbang sekolah menghitung jumlah siswa yang masuk. ~ Bagian informatika yang dipakai adalah {pengolahan data|seni lukis|olahraga|memasak}. ~ Kamera menghasilkan angka. ~ Jumlah siswa adalah data yang diolah.
+Deni ingin menjadi analis data. ~ Kemampuan yang perlu ia pelajari adalah {mengolah data dan statistik|memasak kue|menjahit|menyelam}. ~ Apa yang dianalisis? ~ Analis data mengolah data menjadi informasi.
+Dalam satu tim, pendapat Lia berbeda dengan Beni. ~ Cara terbaik memilih adalah {membandingkan alasan keduanya|memilih yang paling keras|membatalkan tugas|membagi tim menjadi dua}. ~ Lihat alasan dan bukti. ~ Alasan yang kuat menjadi dasar keputusan.
+Baca catatan tentang belajar informatika. || Informatika tidak hanya mempelajari aplikasi. || Kita juga belajar {membuat solusi|menjual komputer|mengecat komputer|memungut sampah}. || Solusi itu bisa berupa program. ~ Apa yang bisa kita ciptakan? ~ Informatika mengajarkan menciptakan solusi.
+Baca catatan tentang keterampilan generik. || Berpikir kritis, kolaborasi, komunikasi, dan {kreativitas|kecepatan mengetik|kekuatan otot|kemampuan berenang} disebut 4C. || Keempatnya dipakai di semua pelajaran. ~ Huruf C dari kata creativity. ~ 4C: critical thinking, collaboration, communication, creativity.
+Program yang dibuat seorang siswa sebaiknya bisa dipakai oleh {orang lain dengan mudah|pembuatnya saja|komputer mahal saja|ahli saja}. ~ Siapa pengguna program? ~ Program yang baik mudah dipakai pengguna.
+Mempelajari informatika bermanfaat untuk bidang {hampir semua pekerjaan|pekerjaan komputer saja|bidang seni saja|bidang olahraga saja}. ~ Dokter, petani, dan guru juga memakai data. ~ Hampir semua bidang memakai teknologi informasi.
+Kemampuan membuat ide baru yang berguna disebut {kreativitas|kolaborasi|komunikasi|komputasi}. ~ Diperlukan saat merancang solusi. ~ Kreativitas menghasilkan ide baru.
+@ Urutkan cara menyelesaikan masalah dengan informatika. ~ Memahami masalah >> Mengumpulkan data >> Merancang langkah >> Membuat program >> Menguji program ~ Data dikumpulkan sebelum merancang. ~ Pahami, data, rancang, buat, uji.
+@ Urutkan cara menyampaikan hasil proyek. ~ Menjelaskan masalah >> Menunjukkan cara penyelesaian >> Menampilkan hasil >> Menjawab pertanyaan ~ Pendengar harus tahu masalahnya dulu. ~ Masalah, solusi, hasil, tanya jawab.
+# ch-informatika-8-2
+Aturan yang mengubah satu masukan menjadi satu keluaran disebut {fungsi|antrean|jaringan|folder}. ~ Seperti mesin pengubah angka. ~ Fungsi mengubah masukan menjadi keluaran.
+Mesin fungsi mengubah x menjadi 2x + 1. Masukan 4 menghasilkan {9|8|7|6}. ~ Kalikan 2 lalu tambah 1. ~ 2 × 4 + 1 = 9.
+Mesin fungsi mengubah x menjadi 3x. Keluaran 21 berasal dari masukan {7|18|24|63}. ~ 3 dikali berapa sama dengan 21? ~ 21 : 3 = 7.
+Bilangan biner 1100 sama dengan bilangan desimal {12|10|1100|6}. ~ Nilai tempatnya 8, 4, 2, 1. ~ 8 + 4 + 0 + 0 = 12.
+Bilangan desimal 9 dalam biner adalah {1001|1010|1100|111}. ~ 9 = 8 + 1. ~ 8 + 1 ditulis 1001.
+Bilangan heksadesimal memakai angka 0-9 dan huruf {A-F|A-Z|A-E|G-L}. ~ Ada 16 simbol. ~ 10 angka + 6 huruf (A sampai F) = 16 simbol.
+Huruf A dalam heksadesimal bernilai {10|1|11|16}. ~ Setelah 9. ~ A = 10, B = 11, dan seterusnya sampai F = 15.
+Bilangan biner yang terdiri dari 3 digit dapat mewakili {8 nilai|3 nilai|6 nilai|9 nilai}. ~ Setiap digit punya 2 pilihan. ~ 2 × 2 × 2 = 8.
+Warna pada layar komputer dibentuk dari merah, hijau, dan {biru|kuning|hitam|putih}. ~ Singkatannya RGB. ~ B dari blue.
+Himpunan siswa yang ikut basket dan juga ikut renang disebut {irisan|gabungan|selisih|komplemen}. ~ Ikut kedua kegiatan. ~ Irisan berisi anggota yang ada di kedua himpunan.
+Pernyataan "Jika hujan, maka jalan basah" termasuk pernyataan {bersyarat|perintah|pertanyaan|ajakan}. ~ Ada kata "jika" dan "maka". ~ Pernyataan bersyarat menghubungkan sebab dan akibat.
+Pola huruf A, C, E, G dilanjutkan dengan {I|H|J|K}. ~ Huruf dilompati satu. ~ Lompat satu huruf: G lalu I.
+Sebuah grup foto berisi 5 orang. Setiap orang bersalaman satu kali dengan orang lain. ~ Jumlah salaman adalah {10|5|20|25}. ~ 4 + 3 + 2 + 1. ~ 5 × 4 : 2 = 10.
+Robot menghadap utara. Ia berbelok kanan dua kali. ~ Sekarang ia menghadap {selatan|timur|barat|utara}. ~ Utara, timur, lalu ... ~ Dua kali belok kanan berarti berbalik arah.
+Kotak susu 1 liter harganya Rp18.000 dan kemasan 250 ml harganya Rp5.000. ~ Untuk 1 liter, pilihan yang lebih murah adalah {kemasan 1 liter|empat kemasan 250 ml|keduanya sama|tidak bisa dibandingkan}. ~ Hitung harga empat kemasan kecil. ~ 4 × 5.000 = 20.000, lebih mahal daripada 18.000.
+Baca catatan tentang mencari kata di kamus. || Kamus diurutkan menurut abjad. || Karena itu, kita bisa mulai dari {tengah kamus|halaman pertama saja|halaman terakhir saja|halaman acak setiap kali}. || Cara itu disebut pencarian biner. ~ Setiap langkah membuang setengah halaman. ~ Pencarian biner mulai dari tengah.
+Baca catatan tentang ASCII. || Setiap huruf disimpan sebagai angka. || Huruf A bernilai 65. || Huruf C bernilai {67|66|68|97}. ~ B bernilai 66. ~ A 65, B 66, C 67.
+Kebalikan dari pernyataan "Semua lampu menyala" adalah {"Ada lampu yang tidak menyala"|"Semua lampu mati"|"Satu lampu menyala"|"Semua lampu rusak"}. ~ Cukup satu lampu mati. ~ Kebalikan "semua" adalah "ada yang tidak".
+@ Urutkan dari nilai terkecil: bilangan dengan basis berbeda. ~ biner 101 >> desimal 7 >> heksadesimal A >> biner 1111 ~ Ubah semuanya ke desimal. ~ 101 biner = 5, 7, A = 10, 1111 biner = 15.
+@ Urutkan langkah pencarian biner pada kartu yang sudah urut. ~ Lihat kartu di tengah >> Bandingkan dengan angka yang dicari >> Buang separuh kartu yang tidak mungkin >> Ulangi pada kartu yang tersisa ~ Mulai dari tengah. ~ Lihat tengah, bandingkan, buang separuh, ulangi.
+# ch-informatika-8-3
+Fitur untuk membuat daftar isi otomatis memerlukan {gaya judul (heading)|warna latar|ukuran kertas|kolom komentar}. ~ Judul bab harus diberi tanda khusus. ~ Daftar isi otomatis membaca gaya heading.
+Fitur mail merge dipakai untuk {membuat banyak surat dengan nama berbeda|membuat video|menghapus dokumen|menerjemahkan bahasa}. ~ Contohnya undangan massal. ~ Mail merge menggabungkan surat dan daftar data.
+Menyalin tabel dari lembar kerja ke dokumen teks merupakan contoh {integrasi antaraplikasi|enkripsi|pemrograman|jaringan}. ~ Dua aplikasi dipakai bersama. ~ Integrasi memakai data dari aplikasi lain.
+Jika tabel ditempel dengan tautan (link), perubahan di lembar kerja akan {ikut berubah di dokumen|tidak pernah berubah|menghapus dokumen|mengubah nama berkas}. ~ Tautan menghubungkan keduanya. ~ Tautan membuat data selalu sama.
+Fitur untuk memeriksa ejaan dalam pengolah kata adalah {spelling check|page number|word count|margin}. ~ Garis merah di bawah kata. ~ Spelling check menandai kata yang salah eja.
+Bagian atas halaman yang berisi judul dokumen disebut {header|footer|margin|kolom}. ~ Letaknya di atas. ~ Header di atas, footer di bawah.
+Bagian bawah halaman yang biasanya memuat nomor halaman disebut {footer|header|tab|kursor}. ~ Letaknya di bawah. ~ Footer ada di bagian bawah halaman.
+Penyimpanan berkas di internet disebut {penyimpanan awan|flash disk|kartu memori|hard disk eksternal}. ~ Contohnya Google Drive. ~ Cloud storage menyimpan berkas secara daring.
+Fitur komentar pada dokumen bersama berguna untuk {memberi masukan tanpa mengubah isi|menghapus dokumen|mengunci komputer|mencetak dokumen}. ~ Tertulis di samping teks. ~ Komentar memberi saran tanpa mengubah teks.
+Bentuk berkas yang tampilannya tetap sama di semua perangkat adalah {PDF|TXT|DOCX|PPTX}. ~ Cocok untuk dibagikan dan dicetak. ~ PDF menjaga tata letak.
+Fitur untuk menampilkan tautan ke halaman web dalam dokumen disebut {hyperlink|watermark|bullet|kolom}. ~ Bisa diklik. ~ Hyperlink menghubungkan ke halaman lain.
+Judul yang diketik di tengah halaman memakai perataan {tengah (center)|kiri (left)|kanan (right)|penuh (justify)}. ~ Di antara kiri dan kanan. ~ Center membuat teks di tengah.
+Panitia ingin mengirim 200 undangan dengan nama tamu yang berbeda. ~ Fitur yang paling tepat adalah {mail merge|spelling check|footer|watermark}. ~ Menggabungkan surat dan daftar nama. ~ Mail merge membuat 200 surat sekaligus.
+Tiga siswa ingin mengedit dokumen yang sama dari rumah masing-masing. ~ Yang sebaiknya dipakai adalah {dokumen daring bersama|flash disk yang bergantian|foto dokumen|email tanpa lampiran}. ~ Bisa dibuka bersamaan. ~ Dokumen daring diedit bersamaan.
+Hasil akhir laporan akan dikirim ke guru agar tidak berubah tata letaknya. ~ Bentuk yang tepat adalah {PDF|DOCX|TXT|XLSX}. ~ Tampilannya tetap. ~ PDF menjaga tampilan.
+Baca catatan tentang presentasi. || Setiap slide memuat satu gagasan. || Tulisan di slide sebaiknya {singkat dan besar|panjang dan kecil|kosong|warnanya sama dengan latar}. || Gambar mendukung penjelasan. ~ Penonton duduk jauh. ~ Tulisan besar dan singkat mudah dibaca.
+Baca catatan tentang berbagi berkas. || Izin "hanya melihat" berarti penerima {tidak bisa mengubah isi|bisa mengubah isi|bisa menghapus berkas|bisa mengganti pemilik}. || Izin "edit" boleh mengubah isi. ~ Hanya boleh membaca. ~ Izin melihat tidak bisa mengedit.
+Pada Google Docs, riwayat versi dipakai untuk {mengembalikan isi lama|menerjemahkan teks|mencetak teks|membuat video}. ~ Menyimpan perubahan yang pernah dibuat. ~ Riwayat versi menyimpan versi sebelumnya.
+@ Urutkan langkah membuat daftar isi otomatis. ~ Tulis isi laporan >> Beri gaya heading pada judul bab >> Letakkan kursor di halaman daftar isi >> Sisipkan daftar isi >> Perbarui jika isi berubah ~ Heading harus ada sebelum daftar isi. ~ Tulis, beri heading, letakkan, sisipkan, perbarui.
+@ Urutkan langkah mail merge. ~ Siapkan daftar nama di lembar kerja >> Tulis surat di pengolah kata >> Hubungkan surat dengan daftar nama >> Sisipkan kolom nama >> Cetak semua surat ~ Data disiapkan lebih dulu. ~ Daftar, surat, hubungkan, sisipkan, cetak.
+# ch-informatika-8-4
+Bagian CPU yang menghitung dan membandingkan disebut {ALU|CU|register|bus}. ~ A dari arithmetic. ~ ALU melakukan perhitungan dan logika.
+Bagian CPU yang mengatur jalannya instruksi disebut {CU|ALU|RAM|monitor}. ~ C dari control. ~ CU (control unit) mengendalikan kerja CPU.
+Tahap kerja CPU adalah ambil, terjemahkan, lalu {jalankan (execute)|cetak|matikan|kirim}. ~ Setelah diterjemahkan, instruksinya ... ~ Siklusnya fetch, decode, execute.
+Gerbang logika AND menghasilkan 1 jika {semua masukannya 1|salah satu masukannya 1|semua masukannya 0|masukannya berbeda}. ~ AND berarti "dan". ~ AND bernilai 1 hanya kalau semua 1.
+Gerbang logika OR menghasilkan 0 jika {semua masukannya 0|semua masukannya 1|salah satu masukannya 1|masukannya berbeda}. ~ OR berarti "atau". ~ OR bernilai 0 hanya kalau semua 0.
+Gerbang NOT mengubah masukan 1 menjadi {0|1|2|10}. ~ NOT berarti kebalikan. ~ NOT membalik nilai.
+Hasil dari 1 AND 0 adalah {0|1|10|2}. ~ Kedua masukan harus 1 agar hasilnya 1. ~ Salah satunya 0, jadi hasilnya 0.
+Hasil dari 1 OR 0 adalah {1|0|10|2}. ~ Cukup satu masukan 1. ~ OR menghasilkan 1 jika ada yang 1.
+Satuan kecepatan prosesor adalah {gigahertz|gigabyte|megabit|kilogram}. ~ Singkatannya GHz. ~ GHz menunjukkan kecepatan kerja prosesor.
+Perangkat yang menghubungkan semua komponen komputer disebut {motherboard|monitor|keyboard|printer}. ~ Papan sirkuit utama. ~ Motherboard adalah papan induk.
+Perangkat lunak yang mengendalikan perangkat keras tertentu, seperti printer, disebut {driver|gim|peramban|antivirus}. ~ Berarti "pengemudi". ~ Driver membuat perangkat bisa dipakai sistem operasi.
+Aplikasi untuk mencari dan menghapus program jahat disebut {antivirus|driver|peramban|kalkulator}. ~ Virus komputer. ~ Antivirus mendeteksi dan menghapus malware.
+Lampu lorong menyala jika sakelar A ON atau sakelar B ON. ~ Gerbang logika yang sesuai adalah {OR|AND|NOT|NAND}. ~ Kata kuncinya "atau". ~ OR berarti salah satu cukup.
+Brankas terbuka jika kunci diputar dan PIN benar. ~ Gerbang logika yang sesuai adalah {AND|OR|NOT|NOR}. ~ Kata kuncinya "dan". ~ AND berarti keduanya harus benar.
+Laptop Rian terus mati sendiri dan terasa sangat panas. ~ Bagian yang perlu diperiksa adalah {kipas pendingin|keyboard|speaker|webcam}. ~ Apa yang mengeluarkan panas? ~ Kipas yang rusak membuat komputer terlalu panas.
+Baca catatan tentang RAM dan penyimpanan. || RAM menyimpan data {sementara|selamanya|di awan|di kertas}. || SSD menyimpan data secara tetap. || Saat listrik padam, isi RAM hilang. ~ Kapan isinya hilang? ~ RAM bersifat sementara.
+Baca catatan tentang memilih laptop. || Untuk mengedit video, laptop membutuhkan {RAM dan prosesor yang kuat|keyboard warna-warni|layar kecil|baterai mati}. || Untuk mengetik saja, spesifikasi sedang sudah cukup. ~ Video membutuhkan pengolahan yang berat. ~ Pengolahan video butuh RAM dan prosesor yang kuat.
+Memperbarui sistem operasi secara rutin berguna untuk {menutup celah keamanan|menghapus semua berkas|memperlambat komputer|mengganti monitor}. ~ Mengapa pembaruan sering berisi keamanan? ~ Pembaruan memperbaiki celah yang bisa diserang.
+@ Urutkan siklus kerja CPU. ~ CPU mengambil instruksi dari memori >> CPU menerjemahkan instruksi >> CPU menjalankan instruksi >> Hasil disimpan ke memori ~ Instruksinya diambil dulu. ~ Fetch, decode, execute, lalu simpan.
+@ Urutkan langkah saat komputer tidak mau menyala. ~ Periksa kabel listrik >> Periksa tombol daya >> Coba stopkontak lain >> Tanyakan kepada teknisi ~ Mulai dari pemeriksaan yang paling mudah. ~ Kabel, tombol, stopkontak, lalu teknisi.
+# ch-informatika-8-5
+Perangkat yang meneruskan data antarjaringan disebut {router|printer|scanner|monitor}. ~ Memilih jalur data. ~ Router meneruskan paket ke jaringan lain.
+Perangkat yang menghubungkan komputer dalam satu jaringan lokal disebut {switch|proyektor|speaker|kamera}. ~ Punya banyak port kabel. ~ Switch menghubungkan perangkat dalam LAN.
+Alamat unik perangkat dalam jaringan disebut {alamat IP|nama pengguna|kata sandi|judul}. ~ Contohnya 192.168.1.5. ~ Alamat IP mengenali perangkat.
+Alamat IP versi 4 terdiri dari {4 angka yang dipisah titik|2 angka|8 huruf|satu kata}. ~ Contohnya 192.168.1.10. ~ IPv4 terdiri dari empat bilangan 0 sampai 255.
+Angka terbesar pada setiap bagian alamat IPv4 adalah {255|256|999|100}. ~ Setiap bagian 8 bit. ~ 8 bit bernilai 0 sampai 255.
+Layanan yang mengubah nama situs menjadi alamat IP disebut {DNS|LAN|USB|RAM}. ~ Seperti buku telepon internet. ~ DNS menerjemahkan nama domain.
+Komputer yang melayani permintaan dari komputer lain disebut {server|klien|keyboard|modem}. ~ Pihak yang memberi data. ~ Server melayani, klien meminta.
+Jenis jaringan saat semua komputer terhubung ke satu pusat disebut topologi {bintang|cincin|bus|jala}. ~ Bentuknya seperti ... ~ Topologi bintang berpusat pada switch.
+Koneksi internet lewat satelit cocok untuk daerah {terpencil|padat kabel serat optik|dekat BTS|di dalam gedung bertingkat}. ~ Kabel sulit dipasang di sana. ~ Satelit menjangkau daerah terpencil.
+Kabel yang mengirim data dengan cahaya disebut {serat optik|kabel listrik|kabel telepon biasa|kabel audio}. ~ Sangat cepat. ~ Serat optik mengirim data dengan cahaya.
+Verifikasi dua langkah meminta {kata sandi dan kode tambahan|dua kata sandi yang sama|dua nama|dua email}. ~ Contohnya kode SMS. ~ Kode tambahan melindungi akun.
+Situs "https" berbeda dari "http" karena {datanya dienkripsi|warnanya berbeda|tidak perlu internet|selalu gratis}. ~ Huruf s berarti secure. ~ HTTPS melindungi data yang dikirim.
+Mengunduh berkas 60 MB dengan kecepatan 6 MB per detik. ~ Waktunya {10 detik|6 detik|60 detik|360 detik}. ~ Bagi ukuran dengan kecepatan. ~ 60 : 6 = 10 detik.
+Situs sekolah tidak bisa dibuka, tetapi situs lain bisa. ~ Penyebab yang paling mungkin adalah {server situs sekolah bermasalah|Wi-Fi mati|laptop rusak|kabel listrik putus}. ~ Internetnya masih berfungsi. ~ Kalau hanya satu situs yang bermasalah, servernya yang mungkin mati.
+Pesan email berisi "Akun Anda akan diblokir. Klik di sini", padahal pengirimnya aneh. ~ Pesan itu termasuk {phishing|newsletter|undangan resmi|tagihan asli}. ~ Mendesak dan meminta mengeklik tautan. ~ Phishing menakut-nakuti korban supaya memberi data.
+Baca catatan tentang klien dan server. || Saat membuka situs berita, ponsel kita menjadi {klien|server|router|DNS}. || Komputer berita mengirim halamannya. || Hubungan itu disebut klien-server. ~ Siapa yang meminta? ~ Klien meminta data dari server.
+Baca catatan tentang router. || Router rumah menghubungkan semua perangkat ke internet. || Jika router dimatikan, perangkat tidak bisa {mengakses internet lewat Wi-Fi|menyala|mengambil foto|membuka galeri}. || Galeri foto tetap bisa dibuka. ~ Apa fungsi router? ~ Router menyediakan koneksi internet.
+Kecepatan unduh lebih penting daripada kecepatan unggah saat kita {menonton video|mengirim video|mengunggah tugas|menyiarkan langsung}. ~ Data datang ke perangkat kita. ~ Menonton video membutuhkan unduhan.
+@ Urutkan perjalanan data saat membuka situs web. ~ Browser meminta alamat ke DNS >> DNS memberi alamat IP >> Permintaan dikirim ke server >> Server mengirim halaman >> Browser menampilkan halaman ~ Alamat IP dicari sebelum meminta halaman. ~ DNS, alamat IP, permintaan, balasan, tampil.
+@ Urutkan langkah membuat akun yang aman. ~ Buat kata sandi yang kuat >> Aktifkan verifikasi dua langkah >> Simpan kode cadangan >> Periksa perangkat yang masuk secara berkala ~ Sandi dibuat dulu. ~ Sandi, verifikasi, kode cadangan, pemeriksaan.
+# ch-informatika-8-6
+Fungsi untuk menghitung data yang memenuhi satu syarat adalah {COUNTIF|SUM|MAX|LEN}. ~ Gabungan COUNT dan IF. ~ COUNTIF menghitung sel yang memenuhi syarat.
+Fungsi untuk menjumlahkan data yang memenuhi satu syarat adalah {SUMIF|COUNT|MIN|LEFT}. ~ Gabungan SUM dan IF. ~ SUMIF menjumlahkan sel yang memenuhi syarat.
+Fungsi untuk memilih hasil berdasarkan syarat adalah {IF|SUM|MAX|AVERAGE}. ~ Berarti "jika". ~ IF memberi hasil berbeda jika benar atau salah.
+Fungsi untuk mencari data secara tegak di dalam tabel adalah {VLOOKUP|HLOOKUP|SUMIF|COUNT}. ~ V dari vertical. ~ VLOOKUP mencari ke bawah pada kolom pertama.
+Fungsi untuk mencari data secara mendatar di dalam tabel adalah {HLOOKUP|VLOOKUP|COUNTIF|MIN}. ~ H dari horizontal. ~ HLOOKUP mencari pada baris pertama.
+Alamat sel yang tidak berubah saat disalin ditulis dengan tanda {$|#|&|@}. ~ Contohnya $A$1. ~ Tanda dolar membuat alamat menjadi absolut.
+Tabel yang meringkas data dalam jumlah besar disebut {pivot table|footer|heading|mail merge}. ~ Bisa diputar-putar. ~ Pivot table meringkas data menurut kategori.
+Data yang jauh berbeda dari data lain disebut {pencilan (outlier)|rata-rata|median|modus}. ~ "Terpencil" dari kumpulan data. ~ Pencilan bisa memengaruhi rata-rata.
+Nilai yang paling sering muncul disebut {modus|median|rata-rata|jangkauan}. ~ Kata lainnya "mode". ~ Modus adalah data yang paling sering muncul.
+Nilai tengah data yang sudah diurutkan disebut {median|modus|rata-rata|maksimum}. ~ Di tengah. ~ Median adalah data tengah.
+Rumus =IF(A1>=75;"Lulus";"Remedi") menghasilkan Lulus jika A1 {75 atau lebih|kurang dari 75|tepat 100 saja|berisi teks}. ~ Tanda >= berarti lebih besar atau sama dengan. ~ 75 dan nilai di atasnya lulus.
+Diagram yang membandingkan jumlah pengunjung setiap hari adalah diagram {batang|pencar|lingkaran|pohon}. ~ Tinggi batang menunjukkan jumlah. ~ Diagram batang membandingkan jumlah kategori.
+Data nilai: 70, 80, 80, 90, 100. ~ Modusnya adalah {80|84|100|90}. ~ Angka mana yang muncul dua kali? ~ 80 muncul dua kali.
+Data nilai: 6, 9, 7, 10, 8. ~ Mediannya adalah {8|7|10|6}. ~ Urutkan dulu: 6, 7, 8, 9, 10. ~ Yang di tengah adalah 8.
+Sel A1 sampai A5 berisi 60, 80, 90, 75, 50. ~ Hasil =COUNTIF(A1:A5;">=75") adalah {3|2|245|5}. ~ Hitung nilai yang 75 atau lebih. ~ 80, 90, dan 75 memenuhi syarat.
+Baca catatan tentang alamat absolut. || Rumus =B2*$D$1 disalin ke bawah satu baris. || Rumusnya menjadi {=B3*$D$1|=B3*$D$2|=B2*$D$1|=C2*$D$1}. || Sel D1 tetap dipakai. ~ Alamat dengan tanda dolar tidak berubah. ~ B2 menjadi B3, $D$1 tetap.
+Baca catatan tentang hasil survei. || Dari 40 siswa, 10 siswa naik sepeda. || Persentasenya {25%|10%|40%|4%}. || Grafik lingkaran bisa menampilkan persentase itu. ~ 10 dari 40. ~ 10 : 40 × 100% = 25%.
+Data survei yang jawabannya "sangat setuju" sampai "tidak setuju" termasuk data {kategori|angka desimal|tanggal|gambar}. ~ Bukan angka. ~ Tingkat persetujuan adalah kategori.
+@ Urutkan langkah menganalisis data survei. ~ Menentukan pertanyaan >> Mengumpulkan jawaban >> Membersihkan data yang salah >> Membuat ringkasan dan grafik >> Menarik kesimpulan ~ Data dibersihkan sebelum diolah. ~ Pertanyaan, kumpulkan, bersihkan, ringkas, simpulkan.
+@ Urutkan langkah membuat pivot table. ~ Siapkan tabel dengan judul kolom >> Blok seluruh tabel >> Pilih menu pivot table >> Tentukan baris dan nilai >> Baca ringkasannya ~ Tabel disiapkan dulu. ~ Siapkan, blok, pilih, atur, baca.
+# ch-informatika-8-7
+Pengulangan dalam program disebut {perulangan (loop)|percabangan|variabel|komentar}. ~ Perintahnya dijalankan berkali-kali. ~ Loop mengulang perintah.
+Memilih perintah berdasarkan syarat disebut {percabangan|perulangan|variabel|array}. ~ Seperti jalan bercabang. ~ Percabangan memakai if.
+Nama yang menunjuk tempat menyimpan data disebut {variabel|komentar|perulangan|galat}. ~ Contohnya skor = 10. ~ Variabel menyimpan nilai.
+Kumpulan langkah yang diberi nama dan bisa dipanggil disebut {fungsi|galat|komentar|variabel}. ~ Bisa dipakai berulang. ~ Fungsi menyimpan langkah yang bisa dipanggil.
+Simbol belah ketupat dalam diagram alir berarti {keputusan|mulai|proses|masukan}. ~ Ada jawaban ya dan tidak. ~ Belah ketupat menunjukkan percabangan.
+Simbol persegi panjang dalam diagram alir berarti {proses|keputusan|mulai|selesai}. ~ Contohnya menghitung. ~ Persegi panjang menunjukkan proses.
+Simbol oval dalam diagram alir berarti {mulai atau selesai|proses|keputusan|masukan}. ~ Ada di ujung diagram. ~ Oval menunjukkan awal dan akhir.
+Robot dengan perintah maju 3 langkah dan mundur 1 langkah berada {2 langkah dari awal|4 langkah dari awal|di tempat awal|3 langkah dari awal}. ~ 3 dikurangi 1. ~ 3 - 1 = 2 langkah.
+Tanda == dalam Python berarti {sama dengan (membandingkan)|memberi nilai|tidak sama dengan|lebih besar}. ~ Berbeda dari satu tanda =. ~ == membandingkan, = memberi nilai.
+Tanda != dalam Python berarti {tidak sama dengan|sama dengan|lebih kecil|lebih besar}. ~ Tanda seru berarti "bukan". ~ != berarti tidak sama dengan.
+Sensor pada robot berfungsi untuk {menerima informasi dari lingkungan|memutar roda|menyimpan energi|menyalakan lampu}. ~ Seperti indra manusia. ~ Sensor membaca keadaan di sekitar.
+Bagian robot yang bergerak, seperti motor, disebut {aktuator|sensor|baterai|program}. ~ Menjalankan aksi. ~ Aktuator menghasilkan gerakan.
+[loop_range] $ Program ini harus mencetak 1, 2, 3, 4, 5. ~ {for i in range(1, 6):|for i in range(1, 5):|for i in range(5):|for i in range(0, 6):}||    print(i) ~ range berhenti sebelum angka kedua. ~ range(1, 6) menghasilkan 1 sampai 5.
+[loop_range] $ Program ini harus mencetak bilangan genap 2, 4, 6. ~ {for i in range(2, 7, 2):|for i in range(2, 6, 2):|for i in range(2, 7):|for i in range(1, 7, 2):}||    print(i) ~ Langkahnya 2 dan harus melewati 6. ~ range(2, 7, 2) menghasilkan 2, 4, 6.
+$ Program ini harus mencetak Lulus. ~ nilai = 80||{if nilai >= 75:|if nilai < 75:|if nilai = 75:|if nilai >= 75}||    print("Lulus") ~ Nilai 80 lebih besar daripada 75. ~ Tanda >= dan titik dua di akhir baris if.
+$ Program ini harus mencetak 20. ~ panjang = 5||lebar = 4||{luas = panjang * lebar|luas = panjang + lebar|luas = panjang - lebar|luas = "panjang * lebar"}||print(luas) ~ Rumus luas persegi panjang. ~ 5 × 4 = 20.
+$ Program ini harus mencetak 3. ~ skor = 0||skor = skor + 1||{skor = skor + 2|skor = 2|skor = skor - 2|skor + 2}||print(skor) ~ Skor sekarang 1. Harus ditambah berapa supaya 3? ~ skor = skor + 2 mengubah skor dari 1 menjadi 3.
+@ Urutkan kode agar mencetak jumlah dua bilangan. Isi a dulu, baru b. ~ a = 4 >> b = 6 >> jumlah = a + b >> print(jumlah) ~ Nilai a diisi pertama, lalu b. ~ Isi a, isi b, jumlahkan, lalu cetak.
+@ Urutkan diagram alir menentukan genap atau ganjil. ~ Mulai >> Masukkan bilangan >> Bagi bilangan dengan 2 >> Periksa sisa baginya >> Tampilkan hasil >> Selesai ~ Sisa bagi diperiksa setelah dibagi. ~ Mulai, masukan, proses, keputusan, keluaran, selesai.
+Bilangan genap jika dibagi 2 bersisa {0|1|2|10}. ~ Contohnya 8 : 2. ~ Bilangan genap habis dibagi 2.
+# ch-informatika-8-8
+Hak pembuat karya untuk menentukan penggunaan karyanya disebut {hak cipta|hak pilih|hak siar|hak tanah}. ~ Berlaku untuk lagu, foto, dan program. ~ Hak cipta melindungi karya.
+Lisensi yang mengizinkan orang memakai karya dengan syarat tertentu contohnya {Creative Commons|Kartu Pelajar|SIM|BPJS}. ~ Singkatannya CC. ~ Creative Commons mengatur izin pemakaian karya.
+Perangkat lunak yang kode sumbernya bisa dilihat dan diubah disebut {open source|bajakan|trial|spyware}. ~ "Terbuka". ~ Open source membuka kode sumbernya.
+Memakai program bajakan termasuk {pelanggaran hukum|penghematan yang baik|kreativitas|kebiasaan wajar}. ~ Siapa yang dirugikan? ~ Program bajakan melanggar hak cipta.
+Risiko memasang aplikasi bajakan adalah {bisa berisi virus|menjadi lebih cepat|mendapat hadiah|baterai awet}. ~ Berkasnya sudah diubah orang lain. ~ Aplikasi bajakan sering disisipi malware.
+Dampak otomatisasi di pabrik adalah {sebagian pekerjaan digantikan mesin|semua pabrik tutup|barang hilang|listrik gratis}. ~ Robot mengerjakan tugas berulang. ~ Otomatisasi mengubah jenis pekerjaan.
+Pekerjaan baru yang muncul karena teknologi contohnya {pembuat konten video|tukang patri|pengantar telegram|juru ketik mesin tik}. ~ Baru ada setelah internet. ~ Pembuat konten muncul karena media digital.
+Kecanduan gim dapat dicegah dengan {membatasi waktu bermain|membeli gim baru|bermain sampai pagi|menyembunyikan ponsel dari orang tua}. ~ Atur waktunya. ~ Batas waktu membuat bermain tetap sehat.
+Data pribadi yang bocor bisa dipakai untuk {menipu|menanam pohon|memperbaiki jalan|mengajar}. ~ Siapa yang mencarinya? ~ Penipu memakai data untuk mengaku sebagai korban.
+Menyalin tugas teman lalu mengganti namanya termasuk {plagiarisme|kolaborasi|inovasi|dokumentasi}. ~ Karya orang lain diaku sendiri. ~ Plagiarisme melanggar kejujuran.
+Bijak bermedia sosial berarti {berpikir sebelum mengunggah|mengunggah semua hal|mencari jumlah suka|membalas semua komentar kasar}. ~ Tanya diri sendiri: perlu atau tidak? ~ Pikirkan dampaknya sebelum mengunggah.
+E-government berarti {layanan pemerintah melalui internet|gim kota|televisi pemerintah|telepon umum}. ~ E dari electronic. ~ Contohnya mengurus KTP daring.
+Seorang siswa memakai musik terkenal dalam videonya tanpa izin. ~ Hal itu melanggar {hak cipta|aturan parkir|hukum gravitasi|jam sekolah}. ~ Lagu itu milik pembuatnya. ~ Musik dilindungi hak cipta.
+Seorang pelanggan memberi ulasan jujur tetapi sopan di toko daring. ~ Tindakan itu {membantu pembeli lain|melanggar hukum|termasuk perundungan|tidak berguna}. ~ Apa manfaat ulasan? ~ Ulasan jujur memberi informasi.
+Baca catatan tentang UU ITE. || Penyebaran konten yang mencemarkan nama baik dapat {dihukum|diberi hadiah|dianggap biasa|dibiarkan}. || Karena itu, kita harus hati-hati berkomentar. ~ Ada undang-undang yang mengatur. ~ UU ITE memuat sanksi.
+Baca catatan tentang transaksi daring. || Pembeli sebaiknya memeriksa {ulasan dan reputasi toko|warna logo|jumlah huruf nama toko|kemasan ponsel}. || Pembayaran dilakukan melalui aplikasi resmi. ~ Bagaimana tahu tokonya tepercaya? ~ Ulasan pembeli lain membantu menilai toko.
+Orang dengan disabilitas netra terbantu oleh fitur {pembaca layar|kamera depan|mode malam|pemutar video}. ~ Teks dibacakan dengan suara. ~ Pembaca layar mengubah teks menjadi suara.
+Membuat konten yang mengajarkan keterampilan adalah contoh pemanfaatan internet yang {positif|merugikan|dilarang|berbahaya}. ~ Banyak orang belajar darinya. ~ Konten edukasi bermanfaat bagi banyak orang.
+@ Urutkan langkah memakai gambar orang lain dengan benar. ~ Mencari gambar >> Memeriksa lisensinya >> Meminta izin jika perlu >> Memakai gambar >> Mencantumkan sumber ~ Izin diminta sebelum dipakai. ~ Cari, periksa, minta izin, pakai, cantumkan sumber.
+@ Urutkan langkah belanja daring yang aman. ~ Pilih toko yang bereputasi baik >> Baca deskripsi barang >> Bayar melalui aplikasi resmi >> Simpan bukti pembayaran >> Periksa barang saat tiba ~ Pilih toko lebih dulu. ~ Toko, deskripsi, bayar, bukti, periksa.
+# ch-informatika-8-9
+Internet of Things (IoT) berarti {benda yang terhubung ke internet|internet tanpa kabel|gim daring|penyimpanan awan}. ~ Contohnya lampu yang dinyalakan lewat ponsel. ~ IoT menghubungkan benda dengan internet.
+Papan kecil yang bisa diprogram untuk membaca sensor contohnya {Arduino|monitor|printer|router}. ~ Sering dipakai membuat robot. ~ Arduino adalah papan mikrokontroler.
+Sensor kelembapan tanah berguna untuk {mengetahui kapan tanaman perlu disiram|mengukur suara|memutar musik|menghitung uang}. ~ Kelembapan adalah kadar air. ~ Tanah kering berarti tanaman perlu air.
+Proyek lampu jalan otomatis menyala saat {hari gelap|hari cerah|pukul 12 siang|kendaraan sepi}. ~ Apa yang dirasakan sensor cahaya? ~ Sensor cahaya menyalakan lampu ketika gelap.
+Purwarupa (prototype) dibuat dengan bahan murah supaya {mudah diperbaiki sebelum dibuat sungguhan|harganya mahal|terlihat rumit|tidak perlu diuji}. ~ Uji dulu. ~ Purwarupa murah memudahkan perbaikan.
+Peran anggota tim yang mencoba produk dan mencari kesalahan disebut {penguji (tester)|penjual|penonton|juri}. ~ Kata "uji". ~ Tester menemukan kekurangan.
+Kelompok A membuat tempat sampah yang membuka sendiri. ~ Sensor yang dibutuhkan adalah sensor {jarak|suara burung|rasa|bau bunga}. ~ Tutupnya membuka saat tangan mendekat. ~ Sensor jarak mendeteksi benda yang mendekat.
+Kelompok B membuat aplikasi daur ulang, tetapi penggunanya sulit membaca tulisan kecil. ~ Perbaikannya adalah {memperbesar tulisan|menambah tulisan kecil|menghapus tombol|mengganti nama aplikasi}. ~ Masalah pengguna ada pada ukuran. ~ Tulisan besar memudahkan pengguna.
+Tim memakai data curah hujan untuk memperkirakan banjir. ~ Mata pelajaran yang digabungkan dengan informatika adalah {geografi|bahasa Inggris|seni musik|olahraga}. ~ Curah hujan dibahas dalam pelajaran apa? ~ Curah hujan dan banjir dibahas dalam geografi.
+Baca catatan tentang mikrokontroler. || Mikrokontroler menerima data dari {sensor|speaker|layar|kertas}. || Programnya memutuskan tindakan. || Aktuator menjalankan tindakan itu. ~ Alat yang membaca keadaan. ~ Sensor memberi data kepada mikrokontroler.
+Baca catatan tentang rencana proyek. || Proyek berdurasi 4 minggu. || Minggu pertama untuk merancang. || Pengujian sebaiknya dilakukan {sebelum presentasi|setelah presentasi|setelah nilai keluar|tidak pernah}. ~ Kapan kesalahan harus ditemukan? ~ Pengujian dilakukan sebelum hasil ditampilkan.
+Robot pengikut garis memakai sensor {cahaya atau inframerah|suhu|berat|suara}. ~ Garis hitam memantulkan cahaya lebih sedikit. ~ Sensor inframerah membedakan garis hitam dan lantai putih.
+Laporan proyek sebaiknya menjelaskan {masalah, cara kerja, dan hasil|harga ponsel anggota|daftar gim|jam tidur}. ~ Apa yang ingin diketahui pembaca? ~ Laporan menceritakan proses proyek.
+Biaya proyek Rp120.000 dibagi empat anggota. Setiap orang membayar {Rp30.000|Rp60.000|Rp40.000|Rp480.000}. ~ Bagi rata. ~ 120.000 : 4 = 30.000.
+Umpan balik dari guru setelah presentasi digunakan untuk {memperbaiki produk|membatalkan proyek|mengganti anggota|mengubah nilai}. ~ Supaya produk lebih baik. ~ Umpan balik membantu perbaikan.
+Kode yang diberi catatan penjelas dengan tanda # disebut {komentar|variabel|fungsi|perulangan}. ~ Tidak dijalankan komputer. ~ Komentar menjelaskan kode bagi pembaca.
+$ Program lampu otomatis ini harus mencetak Lampu menyala saat gelap. ~ cahaya = 10||{if cahaya < 50:|if cahaya > 50:|if cahaya = 50:|if cahaya == 50:}||    print("Lampu menyala") ~ Nilai cahaya kecil berarti gelap. ~ cahaya 10 kurang dari 50, jadi lampu menyala.
+$ Program penyiram ini harus mencetak Siram tanaman. ~ lembap = 20||batas = 40||{if lembap < batas:|if lembap > batas:|if batas < lembap:|if lembap == batas:}||    print("Siram tanaman") ~ Tanah kering jika kelembapannya di bawah batas. ~ 20 kurang dari 40, jadi tanaman disiram.
+@ Urutkan cara kerja penyiram tanaman otomatis. ~ Sensor membaca kelembapan tanah >> Program membandingkan dengan batas >> Pompa menyala jika terlalu kering >> Pompa mati setelah tanah lembap ~ Sensor bekerja paling awal. ~ Baca, bandingkan, nyalakan, matikan.
+@ Urutkan tahap proyek IoT sederhana. ~ Menentukan masalah >> Memilih sensor dan aktuator >> Merangkai alat >> Menulis program >> Menguji alat ~ Alat dirangkai sebelum diprogram. ~ Masalah, pilih, rangkai, program, uji.

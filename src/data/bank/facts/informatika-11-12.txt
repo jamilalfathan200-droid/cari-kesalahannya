@@ -1,0 +1,231 @@
+# ch-informatika-11-1
+Informatika berbeda dari teknologi informasi karena informatika menekankan {ilmu dan teori komputasi|penjualan perangkat|perawatan listrik|desain kemasan}. ~ Yang satu ilmu, yang satu penerapannya. ~ Informatika mempelajari teori dan cara komputasi bekerja.
+Bidang yang mempelajari pembuatan mesin yang bisa belajar dari data disebut {machine learning|web hosting|desain grafis|perakitan komputer}. ~ Pembelajaran mesin. ~ Machine learning membuat komputer belajar dari data.
+Bidang yang melindungi sistem dari serangan disebut {keamanan siber|basis data|grafika komputer|rekayasa mesin}. ~ Cyber security. ~ Keamanan siber menjaga sistem dan data.
+Bidang yang merancang, membangun, dan memelihara perangkat lunak disebut {rekayasa perangkat lunak|teknik sipil|jaringan listrik|akuntansi}. ~ Software engineering. ~ Rekayasa perangkat lunak mengatur proses pembuatan program.
+Tokoh yang dikenal sebagai bapak ilmu komputer adalah {Alan Turing|Isaac Newton|Thomas Edison|Albert Einstein}. ~ Pembuat mesin teoretis dengan pita. ~ Alan Turing merumuskan dasar komputasi.
+Ada Lovelace dikenal sebagai {programmer pertama|penemu telepon|pembuat Windows|penemu internet}. ~ Ia menulis algoritma untuk mesin Babbage. ~ Ada Lovelace menulis program pertama pada abad ke-19.
+Penemu World Wide Web adalah {Tim Berners-Lee|Bill Gates|Steve Jobs|Mark Zuckerberg}. ~ Bekerja di CERN. ~ Tim Berners-Lee menciptakan WWW pada 1989.
+Bidang informatika yang membuat komputer memahami gambar disebut {visi komputer|basis data|jaringan komputer|kompilasi}. ~ Computer vision. ~ Visi komputer mengenali objek dalam gambar.
+Bidang yang membuat komputer memahami bahasa manusia disebut {pemrosesan bahasa alami|grafika komputer|robotika|kriptografi}. ~ NLP. ~ NLP dipakai penerjemah dan chatbot.
+Ilmu menyandikan pesan agar aman disebut {kriptografi|geografi|kaligrafi|biografi}. ~ Dari kata "kripto" yang berarti tersembunyi. ~ Kriptografi mempelajari penyandian.
+Pekerjaan yang merancang basis data perusahaan disebut {administrator basis data|animator|penulis naskah|teknisi AC}. ~ Database administrator. ~ DBA mengelola basis data.
+Cabang informatika yang membahas gim, animasi, dan gambar 3D disebut {grafika komputer|kriptografi|teori bilangan|logistik}. ~ Computer graphics. ~ Grafika komputer menghasilkan gambar.
+Fitra menyukai matematika, statistik, dan mencari pola dari data. ~ Bidang yang cocok untuknya adalah {data science|desain grafis|perawatan jaringan|fotografi}. ~ Berhubungan dengan statistik. ~ Data science memadukan statistik dan pemrograman.
+Laras suka mencari celah keamanan dan ingin melindungi perusahaan. ~ Pekerjaan yang cocok adalah {penguji keamanan (pentester)|penulis novel|juru kamera|petugas perpustakaan}. ~ Menguji keamanan dengan izin. ~ Pentester mencari celah dengan izin.
+Baca catatan tentang kecerdasan buatan. || AI generatif membuat teks, gambar, dan kode. || Hasilnya perlu {diperiksa manusia|langsung dipakai|disembunyikan|dianggap selalu benar}. || AI belajar dari data yang tidak selalu benar. ~ AI bisa keliru. ~ Manusia bertanggung jawab memeriksa hasil AI.
+Baca catatan tentang Turing. || Turing memecahkan sandi {Enigma|Morse|Braille|ASCII} pada Perang Dunia II. || Ia juga mengusulkan tes untuk menilai kecerdasan mesin. || Tes itu disebut Tes Turing. ~ Mesin sandi Jerman. ~ Turing memimpin tim pemecah sandi Enigma.
+Keterkaitan informatika dengan biologi, misalnya membaca data gen, disebut {bioinformatika|biokimia|astronomi|botani}. ~ Gabungan "bio" dan "informatika". ~ Bioinformatika mengolah data biologi.
+Belajar informatika di SMA kelas 11 menekankan {pemrograman dan proyek|menghafal merek laptop|mengetik cepat|menjual gawai}. ~ Ada strategi algoritmik dan proyek. ~ Siswa membuat program dan proyek nyata.
+@ Urutkan perkembangan komputasi. ~ Charles Babbage merancang mesin analitis >> Alan Turing merumuskan mesin Turing >> ENIAC dibuat >> Internet ARPANET lahir >> World Wide Web diciptakan ~ Dari abad ke-19 menuju 1989. ~ 1837, 1936, 1945, 1969, lalu 1989.
+@ Urutkan langkah memilih jurusan informatika. ~ Mengenali minat dan kemampuan >> Mencari informasi bidang informatika >> Berbicara dengan orang yang bekerja di bidang itu >> Membandingkan kampus dan jurusannya >> Menentukan pilihan ~ Mulai dari mengenal diri. ~ Kenali diri, cari informasi, tanya, bandingkan, pilih.
+# ch-informatika-11-2
+Strategi algoritma yang membagi masalah menjadi bagian lebih kecil lalu menggabungkannya disebut {divide and conquer|greedy|brute force|acak}. ~ Bagi dan taklukkan. ~ Merge sort memakai divide and conquer.
+Strategi yang mencoba semua kemungkinan disebut {brute force|greedy|divide and conquer|dynamic programming}. ~ Semua dicoba satu per satu. ~ Brute force mencoba semua kemungkinan.
+Strategi yang menyimpan hasil submasalah agar tidak dihitung ulang disebut {dynamic programming|brute force|greedy|backtracking}. ~ Hasilnya dicatat dalam tabel. ~ Dynamic programming memakai kembali hasil yang tersimpan.
+Strategi yang selalu memilih langkah terbaik saat ini disebut {greedy|brute force|dynamic programming|rekursi}. ~ Artinya serakah. ~ Greedy cepat, tetapi tidak selalu terbaik.
+Notasi untuk menunjukkan pertumbuhan waktu algoritma disebut notasi {Big O|biner|heksadesimal|ilmiah}. ~ Ditulis O(n). ~ Big O menggambarkan pertumbuhan waktu.
+Kompleksitas pencarian sekuensial pada n data adalah {O(n)|O(1)|O(log n)|O(n²)}. ~ Kemungkinan terburuk memeriksa semua. ~ Pencarian sekuensial memeriksa hingga n data.
+Kompleksitas pencarian biner adalah {O(log n)|O(n)|O(n²)|O(1)}. ~ Setiap langkah membagi dua. ~ Data berkurang setengah setiap langkah.
+Kompleksitas bubble sort pada kasus terburuk adalah {O(n²)|O(n)|O(log n)|O(1)}. ~ Ada perulangan di dalam perulangan. ~ Dua perulangan bersarang menghasilkan n × n langkah.
+Tipe data Python yang menyimpan pasangan kunci dan nilai disebut {dictionary|list|string|integer}. ~ Seperti kamus. ~ Dictionary menyimpan pasangan key dan value.
+[index_start] $ Program ini harus mencetak nilai ujian kedua: 85. ~ nilai = [70, 85, 90]||{print(nilai[1])|print(nilai[2])|print(nilai[0])|print(nilai[85])} ~ Nilai kedua ada pada indeks berapa? ~ Indeks 1 adalah elemen kedua.
+$ Fungsi faktorial ini harus menghasilkan 120 untuk n = 5. ~ def fakt(n):||    {if n == 1: return 1|if n == 1: return 0|if n == 2: return 1|if n == 1: return 5}||    return n * fakt(n - 1)||print(fakt(5)) ~ Faktorial 1 sama dengan 1. ~ Kasus dasar: fakt(1) = 1.
+$ Fungsi rekursif ini harus menghasilkan 15 (1 + 2 + 3 + 4 + 5). ~ def jumlah(n):||    if n == 0: return 0||    {return n + jumlah(n - 1)|return n + jumlah(n - 2)|return n * jumlah(n - 1)|return jumlah(n - 1)}||print(jumlah(5)) ~ Tambahkan n dengan jumlah sampai n - 1. ~ jumlah(5) = 5 + jumlah(4).
+$ Program greedy ini harus mencetak jumlah lembar uang untuk 80: 4 (50, 20, 5, 5). ~ uang = [50, 20, 5]||sisa = 80||lembar = 0||for u in uang:||    {lembar += sisa // u|lembar += sisa % u|lembar += u|lembar = sisa // u}||    sisa = sisa % u||print(lembar) ~ Hitung banyaknya lembar dengan pembagian bulat. ~ // menghasilkan banyaknya lembar.
+$ Program ini harus mencetak stok apel: 12. ~ kunci = ["apel", "jeruk"]||jumlah = [12, 8]||stok = dict(zip(kunci, jumlah))||{print(stok["apel"])|print(stok[0])|print(stok["jeruk"])|print(stok[12])} ~ Dictionary dipanggil dengan kuncinya. ~ stok["apel"] mengambil nilai 12.
+$ Program ini harus mencetak nilai tertinggi: 95. ~ nilai = [80, 95, 60]||tinggi = nilai[0]||for n in nilai:||    {if n > tinggi: tinggi = n|if n < tinggi: tinggi = n|if n == tinggi: tinggi = n|if n > tinggi: n = tinggi}||print(tinggi) ~ Ganti jika menemukan yang lebih besar. ~ n > tinggi membuat tinggi menjadi nilai yang lebih besar.
+Baca catatan tentang greedy. || Koin tersedia: 1, 3, dan 4. || Untuk 6, greedy memilih 4, 1, 1, yaitu tiga koin. || Pilihan terbaik sebenarnya {3 dan 3|4 dan 2|1 enam kali|4 dan 1}. ~ Cari yang hanya memakai dua koin. ~ 3 + 3 = 6 hanya memakai dua koin, jadi greedy tidak selalu optimal.
+Baca catatan tentang merge sort. || Data dibagi dua sampai tersisa satu elemen. || Bagian-bagian itu lalu {digabung sambil diurutkan|dihapus|dibalik|dicetak}. || Kompleksitasnya O(n log n). ~ "Merge" berarti menggabungkan. ~ Merge sort menggabungkan bagian yang sudah terurut.
+Jika n = 10, algoritma O(n²) melakukan sekitar {100 langkah|20 langkah|10 langkah|1.000 langkah}. ~ 10 kali 10. ~ n² = 10 × 10 = 100.
+@ Urutkan langkah divide and conquer. ~ Membagi masalah menjadi bagian kecil >> Menyelesaikan setiap bagian >> Menggabungkan hasilnya ~ Dibagi lebih dulu. ~ Divide, conquer, combine.
+@ Urutkan jejak pemanggilan fakt(3). ~ fakt(3) memanggil fakt(2) >> fakt(2) memanggil fakt(1) >> fakt(1) mengembalikan 1 >> fakt(2) mengembalikan 2 >> fakt(3) mengembalikan 6 ~ Pemanggilan turun dulu, baru hasilnya naik. ~ Panggil sampai kasus dasar, lalu kembali ke atas.
+# ch-informatika-11-3
+Menilai kebenaran informasi dengan bukti disebut berpikir {kritis|pasif|imajinatif|otomatis}. ~ Tidak langsung percaya. ~ Berpikir kritis memeriksa bukti.
+Kecenderungan mencari informasi yang mendukung pendapat sendiri disebut {bias konfirmasi|bias sampel|jejak digital|enkripsi}. ~ Confirmation bias. ~ Bias konfirmasi membuat kita mengabaikan bukti lain.
+Argumen yang menyerang pribadi, bukan isi pendapat, disebut {ad hominem|deduksi|induksi|hipotesis}. ~ Bahasa Latin: kepada orangnya. ~ Ad hominem menyerang orangnya.
+Kesimpulan yang diambil dari terlalu sedikit contoh disebut {generalisasi terburu-buru|analogi|definisi|deduksi}. ~ Belum cukup bukti. ~ Generalisasi butuh data yang cukup.
+Data pribadi menurut UU PDP contohnya {nomor KTP|nama kota|judul lagu|harga beras}. ~ Bisa mengenali seseorang. ~ Nomor KTP mengidentifikasi seseorang.
+Informasi yang salah tetapi disebarkan tanpa niat jahat disebut {misinformasi|disinformasi|propaganda|satire}. ~ Penyebarnya tidak tahu bahwa itu salah. ~ Misinformasi tidak disengaja.
+Informasi salah yang sengaja disebarkan untuk menipu disebut {disinformasi|misinformasi|dokumentasi|resensi}. ~ Ada niat jahat. ~ Disinformasi sengaja menyesatkan.
+Pekerjaan yang paling mudah diotomatisasi adalah pekerjaan yang {berulang dan berpola|membutuhkan empati|membutuhkan seni|sangat tidak terduga}. ~ Komputer pandai mengikuti pola. ~ Pekerjaan berpola mudah dikerjakan mesin.
+Dampak positif platform belajar daring adalah {belajar bisa dari mana saja|mata lelah|kecanduan|kesenjangan akses}. ~ Mana yang menguntungkan? ~ Belajar daring fleksibel.
+Prinsip AI yang adil berarti {tidak membedakan kelompok tertentu|selalu mendukung perusahaan|merahasiakan cara kerja|menyimpan data selamanya}. ~ Sama untuk semua orang. ~ AI yang adil tidak merugikan kelompok tertentu.
+AI pemilih pelamar kerja lebih sering memilih laki-laki karena data latihnya. ~ Masalah itu disebut {bias algoritma|kesalahan jaringan|bug tampilan|spam}. ~ Data latihnya tidak seimbang. ~ Bias pada data menghasilkan bias pada keputusan.
+Sebuah artikel menulis "Semua ahli setuju" tanpa menyebut nama ahlinya. ~ Yang harus dilakukan pembaca adalah {mencari sumber yang jelas|langsung percaya|membagikannya|menghapus artikel}. ~ Siapa ahlinya? ~ Klaim tanpa sumber perlu diperiksa.
+Seorang teman berkata, "Dia miskin, jadi pendapatnya salah." ~ Kesalahan berpikirnya adalah {ad hominem|deduksi|statistik|induksi yang benar}. ~ Yang diserang orangnya. ~ Keadaan orang tidak menentukan benar salahnya pendapat.
+Baca catatan tentang korelasi. || Jumlah penjual es dan jumlah orang tenggelam sama-sama naik. || Artinya, penjual es {tidak pasti menyebabkan orang tenggelam|pasti menyebabkan orang tenggelam|menolong orang tenggelam|harus dilarang}. || Penyebabnya bisa cuaca panas. ~ Ada faktor lain. ~ Korelasi bukan sebab-akibat.
+Baca catatan tentang privasi. || Aplikasi cuaca meminta akses mikrofon. || Izin itu sebaiknya {ditolak|diterima|dibagikan|diabaikan lalu diterima}. || Aplikasi cuaca tidak membutuhkan suara. ~ Apakah mikrofon perlu untuk cuaca? ~ Izin yang tidak sesuai fungsi sebaiknya ditolak.
+Teknologi yang memudahkan orang difabel, seperti teks otomatis pada video, disebut teknologi {asistif|militer|hiburan|industri}. ~ Membantu penggunanya. ~ Teknologi asistif meningkatkan akses.
+Kampanye digital yang menargetkan pemilih berdasarkan data pribadi menimbulkan masalah {privasi dan etika|kecepatan internet|resolusi layar|ukuran font}. ~ Data dipakai tanpa izin. ~ Penggunaan data pribadi perlu izin dan aturan.
+Membandingkan dua artikel dengan kesimpulan berbeda melatih kemampuan {evaluasi|menyalin|menghafal|mengetik}. ~ Menilai mana yang lebih kuat. ~ Evaluasi menilai bukti dari setiap artikel.
+@ Urutkan langkah menilai sebuah klaim. ~ Menulis klaim dengan jelas >> Mencari bukti yang mendukung dan menentang >> Memeriksa kualitas sumber >> Mempertimbangkan penjelasan lain >> Menarik kesimpulan sementara ~ Klaim ditulis dulu. ~ Klaim, bukti, sumber, penjelasan lain, kesimpulan.
+@ Urutkan langkah menilai dampak sebuah teknologi. ~ Mengenali siapa yang memakai >> Mencatat manfaatnya >> Mencatat risikonya >> Mencari cara mengurangi risiko >> Menyusun rekomendasi ~ Pengguna dikenali dulu. ~ Pengguna, manfaat, risiko, solusi, rekomendasi.
+# ch-informatika-11-4
+Topologi jaringan yang setiap perangkatnya terhubung langsung ke semua perangkat lain disebut {mesh|bus|star|ring}. ~ Seperti jala. ~ Mesh menghubungkan semua perangkat.
+Topologi yang memakai satu kabel utama disebut {bus|star|mesh|tree}. ~ Semua perangkat menempel di satu jalur. ~ Bus memakai satu kabel utama (backbone).
+Kelebihan topologi star adalah {satu kabel putus tidak mematikan semua|tidak butuh switch|paling sedikit kabel|tidak pernah rusak}. ~ Setiap komputer punya kabel sendiri. ~ Kalau satu kabel putus, komputer lain tetap berjalan.
+Kelemahan topologi star adalah {semua mati jika switch rusak|kabelnya tidak bisa diganti|tidak bisa ditambah komputer|sinyalnya cahaya}. ~ Semua bergantung pada pusat. ~ Switch menjadi titik pusat.
+Subnet mask 255.255.255.0 memungkinkan sebanyak {254 host|256 host|255 host|128 host}. ~ 256 dikurangi alamat jaringan dan broadcast. ~ 256 - 2 = 254 host.
+Alamat IPv6 terdiri dari {128 bit|32 bit|64 bit|16 bit}. ~ Lebih panjang daripada IPv4 yang 32 bit. ~ IPv6 panjangnya 128 bit.
+Alamat IPv4 terdiri dari {32 bit|128 bit|16 bit|8 bit}. ~ Empat angka, masing-masing 8 bit. ~ 4 × 8 = 32 bit.
+Protokol yang mengamankan halaman web dengan TLS adalah {HTTPS|HTTP|FTP|SMTP}. ~ Huruf s di akhir. ~ HTTPS memakai TLS.
+Port standar untuk HTTPS adalah {443|80|21|25}. ~ HTTP memakai 80. ~ HTTPS memakai port 443.
+Port standar untuk HTTP adalah {80|443|22|53}. ~ Bukan 443. ~ HTTP memakai port 80.
+Sistem kunci publik memakai {sepasang kunci berbeda|satu kunci yang sama|tanpa kunci|kunci dari kertas}. ~ Kunci publik dan kunci privat. ~ Kriptografi asimetris memakai dua kunci.
+Alamat jaringan dari 192.168.10.25 dengan mask 255.255.255.0 adalah {192.168.10.0|192.168.10.25|192.168.0.0|192.168.10.255}. ~ Bagian terakhir diganti 0. ~ Mask /24 membuat bagian host menjadi 0.
+Alamat broadcast jaringan 192.168.5.0/24 adalah {192.168.5.255|192.168.5.0|192.168.5.1|192.168.255.255}. ~ Alamat terakhir. ~ Broadcast /24 berakhir dengan 255.
+Sebuah kantor memiliki 5 lantai dan ingin jaringan yang mudah diperbaiki. ~ Topologi yang paling cocok adalah {star di setiap lantai|bus untuk seluruh gedung|satu kabel panjang|tanpa jaringan}. ~ Kerusakan harus mudah dicari. ~ Star memudahkan pencarian kerusakan.
+Komputer A dengan IP 192.168.1.10/24 ingin berhubungan langsung dengan komputer B. ~ IP komputer B yang satu jaringan adalah {192.168.1.20|192.168.2.20|10.0.0.20|172.16.1.20}. ~ Tiga bagian pertama harus sama. ~ /24 berarti tiga bagian pertama sama.
+Baca catatan tentang NAT. || Banyak perangkat di rumah memakai satu IP publik. || Router mengubah alamat privat menjadi publik dengan {NAT|DNS|DHCP|FTP}. || Dengan begitu, alamat publik bisa dihemat. ~ Network Address Translation. ~ NAT menerjemahkan alamat.
+Baca catatan tentang sertifikat digital. || Sertifikat menunjukkan bahwa situs itu {asli|gratis|cepat|terkenal}. || Browser memeriksanya sebelum membuka situs. || Peringatan muncul jika sertifikatnya bermasalah. ~ Memastikan pemiliknya benar. ~ Sertifikat membuktikan identitas situs.
+Server cache di dekat pengguna (CDN) berguna untuk {mempercepat pembukaan situs|menambah virus|mematikan server utama|mengganti domain}. ~ Datanya dekat dengan pengguna. ~ CDN mengurangi jarak tempuh data.
+@ Urutkan langkah komputer mencari alamat situs. ~ Memeriksa cache lokal >> Bertanya ke server DNS >> Menerima alamat IP >> Membuka koneksi ke server ~ Cek cache lebih dulu. ~ Cache, DNS, IP, lalu koneksi.
+@ Urutkan langkah memecahkan masalah jaringan. ~ Memeriksa kabel atau Wi-Fi >> Memeriksa alamat IP komputer >> Mengirim ping ke router >> Mengirim ping ke internet >> Memeriksa DNS ~ Mulai dari yang paling dekat. ~ Fisik, IP, router, internet, lalu DNS.
+# ch-informatika-11-5
+Bahasa pemrograman yang direkomendasikan untuk aplikasi Android adalah {Kotlin|HTML|SQL|CSS}. ~ Pengganti utama Java di Android. ~ Kotlin adalah bahasa utama Android.
+Library untuk menjalankan model AI di ponsel adalah {TensorFlow Lite|Bootstrap|jQuery|Photoshop}. ~ Versi ringan TensorFlow. ~ TensorFlow Lite menjalankan model di perangkat.
+Alat untuk membuat model AI sederhana tanpa kode adalah {Teachable Machine|Notepad|Kalkulator|Paint}. ~ Dibuat oleh Google, melatih dengan contoh. ~ Teachable Machine melatih model lewat contoh gambar.
+Data yang dipakai untuk mengajari model disebut data {latih|uji|sampah|log}. ~ Training data. ~ Data latih dipakai saat pelatihan.
+Data yang dipakai untuk menilai model setelah dilatih disebut data {uji|latih|mentah|log}. ~ Test data. ~ Data uji belum pernah dilihat model.
+Model yang hafal data latih tetapi buruk pada data baru mengalami {overfitting|underfitting|debugging|caching}. ~ Terlalu cocok dengan data latih. ~ Overfitting berarti model terlalu hafal.
+Persentase jawaban benar dari model disebut {akurasi|resolusi|bandwidth|latensi}. ~ Benar dibagi total. ~ Akurasi menunjukkan ketepatan model.
+Model mengenali 45 dari 50 gambar dengan benar. Akurasinya {90%|45%|50%|95%}. ~ 45 dibagi 50. ~ 45 : 50 = 90%.
+Label pada data latih menunjukkan {jawaban yang benar|nama file|tanggal foto|ukuran gambar}. ~ Model belajar dari jawaban itu. ~ Label memberi tahu kategori data.
+Model yang membedakan gambar kucing dan anjing melakukan {klasifikasi|regresi|kompresi|enkripsi}. ~ Memilih kategori. ~ Klasifikasi memilih kelas.
+Memprediksi harga rumah dalam rupiah termasuk {regresi|klasifikasi|kompresi|deteksi wajah}. ~ Hasilnya berupa angka. ~ Regresi memprediksi angka.
+Activity dalam aplikasi Android adalah {satu layar yang bisa dilihat pengguna|file gambar|sensor|baterai}. ~ Seperti halaman. ~ Activity mewakili satu layar.
+Aplikasi pengenal tanaman hanya dilatih dengan foto daun mangga. ~ Jika diberi foto daun pisang, model akan {salah mengenali|selalu benar|berhenti selamanya|menjadi lebih cepat}. ~ Model belum pernah melihat pisang. ~ Data latih harus beragam.
+Aplikasi mengirim foto ke server AI, tetapi internetnya lambat. ~ Solusi yang tepat adalah {menjalankan model di ponsel|memperbesar foto|menghapus aplikasi|memakai dua kamera}. ~ Tidak perlu mengirim data. ~ Model di perangkat tidak membutuhkan internet.
+Baca catatan tentang izin kamera. || Aplikasi harus meminta izin sebelum memakai kamera. || Jika ditolak, aplikasi sebaiknya {menjelaskan alasannya dan tetap berjalan|menutup paksa|mencuri foto|memblokir ponsel}. || Pengguna berhak menolak. ~ Hargai pilihan pengguna. ~ Aplikasi yang baik tidak memaksa.
+Baca catatan tentang kunci API. || Kunci API layanan AI sebaiknya disimpan {di server|di layar aplikasi|di komentar publik|di nama file}. || Kunci yang bocor bisa dipakai orang lain. ~ Tempat yang tidak bisa dilihat pengguna. ~ Kunci di server aman dari pengguna.
+$ Fungsi ini harus menghasilkan akurasi 80.0 persen. ~ benar = 40||total = 50||{akurasi = benar / total * 100|akurasi = total / benar * 100|akurasi = benar - total|akurasi = benar + total}||print(akurasi) ~ Benar dibagi total, lalu dikali 100. ~ 40 : 50 × 100 = 80.
+$ Program ini harus mencetak Kucing karena nilainya tertinggi. ~ label = ["Kucing", "Anjing"]||nilai = [0.9, 0.1]||{print(label[nilai.index(max(nilai))])|print(label[nilai.index(min(nilai))])|print(label[1])|print(nilai[0])} ~ Cari indeks nilai terbesar. ~ index(max(nilai)) memberi posisi nilai terbesar.
+@ Urutkan langkah membuat model pengenal gambar. ~ Mengumpulkan gambar >> Memberi label >> Membagi data latih dan uji >> Melatih model >> Menguji akurasinya >> Memasang di aplikasi ~ Gambar diberi label sebelum dilatih. ~ Kumpulkan, label, bagi, latih, uji, pasang.
+@ Urutkan alur aplikasi pengenal bunga. ~ Pengguna memotret bunga >> Aplikasi menyiapkan ukuran gambar >> Model memprediksi nama bunga >> Aplikasi menampilkan hasilnya ~ Mulai dari kamera. ~ Potret, siapkan, prediksi, tampilkan.
+# ch-informatika-11-6
+Library Python untuk mengolah tabel data adalah {pandas|pygame|flask|turtle}. ~ Namanya seperti hewan. ~ pandas mengolah data dalam DataFrame.
+Library Python untuk membuat grafik adalah {matplotlib|pandas|requests|random}. ~ Ada kata "plot". ~ matplotlib membuat grafik.
+Struktur data tabel dalam pandas disebut {DataFrame|List|String|Tuple}. ~ Data dalam bingkai. ~ DataFrame punya baris dan kolom.
+Nilai kosong dalam Python ditulis {None|0|100|False}. ~ Artinya "tidak ada". ~ None berarti tidak ada nilainya, berbeda dari 0.
+Simpangan baku (standar deviasi) menunjukkan {seberapa menyebar data|nilai tertinggi|banyaknya data|nilai tengah}. ~ Jauh atau dekat dari rata-rata. ~ Semakin besar simpangan baku, data semakin menyebar.
+Data yang membandingkan dua kelompok sebaiknya menggunakan {diagram batang berkelompok|foto|peta|teks panjang}. ~ Dua batang berdampingan. ~ Diagram batang berkelompok memudahkan perbandingan.
+Memilih baris dengan syarat tertentu disebut {penyaringan data|pencetakan|pengiriman|enkripsi}. ~ Istilahnya filtering. ~ Filtering memilih data yang sesuai.
+Menghitung rata-rata nilai setiap kelas menggunakan operasi {groupby|print|import|delete}. ~ Dikelompokkan dulu. ~ groupby mengelompokkan data.
+Kesimpulan proyek data harus sesuai dengan {data yang dianalisis|harapan tim|keinginan guru|tren media sosial}. ~ Apa kata datanya? ~ Kesimpulan berasal dari bukti data.
+Data jumlah pengunjung setiap bulan disebut data {deret waktu|kategori|acak|peta}. ~ Time series. ~ Deret waktu dicatat menurut waktu.
+$ Program ini harus mencetak rata-rata tanpa nilai kosong: 80.0. ~ data = [70, None, 90]||{bersih = [x for x in data if x is not None]|bersih = data|bersih = [x for x in data if x is None]|bersih = [0 if x is None else x for x in data]}||print(sum(bersih) / len(bersih)) ~ Buang nilai None lebih dulu. ~ 70 + 90 = 160, dibagi 2 = 80.
+$ Program ini harus mencetak selisih suhu tertinggi dan terendah: 9. ~ suhu = [27, 33, 24, 30]||{print(max(suhu) - min(suhu))|print(max(suhu) + min(suhu))|print(min(suhu) - max(suhu))|print(suhu[0] - suhu[1])} ~ Terbesar dikurangi terkecil. ~ 33 - 24 = 9.
+$ Program ini harus mencetak penjualan hari kedua dalam persen dari total: 40.0. ~ jual = [30, 40, 30]||total = sum(jual)||{persen = jual[1] / total * 100|persen = jual[2] / total * 100|persen = total / jual[1]|persen = jual[1] * total}||print(persen) ~ Hari kedua memakai indeks 1. ~ 40 : 100 × 100 = 40.
+Baca catatan tentang pembersihan data. || Kolom kota berisi "Jakarta", "jakarta", dan "JAKARTA". || Ketiganya sebaiknya {disamakan penulisannya|dianggap tiga kota|dihapus|diganti angka acak}. || Dengan begitu, jumlahnya benar. ~ Kota yang sama. ~ Penulisan yang seragam membuat hitungan benar.
+Baca catatan tentang visualisasi. || Grafik garis menunjukkan penjualan 12 bulan. || Penjualan paling tinggi terjadi di Desember. || Penyebab yang mungkin adalah {liburan akhir tahun|musim ujian|kabel putus|libur panen}. ~ Apa yang terjadi di akhir tahun? ~ Banyak orang berbelanja saat liburan akhir tahun.
+Rata-rata 5 data adalah 10. Jika ditambah data 40, rata-ratanya menjadi {15|10|25|20}. ~ Jumlah awal 5 × 10. ~ (50 + 40) : 6 = 15.
+Data yang sangat besar, cepat, dan beragam disebut {big data|metadata|cookie|cache}. ~ Volume, velocity, variety. ~ Big data sangat besar dan beragam.
+Data tentang data, seperti tanggal foto dibuat, disebut {metadata|big data|database|spreadsheet}. ~ Keterangan tentang berkas. ~ Metadata menjelaskan suatu data.
+@ Urutkan alur kerja proyek data dengan Python. ~ Memuat berkas CSV >> Memeriksa data kosong >> Membersihkan data >> Menghitung ringkasan >> Membuat grafik >> Menulis laporan ~ Data dimuat dulu. ~ Muat, periksa, bersihkan, hitung, grafik, laporkan.
+@ Urutkan langkah menyusun laporan data. ~ Menulis pertanyaan penelitian >> Menjelaskan sumber data >> Menampilkan hasil dan grafik >> Menjelaskan arti hasilnya >> Menulis kesimpulan dan saran ~ Kesimpulan ditulis paling akhir. ~ Pertanyaan, sumber, hasil, arti, kesimpulan.
+# ch-informatika-12-1
+Kemampuan mesin untuk belajar dari data tanpa diprogram langkah demi langkah disebut {machine learning|spreadsheet|kompilasi|debugging}. ~ Pembelajaran mesin. ~ Machine learning menemukan pola dari data.
+Teknologi yang mencatat transaksi dalam blok yang saling terhubung disebut {blockchain|spreadsheet|firewall|cookie}. ~ Rantai blok. ~ Blockchain dipakai mata uang kripto.
+Komputer yang memproses data dekat dengan sumbernya disebut {edge computing|kuantum|mainframe|kalkulator}. ~ Di "tepi" jaringan. ~ Edge computing mengurangi waktu tunggu.
+Teknologi yang menampilkan benda digital di dunia nyata lewat kamera disebut {augmented reality|virtual reality|blockchain|machine learning}. ~ Contohnya Pokemon Go. ~ AR menambahkan benda digital ke dunia nyata.
+Teknologi yang membawa pengguna ke dunia digital sepenuhnya disebut {virtual reality|augmented reality|cloud computing|big data}. ~ Memakai kacamata khusus. ~ VR menciptakan dunia digital.
+Pekerjaan yang diperkirakan makin dibutuhkan di masa depan adalah {ahli keamanan siber|operator mesin tik|penjual kaset|petugas telegram}. ~ Ancaman digital makin banyak. ~ Keamanan siber makin penting.
+Belajar terus sepanjang hidup diperlukan karena {teknologi terus berubah|ijazah bisa hilang|sekolah ditutup|komputer mahal}. ~ Apa yang dipelajari sekarang bisa berubah. ~ Teknologi baru membutuhkan keterampilan baru.
+Prinsip AI yang bisa menjelaskan alasan keputusannya disebut {explainable AI|deep fake|spam|cookie}. ~ Bisa dijelaskan. ~ Explainable AI menjelaskan alasan keputusan.
+Dampak mobil tanpa sopir adalah {berkurangnya kecelakaan akibat mengantuk|hilangnya semua jalan|kemacetan selamanya|bensin gratis}. ~ Mesin tidak mengantuk. ~ Mobil otonom tidak lelah seperti manusia.
+Energi yang dipakai pusat data besar membutuhkan {listrik dalam jumlah besar|air hujan saja|baterai AA|tenaga manusia}. ~ Ribuan server menyala terus. ~ Pusat data memakai banyak listrik.
+Sebuah rumah sakit memakai AI untuk membaca hasil rontgen. ~ Keputusan akhir tentang pengobatan harus dibuat oleh {dokter|AI sendiri|petugas parkir|pasien sendirian}. ~ Siapa yang bertanggung jawab? ~ Dokter bertanggung jawab atas keputusan medis.
+Seorang siswa ingin bekerja di bidang teknologi, tetapi tidak suka menulis kode. ~ Pilihan yang masih cocok adalah {desainer UI/UX|kernel developer|penulis compiler|programmer mikrokontroler}. ~ Pekerjaan yang merancang tampilan. ~ Bidang teknologi tidak selalu menulis kode.
+Baca catatan tentang masa depan pekerjaan. || Sebagian pekerjaan hilang karena otomatisasi. || Namun, pekerjaan baru juga {muncul|dilarang|disembunyikan|berhenti}. || Karena itu, kita perlu terus belajar. ~ Setiap teknologi membawa pekerjaan baru. ~ Teknologi menciptakan pekerjaan baru.
+Baca catatan tentang komputer kuantum. || Komputer kuantum memakai {qubit|transistor saja|kertas|keyboard}. || Komputer itu cocok untuk masalah tertentu yang sangat rumit. || Komputer biasa tetap dipakai sehari-hari. ~ Satuan kuantum. ~ Qubit bisa berada dalam beberapa keadaan sekaligus.
+Teknologi hijau (green computing) bertujuan {mengurangi dampak komputer terhadap lingkungan|mengecat komputer hijau|menambah limbah|mempercepat gim}. ~ Hemat energi. ~ Green computing menghemat energi dan mengurangi limbah.
+Aplikasi layanan publik seperti pembuatan paspor daring disebut {e-government|e-commerce|e-sport|e-wallet}. ~ Layanan pemerintah. ~ E-government menyediakan layanan pemerintah secara daring.
+Etika dalam pengembangan AI mencakup keadilan, transparansi, dan {tanggung jawab|kecepatan saja|harga murah|popularitas}. ~ Siapa yang menanggung akibatnya? ~ Pengembang bertanggung jawab atas AI yang dibuat.
+Startup teknologi adalah {perusahaan rintisan berbasis teknologi|toko kelontong lama|kantor pos|pabrik tahu}. ~ Baru didirikan dan berkembang cepat. ~ Startup adalah perusahaan rintisan.
+@ Urutkan perkembangan pemakaian komputer. ~ Komputer besar milik lembaga >> Komputer pribadi di rumah >> Internet untuk umum >> Ponsel pintar >> Asisten AI ~ Mulai dari komputer yang sangat besar. ~ Mainframe, PC, internet, ponsel, lalu AI.
+@ Urutkan langkah menyiapkan karier teknologi. ~ Mengenali minat >> Mempelajari dasar pemrograman >> Membuat proyek kecil >> Menyusun portofolio >> Mencari magang ~ Minat dikenali lebih dulu. ~ Minat, dasar, proyek, portofolio, magang.
+# ch-informatika-12-2
+Arsitektur komputer yang menyimpan program dan data di memori yang sama disebut arsitektur {von Neumann|Harvard murni|Enigma|Babbage}. ~ Dirumuskan ilmuwan Hungaria-Amerika. ~ Arsitektur von Neumann memakai satu memori untuk program dan data.
+Tempat penyimpanan sangat kecil dan cepat di dalam CPU disebut {register|SSD|hard disk|flash disk}. ~ Dipakai saat menghitung. ~ Register menyimpan data yang sedang diproses.
+CPU dengan 8 inti bisa {mengerjakan beberapa tugas bersamaan|menyimpan 8 foto|menyala 8 jam|menampilkan 8 warna}. ~ Setiap inti bekerja sendiri. ~ Inti banyak memungkinkan pengolahan paralel.
+GPU dirancang untuk {perhitungan paralel seperti grafis|menyimpan dokumen|mendinginkan ruangan|mengetik}. ~ Dipakai untuk gim dan AI. ~ GPU mengerjakan banyak perhitungan sekaligus.
+Teknik memakai sebagian SSD sebagai RAM tambahan disebut {memori virtual|memori cache|memori ROM|register}. ~ Virtual memory. ~ Memori virtual membantu saat RAM penuh.
+Memori yang isinya tetap dan dipakai untuk menyalakan komputer disebut {ROM|RAM|cache|register}. ~ Read-only memory. ~ ROM menyimpan firmware.
+Ekspresi NOT (A OR B) bernilai 1 hanya jika {A dan B sama-sama 0|A dan B sama-sama 1|A bernilai 1|B bernilai 1}. ~ OR harus bernilai 0. ~ A OR B = 0 hanya jika keduanya 0.
+Menurut hukum De Morgan, NOT (A AND B) sama dengan {(NOT A) OR (NOT B)|(NOT A) AND (NOT B)|A OR B|A AND B}. ~ AND berubah menjadi OR. ~ De Morgan menukar AND dan OR sambil membalik setiap masukan.
+Penjadwalan CPU yang memberi waktu sama secara bergiliran disebut {round robin|first come first served|prioritas|acak}. ~ Bergiliran. ~ Round robin memberi jatah waktu bergiliran.
+Rangkaian yang bisa mengingat satu bit disebut {flip-flop|kabel|resistor|speaker}. ~ Dasar memori. ~ Flip-flop menyimpan satu bit.
+Penjumlahan biner 1010 + 0110 menghasilkan {10000|1110|10010|11000}. ~ 10 + 6. ~ 10 + 6 = 16 = 10000 biner.
+Bilangan biner 11111111 sama dengan {255|256|128|8}. ~ 256 dikurangi 1. ~ 8 bit bernilai 1 semua = 255.
+Bilangan heksadesimal C8 sama dengan {200|208|128|192}. ~ 12 × 16 + 8. ~ 192 + 8 = 200.
+Jika A = 1 dan B = 0, nilai A AND NOT B adalah {1|0|10|2}. ~ NOT 0 = 1. ~ 1 AND 1 = 1.
+Laptop memiliki RAM 8 GB, tetapi pengguna membuka banyak aplikasi berat. ~ Sistem akan memakai {memori virtual|printer|speaker|kipas}. ~ RAM tidak cukup. ~ Sebagian data dipindahkan ke SSD sebagai memori virtual.
+Tiga proses datang bersamaan dengan durasi 6, 2, dan 4 detik. ~ Jika yang terpendek didahulukan, urutannya adalah {2, 4, 6|6, 4, 2|6, 2, 4|4, 2, 6}. ~ Shortest job first. ~ Yang terpendek (2) didahulukan, lalu 4, lalu 6.
+Baca catatan tentang pipeline. || CPU mengerjakan beberapa instruksi dalam tahap berbeda sekaligus. || Cara itu membuat CPU {lebih cepat|lebih lambat|tidak bisa menghitung|kehilangan data}. ~ Seperti jalur perakitan pabrik. ~ Pipeline meningkatkan jumlah instruksi per detik.
+Baca catatan tentang clock speed. || Prosesor 3 GHz menjalankan sekitar {3 miliar siklus per detik|3 juta siklus per detik|3 ribu siklus per detik|300 siklus per detik}. || Setiap siklus mengerjakan sebagian instruksi. ~ Giga berarti miliar. ~ 3 GHz = 3.000.000.000 siklus per detik.
+@ Urutkan eksekusi instruksi pada arsitektur von Neumann. ~ Ambil instruksi dari memori >> Terjemahkan instruksi >> Ambil data yang dibutuhkan >> Jalankan instruksi >> Simpan hasilnya ~ Instruksi diambil lebih dulu. ~ Fetch, decode, ambil data, execute, store.
+@ Urutkan hierarki memori dari yang terkecil kapasitasnya. ~ Register >> Cache >> RAM >> SSD ~ Yang paling cepat biasanya paling kecil. ~ Register paling kecil, SSD paling besar.
+# ch-informatika-12-3
+Class dalam pemrograman berorientasi objek adalah {cetakan untuk membuat objek|variabel biasa|perulangan|komentar}. ~ Seperti cetakan kue. ~ Class menjelaskan bentuk objek.
+Fungsi yang ada di dalam class disebut {metode|atribut|variabel global|modul}. ~ Method. ~ Metode adalah perilaku objek.
+Data yang dimiliki objek disebut {atribut|metode|perulangan|galat}. ~ Contohnya nama dan umur. ~ Atribut adalah data objek.
+Kemampuan class baru mewarisi class lama disebut {pewarisan (inheritance)|enkapsulasi|kompilasi|iterasi}. ~ Seperti anak mewarisi orang tua. ~ Inheritance mewarisi atribut dan metode.
+Struktur data yang menghubungkan simpul dengan garis disebut {graf|stack|queue|string}. ~ Contohnya peta kota. ~ Graf terdiri dari simpul dan sisi.
+Penelusuran graf yang mengunjungi tetangga terdekat lebih dulu disebut {BFS|DFS|sorting|hashing}. ~ Breadth-first search. ~ BFS menelusuri per tingkat.
+Penelusuran graf yang masuk sedalam mungkin lebih dulu disebut {DFS|BFS|bubble sort|binary search}. ~ Depth-first search. ~ DFS menelusuri satu cabang sampai habis.
+Algoritma yang mencari jalur terpendek pada graf berbobot adalah {Dijkstra|bubble sort|Caesar|round robin}. ~ Nama ilmuwan Belanda. ~ Algoritma Dijkstra mencari jalur terpendek.
+Fungsi rekursif harus memiliki {kasus dasar (base case)|perulangan tak hingga|variabel global|dua return}. ~ Supaya berhenti. ~ Tanpa kasus dasar, rekursi tidak berhenti.
+[index_start] $ Program ini harus mencetak nama siswa kedua: Sari. ~ siswa = ["Adi", "Sari", "Tono"]||{print(siswa[1])|print(siswa[2])|print(siswa[0])|print(siswa["Sari"])} ~ Hitung mulai dari 0. ~ Indeks 1 adalah siswa kedua.
+[loop_range] $ Program ini harus mencetak 1, 4, 9, 16. ~ {for i in range(1, 5):|for i in range(1, 4):|for i in range(4):|for i in range(0, 5):}||    print(i ** 2) ~ i harus 1 sampai 4. ~ range(1, 5) menghasilkan 1, 2, 3, 4.
+$ Fungsi Fibonacci ini harus menghasilkan 8 untuk n = 6. ~ def fib(n):||    if n <= 2: return 1||    {return fib(n - 1) + fib(n - 2)|return fib(n - 1) + 1|return fib(n - 1) * fib(n - 2)|return n + fib(n - 1)}||print(fib(6)) ~ Jumlah dua suku sebelumnya. ~ fib(6) = fib(5) + fib(4) = 5 + 3 = 8.
+$ Program class ini harus mencetak Guk. ~ class Hewan:||    {def suara(self): return "Guk"|def suara(): return "Guk"|def suara(self): return Guk|def bunyi(self): return "Guk"}||h = Hewan()||print(h.suara()) ~ Metode membutuhkan self. ~ Metode di dalam class diawali parameter self.
+$ Program ini harus mencetak jumlah kata: 4. ~ kalimat = "Aku suka belajar coding"||{print(len(kalimat.split()))|print(len(kalimat))|print(kalimat.split())|print(kalimat.count("a"))} ~ Pecah kalimat menjadi kata dulu. ~ split() memecah kalimat menjadi 4 kata.
+$ Program ini harus mencetak kata terbalik: ukub. ~ kata = "buku"||{print(kata[::-1])|print(kata[1:])|print(kata.upper())|print(kata[0])} ~ Langkah negatif membaca dari belakang. ~ [::-1] membalik urutan huruf.
+Baca catatan tentang BFS. || Dari A, tetangganya B dan C. || Tetangga B adalah D. || BFS mengunjungi A, B, C, lalu {D|B|A|C}. ~ Semua tetangga A dikunjungi dulu. ~ Setelah B dan C, tingkat berikutnya adalah D.
+Kompleksitas mencari kunci dalam dictionary Python rata-rata adalah {O(1)|O(n)|O(n²)|O(log n)}. ~ Langsung ke alamatnya. ~ Hash table mencari langsung tanpa memeriksa semua.
+Struktur data yang tidak menyimpan nilai ganda di Python disebut {set|list|string|tuple}. ~ Himpunan. ~ Set hanya menyimpan nilai unik.
+@ Urutkan langkah algoritma Dijkstra. ~ Beri jarak 0 pada titik awal >> Beri jarak tak hingga pada titik lain >> Pilih titik terdekat yang belum dikunjungi >> Perbarui jarak tetangganya >> Ulangi sampai semua dikunjungi ~ Titik awal diberi jarak 0 dulu. ~ Awal 0, lain tak hingga, pilih, perbarui, ulangi.
+@ Urutkan kode agar membuat dan memakai objek. ~ class Kucing: suara = "Meong" >> k = Kucing() >> print(k.suara) ~ Class dibuat sebelum objeknya. ~ Buat class, buat objek, lalu pakai.
+# ch-informatika-12-4
+Model jaringan TCP/IP memiliki {4 lapisan|7 lapisan|3 lapisan|10 lapisan}. ~ Lebih sedikit daripada OSI. ~ Lapisan TCP/IP: akses jaringan, internet, transport, aplikasi.
+Router memilih jalur data memakai {tabel perutean|tabel nilai|kata sandi|kamus}. ~ Routing table. ~ Tabel perutean mencatat jalur ke jaringan lain.
+Jumlah alamat IPv4 yang mungkin adalah sekitar {4,3 miliar|4,3 juta|256|1 triliun}. ~ 2 pangkat 32. ~ 2³² sekitar 4,3 miliar alamat.
+IPv6 dibuat karena {alamat IPv4 hampir habis|IPv4 terlalu lambat|IPv4 dilarang|IPv4 tidak punya angka}. ~ Perangkat makin banyak. ~ Alamat IPv4 tidak cukup.
+Enkripsi yang memakai satu kunci untuk mengunci dan membuka disebut {simetris|asimetris|publik|terbuka}. ~ Kuncinya sama. ~ Enkripsi simetris memakai satu kunci.
+Contoh enkripsi asimetris adalah {RSA|Caesar|AES|kode Morse}. ~ Memakai kunci publik. ~ RSA memakai pasangan kunci publik dan privat.
+Tanda tangan digital membuktikan {pengirim dan keutuhan pesan|ukuran pesan|warna pesan|kecepatan pesan}. ~ Siapa pengirimnya dan apakah pesannya diubah? ~ Tanda tangan digital menjamin keaslian.
+Fungsi yang mengubah data menjadi sidik kecil yang tidak bisa dibalik disebut fungsi {hash|kompresi|cetak|perutean}. ~ Contohnya SHA-256. ~ Hash dipakai menyimpan kata sandi.
+Kata sandi di server sebaiknya disimpan dalam bentuk {hash|teks biasa|gambar|email}. ~ Supaya tidak terbaca jika bocor. ~ Hash tidak bisa dikembalikan ke sandi asli.
+Kapasitas jaringan 100 Mbps bisa mengirim paling banyak {12,5 MB per detik|100 MB per detik|800 MB per detik|10 MB per detik}. ~ Bagi 8. ~ 100 : 8 = 12,5.
+Waktu tunda data dari pengirim ke penerima disebut {latensi|bandwidth|resolusi|kapasitas}. ~ Terasa saat bermain gim daring. ~ Latensi adalah waktu tunda.
+Subnet 192.168.1.0/26 memiliki {62 host|64 host|254 host|30 host}. ~ 32 - 26 = 6 bit host. ~ 2⁶ - 2 = 62 host.
+Sebuah gim daring terasa patah-patah walaupun bandwidth besar. ~ Penyebab yang mungkin adalah {latensi tinggi|layar terlalu terang|baterai penuh|suara keras}. ~ Bukan soal lebar jalur. ~ Latensi tinggi membuat gim tersendat.
+Alya menerima pesan dengan tanda tangan digital yang tidak cocok. ~ Artinya pesan itu {mungkin diubah atau palsu|pasti aman|sangat cepat|terkompresi}. ~ Tanda tangan harus cocok. ~ Tanda tangan yang tidak cocok berarti ada yang berubah.
+Baca catatan tentang perutean. || Jika satu jalur putus, router {memilih jalur lain|menghentikan internet dunia|menghapus data|menunggu selamanya}. || Karena itu, internet tetap berjalan. ~ Internet dirancang tahan gangguan. ~ Router mencari jalur alternatif.
+Baca catatan tentang HTTPS. || Browser dan server menukar kunci dengan enkripsi asimetris. || Data berikutnya dienkripsi dengan kunci {simetris|kertas|publik saja|rumah}. || Cara itu lebih cepat. ~ Kunci yang sama untuk kedua pihak. ~ Enkripsi simetris lebih cepat untuk data besar.
+Sinyal 5G lebih cepat daripada 4G, tetapi jangkauannya {lebih pendek|lebih jauh|sama persis|tidak terbatas}. ~ Memakai frekuensi yang lebih tinggi. ~ Frekuensi tinggi jangkauannya lebih pendek.
+Teknologi QoS mengatur {prioritas lalu lintas data|warna kabel|harga paket data|nama domain}. ~ Quality of service. ~ QoS mendahulukan data yang penting.
+@ Urutkan lapisan TCP/IP dari bawah. ~ Akses jaringan >> Internet >> Transport >> Aplikasi ~ Mulai dari yang paling dekat dengan kabel. ~ Network access, internet, transport, application.
+@ Urutkan proses membuat tanda tangan digital. ~ Menghitung hash pesan >> Mengenkripsi hash dengan kunci privat >> Mengirim pesan dan tanda tangan >> Penerima memeriksa dengan kunci publik ~ Hash dihitung lebih dulu. ~ Hash, kunci privat, kirim, lalu periksa dengan kunci publik.
+# ch-informatika-12-5
+Ekonomi yang bertumpu pada pekerja lepas melalui aplikasi disebut {gig economy|barter|koperasi|ekonomi agraris}. ~ Contohnya pengemudi ojek daring. ~ Gig economy berbasis pekerjaan lepas.
+Mata uang digital yang memakai kriptografi dan blockchain disebut {kripto|e-money bank|voucher|pulsa}. ~ Contohnya Bitcoin. ~ Kripto memakai blockchain.
+Risiko investasi kripto adalah {harganya naik turun tajam|nilainya selalu tetap|dijamin pemerintah penuh|tidak bisa rugi}. ~ Bandingkan dengan tabungan bank. ~ Harga kripto sangat berfluktuasi.
+Hak seseorang untuk meminta datanya dihapus disebut {hak untuk dilupakan|hak cipta|hak siar|hak paten}. ~ Right to be forgotten. ~ Hak ini memungkinkan penghapusan data lama.
+Hak paten melindungi {penemuan|lagu|puisi|nama merek}. ~ Berbeda dari hak cipta. ~ Paten melindungi penemuan teknologi.
+Hak merek melindungi {nama dan logo produk|cara kerja mesin|isi novel|resep keluarga}. ~ Yang dilihat pembeli pada kemasan. ~ Hak merek melindungi tanda dagang.
+Pengawasan massal dengan kamera dan pengenal wajah menimbulkan masalah {privasi|resolusi layar|bandwidth|kompatibilitas}. ~ Semua orang bisa dilacak. ~ Pengawasan massal mengancam privasi.
+Lisensi GPL mewajibkan hasil modifikasi {dibuka juga kodenya|dirahasiakan|dijual mahal|dihapus}. ~ Copyleft. ~ GPL menjaga kode tetap terbuka.
+Dampak e-commerce bagi usaha kecil adalah {pasar yang lebih luas|toko harus tutup|biaya selalu gratis|pembeli berkurang}. ~ Pembeli dari kota lain. ~ E-commerce memperluas jangkauan penjualan.
+Akibat dari kebocoran data jutaan pengguna adalah {kepercayaan pengguna turun|pengguna bertambah|server lebih cepat|harga saham pasti naik}. ~ Bagaimana perasaan pengguna? ~ Kebocoran data merusak kepercayaan.
+Kesehatan mental remaja bisa terganggu oleh {perbandingan diri di media sosial|membaca buku|berolahraga|tidur cukup}. ~ Melihat kehidupan orang yang tampak sempurna. ~ Perbandingan sosial membuat cemas.
+Sebuah aplikasi pinjaman daring meminta akses semua kontak dan mengancam penunggak. ~ Yang harus dilakukan adalah {melaporkannya ke OJK|membayar bunga berapa pun|menyebarkan kontak|meminjam lagi}. ~ Pinjaman ilegal diawasi oleh lembaga apa? ~ OJK mengawasi pinjaman daring.
+Perusahaan memakai data belanja untuk menebak kehamilan pelanggan. ~ Masalah etikanya adalah {pelanggaran privasi|kesalahan ejaan|resolusi rendah|jaringan putus}. ~ Pelanggan tidak memberi tahu. ~ Menebak hal pribadi tanpa izin melanggar privasi.
+Siswa menemukan celah pada situs sekolah. ~ Tindakan yang benar adalah {melaporkannya kepada pengelola situs|mengubah nilai sendiri|menyebarkan celahnya|menjual celahnya}. ~ Lindungi pengguna lain. ~ Laporan membantu memperbaiki keamanan.
+Baca catatan tentang OJK. || OJK mengawasi lembaga keuangan, termasuk pinjaman daring. || Pinjaman daring ilegal biasanya {tidak terdaftar di OJK|terdaftar di OJK|berbunga 0%|milik pemerintah}. || Daftarnya bisa dicek di situs resmi. ~ Cek di mana? ~ Hanya layanan terdaftar yang diawasi.
+Baca catatan tentang otomatisasi. || Kasir otomatis menggantikan sebagian pekerja. || Pemerintah dan perusahaan perlu menyediakan {pelatihan keterampilan baru|penutupan sekolah|larangan internet|kasir palsu}. || Dengan begitu, pekerja bisa berpindah bidang. ~ Bagaimana membantu pekerja yang terdampak? ~ Pelatihan membantu pekerja beradaptasi.
+Laporan dampak sosial sebaiknya menampilkan {manfaat dan risiko secara seimbang|manfaat saja|risiko saja|opini tanpa data}. ~ Dua sisi. ~ Analisis yang baik memuat manfaat dan risiko.
+Akses pendidikan daring yang merata membutuhkan {internet, perangkat, dan pelatihan guru|gawai mahal untuk semua orang kaya|gedung bertingkat|kertas lebih banyak}. ~ Apa yang dibutuhkan sekolah terpencil? ~ Ketiganya diperlukan agar pendidikan daring merata.
+@ Urutkan langkah menulis esai dampak teknologi. ~ Memilih teknologi yang dibahas >> Mengumpulkan data dan contoh >> Menjelaskan manfaat >> Menjelaskan risiko >> Menulis rekomendasi ~ Teknologi dipilih dulu. ~ Pilih, data, manfaat, risiko, rekomendasi.
+@ Urutkan langkah saat data pribadi disalahgunakan. ~ Mengumpulkan bukti >> Mengganti kata sandi akun >> Menghubungi perusahaan terkait >> Melaporkan ke pihak berwajib ~ Bukti dikumpulkan sebelum hilang. ~ Bukti, sandi, perusahaan, lapor.
