@@ -10,6 +10,7 @@ import { DeskScene } from '@/components/brand/DeskScene'
 import { LogoMark } from '@/components/brand/LogoMark'
 import { FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { LoadingState } from '@/components/patterns/states'
@@ -192,7 +193,7 @@ export default function Masuk() {
                 className="mt-4 w-full"
                 disabled={sending}
               >
-                {sending ? 'Mengirim...' : 'Kirim link masuk'}
+                {sending ? <Dots>Mengirim</Dots> : 'Kirim link masuk'}
               </Button>
             </form>
 

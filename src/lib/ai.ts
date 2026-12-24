@@ -261,11 +261,11 @@ const restKey = (id: string) => `rest ${id}`
 
 /** Plans the steps after step 1 while the student works on it (T-54). On failure the server plans them when they are needed. */
 function planRest(id: string) {
+  const key = restKey(id)
   const work = invoke('guide-step', { session_id: id, action: 'rest' })
-  early.set(
-    restKey(id),
-    work.catch(() => early.delete(restKey(id))),
-  )
+    .catch(() => {})
+    .finally(() => early.get(key) === work && early.delete(key))
+  early.set(key, work)
 }
 
 /** Guide mode (T-38): plan the steps, open formulas, check a step's answer. */
@@ -278,10 +278,13 @@ export async function guideStep(
     | { action: 'answer'; answer: string },
 ) {
   if (body.action === 'start') await prepareGuide(id, body.question)
-  else if (body.action !== 'overview' && body.action !== 'formula')
+  else if (!['overview', 'formula', 'answer'].includes(body.action))
     await early.get(restKey(id))
   if (body.action === 'split') await early.get(splitKey(id, body.task))
-  await step(id, invoke('guide-step', { session_id: id, ...body }))
+  // `planning`: the later steps are on their way, so a right answer waits for them.
+  const planning = early.has(restKey(id))
+  await step(id, invoke('guide-step', { session_id: id, planning, ...body }))
+  // Without AI when the plan is whole already.
   if (body.action === 'start' && !early.has(restKey(id))) planRest(id)
 }
 

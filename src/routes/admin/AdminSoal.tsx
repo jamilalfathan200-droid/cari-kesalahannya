@@ -18,6 +18,7 @@ import { ItemPlayer } from '@/components/player/ItemPlayer'
 import { OrderCards } from '@/components/player/OrderCards'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import {
@@ -951,7 +952,7 @@ function AiDraft({
         aria-describedby="ai-note"
         onClick={() => void draft()}
       >
-        {busy ? 'AI sedang menulis...' : 'Buat draf dengan AI'}
+        {busy ? <Dots>AI sedang menulis</Dots> : 'Buat draf dengan AI'}
       </Button>
       <p id="ai-note" className="text-muted-foreground mt-2 text-sm">
         {live

@@ -25,7 +25,7 @@ export async function judge(
       system,
       parts: [{ type: 'text', text }],
       schema: checkStepReply,
-      patience: 8_000,
+      patience: 5_000,
     }),
     usageStore(db).add(userId, 'check-step'),
   ])

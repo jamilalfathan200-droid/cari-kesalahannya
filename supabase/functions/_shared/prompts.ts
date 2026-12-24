@@ -239,12 +239,12 @@ export type GuidePlan = {
 
 const taskRules = `- task: satu perintah atau pertanyaan pendek (paling banyak 20 kata) yang dijawab siswa dalam satu menit dengan mengetik angka, ekspresi, atau beberapa kata. Sebut bagian soal yang dipakai, misalnya "Lihat 2x + 5 = 13. Supaya 5 hilang dari ruas kiri, kedua ruas dikurangi berapa?" Jangan menggabungkan dua pekerjaan.
 - formula: rumus atau aturan yang dipakai di langkah itu, tanpa hasilnya, paling banyak 15 kata.
-- answer: hasil langkah itu sesingkat mungkin, tanpa kalimat penjelasan.
-- also: paling banyak 2 tulisan singkat lain yang juga pasti benar untuk task itu (misalnya answer "2^5" untuk task "2 pangkat berapa": "5"), atau [] kalau tidak ada.
+- answer: hasil langkah itu sesingkat mungkin, tanpa kalimat penjelasan. Buat task yang hasilnya satu angka, satu ekspresi, atau satu sampai tiga kata, supaya jawaban siswa bisa langsung diperiksa.
+- also: paling banyak 3 tulisan singkat lain yang juga pasti benar untuk task itu, termasuk sinonimnya (misalnya answer "2^5" untuk task "2 pangkat berapa": "5"), atau [] kalau tidak ada.
 Tulis rumus dengan teks biasa seperti 2^(x+3), (a+b)/2, akar(9), H2O; jangan pakai LaTeX atau tanda $.`
 
 const taskShape =
-  '"task": string, "formula": string, "answer": string, "also": string[] (0-2)'
+  '"task": string, "formula": string, "answer": string, "also": string[] (0-3)'
 const helpShape = '"clues": string[] (2), "why": string'
 
 /** The overview and step 1 only: short, because the student is waiting for it. */

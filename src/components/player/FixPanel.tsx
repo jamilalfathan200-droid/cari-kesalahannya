@@ -2,6 +2,7 @@ import { CheckIcon } from '@phosphor-icons/react'
 import { useId, useRef, useState, type FormEvent } from 'react'
 import { FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
@@ -84,7 +85,7 @@ export function AnswerForm({
         <FieldError id={`${id}-error`}>Tulis jawabanmu dulu.</FieldError>
       )}
       <Button type="submit" className="mt-4 w-full" disabled={busy}>
-        {busy ? 'Memeriksa...' : 'Periksa jawaban'}
+        {busy ? <Dots>Memeriksa</Dots> : 'Periksa jawaban'}
       </Button>
     </form>
   )

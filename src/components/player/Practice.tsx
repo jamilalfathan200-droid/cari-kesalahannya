@@ -8,6 +8,7 @@ import { DetailLayout } from '@/components/layout/DetailLayout'
 import { NextButton } from '@/components/patterns/NextButton'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import { Progress } from '@/components/ui/progress'
 import { mistakeTypes } from '@/data/mistake-types'
 import { difficultyLabels, itemTypeLabels } from '@/lib/labels'
@@ -146,7 +147,7 @@ export function Practice({
                 onClick={() => void retryUnsaved()}
                 disabled={retrying}
               >
-                {retrying ? 'Menyimpan...' : 'Coba simpan lagi'}
+                {retrying ? <Dots>Menyimpan</Dots> : 'Coba simpan lagi'}
               </Button>
             </div>
           )}

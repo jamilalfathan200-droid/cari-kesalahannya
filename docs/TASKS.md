@@ -755,6 +755,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): kirim foto soal di Bimbingan, tekan "Langsung mulai", lalu jawab langkah 1.
 - Notes (2026-12-24): tested with a fake AI only. Speed and quality with the real model are not measured; the times are in "Waktu AI" on the photo page (admin only).
 
+### T-55 Periksa jawaban lebih cepat dan tombol yang terlihat bekerja
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-54 · Feature: F-05, F-20
+- Goal: "Periksa jawaban" answers sooner, and every busy button shows it is working (owner's request, 2026-12-24).
+- Do: judge before the later steps exist; decide more wrong answers without the AI; three bouncing dots after the label in busy buttons.
+- Done when: a wrong answer to step 1 does not wait for the other steps, and busy buttons show the dots.
+- How to check (for the user): jawab satu langkah; tombolnya bertuliskan "Memeriksa" dengan tiga titik naik turun.
+- Notes (2026-12-24): tested with a fake AI; real times are in "Waktu AI" (admin only).
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

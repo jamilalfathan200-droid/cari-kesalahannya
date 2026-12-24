@@ -14,6 +14,7 @@ import { SwipeCards } from '@/components/patterns/SwipeCards'
 import { SubjectTile } from '@/components/patterns/SubjectTile'
 import { LoadFailed, LoadingState } from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import { chapters } from '@/data/chapters'
 import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
@@ -151,7 +152,7 @@ function ParentEmailRetry() {
           disabled={notifying}
           onClick={() => void notifyParent()}
         >
-          {notifying ? 'Mengirim...' : 'Kirim lagi'}
+          {notifying ? <Dots>Mengirim</Dots> : 'Kirim lagi'}
         </Button>
       </div>
     </section>

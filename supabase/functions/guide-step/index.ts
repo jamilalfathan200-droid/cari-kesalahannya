@@ -132,6 +132,20 @@ Deno.serve(
       return now.ai_result as GuidePlan
     }
 
+    /** The page has asked for the later steps already: wait for those instead of paying twice. */
+    const planned = async (plan: GuidePlan): Promise<GuidePlan> => {
+      for (let i = 0; i < 40; i++) {
+        const { data: now } = await db
+          .from('photo_sessions')
+          .select('ai_result')
+          .eq('id', session.id)
+          .single()
+        if (now?.ai_result && !now.ai_result.open) return now.ai_result
+        await new Promise((r) => setTimeout(r, 500))
+      }
+      return finish(plan)
+    }
+
     if (action === 'rest') {
       if (session.ai_result?.open) await finish(session.ai_result as GuidePlan)
       return { ok: true }
@@ -221,7 +235,9 @@ Deno.serve(
     if (action === 'formula') return save(openFormula(plan, r))
     // Everything below needs the later steps. The page has them planned already;
     // this is for the student who was faster, or a page that was reloaded.
-    if (plan.open) session.ai_result = plan = await finish(plan)
+    // An answer is judged first: a wrong one does not need them.
+    if (plan.open && action !== 'answer')
+      session.ai_result = plan = await finish(plan)
     if (action === 'clue')
       return save(cluesLeft(plan, r) > 0 ? openClue(plan, r) : r)
     if (action === 'show') {
@@ -309,6 +325,8 @@ Deno.serve(
         `Jawaban siswa: ${answer}`,
         allowed!,
       ))
+    if (isCorrect && plan.open)
+      session.ai_result = plan = await (input.planning ? planned : finish)(plan)
     return save(isCorrect ? advance(plan, r, answer) : missed(r, answer), {
       check_step_count: session.check_step_count + 1,
     })

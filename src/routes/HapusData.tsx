@@ -5,6 +5,7 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { FieldError } from '@/components/patterns/form'
 import { EmptyState, ErrorState } from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import { Checkbox } from '@/components/ui/checkbox'
 import { Label } from '@/components/ui/label'
 import { AiError, invoke } from '@/lib/ai'
@@ -136,7 +137,7 @@ export default function HapusData() {
           disabled={busy}
         >
           <TrashIcon className="size-5" />
-          {busy ? 'Menghapus...' : 'Hapus semua data'}
+          {busy ? <Dots>Menghapus</Dots> : 'Hapus semua data'}
         </Button>
         {!live && (
           <p className="text-muted-foreground mt-3 text-sm">

@@ -33,6 +33,7 @@ import { AnswerForm } from '@/components/player/FixPanel'
 import { MathText } from '@/components/player/MathText'
 import { SegmentCards } from '@/components/player/SegmentCards'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import {
@@ -457,7 +458,11 @@ function GuideIntro({
       >
         <Button disabled={busy !== null} onClick={() => void start(true)}>
           <BookOpenTextIcon aria-hidden="true" />
-          {busy === 'overview' ? 'Menyiapkan...' : 'Paparkan rumus soalnya'}
+          {busy === 'overview' ? (
+            <Dots>Menyiapkan</Dots>
+          ) : (
+            'Paparkan rumus soalnya'
+          )}
         </Button>
       </WithHelp>
       <WithHelp
@@ -470,7 +475,7 @@ function GuideIntro({
           onClick={() => void start(false)}
         >
           <PlayIcon aria-hidden="true" />
-          {busy === 'direct' ? 'Menyiapkan...' : 'Langsung mulai'}
+          {busy === 'direct' ? <Dots>Menyiapkan</Dots> : 'Langsung mulai'}
         </Button>
       </WithHelp>
       <Button
@@ -601,7 +606,11 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
               onClick={() => help('overview')}
             >
               <BookOpenTextIcon aria-hidden="true" />
-              {busy === 'overview' ? 'Membuka...' : 'Paparkan rumus soalnya'}
+              {busy === 'overview' ? (
+                <Dots>Membuka</Dots>
+              ) : (
+                'Paparkan rumus soalnya'
+              )}
             </Button>
           </WithHelp>
         )
@@ -680,13 +689,15 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                 ) : (
                   tries > 0 && (
                     <ResultNote key={tries} correct={false}>
-                      {coaching
-                        ? 'Sebentar, aku lihat dulu jawabanmu...'
-                        : r.coach
-                          ? 'Baca arahan di bawah, lalu tulis lagi.'
-                          : formulas[i]
-                            ? 'Coba pakai rumus di atas, lalu tulis lagi.'
-                            : 'Coba lagi, atau buka rumus langkah ini.'}
+                      {coaching ? (
+                        <Dots>Sebentar, aku lihat dulu jawabanmu</Dots>
+                      ) : r.coach ? (
+                        'Baca arahan di bawah, lalu tulis lagi.'
+                      ) : formulas[i] ? (
+                        'Coba pakai rumus di atas, lalu tulis lagi.'
+                      ) : (
+                        'Coba lagi, atau buka rumus langkah ini.'
+                      )}
                       {r.last_step && !r.can_show && (
                         <p className="mt-1">
                           Ini langkah terakhir. Jawabannya bisa dibuka setelah
@@ -731,9 +742,11 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                         }
                       >
                         <StairsIcon aria-hidden="true" />
-                        {busy === 'split'
-                          ? 'Memecah langkah...'
-                          : 'Pecah jadi lebih kecil'}
+                        {busy === 'split' ? (
+                          <Dots>Memecah langkah</Dots>
+                        ) : (
+                          'Pecah jadi lebih kecil'
+                        )}
                       </Button>
                     </WithHelp>
                   )}
@@ -749,9 +762,11 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                         onClick={() => help('formula')}
                       >
                         <MathOperationsIcon aria-hidden="true" />
-                        {busy === 'formula'
-                          ? 'Membuka...'
-                          : 'Rumus langkah ini'}
+                        {busy === 'formula' ? (
+                          <Dots>Membuka</Dots>
+                        ) : (
+                          'Rumus langkah ini'
+                        )}
                       </Button>
                     </WithHelp>
                   )}
@@ -767,7 +782,11 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                         onClick={() => help('clue')}
                       >
                         <LightbulbIcon aria-hidden="true" />
-                        {busy === 'clue' ? 'Membuka...' : 'Minta petunjuk'}
+                        {busy === 'clue' ? (
+                          <Dots>Membuka</Dots>
+                        ) : (
+                          'Minta petunjuk'
+                        )}
                       </Button>
                     </WithHelp>
                   )}
@@ -783,7 +802,11 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                         onClick={() => help('show')}
                       >
                         <EyeIcon aria-hidden="true" />
-                        {busy === 'show' ? 'Membuka...' : 'Lihat jawaban'}
+                        {busy === 'show' ? (
+                          <Dots>Membuka</Dots>
+                        ) : (
+                          'Lihat jawaban'
+                        )}
                       </Button>
                     </WithHelp>
                   )}
@@ -1006,7 +1029,11 @@ function Tutor({
             disabled={busy !== null}
             onClick={() => void run('hint', onHint)}
           >
-            {busy === 'hint' ? 'Membuka petunjuk...' : 'Minta petunjuk lagi'}
+            {busy === 'hint' ? (
+              <Dots>Membuka petunjuk</Dots>
+            ) : (
+              'Minta petunjuk lagi'
+            )}
           </Button>
         )}
       </section>
@@ -1279,9 +1306,11 @@ function Confirm({
                   onClick={() => void run('reread', reread)}
                 >
                   <ArrowClockwiseIcon aria-hidden="true" />
-                  {busy === 'reread'
-                    ? 'Membaca ulang...'
-                    : 'Baca ulang lebih teliti'}
+                  {busy === 'reread' ? (
+                    <Dots>Membaca ulang</Dots>
+                  ) : (
+                    'Baca ulang lebih teliti'
+                  )}
                 </Button>
               </WithHelp>
             )}
@@ -1362,13 +1391,17 @@ function Confirm({
         </div>
         <Button type="submit" size="lg" disabled={busy !== null}>
           <CheckCircleIcon aria-hidden="true" />
-          {busy === 'confirm'
-            ? guide
-              ? 'Menyiapkan...'
-              : 'Memeriksa...'
-            : guide
-              ? 'Soal sudah benar'
-              : 'Benar, periksa'}
+          {busy === 'confirm' ? (
+            guide ? (
+              <Dots>Menyiapkan</Dots>
+            ) : (
+              <Dots>Memeriksa</Dots>
+            )
+          ) : guide ? (
+            'Soal sudah benar'
+          ) : (
+            'Benar, periksa'
+          )}
         </Button>
       </form>
     </section>

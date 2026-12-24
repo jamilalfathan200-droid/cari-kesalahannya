@@ -16,7 +16,7 @@ Checked with the two design skills in `.claude/skills/`:
 | --- | --- | --- |
 | ENERGY | 3 | Front doors (opening, Masuk, Beranda) are loud: ink headers with the desk scene, full-color tiles. Questions and answers stay calm and white so reading is easy |
 | RHYTHM | 3 | Ink header, swipe row, color tiles, white cards: each block of Beranda has its own shape |
-| MOTION | 3 | See "Gerak". Every movement happens once and ends; nothing loops |
+| MOTION | 3 | See "Gerak". Every movement happens once and ends; only the busy dots loop |
 | SOUND | 2 | Every button and link clicks softly, outcomes sound clearer (see "Suara"); off with one switch in Pengaturan |
 
 **Identity motif: the ring.** A thick ring is a magnifying-glass lens: "cari kesalahannya" means "find the mistake". It appears as the ring on ink headers, as the ring drawn around a mistake once the student finds it, in the logo, and as the lens the opening screen passes through. Use it in those places, not as random decoration.
@@ -142,13 +142,14 @@ All marks are `aria-hidden` SVG in `currentColor`, round caps, no motion, never 
 
 ## Gerak
 
-Owner's request (24 Dec 2026). All one-shot, 150 to 450 ms except the opening; nothing loops; `prefers-reduced-motion` removes all of it.
+Owner's request (24 Dec 2026). All one-shot, 150 to 450 ms except the opening; only the busy dots loop; `prefers-reduced-motion` removes all of it.
 
 | Movement | How | Reason |
 | --- | --- | --- |
 | Opening screen | CSS keyframes in `src/index.css`, `Splash.tsx` | Introduces the name and what the app is for |
 | Page change | View Transitions: forward slides left, back slides right, tabs follow their order (`src/lib/slide.ts`). Browsers without it change at once | Shows where you are going |
 | Buttons | The lower edge sinks 3px while pressed; cards shrink to 97% | Answers the finger at once |
+| Busy button | `<Dots>`: three dots bounce after the label, inside the button, which stays at full color until the work is done | Owner's request (T-55): shows that it is still working |
 | Cards arriving | `<Reveal>` on Sal; how it works and its traps are in `.claude/skills/sal-animasi/SKILL.md` | Shows where something new appeared |
 | Swipe cards | CSS view timeline tilt, where the browser supports it | Shows the row can move |
 | Header numbers | `CountUp`, once | Draws the eye to the student's own progress |

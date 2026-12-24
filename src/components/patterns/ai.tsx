@@ -3,6 +3,7 @@ import { useId, useState, type FormEvent } from 'react'
 import { FieldError } from '@/components/patterns/form'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import {
   Dialog,
   DialogClose,
@@ -123,7 +124,7 @@ export function ReportButton({
               </Button>
             </DialogClose>
             <Button type="submit" disabled={busy}>
-              {busy ? 'Mengirim...' : 'Kirim laporan'}
+              {busy ? <Dots>Mengirim</Dots> : 'Kirim laporan'}
             </Button>
           </DialogFooter>
         </form>

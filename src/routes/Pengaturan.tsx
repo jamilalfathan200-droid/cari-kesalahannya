@@ -5,6 +5,7 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { FieldError } from '@/components/patterns/form'
 import { ProfileFields } from '@/components/patterns/ProfileFields'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import { Checkbox } from '@/components/ui/checkbox'
 import {
   Dialog,
@@ -114,7 +115,7 @@ export default function Pengaturan() {
 
           <div>
             <Button type="submit" className="w-full" disabled={saving}>
-              {saving ? 'Menyimpan...' : 'Simpan perubahan'}
+              {saving ? <Dots>Menyimpan</Dots> : 'Simpan perubahan'}
             </Button>
             <p role="status" className="mt-2 min-h-6 text-sm">
               {saved && (
@@ -271,7 +272,7 @@ function DeleteDialog() {
               </Button>
             </DialogClose>
             <Button type="submit" variant="destructive" disabled={deleting}>
-              {deleting ? 'Menghapus...' : 'Hapus semuanya'}
+              {deleting ? <Dots>Menghapus</Dots> : 'Hapus semuanya'}
             </Button>
           </DialogFooter>
         </form>

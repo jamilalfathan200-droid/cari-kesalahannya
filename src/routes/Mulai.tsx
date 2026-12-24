@@ -4,6 +4,7 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { FieldError } from '@/components/patterns/form'
 import { ProfileFields } from '@/components/patterns/ProfileFields'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import { Checkbox } from '@/components/ui/checkbox'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
@@ -145,7 +146,7 @@ export default function Mulai() {
 
         <div>
           <Button type="submit" size="lg" className="w-full" disabled={saving}>
-            {saving ? 'Menyimpan...' : 'Simpan dan mulai'}
+            {saving ? <Dots>Menyimpan</Dots> : 'Simpan dan mulai'}
           </Button>
           {saveFailed && (
             <FieldError id="save-error">

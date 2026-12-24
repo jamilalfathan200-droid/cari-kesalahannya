@@ -10,6 +10,7 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { AiTiming } from '@/components/patterns/ai'
 import { ChoiceGroup, FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
+import { Dots } from '@/components/ui/dots'
 import { subjects } from '@/data/subjects'
 import { AiError, startPhotoSession, type PhotoMode, wake } from '@/lib/ai'
 import { compressImage } from '@/lib/image'
@@ -177,7 +178,7 @@ export default function Foto() {
                 Ganti foto
               </Button>
               <Button size="lg" disabled={sending} onClick={() => void send()}>
-                {sending ? 'Membaca fotomu...' : 'Kirim foto'}
+                {sending ? <Dots>Membaca fotomu</Dots> : 'Kirim foto'}
               </Button>
               {sendError && (
                 <div role="alert">

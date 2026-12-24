@@ -120,6 +120,20 @@ const sum = (s: string) => {
     : null
 }
 
+const compact = (s: string) => s.toLowerCase().replace(/\s+/g, '')
+
+// "2x + 3": one-letter variables. "3x4" and "x 4" may mean times.
+const algebra = (s: string) => {
+  const value = s.toLowerCase()
+  return /^[\da-z\s+\-*/^()²³]+$/.test(value) &&
+    /[a-z]/.test(value) &&
+    !/[a-z]\s*[a-z\d]|\d\s+\d/.test(value) &&
+    mathEqual(value, value)
+    ? value
+    : null
+}
+const letters = (s: string) => [...new Set(s.match(/[a-z]/g))].sort().join('')
+
 /** Different whole numbers, or two sums with different results, need no AI. Anything else might. */
 export function surelyWrong(
   subject: string,
@@ -128,13 +142,21 @@ export function surelyWrong(
 ): boolean {
   const [c, a] = [wholeNumber(correct), wholeNumber(answer)]
   if (!MATH_SUBJECTS.has(subject)) return false
+  // "2x = 13 - 5" against "2x = 18": the same left side, so compare the rest.
+  const [cp, ap] = [correct.split('='), answer.split('=')]
+  if (cp.length === 2 && ap.length === 2 && compact(cp[0]) === compact(ap[0])) {
+    const [cr, ar] = [sum(cp[1]), sum(ap[1])]
+    return cr && ar ? !mathEqual(ar, cr) : surelyWrong(subject, cp[1], ap[1])
+  }
   if (c && a) return Number(c) !== Number(a)
   const [cm, am] = [measured(correct), measured(answer)]
   if (cm && am && cm.unit === am.unit) return cm.n !== am.n
   // A number against a sum stays with the AI: "5" can answer "2 pangkat berapa".
   if (c || a) return false
   const [cs, as] = [sum(correct), sum(answer)]
-  return !!cs && !!as && !mathEqual(as, cs)
+  if (cs && as) return !mathEqual(as, cs)
+  const [cx, ax] = [algebra(correct), algebra(answer)]
+  return !!cx && !!ax && letters(cx) === letters(ax) && !mathEqual(ax, cx)
 }
 
 /** The mistake type id for the AI's code, else the subject's "other". */

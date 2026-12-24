@@ -211,11 +211,40 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
     .getByRole('button', { name: 'Rumus langkah ini', exact: true })
     .click()
   await page.getByText(/RUMUS-1/).waitFor()
+  // The later steps are still on their way: a right answer waits for them.
+  const restsMade = () =>
+    sql(
+      `select count(*) from ai_usage where user_id='${uid()}' and function_name='guide-rest'`,
+    )
+  const restsBefore = restsMade()
+  sql(
+    `update photo_sessions set ai_result = ai_result || jsonb_build_object('open', true, 'spare', ai_result->'steps') where id='${sid}'`,
+  )
+  // Typing also wakes the function; only the answer itself is changed.
+  await page.route('**/functions/v1/guide-step', (route) => {
+    const req = route.request()
+    const sent = req.method() === 'POST' ? req.postDataJSON() : null
+    return sent?.action === 'answer'
+      ? route.continue({ postData: { ...sent, planning: true } })
+      : route.continue()
+  })
   await page.getByLabel('Jawaban langkah 1').fill('32')
   await page.getByRole('button', { name: 'Periksa jawaban' }).click()
+  await page.getByRole('button', { name: 'Memeriksa' }).waitFor()
+  expectEq(
+    'three dots in the busy button',
+    await page.locator('button .dots i').count(),
+    3,
+  )
+  await page.screenshot({ path: `${OUT}/t55-dots.png` })
+  sql(
+    `update photo_sessions set ai_result = (ai_result - 'open' - 'spare') || jsonb_build_object('steps', ai_result->'spare') where id='${sid}'`,
+  )
   await page.getByRole('heading', { name: 'Langkah 2' }).waitFor()
   await expect.poll(lastSound).toBe('correct.mp3')
   await page.getByText('Jawabanmu: 32').waitFor()
+  expectEq('the later steps are planned once', restsMade(), restsBefore)
+  await page.unroute('**/functions/v1/guide-step')
 
   await page.getByText(/ALASAN-1/).waitFor()
 
