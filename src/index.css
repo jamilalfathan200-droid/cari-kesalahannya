@@ -303,6 +303,11 @@
   .party-stamp {
     animation: none !important;
   }
+  /* Sal turns itself off only after the first paint. */
+  [data-sal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
   *,
   ::before,
   ::after {
