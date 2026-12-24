@@ -557,6 +557,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): foto soal, hitung detik sampai Papan soal muncul. Jawab satu langkah, hitung detik sampai hasilnya muncul.
 - Notes (done 2026-12-24): T-39 sent settings that Google's current Flash docs say are refused, so each call was probably sent up to three times and then ran with default thinking. Not measured in production: there is no log access from the build environment. `gemini ok <model> <setting> <ms>` in Supabase > Edge Functions > Logs shows the real time.
 
+### T-42 Bimbingan lebih cepat, petunjuk, tombol "?" dan tampilan rapi
+- [x] status
+- Phase: 4 Integration · Depends on: T-41 · Feature: F-05, F-20
+- Goal: Less waiting in the photo flow, a clue as soon as a formula is open, plain explanations beside important buttons, a tidier guide.
+- Do: send the photo straight to the AI function, plan the steps ahead, more verdicts without AI, clue offer after the formula, `WithHelp`, step cards, light colors only, timings for the admin.
+- Done when: e2e shows the plan is made before start and not paid twice, clues appear after the formula, help opens and closes, students see no timings.
+- How to check (for the user): foto soal, tunggu Papan soal, tekan "Soal sudah benar" lalu "Langsung mulai": langkah 1 muncul cepat. Buka rumus, tombol "Minta petunjuk" muncul. Ketuk "?" di samping tombol. Di bawah halaman ada "Waktu AI" (khusus admin).
+- Notes (done 2026-12-24): real waiting times are not measured from the build environment; the admin line shows them on the phone. A corrected question costs a second plan.
+
 ## Phase 5 Testing & polish
 - Note (17 Dec 2026): built and tested locally against a fake Gemini: bank (3rd wrong tap) and photo (after hint 3) both open an AI staircase; a step with a wrong answer is regenerated; progress survives a reload; each step saves an attempt; the end returns to the same problem; reports land in `ai_reports`; the 4th set in a day is refused; when the AI keeps writing wrong steps the student is sent back to the explanation. The step schema in TECH-PLAN §6 gained `correct_segment` and `wrong_options` (the fix step needs them). Real Gemini output is untested until the owner's step 2.
 

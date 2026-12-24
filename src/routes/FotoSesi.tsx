@@ -2,11 +2,13 @@ import {
   ArrowClockwiseIcon,
   BookOpenTextIcon,
   CameraIcon,
+  CaretDownIcon,
   CheckCircleIcon,
   EyeIcon,
   PencilSimpleIcon,
   ImageBrokenIcon,
   LightbulbIcon,
+  MathOperationsIcon,
   MagnifyingGlassIcon,
   PlayIcon,
   PlusIcon,
@@ -19,6 +21,7 @@ import { Link, useParams } from 'react-router'
 import { DetailLayout } from '@/components/layout/DetailLayout'
 import { AiBadge, ReportButton } from '@/components/patterns/ai'
 import { FieldError } from '@/components/patterns/form'
+import { WithHelp } from '@/components/patterns/WithHelp'
 import {
   EmptyState,
   LoadFailed,
@@ -41,10 +44,12 @@ import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
 import {
   AiError,
+  aiTimings,
   checkStep,
   checkWork,
   guideStep,
   nextHint,
+  prepareGuide,
   rereadPhoto,
   usePhotoSession,
   type PhotoSession,
@@ -53,6 +58,7 @@ import {
 import { appId } from '@/lib/ids'
 import { segmentUnitLabels } from '@/lib/labels'
 import { photoSessionKey } from '@/lib/prototype'
+import { useProfile } from '@/lib/session'
 import { live } from '@/lib/supabase'
 import { CoretanCheer } from '@/components/patterns/Coretan'
 import { Sound } from '@/components/patterns/Sound'
@@ -252,9 +258,29 @@ function LiveSession({ id }: { id: string }) {
       ) : !row || !subject ? (
         notFound
       ) : (
-        <LiveSteps row={row} itemType={photoItemType(subject.slug)} />
+        <>
+          <LiveSteps row={row} itemType={photoItemType(subject.slug)} />
+          <AiTiming />
+        </>
       )}
     </DetailLayout>
+  )
+}
+
+/** Where the waiting time goes, for the owner: production logs are out of reach on a phone. */
+function AiTiming() {
+  if (useProfile().role !== 'admin' || aiTimings.length === 0) return null
+  return (
+    <details className="text-muted-foreground mt-8 text-sm">
+      <summary className="flex min-h-11 cursor-pointer items-center">
+        Waktu AI (hanya terlihat oleh admin)
+      </summary>
+      <ul className="flex flex-col gap-1 break-words">
+        {aiTimings.map((line, i) => (
+          <li key={i}>{line}</li>
+        ))}
+      </ul>
+    </details>
   )
 }
 
@@ -380,6 +406,10 @@ function GuideIntro({
   const [busy, setBusy] = useState<'overview' | 'direct' | null>(null)
   const [error, setError] = useState('')
   useStageFocus(question === null ? 'confirm' : 'start')
+  const read = question ?? row.transcription?.question?.trim()
+  useEffect(() => {
+    if (read) void prepareGuide(row.id, read)
+  }, [row.id, read])
 
   if (question === null) {
     return (
@@ -417,25 +447,28 @@ function GuideIntro({
       >
         Mau mulai dari mana?
       </h2>
-      <Button
-        size="lg"
-        disabled={busy !== null}
-        onClick={() => void start(true)}
+      <WithHelp
+        name="Paparkan rumus soalnya"
+        help="Kamu lihat dulu rumus dan urutan pengerjaannya, baru mulai langkah 1. Cocok kalau kamu belum tahu harus pakai rumus apa."
       >
-        <BookOpenTextIcon aria-hidden="true" />
-        {busy === 'overview'
-          ? 'Menyiapkan rumusnya...'
-          : 'Paparkan rumus soalnya'}
-      </Button>
-      <Button
-        size="lg"
-        variant="outline"
-        disabled={busy !== null}
-        onClick={() => void start(false)}
+        <Button disabled={busy !== null} onClick={() => void start(true)}>
+          <BookOpenTextIcon aria-hidden="true" />
+          {busy === 'overview' ? 'Menyiapkan...' : 'Paparkan rumus soalnya'}
+        </Button>
+      </WithHelp>
+      <WithHelp
+        name="Langsung mulai"
+        help="Kamu langsung mengerjakan langkah 1 tanpa melihat rumus. Rumusnya tetap bisa dibuka nanti kalau kamu butuh."
       >
-        <PlayIcon aria-hidden="true" />
-        {busy === 'direct' ? 'Menyiapkan langkah 1...' : 'Langsung mulai'}
-      </Button>
+        <Button
+          variant="outline"
+          disabled={busy !== null}
+          onClick={() => void start(false)}
+        >
+          <PlayIcon aria-hidden="true" />
+          {busy === 'direct' ? 'Menyiapkan...' : 'Langsung mulai'}
+        </Button>
+      </WithHelp>
       <Button
         variant="ghost"
         disabled={busy !== null}
@@ -492,6 +525,9 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
     }
   }
 
+  const help = (action: 'overview' | 'formula' | 'clue' | 'show') =>
+    void run(action, () => guideStep(row.id, { action }))
+
   return (
     <div className="flex flex-col gap-5">
       <div className="flex flex-wrap items-center gap-2">
@@ -502,162 +538,209 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
       </div>
       <QuestionBoard question={r.question ?? ''} />
       {r.overview ? (
-        <HintBox title="Rumus dan rencana" text={r.overview} pretty />
+        <details
+          open
+          className="bg-hint-soft text-hint-foreground rounded-[20px] px-4"
+        >
+          <summary className="flex min-h-12 cursor-pointer items-center gap-3 font-semibold">
+            <LightbulbIcon
+              aria-hidden="true"
+              weight="fill"
+              className="text-hint size-5 shrink-0"
+            />
+            Rumus dan rencana
+            <CaretDownIcon aria-hidden="true" className="ml-auto size-4" />
+          </summary>
+          <p className="pb-4">
+            <MathText text={r.overview} pretty />
+          </p>
+        </details>
       ) : (
         !done && (
-          <Button
-            variant="outline"
-            disabled={busy !== null}
-            onClick={() =>
-              void run('overview', () =>
-                guideStep(row.id, { action: 'overview' }),
-              )
-            }
+          <WithHelp
+            name="Paparkan rumus soalnya"
+            help="Menampilkan rumus dan urutan pengerjaan untuk seluruh soal, tanpa jawabannya."
           >
-            <BookOpenTextIcon aria-hidden="true" />
-            {busy === 'overview'
-              ? 'Membuka rumus...'
-              : 'Paparkan rumus soalnya'}
-          </Button>
+            <Button
+              variant="outline"
+              disabled={busy !== null}
+              onClick={() => help('overview')}
+            >
+              <BookOpenTextIcon aria-hidden="true" />
+              {busy === 'overview' ? 'Membuka...' : 'Paparkan rumus soalnya'}
+            </Button>
+          </WithHelp>
         )
       )}
 
-      <ol className="flex flex-col gap-5">
-        {tasks.map((task, i) => {
-          const current = !done && i === step
-          return (
-            <li key={i} className="flex flex-col gap-2.5">
-              <h2
-                id={`sesi-step-${i}`}
-                tabIndex={-1}
-                className="scroll-mt-4 text-lg font-semibold outline-none"
+      <ol className="flex flex-col gap-3">
+        {tasks.map((task, i) =>
+          !done && i === step ? (
+            <li
+              key={i}
+              className="bg-card border-primary flex flex-col gap-4 rounded-[20px] border-2 p-4"
+            >
+              <div>
+                <h2
+                  id={`sesi-step-${i}`}
+                  tabIndex={-1}
+                  className="text-primary scroll-mt-4 font-semibold outline-none"
+                >
+                  Langkah {i + 1}
+                </h2>
+                <p className="mt-1 text-lg">
+                  <MathText text={task} pretty />
+                </p>
+              </div>
+              <div
+                aria-live="polite"
+                className="flex flex-col gap-2.5 empty:hidden"
               >
+                {formulas[i] && (
+                  <HintBox
+                    title={`Rumus langkah ${i + 1}`}
+                    text={formulas[i]}
+                    pretty
+                  />
+                )}
+                {(r.clues ?? []).map((clue, n) => (
+                  <HintBox
+                    key={n}
+                    title={`Petunjuk ${n + 1}`}
+                    text={clue}
+                    pretty
+                  />
+                ))}
+              </div>
+              <AnswerForm
+                key={i}
+                label={`Jawaban langkah ${i + 1}`}
+                busy={busy === 'answer'}
+                onSubmit={(answer) =>
+                  void run('answer', () =>
+                    guideStep(row.id, { action: 'answer', answer }),
+                  )
+                }
+              />
+              <div aria-live="polite" className="empty:hidden">
+                {error ? (
+                  <div role="alert">
+                    <FieldError id="sesi-guide-error">{error}</FieldError>
+                  </div>
+                ) : (
+                  tries > 0 && (
+                    <ResultNote key={tries} correct={false}>
+                      {formulas[i]
+                        ? 'Coba pakai rumus di atas, lalu tulis lagi.'
+                        : 'Coba lagi, atau buka rumus langkah ini.'}
+                      {r.last_step && !r.can_show && (
+                        <p className="mt-1">
+                          Ini langkah terakhir. Jawabannya bisa dibuka setelah
+                          rumusnya kamu buka dan kamu mencoba 3 kali.
+                        </p>
+                      )}
+                    </ResultNote>
+                  )
+                )}
+              </div>
+              {(!formulas[i] || (r.clues_left ?? 0) > 0 || r.can_show) && (
+                <section
+                  aria-label={`Bantuan langkah ${i + 1}`}
+                  className="flex flex-col gap-2 border-t pt-4"
+                >
+                  <h3 className="text-sm font-semibold">Butuh bantuan?</h3>
+                  {!formulas[i] && (
+                    <WithHelp
+                      name="Rumus langkah ini"
+                      help="Menampilkan rumus atau aturan yang dipakai di langkah ini saja, tanpa jawabannya."
+                    >
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        disabled={busy !== null}
+                        onClick={() => help('formula')}
+                      >
+                        <MathOperationsIcon aria-hidden="true" />
+                        {busy === 'formula'
+                          ? 'Membuka...'
+                          : 'Rumus langkah ini'}
+                      </Button>
+                    </WithHelp>
+                  )}
+                  {(r.clues_left ?? 0) > 0 && (
+                    <WithHelp
+                      name="Minta petunjuk"
+                      help="Memberi tahu cara memakai rumusnya di soal ini, lalu contoh lain yang mirip. Ada 2 petunjuk, dan jawabannya tidak disebut."
+                    >
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        disabled={busy !== null}
+                        onClick={() => help('clue')}
+                      >
+                        <LightbulbIcon aria-hidden="true" />
+                        {busy === 'clue' ? 'Membuka...' : 'Minta petunjuk'}
+                      </Button>
+                    </WithHelp>
+                  )}
+                  {r.can_show && (
+                    <WithHelp
+                      name="Lihat jawaban"
+                      help="Menampilkan jawaban langkah ini, lalu kamu lanjut ke langkah berikutnya. Boleh dipakai kalau sudah buntu."
+                    >
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        disabled={busy !== null}
+                        onClick={() => help('show')}
+                      >
+                        <EyeIcon aria-hidden="true" />
+                        {busy === 'show' ? 'Membuka...' : 'Lihat jawaban'}
+                      </Button>
+                    </WithHelp>
+                  )}
+                </section>
+              )}
+            </li>
+          ) : (
+            <li key={i} className="bg-card rounded-[20px] border p-4">
+              <h2 className="text-muted-foreground text-sm font-medium">
                 Langkah {i + 1}
               </h2>
-              <p>
+              <p className="mt-1">
                 <MathText text={task} pretty />
               </p>
-              {formulas[i] && (
-                <HintBox
-                  title={`Rumus langkah ${i + 1}`}
-                  text={formulas[i]}
-                  pretty
-                />
-              )}
-              {i < answers.length && (
-                <p
-                  className={`flex items-center gap-2 font-semibold ${(r.shown ?? []).includes(i) ? 'text-muted-foreground' : 'text-success'}`}
-                >
+              <p
+                className={`mt-2 flex items-center gap-2 font-semibold ${(r.shown ?? []).includes(i) ? 'text-muted-foreground' : 'text-success'}`}
+              >
+                {(r.shown ?? []).includes(i) ? (
+                  <EyeIcon aria-hidden="true" className="size-5 shrink-0" />
+                ) : (
                   <CheckCircleIcon
                     aria-hidden="true"
                     weight="fill"
                     className="size-5 shrink-0"
                   />
-                  <span>
-                    {(r.shown ?? []).includes(i)
-                      ? 'Jawabannya: '
-                      : 'Jawabanmu: '}
-                    <MathText text={answers[i]} pretty />
-                  </span>
-                </p>
-              )}
-              {current && (
-                <>
-                  {!formulas[i] && (
-                    <Button
-                      variant="outline"
-                      disabled={busy !== null}
-                      onClick={() =>
-                        void run('formula', () =>
-                          guideStep(row.id, { action: 'formula' }),
-                        )
-                      }
-                    >
-                      <LightbulbIcon aria-hidden="true" />
-                      {busy === 'formula'
-                        ? 'Membuka rumus...'
-                        : 'Tunjukkan rumus langkah ini'}
-                    </Button>
-                  )}
-                  <AnswerForm
-                    key={i}
-                    label={`Jawaban langkah ${i + 1}`}
-                    busy={busy === 'answer'}
-                    onSubmit={(answer) =>
-                      void run('answer', () =>
-                        guideStep(row.id, { action: 'answer', answer }),
-                      )
-                    }
-                  />
-                  <div aria-live="polite">
-                    {error ? (
-                      <div role="alert">
-                        <FieldError id="sesi-guide-error">{error}</FieldError>
-                      </div>
-                    ) : (
-                      tries > 0 && (
-                        <ResultNote key={tries} correct={false}>
-                          {formulas[i]
-                            ? 'Coba pakai rumus di atas, lalu tulis lagi.'
-                            : 'Coba lagi, atau buka rumus langkah ini.'}
-                          {r.last_step && !r.can_show && (
-                            <p className="mt-1">
-                              Ini langkah terakhir. Jawabannya bisa dibuka
-                              setelah rumusnya kamu buka dan kamu mencoba 3
-                              kali.
-                            </p>
-                          )}
-                        </ResultNote>
-                      )
-                    )}
-                  </div>
-                  <div aria-live="polite" className="flex flex-col gap-2.5">
-                    {(r.clues ?? []).map((clue, n) => (
-                      <HintBox
-                        key={n}
-                        title={`Petunjuk ${n + 1}`}
-                        text={clue}
-                        pretty
-                      />
-                    ))}
-                  </div>
-                  {(r.clues_left ?? 0) > 0 && (
-                    <Button
-                      variant="outline"
-                      disabled={busy !== null}
-                      onClick={() =>
-                        void run('clue', () =>
-                          guideStep(row.id, { action: 'clue' }),
-                        )
-                      }
-                    >
-                      <LightbulbIcon aria-hidden="true" />
-                      {busy === 'clue'
-                        ? 'Membuka petunjuk...'
-                        : 'Minta petunjuk lanjutan'}
-                    </Button>
-                  )}
-                  {r.can_show && (
-                    <Button
-                      variant="outline"
-                      disabled={busy !== null}
-                      onClick={() =>
-                        void run('show', () =>
-                          guideStep(row.id, { action: 'show' }),
-                        )
-                      }
-                    >
-                      <EyeIcon aria-hidden="true" />
-                      {busy === 'show'
-                        ? 'Membuka jawaban...'
-                        : 'Lihat jawaban langkah ini'}
-                    </Button>
-                  )}
-                </>
+                )}
+                <span className="min-w-0 break-words">
+                  {(r.shown ?? []).includes(i) ? 'Jawabannya: ' : 'Jawabanmu: '}
+                  <MathText text={answers[i] ?? ''} pretty />
+                </span>
+              </p>
+              {formulas[i] && (
+                <details className="mt-1">
+                  <summary className="text-muted-foreground flex min-h-11 cursor-pointer items-center gap-2 text-sm">
+                    Rumus yang dipakai
+                    <CaretDownIcon aria-hidden="true" className="size-4" />
+                  </summary>
+                  <p>
+                    <MathText text={formulas[i]} pretty />
+                  </p>
+                </details>
               )}
             </li>
-          )
-        })}
+          ),
+        )}
       </ol>
 
       {done && (
@@ -861,19 +944,29 @@ function Tutor({
                     Sepertinya bagian ini masih membingungkan. Coba soal yang
                     lebih ringan dulu, satu per satu.
                   </p>
-                  <Button asChild variant="outline" className="mt-3 w-full">
-                    <Link to={stairs.to} onClick={stairs.onOpen}>
-                      <StairsIcon aria-hidden="true" />
-                      Naik tangga pelan-pelan
-                    </Link>
-                  </Button>
+                  <WithHelp
+                    name="Naik tangga pelan-pelan"
+                    help="Kamu dapat 2 sampai 4 soal yang lebih mudah dulu. Setelah itu kamu kembali ke soal ini."
+                  >
+                    <Button asChild variant="outline">
+                      <Link to={stairs.to} onClick={stairs.onOpen}>
+                        <StairsIcon aria-hidden="true" />
+                        Naik tangga pelan-pelan
+                      </Link>
+                    </Button>
+                  </WithHelp>
                 </div>
               ) : (
-                <Button asChild variant="outline" className="w-full">
-                  <Link to={stairs.to} onClick={stairs.onOpen}>
-                    Aku belum paham
-                  </Link>
-                </Button>
+                <WithHelp
+                  name="Aku belum paham"
+                  help="Kamu dapat 2 sampai 4 soal yang lebih mudah dulu. Setelah itu kamu kembali ke soal ini."
+                >
+                  <Button asChild variant="outline">
+                    <Link to={stairs.to} onClick={stairs.onOpen}>
+                      Aku belum paham
+                    </Link>
+                  </Button>
+                </WithHelp>
               ))}
           </div>
         )}
@@ -1024,19 +1117,24 @@ function Confirm({
               )}
             </Button>
             {reread && (
-              <Button
-                type="button"
-                variant="outline"
-                disabled={busy !== null || reread.left <= 0}
-                onClick={() => void run('reread', reread.run)}
+              <WithHelp
+                name="Baca ulang lebih teliti"
+                help="AI membaca fotomu sekali lagi dengan lebih teliti. Butuh waktu lebih lama. Pakai kalau soal di papan tidak sama dengan fotomu. Bisa 2 kali untuk satu foto."
               >
-                <ArrowClockwiseIcon aria-hidden="true" />
-                {busy === 'reread'
-                  ? 'Membaca ulang dengan teliti...'
-                  : reread.left <= 0
-                    ? 'Jatah baca ulang habis'
-                    : 'Baca ulang lebih teliti'}
-              </Button>
+                <Button
+                  type="button"
+                  variant="outline"
+                  disabled={busy !== null || reread.left <= 0}
+                  onClick={() => void run('reread', reread.run)}
+                >
+                  <ArrowClockwiseIcon aria-hidden="true" />
+                  {busy === 'reread'
+                    ? 'Membaca ulang...'
+                    : reread.left <= 0
+                      ? 'Jatah baca ulang habis'
+                      : 'Baca ulang lebih teliti'}
+                </Button>
+              </WithHelp>
             )}
           </div>
         </div>

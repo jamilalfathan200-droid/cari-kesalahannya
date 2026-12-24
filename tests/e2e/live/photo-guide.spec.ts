@@ -49,6 +49,16 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.waitForURL(/\/foto\/[0-9a-f-]{36}$/, { timeout: 30000 })
   const sid = page.url().split('/').pop()
 
+  // The plan is made while the student checks the reading. Waiting here stands
+  // in for the seconds a person needs to read the board.
+  const planned = (question) =>
+    expect
+      .poll(() =>
+        sql(
+          `select ai_result->>'question' from photo_sessions where id='${sid}' and ai_result ? 'steps'`,
+        ),
+      )
+      .toBe(question)
   // Papan soal: the typed exponent shows as a superscript.
   await page.getByText('Papan soal').waitFor()
   expectEq(
@@ -69,20 +79,28 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.screenshot({ path: `${OUT}/t37-board.png`, fullPage: true })
   await audit(page, 'papan soal')
 
+  await planned('Tentukan nilai x dari 2^(x+3) = 23.')
+
   // Careful re-read: twice, then the button is spent; the daily photo count stays 1.
-  await page.getByRole('button', { name: 'Baca ulang lebih teliti' }).click()
+  await page
+    .getByRole('button', { name: 'Baca ulang lebih teliti', exact: true })
+    .click()
   await page.getByText(/BACA-ULANG/).waitFor({ timeout: 30000 })
-  await page.getByRole('button', { name: 'Baca ulang lebih teliti' }).click()
+  await page
+    .getByRole('button', { name: 'Baca ulang lebih teliti', exact: true })
+    .click()
   await page
     .getByRole('button', { name: 'Jatah baca ulang habis' })
     .waitFor({ timeout: 30000 })
   expectEq(
     'usage: one photo, two re-reads',
     sql(
-      `select string_agg(function_name||'='||n, ',' order by function_name) from (select function_name, count(*) n from ai_usage where user_id='${uid()}' group by 1) x`,
+      `select string_agg(function_name||'='||n, ',' order by function_name) from (select function_name, count(*) n from ai_usage where user_id='${uid()}' and function_name like 'read%' group by 1) x`,
     ),
     'read-photo=1,read-photo-retry=2',
   )
+
+  await planned('BACA-ULANG: Tentukan nilai x dari 2^(x+3) = 32.')
 
   // Type the question, confirm, start without the overview.
   await page.getByRole('button', { name: 'Ketik sendiri' }).click()
@@ -90,11 +108,31 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.getByRole('button', { name: 'Soal sudah benar' }).click()
   await page.getByRole('heading', { name: 'Mau mulai dari mana?' }).waitFor()
   await audit(page, 'guide start')
-  await page.getByRole('button', { name: 'Langsung mulai' }).click()
+  await planned('Tentukan nilai x dari 2^(x+3) = 32.')
+  const plansMade = () =>
+    sql(
+      `select count(*) from ai_usage where user_id='${uid()}' and function_name='guide-plan'`,
+    )
+  const before = plansMade()
+  // The round "?" explains the button beside it, and closes again.
+  const why = page.getByRole('button', { name: 'Penjelasan: Langsung mulai' })
+  await why.click()
+  await page.getByText(/tanpa melihat rumus/).waitFor()
+  await page.screenshot({ path: `${OUT}/t42-start.png`, fullPage: true })
+  await why.click()
+  expectEq(
+    'help closes',
+    await page.getByText(/tanpa melihat rumus/).count(),
+    0,
+  )
+  await page
+    .getByRole('button', { name: 'Langsung mulai', exact: true })
+    .click()
   await page
     .getByRole('heading', { name: 'Langkah 1' })
     .waitFor({ timeout: 30000 })
   await page.getByText('Ubah 32 menjadi 2 pangkat berapa.').waitFor()
+  expectEq('start reuses the prepared plan', plansMade(), before)
   expectEq('overview hidden until asked', seen('RENCANA'), false)
   expectEq('formula hidden until asked', seen('RUMUS-1'), false)
   expectEq(
@@ -110,23 +148,29 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.getByRole('button', { name: 'Periksa jawaban' }).click()
   await page.getByText('Coba lagi, atau buka rumus langkah ini.').waitFor()
   await page
-    .getByRole('button', { name: 'Lihat jawaban langkah ini' })
+    .getByRole('button', { name: 'Lihat jawaban', exact: true })
     .waitFor()
   expectEq('clues hidden until asked', seen('PETUNJUK-'), false)
-  await page.getByRole('button', { name: 'Minta petunjuk lanjutan' }).click()
+  await page
+    .getByRole('button', { name: 'Minta petunjuk', exact: true })
+    .click()
   await page.getByText(/PETUNJUK-A/).waitFor()
   expectEq('second clue still hidden', seen('PETUNJUK-B'), false)
   await page.screenshot({ path: `${OUT}/t40-clue.png`, fullPage: true })
   await audit(page, 'guide clue')
-  await page.getByRole('button', { name: 'Minta petunjuk lanjutan' }).click()
+  await page
+    .getByRole('button', { name: 'Minta petunjuk', exact: true })
+    .click()
   await page.getByText(/PETUNJUK-B/).waitFor()
   expectEq(
     'no more clues',
-    await page.getByRole('button', { name: 'Minta petunjuk lanjutan' }).count(),
+    await page
+      .getByRole('button', { name: 'Minta petunjuk', exact: true })
+      .count(),
     0,
   )
   await page
-    .getByRole('button', { name: 'Tunjukkan rumus langkah ini' })
+    .getByRole('button', { name: 'Rumus langkah ini', exact: true })
     .click()
   await page.getByText(/RUMUS-1/).waitFor()
   await page.getByLabel('Jawaban langkah 1').fill('32')
@@ -135,7 +179,9 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.getByText('Jawabanmu: 32').waitFor()
 
   // Overview on request.
-  await page.getByRole('button', { name: 'Paparkan rumus soalnya' }).click()
+  await page
+    .getByRole('button', { name: 'Paparkan rumus soalnya', exact: true })
+    .click()
   await page.getByText(/RENCANA/).waitFor()
 
   // Step 2 is the last: its answer can be shown only after the formula and 3 tries.
@@ -151,21 +197,26 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   expectEq(
     'no show button before the formula',
     await page
-      .getByRole('button', { name: 'Lihat jawaban langkah ini' })
+      .getByRole('button', { name: 'Lihat jawaban', exact: true })
       .count(),
     0,
   )
   expectEq('final answer still hidden', seen('x = 2'), false)
   await page
-    .getByRole('button', { name: 'Tunjukkan rumus langkah ini' })
+    .getByRole('button', { name: 'Rumus langkah ini', exact: true })
     .click()
-  await page.getByRole('button', { name: 'Lihat jawaban langkah ini' }).click()
+  await page.getByRole('button', { name: 'Lihat jawaban', exact: true }).click()
   await page.getByText('Kamu menyelesaikan soal ini!').waitFor()
   await page.getByText('Jawabannya: x = 2').waitFor()
   expectEq(
     'session solved',
     sql(`select status from photo_sessions where id='${sid}'`),
     'solved',
+  )
+  expectEq(
+    'timing is for the admin only',
+    await page.getByText('Waktu AI').count(),
+    0,
   )
   await page.screenshot({ path: `${OUT}/t38-done.png`, fullPage: true })
   await audit(page, 'guide done')

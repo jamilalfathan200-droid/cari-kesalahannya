@@ -155,3 +155,15 @@ Deno.test(
     assertEquals(surelyWrong('bahasa-inggris', '2', '3'), false)
   },
 )
+
+Deno.test('sums are judged by their result without the AI', () => {
+  const right = 'f(2) = 3(2)^2 - 2(2) + 5'
+  const wrong = (a: string) => surelyWrong('matematika', right, a)
+  assertEquals(wrong('3(2) - 2(2) + 5'), true)
+  assertEquals(wrong('3(4) - 4 + 5'), false)
+  assertEquals(fixIsCorrect('matematika', right, '3x2^2 - 2x2 + 5'), true)
+  // Dots may mean "times" and mixed fractions need reading: left to the AI.
+  assertEquals(wrong('3.2^2 - 2.2 + 5'), false)
+  assertEquals(surelyWrong('matematika', '3/2', '1 1/2'), false)
+  assertEquals(surelyWrong('matematika', '2^5', '5'), false)
+})

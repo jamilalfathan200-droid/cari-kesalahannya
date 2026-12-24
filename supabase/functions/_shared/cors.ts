@@ -1,3 +1,5 @@
+import { aiTrace } from './trace.ts'
+
 // The app calls these functions from the browser with supabase.functions.invoke.
 export const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -35,12 +37,23 @@ export function handler(
     if (req.method === 'OPTIONS') {
       return new Response('ok', { headers: corsHeaders })
     }
+    const trace: string[] = []
+    const started = Date.now()
+    const timing = () =>
+      trace.length ? { trace, server_ms: Date.now() - started } : {}
     try {
-      const body: unknown = await req.json().catch(() => ({}))
-      return json(await run(body, req))
+      // Photos arrive as form data, everything else as JSON.
+      const isForm = req.headers
+        .get('Content-Type')
+        ?.startsWith('multipart/form-data')
+      const body: unknown = isForm
+        ? Object.fromEntries(await req.formData())
+        : await req.json().catch(() => ({}))
+      const out = await aiTrace.run(trace, () => run(body, req))
+      return json({ ...(out as object), ...timing() })
     } catch (e) {
       if (e instanceof HttpError) {
-        return json({ code: e.code, message: e.message }, e.status)
+        return json({ code: e.code, message: e.message, ...timing() }, e.status)
       }
       console.error(e)
       return json(

@@ -10,7 +10,12 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { ChoiceGroup, FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
 import { subjects } from '@/data/subjects'
-import { AiError, startPhotoSession, type PhotoMode } from '@/lib/ai'
+import {
+  AiError,
+  startPhotoSession,
+  type PhotoMode,
+  wakePhotoReader,
+} from '@/lib/ai'
 import { compressImage } from '@/lib/image'
 import { photoSessionKey } from '@/lib/prototype'
 import { useProfile } from '@/lib/session'
@@ -55,6 +60,10 @@ export default function Foto() {
   // Free the preview's memory when it is replaced or the page closes.
   const url = photo.state === 'ready' ? photo.url : null
   useEffect(() => () => void (url && URL.revokeObjectURL(url)), [url])
+
+  useEffect(() => {
+    if (live) wakePhotoReader()
+  }, [])
 
   async function pick(e: ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0]

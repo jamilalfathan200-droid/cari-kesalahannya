@@ -7,6 +7,7 @@
 
 /* Tokens from docs/DESIGN.md. Names follow shadcn/ui so its components pick them up. */
 :root {
+  color-scheme: only light;
   --radius: 1.25rem;
   --background: #f3f2fe;
   --foreground: #1b1a2e;

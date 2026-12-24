@@ -96,9 +96,9 @@ export const canShow = (plan: GuidePlan, r: GuideRevealed) =>
     ? r.formulas[r.step] != null && r.tries >= SHOW_LAST_AFTER
     : r.tries >= SHOW_AFTER
 
-/** Clues the student may still open; none before the first wrong try. Older plans have no clues. */
+/** Clues the student may still open, once the formula is open or a try was wrong. Older plans have no clues. */
 export const cluesLeft = (plan: GuidePlan, r: GuideRevealed) =>
-  r.tries > 0
+  r.tries > 0 || r.formulas[r.step] != null
     ? (plan.steps[r.step].clues ?? []).length - (r.clues ?? []).length
     : 0
 

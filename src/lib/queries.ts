@@ -91,6 +91,11 @@ export function patch<T>(key: string, change: (data: T) => T) {
   return true
 }
 
+/** Fills the cache with a row the app already knows, so the next page opens without loading. */
+export function seed<T>(key: string, data: T) {
+  cache.set(key, { data, failed: false, fetching: false, stale: false })
+}
+
 /** Cached read; key null (the prototype) skips it. */
 export function useQuery<T>(
   key: string | null,

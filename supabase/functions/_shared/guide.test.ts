@@ -59,6 +59,7 @@ Deno.test('one wrong try unlocks the step answer and the clues', () => {
   let r = startGuide(plan, 'q', false)
   assertEquals(canShow(plan, r), false)
   assertEquals(cluesLeft(plan, r), 0)
+  assertEquals(cluesLeft(plan, openFormula(plan, r)), 2)
   r = { ...r, tries: 1 }
   assert(canShow(plan, r))
   assertEquals(cluesLeft(plan, r), 2)

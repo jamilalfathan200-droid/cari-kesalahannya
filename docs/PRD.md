@@ -58,8 +58,8 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 1. Foto soalnya saja → papan soal dengan tombol "Soal sudah benar", "Ketik sendiri", "Baca ulang lebih teliti".
 2. Siswa memilih "Paparkan rumus soalnya" (rumus dan rencana pengerjaan tampil dulu) atau "Langsung mulai".
 3. AI memberi tugas langkah 1, misalnya "Cari dulu nilai 2^5." Siswa mengetik hasilnya.
-4. Kalau belum bisa: "Tunjukkan rumus langkah ini". Benar → tugas langkah berikutnya. Begitu seterusnya sampai jawaban akhir.
-5. Setelah sekali salah, siswa boleh memilih "Minta petunjuk lanjutan" (2 petunjuk per langkah) atau "Lihat jawaban langkah ini". Khusus langkah terakhir, karena isinya jawaban akhir, jawabannya baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
+4. Kalau belum bisa: "Rumus langkah ini". Benar → tugas langkah berikutnya. Begitu seterusnya sampai jawaban akhir.
+5. Setelah sekali salah, siswa boleh memilih "Minta petunjuk" (2 petunjuk per langkah) atau "Lihat jawaban". Khusus langkah terakhir, karena isinya jawaban akhir, jawabannya baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
 
 **Siswa, latihan kelemahan**
 1. Beranda → kartu "Kesalahan yang sering kamu lewatkan" → "Latih ini" → 5 soal dengan jenis kesalahan itu.
@@ -152,10 +152,13 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 **F-20 Bimbingan langkah demi langkah**
 - Foto "2^(x+3) = 32" → tugas langkah 1 seperti "Ubah 32 menjadi bilangan berpangkat 2", bukan jawaban x = 2.
 - "Paparkan rumus soalnya" menampilkan rumus dan rencana; "Langsung mulai" langsung memberi tugas langkah 1.
-- "Tunjukkan rumus langkah ini" hanya membuka rumus langkah itu, bukan jawabannya.
-- Jawaban langkah yang salah dibalas "Belum tepat" tanpa menyebut jawaban benar. Setelah sekali salah muncul dua pilihan: "Minta petunjuk lanjutan" (petunjuk tidak menyebut jawabannya) dan "Lihat jawaban langkah ini". Jawaban langkah terakhir baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
+- "Rumus langkah ini" hanya membuka rumus langkah itu, bukan jawabannya.
+- Jawaban langkah yang salah dibalas "Belum tepat" tanpa menyebut jawaban benar. Setelah sekali salah muncul dua pilihan: "Minta petunjuk" (petunjuk tidak menyebut jawabannya) dan "Lihat jawaban". Jawaban langkah terakhir baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
 - Jawaban yang setara dianggap benar (misalnya 2^5 dan 32).
 - Setelah langkah terakhir benar, app memberi selamat dan menampilkan jawaban akhir.
+- Bisa meminta petunjuk begitu rumus langkahnya dibuka, atau setelah sekali salah (T-42)
+- Bisa mengetuk tombol bulat "?" di samping tombol penting untuk membaca penjelasan tombol itu dengan bahasa mudah (T-42)
+- Langkah disiapkan sejak siswa memeriksa tulisan soal, jadi memulai tidak perlu menunggu lama (T-42)
 
 **F-06 Soal batu loncatan**
 - Untuk 2x + 5 = 13: anak tangga pertama berupa cerita sehari-hari tanpa huruf x, dan yang terakhir mirip soal asli (misalnya 3x + 4 = 19).

@@ -1,5 +1,6 @@
 import type { z } from 'zod'
 import { HttpError } from './cors.ts'
+import { aiTrace } from './trace.ts'
 
 // Gemini REST generateContent with JSON output. The reply is parsed and
 // checked with zod; one retry on a bad reply, then a friendly error.
@@ -64,6 +65,9 @@ export async function callAi<T>(
   // The second model answers when the first is busy, slow, missing or confused.
   for (const model of effort === 'fast' ? [lite, smart] : [smart, lite]) {
     for (const thinkingConfig of thinkingSettings(model, effort)) {
+      const asked = Date.now()
+      const note = (result: string | number) =>
+        aiTrace.getStore()?.push(`${model} ${result} ${Date.now() - asked}ms`)
       try {
         const res = await send(
           `${base}/v1beta/models/${model}:generateContent`,
@@ -86,6 +90,7 @@ export async function callAi<T>(
           },
         )
         if (!res.ok) {
+          note(res.status)
           console.error(
             'gemini',
             model,
@@ -101,6 +106,7 @@ export async function callAi<T>(
           .join('')
         const parsed = opts.schema.safeParse(JSON.parse(text))
         if (parsed.success) {
+          note(JSON.stringify(thinkingConfig))
           console.log(
             'gemini ok',
             model,
@@ -109,9 +115,11 @@ export async function callAi<T>(
           )
           return parsed.data
         }
+        note('bad reply')
         console.error('gemini reply does not match the schema', model)
       } catch (e) {
         // Timeout, network, or a reply that is not JSON.
+        note((e as Error).name)
         console.error('gemini', model, (e as Error).name)
       }
       break

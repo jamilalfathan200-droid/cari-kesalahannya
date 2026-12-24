@@ -1,6 +1,6 @@
 import { appId, dbId } from './ids'
 import type { Stone } from './steppingStones'
-import { patch, refetch, refresh, useQuery, type Loaded } from './queries'
+import { patch, refetch, refresh, seed, useQuery, type Loaded } from './queries'
 import { currentUserId } from './session'
 import { supabase } from './supabase'
 
@@ -22,18 +22,37 @@ const offline = () =>
     'Belum tersambung. Periksa internetmu, lalu coba lagi.',
   )
 
+type Timing = { trace?: string[]; server_ms?: number }
+
+/** The last AI calls and where their time went; shown to the admin only (AiTiming). */
+export const aiTimings: string[] = []
+
+function noteTiming(name: string, started: number, reply: Timing | null) {
+  if (!reply?.trace) return
+  aiTimings.unshift(
+    `${name}: total ${Date.now() - started}ms, server ${reply.server_ms}ms, AI ${reply.trace.join(' > ')}`,
+  )
+  aiTimings.length = Math.min(aiTimings.length, 6)
+}
+
 /** Calls an Edge Function; a refusal becomes an AiError with the function's own message. */
-export async function invoke<T>(name: string, body: object): Promise<T> {
+export async function invoke<T>(
+  name: string,
+  body: object | FormData,
+): Promise<T> {
   const db = await supabase()
-  const { data, error } = await db.functions.invoke<T>(name, { body })
-  if (!error) return data as T
+  const started = Date.now()
+  const { data, error } = await db.functions.invoke<T & Timing>(name, { body })
+  if (!error) {
+    noteTiming(name, started, data)
+    return data as T
+  }
   // FunctionsHttpError carries the function's own { code, message }.
   const res = (error as { context?: unknown }).context
   if (res instanceof Response) {
-    const reply = (await res.json().catch(() => null)) as {
-      code?: string
-      message?: string
-    } | null
+    const reply = (await res.json().catch(() => null)) as
+      (Timing & { code?: string; message?: string }) | null
+    noteTiming(name, started, reply)
     if (reply?.message) throw new AiError(reply.code ?? 'error', reply.message)
   }
   throw offline()
@@ -43,23 +62,43 @@ export async function invoke<T>(name: string, body: object): Promise<T> {
 
 export type PhotoMode = 'check' | 'guide'
 
-/** Uploads the compressed photo to the student's own folder, then lets the AI read it. Returns the session id. */
+/** Wakes the photo function while the student is still taking the picture. */
+export function wakePhotoReader() {
+  const url = import.meta.env.VITE_SUPABASE_URL
+  void fetch(`${url}/functions/v1/read-photo`, { method: 'OPTIONS' }).catch(
+    () => {},
+  )
+}
+
+/** Sends the compressed photo to the AI reader, which also stores it. Returns the session id. */
 export async function startPhotoSession(
   subjectSlug: string,
   photo: Blob,
   mode: PhotoMode = 'check',
 ) {
-  const db = await supabase()
   const id = crypto.randomUUID()
-  const path = `${currentUserId()}/${id}.jpg`
-  const { error } = await db.storage
-    .from('homework-photos')
-    .upload(path, photo, { contentType: 'image/jpeg' })
-  if (error) throw offline()
-  await invoke('read-photo', {
-    subject_id: dbId(`sub-${subjectSlug}`),
-    image_path: path,
+  const subject_id = dbId(`sub-${subjectSlug}`)
+  const form = new FormData()
+  form.set('session_id', id)
+  form.set('subject_id', subject_id)
+  form.set('mode', mode)
+  form.set('photo', photo, 'foto.jpg')
+  const { is_schoolwork, question, segments, unreadable_parts } = await invoke<{
+    is_schoolwork: boolean
+    question: string
+    segments: string[]
+    unreadable_parts: number
+  }>('read-photo', form)
+  seed<PhotoSession>(`photo:${id}`, {
+    id,
+    subject_id,
     mode,
+    status: is_schoolwork ? 'confirming' : 'rejected',
+    transcription: { question, segments, unreadable_parts },
+    confirmed_segments: null,
+    hint_level: 0,
+    needs_review: false,
+    revealed: {},
   })
   return id
 }
@@ -142,6 +181,24 @@ export const checkWork = (id: string, question: string, segments: string[]) =>
 export const rereadPhoto = (id: string) =>
   after(id, invoke('read-photo', { session_id: id, reread: true }))
 
+const plans = new Map<string, Promise<unknown>>()
+
+/** Lets the AI plan the steps while the student still checks the reading, so starting feels instant (T-42). */
+export function prepareGuide(id: string, question: string): Promise<unknown> {
+  const key = `${id} ${question}`
+  let plan = plans.get(key)
+  if (!plan) {
+    // A failure is not shown here: `start` plans again and reports it.
+    plan = invoke('guide-step', {
+      session_id: id,
+      action: 'prepare',
+      question,
+    }).catch(() => plans.delete(key))
+    plans.set(key, plan)
+  }
+  return plan
+}
+
 /** Guide mode (T-38): plan the steps, open formulas, check a step's answer. */
 export async function guideStep(
   id: string,
@@ -150,6 +207,7 @@ export async function guideStep(
     | { action: 'overview' | 'formula' | 'clue' | 'show' }
     | { action: 'answer'; answer: string },
 ) {
+  if (body.action === 'start') await prepareGuide(id, body.question)
   const out = await invoke<{
     ok: true
     status?: string

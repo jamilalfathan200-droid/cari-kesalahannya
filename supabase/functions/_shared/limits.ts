@@ -7,7 +7,8 @@ import { HttpError } from './cors.ts'
 export const DAILY_LIMITS: Record<string, number> = {
   'read-photo': 5,
   'stepping-stones': 3,
-  'guide-plan': 5,
+  // Plans are made ahead while the student checks the reading; a corrected question needs another.
+  'guide-plan': 10,
   'draft-items': 50,
 }
 
@@ -54,8 +55,8 @@ export function jakartaMonthStart(now: Date) {
   )
 }
 
-/** Throws 503 ai_paused or 429 daily_limit; otherwise records the call. */
-export async function assertAiAllowed(
+/** Throws 503 ai_paused or 429 daily_limit; the caller still has to record the call. */
+export async function checkAiAllowed(
   store: UsageStore,
   userId: string,
   fn: string,
@@ -74,6 +75,17 @@ export async function assertAiAllowed(
   if (daily !== undefined && today >= daily) {
     throw new HttpError(429, 'daily_limit', dailyMessages[fn])
   }
+}
+
+/** checkAiAllowed, then records the call. */
+export async function assertAiAllowed(
+  store: UsageStore,
+  userId: string,
+  fn: string,
+  config: AiConfig,
+  now = new Date(),
+) {
+  await checkAiAllowed(store, userId, fn, config, now)
   await store.add(userId, fn)
 }
 

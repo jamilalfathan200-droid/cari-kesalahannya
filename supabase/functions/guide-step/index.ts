@@ -31,43 +31,88 @@ const MAX_CHECKS = 20
 Deno.serve(
   handler(async (body, req) => {
     const db = serviceClient()
-    const user = await requireUser(req, db)
     const input = (body ?? {}) as Record<string, unknown>
     const { session_id, action } = input
     if (typeof session_id !== 'string') throw badRequest()
 
-    const { data: session } = await db
-      .from('photo_sessions')
-      .select(
-        'id, status, mode, check_step_count, ai_result, revealed, subjects(slug, name)',
-      )
-      .eq('id', session_id)
-      .eq('user_id', user.id)
-      .eq('mode', 'guide')
-      .maybeSingle()
-    if (!session) throw badRequest()
+    // Side by side to save a round trip; the owner is compared right after.
+    const [user, { data: session }] = await Promise.all([
+      requireUser(req, db),
+      db
+        .from('photo_sessions')
+        .select(
+          'id, user_id, status, mode, check_step_count, ai_result, revealed, subjects(slug, name)',
+        )
+        .eq('id', session_id)
+        .eq('mode', 'guide')
+        .maybeSingle(),
+    ])
+    if (!session || session.user_id !== user.id) throw badRequest()
     const subject = session.subjects as unknown as {
       slug: string
       name: string
     }
-    const save = async (fields: Record<string, unknown>) => {
+    // The reply carries the new state, so the page needs no second request.
+    const save = async (
+      revealed: GuideRevealed,
+      fields: Record<string, unknown> = {},
+    ) => {
+      const plan = (fields.ai_result ?? session.ai_result) as GuidePlan
+      const status = isDone(plan, revealed) ? 'solved' : 'tutoring'
+      const shown = withOffers(plan, revealed)
       const { error } = await db
         .from('photo_sessions')
-        .update(fields)
+        .update({ ...fields, status, revealed: shown })
         .eq('id', session.id)
       if (error) throw error
+      return { ok: true, status, revealed: shown }
     }
 
-    if (action === 'start') {
-      const { question, overview } = input
+    if (action === 'prepare' || action === 'start') {
+      const question =
+        typeof input.question === 'string' ? input.question.trim() : ''
       if (
         session.status !== 'confirming' ||
-        typeof question !== 'string' ||
-        !question.trim() ||
+        !question ||
         question.length > 2000
       ) {
         throw badRequest()
       }
+      const ready =
+        session.ai_result?.steps && session.ai_result.question === question
+          ? (session.ai_result as GuidePlan)
+          : null
+      const makePlan = async () => {
+        await assertAiAllowed(usageStore(db), user.id, 'guide-plan', aiConfig())
+        const plan = await callAi({
+          system: guidePlanPrompt(user, subject.name),
+          parts: [{ text: `Soal: ${question}` }],
+          schema: guidePlanReply,
+        })
+        return { ...plan, question }
+      }
+
+      // Plans ahead while the student still checks the reading (T-42).
+      if (action === 'prepare') {
+        if (ready) return { ok: true }
+        // The question is marked first: a slow plan for an older reading must
+        // not replace the plan for the corrected one.
+        const { error: markError } = await db
+          .from('photo_sessions')
+          .update({ ai_result: { question } })
+          .eq('id', session.id)
+          .eq('status', 'confirming')
+        if (markError) throw markError
+        const { error } = await db
+          .from('photo_sessions')
+          .update({ ai_result: await makePlan() })
+          .eq('id', session.id)
+          .eq('status', 'confirming')
+          .eq('ai_result->>question', question)
+        if (error) throw error
+        return { ok: true }
+      }
+
       // Claim the session so a double tap cannot plan (and pay) twice.
       const { data: claimed } = await db
         .from('photo_sessions')
@@ -77,52 +122,34 @@ Deno.serve(
         .select('id')
       if (!claimed?.length) throw badRequest()
       try {
-        await assertAiAllowed(usageStore(db), user.id, 'guide-plan', aiConfig())
-        const plan = await callAi({
-          system: guidePlanPrompt(user, subject.name),
-          parts: [{ text: `Soal: ${question.trim()}` }],
-          schema: guidePlanReply,
-        })
-        await save({
+        const plan = ready ?? (await makePlan())
+        return await save(startGuide(plan, question, input.overview === true), {
           ai_result: plan,
-          revealed: withOffers(
-            plan,
-            startGuide(plan, question.trim(), overview === true),
-          ),
         })
-        return { ok: true }
       } catch (e) {
-        await save({ status: 'confirming' })
+        await db
+          .from('photo_sessions')
+          .update({ status: 'confirming' })
+          .eq('id', session.id)
         throw e
       }
     }
 
-    if (session.status !== 'tutoring' || !session.ai_result) throw badRequest()
+    if (session.status !== 'tutoring' || !session.ai_result?.steps)
+      throw badRequest()
     const plan = session.ai_result as GuidePlan
     const r = session.revealed as GuideRevealed
     if (isDone(plan, r)) throw badRequest()
 
-    if (action === 'overview') {
-      await save({ revealed: { ...r, overview: plan.overview } })
-      return { ok: true }
-    }
-    if (action === 'formula') {
-      await save({ revealed: withOffers(plan, openFormula(plan, r)) })
-      return { ok: true }
-    }
+    if (action === 'overview') return save({ ...r, overview: plan.overview })
+    if (action === 'formula') return save(openFormula(plan, r))
     if (action === 'clue') {
       if (cluesLeft(plan, r) <= 0) throw badRequest()
-      await save({ revealed: withOffers(plan, openClue(plan, r)) })
-      return { ok: true }
+      return save(openClue(plan, r))
     }
     if (action === 'show') {
       if (!canShow(plan, r)) throw badRequest()
-      const next = showAnswer(plan, r)
-      await save({
-        revealed: withOffers(plan, next),
-        status: isDone(plan, next) ? 'solved' : 'tutoring',
-      })
-      return { ok: true }
+      return save(showAnswer(plan, r))
     }
     if (action !== 'answer') throw badRequest()
 
@@ -145,17 +172,9 @@ Deno.serve(
         `Jawaban siswa: ${answer}`,
       )
     }
-    const next = isCorrect
-      ? advance(plan, r, answer)
-      : { ...r, tries: r.tries + 1 }
-    const status = isDone(plan, next) ? 'solved' : 'tutoring'
-    const revealed = withOffers(plan, next)
-    await save({
-      check_step_count: session.check_step_count + 1,
-      revealed,
-      status,
-    })
-    // The page shows this at once instead of reading the row again.
-    return { ok: true, is_correct: isCorrect, status, revealed }
+    return save(
+      isCorrect ? advance(plan, r, answer) : { ...r, tries: r.tries + 1 },
+      { check_step_count: session.check_step_count + 1 },
+    )
   }),
 )

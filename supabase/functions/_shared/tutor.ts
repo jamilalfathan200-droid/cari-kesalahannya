@@ -57,7 +57,13 @@ export function fixIsCorrect(
   answer: string,
 ): boolean {
   const isMath = MATH_SUBJECTS.has(subject)
-  if (isMath) [correct, answer] = dropLabels(correct, answer)
+  if (isMath) {
+    ;[correct, answer] = dropLabels(correct, answer)
+    // "3x4" typed for 3 times 4, unless the right answer has an x of its own.
+    if (!/x/i.test(correct)) {
+      answer = answer.replace(/(?<=[\d)])\s*[x×]\s*(?=[\d(])/gi, ' * ')
+    }
+  }
   return check(
     {
       check_method: isMath ? 'math' : 'accepted_list',
@@ -75,14 +81,29 @@ export function fixIsCorrect(
 const wholeNumber = (s: string) =>
   /^\s*(?:[a-z]\w*\s*(?:\([^()=]*\))?\s*=)?\s*(-?\d+)\s*$/i.exec(s)?.[1]
 
-/** Two different whole numbers need no AI to be told apart. Anything else might. */
+// Digits and operators only. No commas, dots (3.2 may mean 3 x 2) or "1 1/2".
+const sum = (s: string) => {
+  const value = s.replace(/^\s*[a-z]\w*\s*(?:\([^()=]*\))?\s*=/i, '')
+  return /^[\d\s+\-*/^()²³]+$/.test(value) &&
+    !/\d\s+\d/.test(value) &&
+    mathEqual(value, value)
+    ? value
+    : null
+}
+
+/** Different whole numbers, or two sums with different results, need no AI. Anything else might. */
 export function surelyWrong(
   subject: string,
   correct: string,
   answer: string,
 ): boolean {
   const [c, a] = [wholeNumber(correct), wholeNumber(answer)]
-  return MATH_SUBJECTS.has(subject) && !!c && !!a && Number(c) !== Number(a)
+  if (!MATH_SUBJECTS.has(subject)) return false
+  if (c && a) return Number(c) !== Number(a)
+  // A number against a sum stays with the AI: "5" can answer "2 pangkat berapa".
+  if (c || a) return false
+  const [cs, as] = [sum(correct), sum(answer)]
+  return !!cs && !!as && !mathEqual(as, cs)
 }
 
 /** The mistake type id for the AI's code, else the subject's "other". */

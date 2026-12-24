@@ -3,7 +3,7 @@
 // such as the location (PRD 10, UU PDP).
 
 export const MAX_SIDE = 1600
-export const JPEG_QUALITY = 0.8
+export const JPEG_QUALITY = 0.7
 
 /** Size that fits inside max x max, keeping the aspect ratio; never enlarges. */
 export function fitSize(width: number, height: number, max = MAX_SIDE) {
