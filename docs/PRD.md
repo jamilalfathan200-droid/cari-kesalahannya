@@ -59,7 +59,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 2. Siswa memilih "Paparkan rumus soalnya" (rumus dan rencana pengerjaan tampil dulu) atau "Langsung mulai".
 3. AI memberi tugas langkah 1, misalnya "Cari dulu nilai 2^5." Siswa mengetik hasilnya.
 4. Kalau belum bisa: "Tunjukkan rumus langkah ini". Benar → tugas langkah berikutnya. Begitu seterusnya sampai jawaban akhir.
-5. Jawaban satu langkah baru boleh dibuka setelah rumusnya dibuka dan siswa mencoba 3 kali. Jawaban akhir tidak pernah diberikan langsung.
+5. Setelah sekali salah, siswa boleh memilih "Minta petunjuk lanjutan" (2 petunjuk per langkah) atau "Lihat jawaban langkah ini". Khusus langkah terakhir, karena isinya jawaban akhir, jawabannya baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
 
 **Siswa, latihan kelemahan**
 1. Beranda → kartu "Kesalahan yang sering kamu lewatkan" → "Latih ini" → 5 soal dengan jenis kesalahan itu.
@@ -153,7 +153,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Foto "2^(x+3) = 32" → tugas langkah 1 seperti "Ubah 32 menjadi bilangan berpangkat 2", bukan jawaban x = 2.
 - "Paparkan rumus soalnya" menampilkan rumus dan rencana; "Langsung mulai" langsung memberi tugas langkah 1.
 - "Tunjukkan rumus langkah ini" hanya membuka rumus langkah itu, bukan jawabannya.
-- Jawaban langkah yang salah dibalas "Belum tepat" tanpa menyebut jawaban benar. Jawaban langkah baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
+- Jawaban langkah yang salah dibalas "Belum tepat" tanpa menyebut jawaban benar. Setelah sekali salah muncul dua pilihan: "Minta petunjuk lanjutan" (petunjuk tidak menyebut jawabannya) dan "Lihat jawaban langkah ini". Jawaban langkah terakhir baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
 - Jawaban yang setara dianggap benar (misalnya 2^5 dan 32).
 - Setelah langkah terakhir benar, app memberi selamat dan menampilkan jawaban akhir.
 

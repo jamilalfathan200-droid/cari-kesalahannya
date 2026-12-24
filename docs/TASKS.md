@@ -539,6 +539,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): foto soal dan hitung berapa detik sampai hasil bacaan muncul.
 - Notes (done 2026-12-19): fallback order is `thinkingBudget`, then `thinkingLevel` (`minimal` for 0, else `low`), then no thinking config; the guide answer check uses thinking 0. Every good reply logs `gemini ok <model> <ms>` (Supabase > Edge Functions > Logs). The 10-second target still needs the owner's timing on a phone.
 
+### T-40 Bimbingan: petunjuk lanjutan dan lihat jawaban langkah
+- [x] status
+- Phase: 4 Integration · Depends on: T-38 · Feature: F-20
+- Goal: After one wrong try the student may choose a further clue or see that step's answer.
+- Do: `clues` (2 per step) in the guide plan, `guide-step` action `clue`, `show` from the first wrong try, two buttons in the guide page; unit and e2e tests.
+- Done when: both buttons appear only after a wrong try; clues and answers stay on the server until opened; the last step keeps the old rule (formula open and 3 tries) because its answer is the final answer.
+- How to check (for the user): Foto PR → "Bimbing aku mengerjakan" → foto soal baru → jawab langkah 1 dengan salah. Muncul "Minta petunjuk lanjutan" dan "Lihat jawaban langkah ini".
+- Notes (done 2026-12-24): sessions started before this change have no clues, so only the answer button shows there. Also fixed: answers written as `f(2) = ...` failed the local check even when identical to the right answer (`dropLabels` in `tutor.ts`, tested).
+
 ## Phase 5 Testing & polish
 - Note (17 Dec 2026): built and tested locally against a fake Gemini: bank (3rd wrong tap) and photo (after hint 3) both open an AI staircase; a step with a wrong answer is regenerated; progress survives a reload; each step saves an attempt; the end returns to the same problem; reports land in `ai_reports`; the 4th set in a day is refused; when the AI keeps writing wrong steps the student is sent back to the explanation. The step schema in TECH-PLAN §6 gained `correct_segment` and `wrong_options` (the fix step needs them). Real Gemini output is untested until the owner's step 2.
 

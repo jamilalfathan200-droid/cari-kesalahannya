@@ -110,6 +110,22 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.getByRole('button', { name: 'Periksa jawaban' }).click()
   await page.getByText('Coba lagi, atau buka rumus langkah ini.').waitFor()
   await page
+    .getByRole('button', { name: 'Lihat jawaban langkah ini' })
+    .waitFor()
+  expectEq('clues hidden until asked', seen('PETUNJUK-'), false)
+  await page.getByRole('button', { name: 'Minta petunjuk lanjutan' }).click()
+  await page.getByText(/PETUNJUK-A/).waitFor()
+  expectEq('second clue still hidden', seen('PETUNJUK-B'), false)
+  await page.screenshot({ path: `${OUT}/t40-clue.png`, fullPage: true })
+  await audit(page, 'guide clue')
+  await page.getByRole('button', { name: 'Minta petunjuk lanjutan' }).click()
+  await page.getByText(/PETUNJUK-B/).waitFor()
+  expectEq(
+    'no more clues',
+    await page.getByRole('button', { name: 'Minta petunjuk lanjutan' }).count(),
+    0,
+  )
+  await page
     .getByRole('button', { name: 'Tunjukkan rumus langkah ini' })
     .click()
   await page.getByText(/RUMUS-1/).waitFor()
@@ -122,7 +138,7 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.getByRole('button', { name: 'Paparkan rumus soalnya' }).click()
   await page.getByText(/RENCANA/).waitFor()
 
-  // Step 2: the answer can be shown only after the formula and 3 tries.
+  // Step 2 is the last: its answer can be shown only after the formula and 3 tries.
   for (let i = 0; i < 3; i++) {
     await page.getByLabel('Jawaban langkah 2').fill(`x = ${9 + i}`)
     await page.getByRole('button', { name: 'Periksa jawaban' }).click()
@@ -135,7 +151,7 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   expectEq(
     'no show button before the formula',
     await page
-      .getByRole('button', { name: 'Tunjukkan jawaban langkah ini' })
+      .getByRole('button', { name: 'Lihat jawaban langkah ini' })
       .count(),
     0,
   )
@@ -143,9 +159,7 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page
     .getByRole('button', { name: 'Tunjukkan rumus langkah ini' })
     .click()
-  await page
-    .getByRole('button', { name: 'Tunjukkan jawaban langkah ini' })
-    .click()
+  await page.getByRole('button', { name: 'Lihat jawaban langkah ini' }).click()
   await page.getByText('Kamu menyelesaikan soal ini!').waitFor()
   await page.getByText('Jawabannya: x = 2').waitFor()
   expectEq(

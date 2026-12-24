@@ -12,14 +12,21 @@ export type GuideRevealed = {
   formulas: (string | null)[]
   /** The student's correct answers (or the shown answer) per finished step. */
   answers: string[]
-  /** Steps whose answer was shown after the formula and 3 tries. */
+  /** Steps whose answer the student chose to see. */
   shown: number[]
   tries: number
+  /** Clues opened for the current step. */
+  clues?: string[]
+  // What the page may offer now; set by withOffers.
+  clues_left?: number
+  can_show?: boolean
+  last_step?: boolean
   final_answer?: string
 }
 
-/** Wrong tries after the formula before a step's answer may be shown. */
-export const SHOW_AFTER = 3
+/** Wrong tries before a step's answer may be shown. The last step gives away the final answer, so it needs more. */
+export const SHOW_AFTER = 1
+export const SHOW_LAST_AFTER = 3
 
 export function startGuide(
   plan: GuidePlan,
@@ -49,7 +56,13 @@ export function advance(
 ): GuideRevealed {
   const answers = [...r.answers, answer]
   if (answers.length >= plan.steps.length) {
-    return { ...r, answers, tries: 0, final_answer: plan.final_answer }
+    return {
+      ...r,
+      answers,
+      clues: [],
+      tries: 0,
+      final_answer: plan.final_answer,
+    }
   }
   const step = r.step + 1
   return {
@@ -58,6 +71,7 @@ export function advance(
     answers,
     tasks: [...r.tasks, plan.steps[step].task],
     formulas: [...r.formulas, null],
+    clues: [],
     tries: 0,
   }
 }
@@ -74,8 +88,35 @@ export const openFormula = (
   ),
 })
 
-export const canShow = (r: GuideRevealed) =>
-  r.formulas[r.step] != null && r.tries >= SHOW_AFTER
+const isLast = (plan: GuidePlan, r: GuideRevealed) =>
+  r.step === plan.steps.length - 1
+
+export const canShow = (plan: GuidePlan, r: GuideRevealed) =>
+  isLast(plan, r)
+    ? r.formulas[r.step] != null && r.tries >= SHOW_LAST_AFTER
+    : r.tries >= SHOW_AFTER
+
+/** Clues the student may still open; none before the first wrong try. Older plans have no clues. */
+export const cluesLeft = (plan: GuidePlan, r: GuideRevealed) =>
+  r.tries > 0
+    ? (plan.steps[r.step].clues ?? []).length - (r.clues ?? []).length
+    : 0
+
+export const openClue = (plan: GuidePlan, r: GuideRevealed): GuideRevealed => {
+  const open = r.clues ?? []
+  return { ...r, clues: [...open, plan.steps[r.step].clues[open.length]] }
+}
+
+/** Tells the page which buttons to offer, without sending the hidden plan. */
+export const withOffers = (
+  plan: GuidePlan,
+  r: GuideRevealed,
+): GuideRevealed => ({
+  ...r,
+  clues_left: cluesLeft(plan, r),
+  can_show: canShow(plan, r),
+  last_step: isLast(plan, r),
+})
 
 /** Shows the current step's answer (only when canShow) and moves on. */
 export function showAnswer(plan: GuidePlan, r: GuideRevealed): GuideRevealed {

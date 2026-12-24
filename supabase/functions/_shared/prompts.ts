@@ -174,6 +174,8 @@ export const guidePlanReply = z.object({
         task: z.string().min(1).max(500),
         formula: z.string().max(500),
         answer: z.string().min(1).max(300),
+        // Missing clues only hide a button, so they never fail the plan.
+        clues: z.array(z.string().max(500)).max(4).default([]),
       }),
     )
     .min(1)
@@ -184,8 +186,8 @@ export type GuidePlan = z.infer<typeof guidePlanReply>
 
 export const guidePlanPrompt = (s: Student, subject: string) =>
   withShape(
-    `Kamu guru ${subject} ${s.level} kelas ${s.grade} yang sabar. Siswa ingin mengerjakan soal ini sendiri dengan bimbinganmu. Pecah pengerjaannya menjadi 2 sampai 8 langkah kecil berurutan. Setiap langkah: task berupa perintah singkat untuk siswa, misalnya "Cari dulu nilai 2^5." atau "Ubah 32 menjadi bilangan berpangkat 2."; formula berupa rumus atau aturan yang dipakai di langkah itu, tanpa hasilnya; answer berupa hasil langkah itu sesingkat mungkin (angka, ekspresi, atau beberapa kata), tanpa kalimat penjelasan. Langkah terakhir menghasilkan jawaban akhir. overview: rumus dan rencana besar pengerjaan, tanpa angka hasil. final_answer: jawaban akhir. Tulis rumus dengan teks biasa seperti 2^(x+3), (a+b)/2, akar(9), H2O; jangan pakai LaTeX atau tanda $.`,
-    '{ "overview": string, "steps": [{ "task": string, "formula": string, "answer": string }] (2-8), "final_answer": string }',
+    `Kamu guru ${subject} ${s.level} kelas ${s.grade} yang sabar. Siswa ingin mengerjakan soal ini sendiri dengan bimbinganmu. Pecah pengerjaannya menjadi 2 sampai 8 langkah kecil berurutan. Setiap langkah: task berupa perintah singkat untuk siswa, misalnya "Cari dulu nilai 2^5." atau "Ubah 32 menjadi bilangan berpangkat 2."; formula berupa rumus atau aturan yang dipakai di langkah itu, tanpa hasilnya; answer berupa hasil langkah itu sesingkat mungkin (angka, ekspresi, atau beberapa kata), tanpa kalimat penjelasan; clues berupa tepat 2 petunjuk lanjutan untuk siswa yang salah di langkah itu: clue pertama pertanyaan pancingan atau bagian yang harus dilihat dulu, clue kedua contoh cara mengerjakan dengan angka atau kalimat yang BERBEDA dari soal, keduanya tidak menyebut answer atau final_answer. Langkah terakhir menghasilkan jawaban akhir. overview: rumus dan rencana besar pengerjaan, tanpa angka hasil. final_answer: jawaban akhir. Tulis rumus dengan teks biasa seperti 2^(x+3), (a+b)/2, akar(9), H2O; jangan pakai LaTeX atau tanda $.`,
+    '{ "overview": string, "steps": [{ "task": string, "formula": string, "answer": string, "clues": string[] (2) }] (2-8), "final_answer": string }',
   )
 
 export const guideCheckPrompt = (
@@ -194,6 +196,6 @@ export const guideCheckPrompt = (
   correct: string,
 ) =>
   withShape(
-    `Siswa mengerjakan satu langkah soal ${subject}. Tugas langkah ini: ${task}. Hasil yang benar: ${correct}. Anggap benar jika nilainya atau maknanya setara walau ditulis berbeda (misalnya 2^5 dan 32, x=2 dan 2). Jangan menyebut hasil yang benar di feedback.`,
+    `Siswa mengerjakan satu langkah soal ${subject}. Tugas langkah ini: ${task}. Hasil yang benar: ${correct}. Anggap benar jika nilainya atau maknanya setara walau ditulis berbeda (misalnya 2^5 dan 32, x=2 dan 2). Tanda kali boleh ditulis x, titik, *, atau kurung. Jangan menyebut hasil yang benar di feedback.`,
     '{ "is_correct": boolean, "feedback": string (maks 2 kalimat), "confidence": number }',
   )

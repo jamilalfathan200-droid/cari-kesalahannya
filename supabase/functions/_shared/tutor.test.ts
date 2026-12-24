@@ -126,3 +126,12 @@ Deno.test('an AI draft passes the admin form rules', () => {
   // Missing wrong options are reported, not crashed on.
   assertEquals(validateItem({ ...draft, wrong_options: ['', ''] }).ok, false)
 })
+
+Deno.test('function notation: f(2) = ... compares by value', () => {
+  const right = 'f(2) = 3(2)^2 - 2(2) + 5'
+  for (const a of [right, 'f(2)=3(2)²-2(2)+5', '3(2)^2-2(2)+5', 'f(2) = 13']) {
+    assertEquals(fixIsCorrect('matematika', right, a), true, a)
+  }
+  assertEquals(fixIsCorrect('matematika', right, 'f(2) = 12'), false)
+  assertEquals(fixIsCorrect('matematika', right, 'f(3) = 13'), false)
+})

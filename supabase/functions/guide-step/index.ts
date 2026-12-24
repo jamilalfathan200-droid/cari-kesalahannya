@@ -4,10 +4,13 @@ import { badRequest, handler, HttpError } from '../_shared/cors.ts'
 import {
   advance,
   canShow,
+  cluesLeft,
   isDone,
+  openClue,
   openFormula,
   showAnswer,
   startGuide,
+  withOffers,
   type GuideRevealed,
 } from '../_shared/guide.ts'
 import { aiConfig, assertAiAllowed, usageStore } from '../_shared/limits.ts'
@@ -82,7 +85,10 @@ Deno.serve(
         })
         await save({
           ai_result: plan,
-          revealed: startGuide(plan, question.trim(), overview === true),
+          revealed: withOffers(
+            plan,
+            startGuide(plan, question.trim(), overview === true),
+          ),
         })
         return { ok: true }
       } catch (e) {
@@ -101,14 +107,19 @@ Deno.serve(
       return { ok: true }
     }
     if (action === 'formula') {
-      await save({ revealed: openFormula(plan, r) })
+      await save({ revealed: withOffers(plan, openFormula(plan, r)) })
+      return { ok: true }
+    }
+    if (action === 'clue') {
+      if (cluesLeft(plan, r) <= 0) throw badRequest()
+      await save({ revealed: withOffers(plan, openClue(plan, r)) })
       return { ok: true }
     }
     if (action === 'show') {
-      if (!canShow(r)) throw badRequest()
+      if (!canShow(plan, r)) throw badRequest()
       const next = showAnswer(plan, r)
       await save({
-        revealed: next,
+        revealed: withOffers(plan, next),
         status: isDone(plan, next) ? 'solved' : 'tutoring',
       })
       return { ok: true }
@@ -141,7 +152,7 @@ Deno.serve(
       : { ...r, tries: r.tries + 1 }
     await save({
       check_step_count: session.check_step_count + 1,
-      revealed: next,
+      revealed: withOffers(plan, next),
       status: isDone(plan, next) ? 'solved' : 'tutoring',
     })
     return { ok: true, is_correct: isCorrect }

@@ -40,15 +40,27 @@ export function needsReview(
   return false
 }
 
+// mathjs cannot evaluate "f(2) = 13": f is unknown to it, so compare the values.
+const label = (s: string) => /^\s*([a-z]\([^()=]*\))\s*=/i.exec(s)
+
+function dropLabels(a: string, b: string): [string, string] {
+  const [la, lb] = [label(a), label(b)]
+  const name = (m: RegExpExecArray) => m[1].replace(/\s/g, '')
+  if (la && lb && name(la) !== name(lb)) return [a, b]
+  return [a.slice(la?.[0].length ?? 0), b.slice(lb?.[0].length ?? 0)]
+}
+
 /** Local check of a typed fix; true means correct without asking the AI. */
 export function fixIsCorrect(
   subject: string,
   correct: string,
   answer: string,
 ): boolean {
+  const isMath = MATH_SUBJECTS.has(subject)
+  if (isMath) [correct, answer] = dropLabels(correct, answer)
   return check(
     {
-      check_method: MATH_SUBJECTS.has(subject) ? 'math' : 'accepted_list',
+      check_method: isMath ? 'math' : 'accepted_list',
       correct_segment: correct,
       accepted_answers: [],
       correct_order: null,

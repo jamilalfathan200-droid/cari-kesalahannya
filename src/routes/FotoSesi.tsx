@@ -600,13 +600,46 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                           {formulas[i]
                             ? 'Coba pakai rumus di atas, lalu tulis lagi.'
                             : 'Coba lagi, atau buka rumus langkah ini.'}
+                          {r.last_step && !r.can_show && (
+                            <p className="mt-1">
+                              Ini langkah terakhir. Jawabannya bisa dibuka
+                              setelah rumusnya kamu buka dan kamu mencoba 3
+                              kali.
+                            </p>
+                          )}
                         </ResultNote>
                       )
                     )}
                   </div>
-                  {formulas[i] && tries >= 3 && (
+                  <div aria-live="polite" className="flex flex-col gap-2.5">
+                    {(r.clues ?? []).map((clue, n) => (
+                      <HintBox
+                        key={n}
+                        title={`Petunjuk ${n + 1}`}
+                        text={clue}
+                        pretty
+                      />
+                    ))}
+                  </div>
+                  {(r.clues_left ?? 0) > 0 && (
                     <Button
-                      variant="ghost"
+                      variant="outline"
+                      disabled={busy !== null}
+                      onClick={() =>
+                        void run('clue', () =>
+                          guideStep(row.id, { action: 'clue' }),
+                        )
+                      }
+                    >
+                      <LightbulbIcon aria-hidden="true" />
+                      {busy === 'clue'
+                        ? 'Membuka petunjuk...'
+                        : 'Minta petunjuk lanjutan'}
+                    </Button>
+                  )}
+                  {r.can_show && (
+                    <Button
+                      variant="outline"
                       disabled={busy !== null}
                       onClick={() =>
                         void run('show', () =>
@@ -614,7 +647,10 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                         )
                       }
                     >
-                      Tunjukkan jawaban langkah ini
+                      <EyeIcon aria-hidden="true" />
+                      {busy === 'show'
+                        ? 'Membuka jawaban...'
+                        : 'Lihat jawaban langkah ini'}
                     </Button>
                   )}
                 </>

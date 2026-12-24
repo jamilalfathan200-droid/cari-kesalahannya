@@ -150,6 +150,10 @@ http
               task: 'Ubah 32 menjadi 2 pangkat berapa.',
               formula: 'RUMUS-1: 2^n = 2 x 2 x ... (n kali)',
               answer: '2^5',
+              clues: [
+                'PETUNJUK-A: 2 x 2 x 2 berapa?',
+                'PETUNJUK-B: contoh lain, 27 = 3^3.',
+              ],
             },
             {
               task: 'Samakan pangkatnya, lalu cari x.',

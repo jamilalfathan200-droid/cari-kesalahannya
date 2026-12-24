@@ -82,6 +82,10 @@ export type Revealed = {
   formulas?: (string | null)[]
   answers?: string[]
   shown?: number[]
+  clues?: string[]
+  clues_left?: number
+  can_show?: boolean
+  last_step?: boolean
 }
 
 export type PhotoSession = {
@@ -143,7 +147,7 @@ export const guideStep = (
   id: string,
   body:
     | { action: 'start'; question: string; overview: boolean }
-    | { action: 'overview' | 'formula' | 'show' }
+    | { action: 'overview' | 'formula' | 'clue' | 'show' }
     | { action: 'answer'; answer: string },
 ) =>
   after(
