@@ -517,7 +517,7 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
   const heard = useRef(step)
   useEffect(() => {
     if (!done && step > heard.current && !r.shown?.includes(step - 1))
-      void play('correct')
+      play('correct')
     heard.current = step
   }, [step, done, r.shown])
 

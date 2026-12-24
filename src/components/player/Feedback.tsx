@@ -57,8 +57,12 @@ export function ResultNote({
           : 'bg-destructive-soft text-destructive flex gap-3 rounded-[20px] p-4'
       }
     >
-      <Sound cue={!correct ? 'wrong' : last ? 'done' : 'correct'} />
-      {correct && <Burst />}
+      {correct && (
+        <>
+          <Sound cue={last ? 'done' : 'correct'} />
+          <Burst />
+        </>
+      )}
       <Icon
         aria-hidden="true"
         weight="fill"

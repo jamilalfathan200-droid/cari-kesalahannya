@@ -652,6 +652,16 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): nyalakan suara HP, buka app, tekan tombol, jawab satu soal sampai akhir.
 - Open: the licence of the owner's four files is unknown; see DESIGN.md "Suara".
 
+### T-47 Hanya suara pilihan pemilik
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-46 · Feature: F-19
+- Goal: Every press is the owner's mouse click and no older sound can be heard.
+- Do:
+  1. Remove the opening sound, "Putar dengan suara", the `wrong` sound and the swipe sound.
+  2. Import the four files so their names carry a hash; the old fixed names let phones replay a cached sound.
+- Done when: a browser test compares the bytes played on a card with the click file.
+- How to check (for the user): tutup tab carikes, buka lagi, tekan "Foto PR-ku" dan satu mapel; bunyinya klik mouse.
+
 ---
 
 ## Phase 6 Deploy

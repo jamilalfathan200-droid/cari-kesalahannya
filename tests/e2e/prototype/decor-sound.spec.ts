@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { expect, test } from '@playwright/test'
 import { OUT, PROTO as BASE, harness } from '../support/harness.ts'
 
@@ -29,7 +30,13 @@ test('Hiasan coretan dan efek suara', async ({ browser }) => {
   await p.addInitScript(() => {
     window.__played = []
     HTMLMediaElement.prototype.play = function () {
-      window.__played.push(this.src.split('/').pop())
+      window.__src = this.src
+      window.__played.push(
+        this.src
+          .split('/')
+          .pop()
+          .replace(/-[\w-]{8}\./, '.'),
+      )
       return Promise.resolve()
     }
   })
@@ -73,8 +80,19 @@ test('Hiasan coretan dan efek suara', async ({ browser }) => {
   await p.getByRole('link', { name: 'Beranda', exact: true }).click()
   await p.waitForURL(BASE + '/')
   await lastIs('nav to Beranda', 'back')
+  await p.getByRole('link', { name: /Foto PR-ku/ }).click()
+  await lastIs('Foto PR-ku card', 'press')
+  await p.getByRole('link', { name: 'Beranda', exact: true }).click()
+  await played()
   await p.getByRole('link', { name: /IPA/ }).click()
   await lastIs('subject card', 'press')
+  // What the student hears is the owner's mouse click, byte for byte.
+  const heard = await p.evaluate(async () => {
+    const bytes = await (await fetch(window.__src)).arrayBuffer()
+    return btoa(String.fromCharCode(...new Uint8Array(bytes)))
+  })
+  if (heard !== readFileSync('src/assets/sounds/press.mp3', 'base64'))
+    problems.push('a card does not play the click file')
   await p.getByRole('button', { name: 'Kembali' }).click()
   await lastIs('back button', 'back')
   await p.getByRole('link', { name: /IPA/ }).click()
@@ -82,7 +100,7 @@ test('Hiasan coretan dan efek suara', async ({ browser }) => {
   await p.getByText('Susun jalur makanan').waitFor()
   await p.getByRole('button', { name: 'Periksa urutan' }).click()
   await p.waitForTimeout(300)
-  await lastIs('wrong check', 'wrong')
+  await lastIs('wrong check: only the click', 'press')
   await p.getByRole('button', { name: 'Naikkan Usus halus' }).click()
   await p.getByRole('button', { name: 'Periksa urutan' }).click()
   await p.waitForTimeout(300)

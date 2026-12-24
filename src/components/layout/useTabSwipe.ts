@@ -1,6 +1,5 @@
 import { useEffect, useRef } from 'react'
 import { useLocation, useNavigate } from 'react-router'
-import { play } from '@/lib/sound'
 import { slide } from '@/lib/slide'
 
 /** The bottom-nav pages, left to right. */
@@ -72,7 +71,6 @@ export function useTabSwipe<T extends HTMLElement>() {
       const to = tabs[tab + dir]
       settle()
       if (Math.abs(dx) < FAR_ENOUGH || !to) return
-      void play(to === '/' ? 'back' : 'press')
       slide(dir)
       void navigate(to, { viewTransition: true })
     }

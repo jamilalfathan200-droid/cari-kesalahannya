@@ -157,22 +157,20 @@ Owner's request (24 Dec 2026). All one-shot, 150 to 450 ms except the opening; n
 
 ## Suara
 
-Owner's requests: sounds for outcomes and pages (17 Dec 2026), a sound on every button (24 Dec 2026), then the owner's own files for click, back, step and finish, and a quiet sound for the opening (T-46). Files: `public/sounds/*.mp3`, mono 96 kbps, about 90 KB in all. The silence at the start of each file is cut (up to 1 s in the originals), so the sound comes with the tap. Levels are baked into the files (iOS ignores `audio.volume`).
+Only the owner's own files, nothing else (owner's requests, 24 Dec 2026: use my mouse click, remove the old sounds, no sound in the opening). Files: `src/assets/sounds/*.mp3`, mono 96 kbps, about 60 KB in all, **imported** in `src/lib/sound.ts` so the build puts a hash in the name; with a fixed name in `public/` phones kept playing the old file. The silence at the start of each original is cut, and levels are baked in (iOS ignores `audio.volume`).
 
 | Cue | From | Plays when |
 | --- | --- | --- |
-| `press` | owner: "click sound effect" (mouse click) | Any button, link, choice or filter, and a sideways swipe to another tab |
-| `back` | owner: "discoed leave" | The back button, any control whose name starts with "Kembali", and every link or swipe to Beranda |
-| `correct` | owner: "duolingo correct" | A step answered right: the mistake is found, the fix is right, a guide step or a staircase step is right |
-| `done` | owner: "correct answer buzzer right" | The last answer of a question is right, a photo question is finished, a chapter or staircase ends |
-| `wrong` | uisfx "soft" error (CC0) | A "Belum tepat" `ResultNote` appears |
-| `intro` | mixed from uisfx "dreamy" swipe and start and "glass" wake (CC0) | The opening screen: a rising breath while the light draws the ring, three soft notes when the dot lands. About -23 LUFS, quieter than the results |
+| `press` | "click sound effect" (mouse click) | Any button, link, card, choice or filter is pressed |
+| `back` | "discoed leave" | The back button, any control whose name starts with "Kembali", and every link to Beranda |
+| `correct` | "duolingo correct" | A step answered right: the mistake is found, the fix is right, a guide step or a staircase step is right (also when "Efek suara" is turned on) |
+| `done` | "correct answer buzzer right" | The last answer of a question is right, a photo question is finished, a chapter or staircase ends |
 
-The four owner files came from the web and their licence is not known; "duolingo correct" and "discoed leave" sound like other companies' brand sounds. Replace them with free ones (the uisfx pack has a match for each) before a wide launch.
+Silent on purpose: the opening screen, page slides and swipes, typing, scrolling, text fields, the current nav item, a wrong answer (only the click of the button; the red note says the rest) and an answer opened with "Lihat jawaban". Do not add a sound that the owner did not send.
 
-`soundOnPress` in `src/lib/sound.ts` listens once for the whole app and picks the cue (`cueFor`). One sound at a time: a result cuts the click that caused it. Typing, scrolling, text fields and the current nav item stay silent. An answer the student opened with "Lihat jawaban" gets no `correct` or `done`. "Efek suara" in Pengaturan (`carikes.suara` in localStorage) turns all sounds off. Sound never carries meaning alone: every cue sits next to an icon and words.
+The licence of the four files is not known; "duolingo correct" and "discoed leave" sound like other companies' brand sounds. Replace them before a wide launch.
 
-Phones refuse sound before the first tap on a page. When that happens the opening shows "Putar dengan suara": it starts over with sound. A tap elsewhere still skips, with the three notes.
+`soundOnPress` listens once for the whole app and picks the cue (`cueFor`). One sound at a time: a result cuts the click that caused it. "Efek suara" in Pengaturan (`carikes.suara` in localStorage) turns all sounds off. Sound never carries meaning alone: every cue sits next to an icon and words.
 
 ## Rules
 

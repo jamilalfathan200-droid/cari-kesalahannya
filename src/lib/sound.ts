@@ -1,10 +1,16 @@
-// UI sounds. Levels are baked into the files because iOS ignores
-// HTMLAudioElement.volume; where each file comes from is in docs/DESIGN.md "Suara".
-const cues = ['press', 'back', 'correct', 'wrong', 'done', 'intro'] as const
-export type Cue = (typeof cues)[number]
+import back from '@/assets/sounds/back.mp3?no-inline'
+import correct from '@/assets/sounds/correct.mp3?no-inline'
+import done from '@/assets/sounds/done.mp3?no-inline'
+import press from '@/assets/sounds/press.mp3?no-inline'
+
+// All four are the owner's files (docs/DESIGN.md "Suara"). Imported, so the
+// build puts a hash in each name: a phone cannot replay an old cached sound.
+// Levels are baked in because iOS ignores HTMLAudioElement.volume.
+const files = { press, back, correct, done }
+export type Cue = keyof typeof files
 
 const KEY = 'carikes.suara'
-let players: Map<Cue, HTMLAudioElement> | null = null
+let players: Record<Cue, HTMLAudioElement> | null = null
 
 export const soundOn = () => {
   try {
@@ -23,22 +29,21 @@ export function setSoundOn(on: boolean) {
 }
 
 const load = () =>
-  (players ??= new Map(cues.map((c) => [c, new Audio(`/sounds/${c}.mp3`)])))
+  (players ??= {
+    press: new Audio(files.press),
+    back: new Audio(files.back),
+    correct: new Audio(files.correct),
+    done: new Audio(files.done),
+  })
 
-/** Resolves to false when the browser refuses sound, as it does before the first tap. */
-export async function play(cue: Cue, from = 0) {
-  if (typeof Audio === 'undefined' || !soundOn()) return true
+export function play(cue: Cue) {
+  if (typeof Audio === 'undefined' || !soundOn()) return
   // One sound at a time: a result cuts the click that caused it.
-  for (const p of load().values()) p.pause()
-  const a = load().get(cue)!
-  a.currentTime = from
-  try {
-    await a.play()
-    return true
-  } catch (e) {
-    // A missing file or a cut-off sound stays silent and never breaks the page.
-    return (e as Error).name !== 'NotAllowedError'
-  }
+  for (const p of Object.values(load())) p.pause()
+  const a = load()[cue]
+  a.currentTime = 0
+  // Blocked or missing: stay silent, never break the page.
+  a.play().catch(() => {})
 }
 
 /** The sound a control makes when touched; null for places that are not a control. */
@@ -65,7 +70,7 @@ export function soundOnPress() {
     if (e.timeStamp - last < 50) return
     last = e.timeStamp
     const cue = e.target instanceof Element && cueFor(e.target)
-    if (cue) void play(cue)
+    if (cue) play(cue)
   }
   document.addEventListener('click', onClick, true)
   // Ready before the first tap, after the page itself has loaded.

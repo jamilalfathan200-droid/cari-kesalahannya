@@ -67,36 +67,6 @@ test('Intro: plays once per visit, a tap skips it, then the form is usable', asy
   await page.getByRole('button', { name: 'Kirim link masuk' }).waitFor()
   await expect(splash(page)).toHaveCount(0)
 
-  // Phones refuse sound before the first tap: the opening offers it instead.
-  await page.addInitScript(() => {
-    const w = window as unknown as { played: [string, number][] }
-    w.played = []
-    let touched = false
-    addEventListener('pointerdown', () => (touched = true), true)
-    HTMLMediaElement.prototype.play = function () {
-      if (!touched)
-        return Promise.reject(new DOMException('', 'NotAllowedError'))
-      w.played.push([this.src.split('/').pop()!, this.currentTime])
-      return Promise.resolve()
-    }
-  })
-  const played = () =>
-    page.evaluate(() =>
-      (window as unknown as { played: [string, number][] }).played.splice(0),
-    )
-  await page.evaluate(() => sessionStorage.clear())
-  await page.reload()
-  const withSound = page.getByText('Putar dengan suara')
-  await withSound.waitFor()
-  await page.waitForTimeout(1500)
-  await page.screenshot({ path: `${OUT}/t46-intro.png` })
-  await withSound.tap()
-  await expect(withSound).toHaveCount(0)
-  expect((await played()).at(-1)).toEqual(['intro.mp3', 0])
-  // It starts over, so it is still there after the first run would have ended.
-  await page.waitForTimeout(1800)
-  await expect(splash(page)).toHaveCount(1)
-
   await page.evaluate(() => sessionStorage.clear())
   await page.reload()
   await splash(page).waitFor()

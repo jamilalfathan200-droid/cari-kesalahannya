@@ -35,7 +35,12 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.addInitScript(() => {
     window.__played = []
     HTMLMediaElement.prototype.play = function () {
-      window.__played.push(this.src.split('/').pop())
+      window.__played.push(
+        this.src
+          .split('/')
+          .pop()
+          .replace(/-[\w-]{8}\./, '.'),
+      )
       return Promise.resolve()
     }
   })
