@@ -18,6 +18,8 @@ type AnswerFormProps = {
   mono?: boolean
   /** A server check is running: the button waits and says so. */
   busy?: boolean
+  /** The student starts typing: time to wake the server that will check it. */
+  onStart?: () => void
   onSubmit: (answer: string) => void
 }
 
@@ -27,6 +29,7 @@ export function AnswerForm({
   hint,
   mono,
   busy = false,
+  onStart,
   onSubmit,
 }: AnswerFormProps) {
   const id = useId()
@@ -63,6 +66,7 @@ export function AnswerForm({
         id={id}
         className={cn('mt-2', mono && 'font-mono')}
         value={value}
+        onFocus={onStart}
         onChange={(e) => {
           setValue(e.target.value)
           setEmpty(false)

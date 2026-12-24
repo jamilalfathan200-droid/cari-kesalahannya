@@ -7,7 +7,7 @@ import { supabase } from './supabase'
 // Calls to the AI Edge Functions (TECH-PLAN §5). The API key stays on the
 // server; the browser sends only the student's session token.
 
-/** A refusal the student should read: daily limit, AI paused, not readable... */
+/** A refusal the student should read: AI paused, not readable... */
 export class AiError extends Error {
   readonly code: string
   constructor(code: string, message: string) {
@@ -62,10 +62,10 @@ export async function invoke<T>(
 
 export type PhotoMode = 'check' | 'guide'
 
-/** Wakes the photo function while the student is still taking the picture. */
-export function wakePhotoReader() {
+/** Wakes a function that has gone to sleep, while the student is still busy taking a picture or typing. */
+export function wake(name: string) {
   const url = import.meta.env.VITE_SUPABASE_URL
-  void fetch(`${url}/functions/v1/read-photo`, { method: 'OPTIONS' }).catch(
+  void fetch(`${url}/functions/v1/${name}`, { method: 'OPTIONS' }).catch(
     () => {},
   )
 }
@@ -167,8 +167,66 @@ const after = async <T>(id: string, call: Promise<T>) => {
   return out
 }
 
-export const checkWork = (id: string, question: string, segments: string[]) =>
-  after(
+type State = Partial<
+  Pick<
+    PhotoSession,
+    'status' | 'revealed' | 'hint_level' | 'needs_review' | 'confirmed_segments'
+  >
+>
+
+/** Runs a step whose reply holds the new state, so the page needs no second request. */
+async function step(id: string, call: Promise<State>) {
+  const out = await call
+  refresh('history')
+  const state: State = {}
+  for (const k of [
+    'status',
+    'revealed',
+    'hint_level',
+    'needs_review',
+    'confirmed_segments',
+  ] as const)
+    if (k in out) Object.assign(state, { [k]: out[k] })
+  const shown =
+    state.revealed &&
+    patch<PhotoSession>(`photo:${id}`, (s) => ({ ...s, ...state }))
+  if (!shown) await refetch(`photo:${id}`)
+}
+
+const early = new Map<string, Promise<unknown>>()
+
+/** Work the AI does ahead of the tap that needs it, once per text. A failure stays silent: the real step asks again and reports it. */
+function ahead(key: string, call: () => Promise<unknown>) {
+  let work = early.get(key)
+  if (!work) {
+    work = call().catch(() => early.delete(key))
+    early.set(key, work)
+  }
+  return work
+}
+
+const workKey = (id: string, question: string, segments: string[]) =>
+  JSON.stringify([id, question, segments])
+
+/** Checks the work while the student still compares the reading with the photo (T-48). */
+export function prepareWork(id: string, question: string, segments: string[]) {
+  void ahead(workKey(id, question, segments), () =>
+    invoke('check-work', {
+      session_id: id,
+      question,
+      confirmed_segments: segments,
+      prepare: true,
+    }),
+  )
+}
+
+export async function checkWork(
+  id: string,
+  question: string,
+  segments: string[],
+) {
+  await early.get(workKey(id, question, segments))
+  await step(
     id,
     invoke('check-work', {
       session_id: id,
@@ -176,27 +234,17 @@ export const checkWork = (id: string, question: string, segments: string[]) =>
       confirmed_segments: segments,
     }),
   )
+}
 
 /** Asks the AI to read the same photo again, more carefully (T-37). */
 export const rereadPhoto = (id: string) =>
   after(id, invoke('read-photo', { session_id: id, reread: true }))
 
-const plans = new Map<string, Promise<unknown>>()
-
 /** Lets the AI plan the steps while the student still checks the reading, so starting feels instant (T-42). */
 export function prepareGuide(id: string, question: string): Promise<unknown> {
-  const key = `${id} ${question}`
-  let plan = plans.get(key)
-  if (!plan) {
-    // A failure is not shown here: `start` plans again and reports it.
-    plan = invoke('guide-step', {
-      session_id: id,
-      action: 'prepare',
-      question,
-    }).catch(() => plans.delete(key))
-    plans.set(key, plan)
-  }
-  return plan
+  return ahead(`${id} ${question}`, () =>
+    invoke('guide-step', { session_id: id, action: 'prepare', question }),
+  )
 }
 
 /** Guide mode (T-38): plan the steps, open formulas, check a step's answer. */
@@ -208,27 +256,14 @@ export async function guideStep(
     | { action: 'answer'; answer: string },
 ) {
   if (body.action === 'start') await prepareGuide(id, body.question)
-  const out = await invoke<{
-    ok: true
-    status?: string
-    revealed?: Revealed
-  }>('guide-step', { session_id: id, ...body })
-  const { status, revealed } = out
-  const shown =
-    status &&
-    revealed &&
-    patch<PhotoSession>(`photo:${id}`, (s) => ({ ...s, status, revealed }))
-  if (!shown) await refetch(`photo:${id}`)
+  await step(id, invoke('guide-step', { session_id: id, ...body }))
 }
 
 export const nextHint = (id: string) =>
-  after(id, invoke('next-hint', { session_id: id }))
+  step(id, invoke('next-hint', { session_id: id }))
 
 export const checkStep = (id: string, answer: string) =>
-  after(
-    id,
-    invoke<{ is_correct: boolean }>('check-step', { session_id: id, answer }),
-  )
+  step(id, invoke('check-step', { session_id: id, answer }))
 
 // ---- Reports and admin drafts ----
 

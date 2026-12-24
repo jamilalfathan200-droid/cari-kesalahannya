@@ -163,7 +163,7 @@ Admin bisa memeriksa dan menyetujui soal. Anda harus sudah masuk ke app sekali (
 
 ## 5. AI Gemini (fitur foto PR)
 
-Kunci ini menyalakan Foto PR, petunjuk AI, batu loncatan, dan "Buat draf dengan AI". Pemakaian AI berbayar, tapi app punya batas harian per siswa dan batas bulanan.
+Kunci ini menyalakan Foto PR, petunjuk AI, batu loncatan, dan "Buat draf dengan AI". Pemakaian AI berbayar, tapi app punya batas bulanan (siswa tidak dibatasi per hari).
 
 1. Buka https://aistudio.google.com/apikey → masuk dengan akun Google yang sama → tekan **Create API key**.
 2. Pilih project `cari-kesalahannya` (dari 2A) → **Create key**. Salin kuncinya ke catatan pribadi.
@@ -269,7 +269,7 @@ Setiap mapel per jenjang perlu minimal 5 soal disetujui. Kalau ada yang ditolak:
 **C. Uji foto dengan 15 PR sungguhan**
 1. Siapkan 15 lembar PR tulisan tangan siswa: 5 hitungan (Matematika/Fisika), 5 karangan atau kalimat (Bahasa Indonesia/Inggris), 5 kode atau esai singkat (Informatika, IPS).
 2. Satu per satu: buka **Foto PR** → foto → lihat hasil bacaan. Lanjutkan sampai petunjuk muncul.
-3. Untuk setiap foto, isi satu baris di file `docs/UJI-FOTO.md` (bisa juga ditulis di kertas atau di chat). Akun siswa hanya boleh dipakai 5 foto per hari, jadi bagi uji ini ke 3 hari atau 3 akun.
+3. Untuk setiap foto, isi satu baris di file `docs/UJI-FOTO.md` (bisa juga ditulis di kertas atau di chat).
 4. Kirim catatan Anda ke Claude Code: `Ini hasil uji foto T-32: ...`. Claude Code akan mengisi file itu dan menindaklanjuti masalahnya. Jangan kirim foto wajah atau nama siswa.
 
 **Cek:** buka **Beranda** dengan akun SMP, lalu ganti jenjang ke SMA di **Pengaturan**. Setiap mapel bisa dibuka dan ada soal di dalamnya. Di **Halaman admin** dengan saringan **Disetujui**, jumlahnya minimal 95.

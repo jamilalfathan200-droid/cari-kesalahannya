@@ -10,12 +10,7 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { ChoiceGroup, FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
 import { subjects } from '@/data/subjects'
-import {
-  AiError,
-  startPhotoSession,
-  type PhotoMode,
-  wakePhotoReader,
-} from '@/lib/ai'
+import { AiError, startPhotoSession, type PhotoMode, wake } from '@/lib/ai'
 import { compressImage } from '@/lib/image'
 import { photoSessionKey } from '@/lib/prototype'
 import { useProfile } from '@/lib/session'
@@ -62,7 +57,7 @@ export default function Foto() {
   useEffect(() => () => void (url && URL.revokeObjectURL(url)), [url])
 
   useEffect(() => {
-    if (live) wakePhotoReader()
+    if (live) wake('read-photo')
   }, [])
 
   async function pick(e: ChangeEvent<HTMLInputElement>) {

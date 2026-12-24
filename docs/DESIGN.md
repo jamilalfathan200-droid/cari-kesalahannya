@@ -152,12 +152,13 @@ Owner's request (24 Dec 2026). All one-shot, 150 to 450 ms except the opening; n
 | Cards arriving | `<Reveal>` on Sal; how it works and its traps are in `.claude/skills/sal-animasi/SKILL.md` | Shows where something new appeared |
 | Swipe cards | CSS view timeline tilt, where the browser supports it | Shows the row can move |
 | Header numbers | `CountUp`, once | Draws the eye to the student's own progress |
+| Photo question finished | `Celebration`: full screen on ink. The student's own sheet slides in, a red-pen tick lands on each step, then a marker stamp with scraps. Tapping the sheet leaves a sticker (max 24). About 2 seconds, once, only when the question was finished just now and the student found the last answer; not when the AI is unsure. Buttons: "Kembali ke Foto PR", "Ke Beranda", "Lihat pengerjaanku" | Owner's request (T-48): the end should feel like a reward and answer to the finger |
 | "Betul!" | `Burst`: a few scraps in the four main colors fly out once (`motion/mini`) | A small celebration for the main moment |
 | Wrong tap | One gentle 200ms shake | Feedback without shaming |
 
 ## Suara
 
-Only the owner's own files, nothing else (owner's requests, 24 Dec 2026: use my mouse click, remove the old sounds, no sound in the opening). Files: `src/assets/sounds/*.mp3`, mono 96 kbps, about 60 KB in all, **imported** in `src/lib/sound.ts` so the build puts a hash in the name; with a fixed name in `public/` phones kept playing the old file. The silence at the start of each original is cut, and levels are baked in (iOS ignores `audio.volume`).
+Only the owner's own files, nothing else (owner's requests, 24 Dec 2026: use my mouse click, remove the old sounds, no sound in the opening). Files: `src/assets/sounds/*.mp3`, mono 96 kbps, about 60 KB in all, **imported** in `src/lib/sound.ts` so the build puts a hash in the name; with a fixed name in `public/` phones kept playing the old file. The silence at the start of each original is cut, and levels are baked in (iOS ignores `audio.volume`): `correct` and `done` about -28 LUFS since the owner found them too loud (T-48), `back` -24.
 
 | Cue | From | Plays when |
 | --- | --- | --- |

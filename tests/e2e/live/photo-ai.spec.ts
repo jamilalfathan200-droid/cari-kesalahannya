@@ -15,7 +15,7 @@ const uid = () => sql(`select id from auth.users where email='${EMAIL}'`)
 const mode = (m) =>
   fetch(FAKE + '/mode', { method: 'POST', body: JSON.stringify({ mode: m }) })
 
-test('Foto PR dengan AI tiruan: petunjuk, batas harian dan bulanan, draf admin', async ({
+test('Foto PR dengan AI tiruan: petunjuk, tanpa batas harian, batas bulanan, draf admin', async ({
   browser,
 }) => {
   const ctx = await browser.newContext({
@@ -103,6 +103,18 @@ test('Foto PR dengan AI tiruan: petunjuk, batas harian dan bulanan, draf admin',
   )
   await audit(page, 'foto confirm live')
 
+  // The check runs while the student still reads the board (T-48).
+  await expect
+    .poll(() =>
+      sql(`select ai_result ? 'reply' from photo_sessions where id='${sid}'`),
+    )
+    .toBe('t')
+  expectEq(
+    'the early check stays secret',
+    received.some((r) => /RAHASIA|x = 4/.test(r.body)),
+    false,
+  )
+
   // Confirm -> check. Hint 1 only, the ring on step 1.
   await page.getByRole('button', { name: 'Benar, periksa' }).click()
   await page
@@ -110,6 +122,13 @@ test('Foto PR dengan AI tiruan: petunjuk, batas harian dan bulanan, draf admin',
     .waitFor()
   await page.getByText('Coba cek lagi langkah ke-1.').waitFor()
   const body1 = await page.innerText('main')
+  expectEq(
+    'confirming uses the early check, not a second one',
+    sql(
+      `select count(*) from ai_usage where user_id='${uid()}' and function_name='check-work'`,
+    ),
+    '1',
+  )
   expectEq(
     'final answer hidden before trying',
     /x = 4|RAHASIA/.test(body1),
@@ -149,7 +168,8 @@ test('Foto PR dengan AI tiruan: petunjuk, batas harian dan bulanan, draf admin',
   )
   await page.getByLabel('Tulis langkah 1 yang benar').fill('2x = 8')
   await page.getByRole('button', { name: 'Periksa jawaban' }).click()
-  await page.getByText('Soal ini beres!').waitFor()
+  await page.getByRole('dialog', { name: 'Soal ini beres!' }).waitFor()
+  await page.getByRole('button', { name: 'Lihat pengerjaanku' }).click()
   expectEq(
     'final answer after the fix',
     (await page.innerText('main')).includes('Jawaban akhirnya: x = 4'),
@@ -192,7 +212,7 @@ test('Foto PR dengan AI tiruan: petunjuk, batas harian dan bulanan, draf admin',
   // Reload keeps the state from the database.
   await page.reload()
   await page.getByText('Soal ini beres!').waitFor()
-  log('ok   reload keeps the solved state')
+  expectEq('no second party', await page.getByRole('dialog').count(), 0)
 
   // Mistake book shows the photo question.
   await page.goto(BASE + '/buku-kesalahan')
@@ -209,28 +229,26 @@ test('Foto PR dengan AI tiruan: petunjuk, batas harian dan bulanan, draf admin',
   log('ok   not schoolwork refused')
   await audit(page, 'foto rejected live')
 
-  // Daily limit: 2 used; add 3 more for today, then the 6th is refused with the PRD text.
+  // Students have no daily limit: 20 photos today, and the next one is still read.
   sql(
-    `insert into ai_usage (user_id, function_name) select '${uid()}', 'read-photo' from generate_series(1,3)`,
+    `insert into ai_usage (user_id, function_name) select '${uid()}', 'read-photo' from generate_series(1,20)`,
   )
   await mode('school')
-  await page.goto(BASE + '/foto')
-  await page.getByText('Matematika', { exact: true }).click()
-  await page.locator('input[type=file]:not([capture])').setInputFiles(photo)
-  await page.getByRole('button', { name: 'Kirim foto' }).click()
-  await page
-    .getByText(
-      'Jatah foto hari ini sudah habis. Coba latihan dari bank soal dulu, ya!',
-    )
-    .waitFor({ timeout: 30000 })
-  log('ok   6th photo refused')
-  await page.screenshot({ path: `${OUT}/t25-limit.png` })
+  const send = async () => {
+    await page.goto(BASE + '/foto')
+    await page.getByText('Matematika', { exact: true }).click()
+    await page.locator('input[type=file]:not([capture])').setInputFiles(photo)
+    await page.getByRole('button', { name: 'Kirim foto' }).click()
+  }
+  await send()
+  await page.waitForURL(/\/foto\/[0-9a-f-]{36}$/, { timeout: 30000 })
+  log('ok   photo 23 of the day still works')
 
   // Monthly cap / kill switch: pretend the month is used up.
   sql(
     `insert into ai_usage (user_id, function_name) select null, 'check-work' from generate_series(1,5000)`,
   )
-  await page.getByRole('button', { name: 'Kirim foto' }).click()
+  await send()
   await page
     .getByText(
       'Fitur AI sedang istirahat. Latihan dari bank soal tetap bisa dipakai, ya!',

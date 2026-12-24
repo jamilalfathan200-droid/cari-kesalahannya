@@ -51,8 +51,10 @@ import {
   guideStep,
   nextHint,
   prepareGuide,
+  prepareWork,
   rereadPhoto,
   usePhotoSession,
+  wake,
   type PhotoSession,
   type ReportRef,
 } from '@/lib/ai'
@@ -61,8 +63,8 @@ import { segmentUnitLabels } from '@/lib/labels'
 import { photoSessionKey } from '@/lib/prototype'
 import { useProfile } from '@/lib/session'
 import { live } from '@/lib/supabase'
+import { Celebration, type DoneLine } from '@/components/patterns/Celebration'
 import { CoretanCheer } from '@/components/patterns/Coretan'
-import { Sound } from '@/components/patterns/Sound'
 import { play } from '@/lib/sound'
 import type { ItemType, SubjectSlug } from '@/types/domain'
 
@@ -138,6 +140,12 @@ function useStageFocus(stage: string) {
   }, [stage])
 }
 
+/** True once the question is finished in front of the student; opening a finished one again is no party. */
+function useJustDone(done: boolean) {
+  const [wasOpen] = useState(!done)
+  return done && wasOpen
+}
+
 const notFound = (
   <EmptyState
     title="Sesi foto tidak ditemukan"
@@ -187,6 +195,7 @@ function SampleSession({ id, slug }: { id: string; slug: SubjectSlug }) {
         ? 'done'
         : 'check',
   )
+  const justDone = useJustDone(!!result?.allCorrect)
 
   if (!result) {
     return (
@@ -201,7 +210,13 @@ function SampleSession({ id, slug }: { id: string; slug: SubjectSlug }) {
     )
   }
   if (result.allCorrect) {
-    return <AllCorrect needsReview={result.needsReview} />
+    return (
+      <AllCorrect
+        needsReview={result.needsReview}
+        segments={progress.segments}
+        fresh={justDone}
+      />
+    )
   }
   const stairsTo = `/tangga/${id}?kembali=${encodeURIComponent(`/foto/${id}`)}`
   return (
@@ -308,6 +323,7 @@ function LiveSteps({
           ? 'check'
           : row.status,
   )
+  const justDone = useJustDone(allCorrect)
   const report: ReportRef = { table: 'photo_sessions', id: row.id }
 
   if (row.status === 'rejected') {
@@ -329,10 +345,7 @@ function LiveSteps({
       </EmptyState>
     )
   }
-  const reread = {
-    left: MAX_REREADS - (r.rereads ?? 0),
-    run: () => rereadPhoto(row.id),
-  }
+  const reread = () => rereadPhoto(row.id)
   if (row.status === 'confirming' && row.mode === 'guide') {
     return (
       <GuideIntro
@@ -350,6 +363,7 @@ function LiveSteps({
       <Confirm
         key={r.rereads ?? 0}
         reread={reread}
+        prepareFor={row.id}
         question={row.transcription?.question ?? ''}
         segments={row.transcription?.segments ?? ['']}
         itemType={itemType}
@@ -360,7 +374,15 @@ function LiveSteps({
       />
     )
   }
-  if (allCorrect) return <AllCorrect needsReview={row.needs_review} />
+  if (allCorrect) {
+    return (
+      <AllCorrect
+        needsReview={row.needs_review}
+        segments={row.confirmed_segments ?? []}
+        fresh={justDone}
+      />
+    )
+  }
   return (
     <Tutor
       itemType={itemType}
@@ -389,9 +411,6 @@ function LiveSteps({
   )
 }
 
-/** Same as read-photo's MAX_REREADS. */
-const MAX_REREADS = 2
-
 /** Guide mode before the plan: confirm the question, then pick how to start. */
 function GuideIntro({
   row,
@@ -402,7 +421,7 @@ function GuideIntro({
   row: PhotoSession
   itemType: ItemType
   report: ReportRef
-  reread: { left: number; run: () => Promise<unknown> }
+  reread: () => Promise<unknown>
 }) {
   const [question, setQuestion] = useState<string | null>(null)
   const [busy, setBusy] = useState<'overview' | 'direct' | null>(null)
@@ -510,6 +529,7 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
   const step = r.step ?? 0
   const tries = r.tries ?? 0
   const done = row.status === 'solved'
+  const justDone = useJustDone(done)
   const [busy, setBusy] = useState<string | null>(null)
   const [error, setError] = useState('')
   useStageFocus(done ? 'done' : `step-${step}`)
@@ -626,6 +646,7 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                 key={i}
                 label={`Jawaban langkah ${i + 1}`}
                 busy={busy === 'answer'}
+                onStart={() => wake('guide-step')}
                 onSubmit={(answer) =>
                   void run('answer', () =>
                     guideStep(row.id, { action: 'answer', answer }),
@@ -780,7 +801,14 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
           )}
           <Done
             title="Kamu menyelesaikan soal ini!"
-            quiet={r.shown?.includes(tasks.length - 1)}
+            lines={
+              justDone && !r.shown?.includes(tasks.length - 1)
+                ? answers.map((text, i) => ({
+                    text,
+                    own: !r.shown?.includes(i),
+                  }))
+                : null
+            }
           />
         </>
       )}
@@ -801,13 +829,25 @@ function ReviewNote() {
   )
 }
 
-function AllCorrect({ needsReview }: { needsReview: boolean }) {
+const own = (text: string): DoneLine => ({ text, own: true })
+
+function AllCorrect({
+  needsReview,
+  segments,
+  fresh,
+}: {
+  needsReview: boolean
+  segments: string[]
+  /** Checked just now, not opened again later. */
+  fresh: boolean
+}) {
   return (
     <>
       {needsReview && <ReviewNote />}
       <Done
         title="Semua langkahmu sudah benar!"
         text="Aku tidak menemukan kesalahan di jawabanmu."
+        lines={fresh && !needsReview ? segments.map(own) : null}
       />
     </>
   )
@@ -848,6 +888,7 @@ function Tutor({
   const unit = segmentUnitLabels[itemType] ?? 'Bagian'
   const part = `${unit.toLowerCase()} ${view.index + 1}`
   const hintLevel = view.hints.length
+  const justDone = useJustDone(view.solved !== null)
 
   async function run(kind: 'hint' | 'fix', step: () => unknown) {
     if (busy) return
@@ -936,6 +977,7 @@ function Tutor({
               label={`Tulis ${part} yang benar`}
               mono={itemType === 'code_error'}
               busy={busy === 'fix'}
+              onStart={() => live && wake('check-step')}
               onSubmit={(answer) => void run('fix', () => onFix(answer))}
             />
             <div aria-live="polite">
@@ -988,10 +1030,25 @@ function Tutor({
           </div>
         )}
       </section>
-      {view.solved !== null && <Done title="Soal ini beres!" />}
+      {view.solved !== null && (
+        <Done
+          title="Soal ini beres!"
+          lines={
+            justDone
+              ? view.segments.slice(0, view.index).concat(view.solved).map(own)
+              : null
+          }
+        />
+      )}
     </div>
   )
 }
+
+/** How read-photo marks a part it could not read. */
+const GAP = '[tidak terbaca]'
+
+/** Code keeps its indentation, so only fully blank lines are dropped. */
+const filled = (segments: string[]) => segments.filter((s) => s.trim() !== '')
 
 function Confirm({
   question: initialQuestion,
@@ -1000,6 +1057,7 @@ function Confirm({
   report,
   guide = false,
   reread,
+  prepareFor,
   onConfirm,
 }: {
   question: string
@@ -1008,8 +1066,10 @@ function Confirm({
   report?: ReportRef
   /** Guide mode: the photo holds only the question, so there are no answer lines. */
   guide?: boolean
-  /** Careful re-read (live mode); `left` re-reads remain. */
-  reread?: { left: number; run: () => Promise<unknown> }
+  /** Careful re-read (live mode). */
+  reread?: () => Promise<unknown>
+  /** Session whose work the AI may already check while the student reads (live mode). */
+  prepareFor?: string
   onConfirm: (question: string, segments: string[]) => unknown
 }) {
   const id = useId()
@@ -1023,6 +1083,19 @@ function Confirm({
   const [error, setError] = useState<'question' | 'segments' | null>(null)
   const [busy, setBusy] = useState<'confirm' | 'reread' | null>(null)
   const [failed, setFailed] = useState('')
+
+  // At once for the reading as it came, then after each pause in the typing.
+  const edited = useRef(false)
+  useEffect(() => {
+    if (!prepareFor) return
+    const [q, kept] = [question.trim(), filled(segments)]
+    const wait = edited.current ? 1500 : 0
+    edited.current = true
+    // Gaps the student still has to fill make a check pointless.
+    if (!q || !kept.length || [q, ...kept].some((s) => s.includes(GAP))) return
+    const timer = setTimeout(() => prepareWork(prepareFor, q, kept), wait)
+    return () => clearTimeout(timer)
+  }, [prepareFor, question, segments])
 
   async function run(kind: 'confirm' | 'reread', step: () => unknown) {
     setBusy(kind)
@@ -1039,8 +1112,7 @@ function Confirm({
   async function submit(e: FormEvent) {
     e.preventDefault()
     if (busy) return
-    // Code keeps its indentation, so only fully blank lines are dropped.
-    const kept = segments.filter((s) => s.trim() !== '')
+    const kept = filled(segments)
     if (!question.trim()) {
       setError('question')
       setEditing(true)
@@ -1136,20 +1208,18 @@ function Confirm({
             {reread && (
               <WithHelp
                 name="Baca ulang lebih teliti"
-                help="AI membaca fotomu sekali lagi dengan lebih teliti. Butuh waktu lebih lama. Pakai kalau soal di papan tidak sama dengan fotomu. Bisa 2 kali untuk satu foto."
+                help="AI membaca fotomu sekali lagi dengan lebih teliti. Butuh waktu lebih lama. Pakai kalau soal di papan tidak sama dengan fotomu."
               >
                 <Button
                   type="button"
                   variant="outline"
-                  disabled={busy !== null || reread.left <= 0}
-                  onClick={() => void run('reread', reread.run)}
+                  disabled={busy !== null}
+                  onClick={() => void run('reread', reread)}
                 >
                   <ArrowClockwiseIcon aria-hidden="true" />
                   {busy === 'reread'
                     ? 'Membaca ulang...'
-                    : reread.left <= 0
-                      ? 'Jatah baca ulang habis'
-                      : 'Baca ulang lebih teliti'}
+                    : 'Baca ulang lebih teliti'}
                 </Button>
               </WithHelp>
             )}
@@ -1246,12 +1316,12 @@ function Confirm({
 function Done({
   title,
   text,
-  quiet,
+  lines,
 }: {
   title: string
   text?: string
-  /** The last answer was opened, not found: no victory sound. */
-  quiet?: boolean
+  /** The student's steps for the full-screen party; null when there is nothing to celebrate now. */
+  lines: DoneLine[] | null
 }) {
   return (
     <div
@@ -1259,7 +1329,7 @@ function Done({
       tabIndex={-1}
       className="flex scroll-mt-4 flex-col items-center pt-4 text-center outline-none"
     >
-      {!quiet && <Sound cue="done" />}
+      {lines && <Celebration title={title} text={text} lines={lines} />}
       <CoretanCheer>
         <span
           aria-hidden="true"
@@ -1274,7 +1344,7 @@ function Done({
         <Button asChild>
           <Link to="/foto">
             <CameraIcon aria-hidden="true" />
-            Foto PR lain
+            Kembali ke Foto PR
           </Link>
         </Button>
         <Button asChild variant="outline">

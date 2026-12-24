@@ -287,7 +287,16 @@ test('Foto PR contoh dan batu loncatan contoh', async ({ browser }) => {
   await page.getByRole('button', { name: 'Periksa jawaban' }).click()
   await expectText(page, 'Jawaban akhirnya: 4')
   await expectText(page, 'Jenis kesalahan: Lupa ganti tanda saat pindah ruas')
+  await page.getByRole('dialog', { name: 'Soal ini beres!' }).waitFor()
+  await page.waitForTimeout(2600)
+  const sheet = page.getByRole('button', { name: /Tempel stiker/ })
+  await sheet.click({ position: { x: 60, y: 30 } })
+  await sheet.press('Enter')
   await page.waitForTimeout(400)
+  await page.screenshot({ path: `${OUT}/t48-party.png` })
+  await audit(page, 'party')
+  await page.getByRole('button', { name: 'Lihat pengerjaanku' }).click()
+  await page.getByRole('dialog').waitFor({ state: 'detached' })
   expectEq(
     'focus on done',
     await page.evaluate(() => document.activeElement?.id),
@@ -297,7 +306,7 @@ test('Foto PR contoh dan batu loncatan contoh', async ({ browser }) => {
   await audit(page, 'solved')
 
   // All correct: a new photo of the same subject starts fresh
-  await page.getByRole('link', { name: 'Foto PR lain' }).click()
+  await page.getByRole('link', { name: 'Kembali ke Foto PR' }).click()
   await page
     .locator('input[type=file]:not([capture])')
     .setInputFiles(FIXTURES + 'foto-uji.jpg')
@@ -306,7 +315,9 @@ test('Foto PR contoh dan batu loncatan contoh', async ({ browser }) => {
   await page.getByRole('heading', { name: /Ini yang aku baca/ }).waitFor()
   await page.getByRole('textbox', { name: 'Langkah 1' }).fill('2x = 13 - 5')
   await page.getByRole('button', { name: 'Benar, periksa' }).click()
-  await expectText(page, 'Semua langkahmu sudah benar!')
+  await page
+    .getByRole('dialog', { name: 'Semua langkahmu sudah benar!' })
+    .waitFor()
   await audit(page, 'all correct')
 
   // Fisika: unsure notice; Informatika: code lines

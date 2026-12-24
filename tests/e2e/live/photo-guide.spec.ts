@@ -94,7 +94,7 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
 
   await planned('Tentukan nilai x dari 2^(x+3) = 23.')
 
-  // Careful re-read: twice, then the button is spent; the daily photo count stays 1.
+  // Careful re-read, more than once.
   await page
     .getByRole('button', { name: 'Baca ulang lebih teliti', exact: true })
     .click()
@@ -102,9 +102,18 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page
     .getByRole('button', { name: 'Baca ulang lebih teliti', exact: true })
     .click()
-  await page
-    .getByRole('button', { name: 'Jatah baca ulang habis' })
-    .waitFor({ timeout: 30000 })
+  await expect
+    .poll(
+      () =>
+        sql(
+          `select revealed->>'rereads' from photo_sessions where id='${sid}'`,
+        ),
+      { timeout: 30000 },
+    )
+    .toBe('2')
+  await expect(
+    page.getByRole('button', { name: 'Baca ulang lebih teliti', exact: true }),
+  ).toBeEnabled()
   expectEq(
     'usage: one photo, two re-reads',
     sql(
@@ -231,6 +240,7 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   await page.getByRole('button', { name: 'Lihat jawaban', exact: true }).click()
   await page.getByText('Kamu menyelesaikan soal ini!').waitFor()
   expectEq('no victory for an opened answer', await lastSound(), 'press.mp3')
+  expectEq('no party either', await page.getByRole('dialog').count(), 0)
   await page.getByText('Jawabannya: x = 2').waitFor()
   expectEq(
     'session solved',

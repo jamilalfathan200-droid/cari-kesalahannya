@@ -87,7 +87,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | F-07 | Profil kesalahan + "Latih ini" | 3 jenis kesalahan tersering per mapel (30 hari terakhir) dan latihan 5 soal untuk tiap jenis | MVP |
 | F-08 | Riwayat & buku kesalahan | Total dan akurasi per mapel; semua soal yang pernah salah beserta pembahasannya, bisa disaring | MVP |
 | F-09 | Halaman admin | Antrean persetujuan, form soal dengan pratinjau, draf soal dengan AI, daftar laporan AI | MVP |
-| F-10 | Pengaman | Batas harian AI, tombol lapor kesalahan AI, foto terhapus otomatis setelah 7 hari, "Hapus semua dataku", halaman privasi, email orang tua | MVP |
+| F-10 | Pengaman | Batas bulanan AI, tombol lapor kesalahan AI, foto terhapus otomatis setelah 7 hari, "Hapus semua dataku", halaman privasi, email orang tua | MVP |
 | F-20 | Bimbingan langkah demi langkah | Foto soal saja → AI memberi tugas per langkah, rumus bisa dibuka per langkah atau di awal, siswa mengerjakan sendiri sampai selesai | MVP |
 | F-19 | Efek suara, animasi & hiasan | Animasi pembuka dari logo, geser halaman yang halus, tombol yang bereaksi saat ditekan. Suara lembut di setiap tombol, dan suara khusus untuk jawaban benar/salah dan bab selesai; bisa dimatikan di Pengaturan. Hiasan coretan tangan yang tidak menutupi teks | MVP |
 | F-11 | Rangkuman & soal dari link YouTube atau foto halaman buku | - | v2 |
@@ -141,12 +141,14 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - "She go to school every day" → kata "go" ditandai dengan petunjuk tentang subject-verb agreement.
 - Foto kode dengan `range(1, 10)` untuk mencetak 0–9 → baris itu ditandai.
 - Jawaban biologi dengan urutan pencernaan tertukar → bagian yang tertukar ditandai.
-- Siswa selalu bisa membetulkan hasil bacaan sebelum diperiksa: "Ketik sendiri" membuka kotak isian soal, "Baca ulang lebih teliti" meminta AI membaca foto lagi (maksimal 2 kali per foto, tidak memotong jatah foto harian).
+- Siswa selalu bisa membetulkan hasil bacaan sebelum diperiksa: "Ketik sendiri" membuka kotak isian soal, "Baca ulang lebih teliti" meminta AI membaca foto lagi (boleh berkali-kali).
 - Rumus di papan soal tampil rapi (pangkat, pecahan, akar), bukan kode seperti `$` atau `\frac`.
 - Bacaan pertama selesai dalam kira-kira 10 detik dengan sinyal biasa.
 - Kalau AI ragu (keyakinan < 0,7) atau hitungannya berbeda dengan hitungan komputer, muncul "Aku kurang yakin dengan pemeriksaan ini. Coba tanya gurumu juga."
 - Foto bukan pekerjaan sekolah ditolak dengan sopan.
-- Foto ke-6 dalam sehari ditolak dengan pesan "Jatah foto hari ini sudah habis. Coba latihan dari bank soal dulu, ya!"
+- Siswa boleh memfoto dan membahas soal sebanyak yang ia mau: tidak ada batas harian (permintaan pemilik, T-48). Hanya batas bulanan seluruh app yang bisa menghentikan AI, dengan pesan "Fitur AI sedang istirahat."
+- Pemeriksaan berjalan sejak siswa mencocokkan hasil bacaan, jadi menekan "Benar, periksa" tidak perlu menunggu lama (T-48).
+- Setelah soal beres, muncul layar perayaan penuh dengan tombol "Kembali ke Foto PR" dan "Ke Beranda" (T-48).
 - Kunci API AI tidak pernah muncul di browser.
 
 **F-20 Bimbingan langkah demi langkah**
@@ -165,7 +167,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Untuk "She go": anak tangga melatih he/she/it + kata kerja berakhiran -s.
 - Setelah anak tangga terakhir, siswa selalu kembali ke soal awal.
 - Setiap anak tangga berlabel "Dibuat oleh AI" dan bisa dilaporkan.
-- Maksimal 3 set batu loncatan per siswa per hari.
+- Tidak ada batas harian (T-48).
 
 **F-07 Profil kesalahan**
 - Setelah 3 kesalahan konversi satuan di Fisika, "Lupa konversi satuan" berada di urutan teratas kartu Fisika.
@@ -230,7 +232,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - **Percobaan**: siapa, soal apa, dari mana (bank/foto/batu loncatan), benar atau salah, jenis kesalahan.
 - **Sesi foto**: jenis (periksa/bimbing), foto (dihapus setelah 7 hari), hasil bacaan, hasil AI (termasuk rencana langkah untuk bimbingan), tingkat petunjuk, langkah yang sudah dikerjakan.
 - **Set batu loncatan**: anak tangga dari AI dan posisi siswa sekarang.
-- **Pemakaian AI**: siapa, fungsi apa, kapan. Dipakai untuk batas harian dan bulanan.
+- **Pemakaian AI**: siapa, fungsi apa, kapan. Dipakai untuk batas bulanan.
 - **Laporan AI**: dari siapa, tentang apa, catatan.
 
 ## 9. Di luar cakupan versi pertama
@@ -251,9 +253,9 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | Bank soal kosong atau terlalu sedikit | Bab tanpa soal tampil redup dengan tulisan "Soal sedang disiapkan", jadi siswa tahu bab itu akan datang. Draf AI dari admin. Target 5 soal per mapel per jenjang dulu, mulai dari bab yang paling sering diujikan |
 | AI salah menilai foto, terutama hitungan panjang SMA | Siswa mengonfirmasi hasil bacaan; hitungan dicek ulang komputer; pesan "kurang yakin" kalau ragu; tombol lapor |
 | AI salah membaca tulisan tangan (pecahan bertumpuk, pangkat, subskrip kimia) | Hasil bacaan bisa diedit; tips memotret dengan terang dan tegak |
-| Soal batu loncatan dari AI tidak diperiksa manusia | Dicek ulang komputer untuk hitungan; label "Dibuat oleh AI"; tombol lapor; batas 3 set per hari |
+| Soal batu loncatan dari AI tidak diperiksa manusia | Dicek ulang komputer untuk hitungan; label "Dibuat oleh AI"; tombol lapor |
 | Menyontek (AI langsung memberi jawaban) | AI dilarang memberi jawaban akhir sebelum siswa mencoba setelah petunjuk 3 |
-| Biaya AI membengkak | Batas 5 foto dan 3 set batu loncatan per siswa per hari; maksimal 10 pemeriksaan per sesi foto; batas panggilan bulanan; tombol darurat untuk mematikan AI; batas biaya di akun Google |
+| Biaya AI membengkak | Tidak ada batas per siswa (permintaan pemilik, T-48), jadi satu siswa bisa memakai banyak; penahannya: batas panggilan bulanan untuk seluruh app (`AI_MONTHLY_CALL_LIMIT`, bawaan 5000); tombol darurat untuk mematikan AI; batas biaya di akun Google |
 | Data pribadi anak (UU PDP) | Data minimal; email orang tua + link hapus; foto dihapus setelah 7 hari; ulang-encode foto di browser sehingga data lokasi (EXIF) hilang; admin tidak bisa melihat foto; halaman privasi |
 | Topik sensitif (SARA) | AI hanya membahas pelajaran; aturan larangan di semua prompt; soal AI selalu melewati admin |
 | Siswa bisa melihat kunci jawaban lewat alat pengembang browser | Diterima untuk versi pertama karena latihan mandiri tidak dinilai. Kalau nanti ada kuis guru (v2), pemeriksaan dipindah ke server |
@@ -270,7 +272,7 @@ Dipakai karena Anda memilih "ikut saran semua":
 5. Daftar bab (267 bab, kelas 7-12) disusun Claude Code dari daftar isi Buku Siswa Kurikulum Merdeka di `docs/BAB.md`, lalu diperiksa Anda atau guru (bagian "Perlu dicek guru").
 6. Dibangun dengan Claude Code di repo GitHub `cari-kesalahannya`.
 7. AI: Google Gemini versi Flash, lewat kunci API Anda sendiri.
-8. Biaya: maksimal Rp 300.000/bulan untuk AI. Supabase dan Vercel paket gratis. Batas 5 foto dan 3 set batu loncatan per siswa per hari.
+8. Biaya: maksimal Rp 300.000/bulan untuk AI. Supabase dan Vercel paket gratis. Siswa tidak dibatasi per hari (T-48).
 9. Alamat web: https://cari-kesalahannya.vercel.app (aktif sejak 17 Desember 2026). **Tambahan:** untuk mengirim email ke alamat siapa pun (link masuk dan email orang tua), layanan email butuh domain yang terverifikasi. Saran: beli domain murah (misalnya `.my.id`, sekitar Rp 15.000–30.000/tahun) khusus untuk email. Alamat web tetap gratis.
 10. Uji coba ke 10–20 siswa dalam 8 minggu. Anda yang merawat, dibantu Claude Code.
 11. Foto dihapus 7 hari setelah diunggah (bukan 30 hari).

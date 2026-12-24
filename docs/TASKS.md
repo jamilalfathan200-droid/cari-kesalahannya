@@ -662,6 +662,19 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Done when: a browser test compares the bytes played on a card with the click file.
 - How to check (for the user): tutup tab carikes, buka lagi, tekan "Foto PR-ku" dan satu mapel; bunyinya klik mouse.
 
+### T-48 Perayaan penuh, tanpa batas foto, periksa jawaban lebih cepat
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-47 · Feature: F-05, F-06, F-19, F-20
+- Goal: Finishing a photo question feels like a reward, students are never told they used up their turns, and checks answer sooner.
+- Do:
+  1. `Celebration.tsx`: full-screen end of a photo question (DESIGN "Gerak") with "Kembali ke Foto PR" and "Ke Beranda".
+  2. `correct` and `done` 6 to 8 dB softer.
+  3. Remove the student limits: 5 photos, 10 guide plans and 3 staircases a day, 2 re-reads a photo, 10 or 20 checks a question. Keep the kill switch, the monthly cap and the admin draft limit.
+  4. `check-work` runs ahead while the student checks the reading; fewer round trips and AI calls in the answer checks (TECH-PLAN §5).
+- Done when: e2e shows the early check is used and not paid twice, its answer never reaches the browser, 23 photos in a day work, and a reopened finished question shows no second party.
+- How to check (for the user): foto PR yang jawabannya benar, tekan "Benar, periksa", ketuk lembar jawaban di layar perayaan, lalu tekan "Kembali ke Foto PR".
+- Note: real AI speed is not measured; production logs are out of reach here. The admin sees it under "Waktu AI" on the photo page.
+
 ---
 
 ## Phase 6 Deploy
@@ -683,7 +696,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**
 - Goal: Launch the trial with 10-20 students.
 - Do:
-  1. Jalankan daftar cek akhir bersama Claude Code (`Bantu saya cek akhir sebelum uji coba`): halaman privasi, email orang tua, hapus data, batas harian, bab tanpa soal tampil "Soal sedang disiapkan".
+  1. Jalankan daftar cek akhir bersama Claude Code (`Bantu saya cek akhir sebelum uji coba`): halaman privasi, email orang tua, hapus data, batas bulanan AI, bab tanpa soal tampil "Soal sedang disiapkan".
   2. Bagikan alamat app ke 10–20 siswa SMP dan SMA beserta orang tuanya.
   3. Setelah 2 minggu, periksa tujuan di PRD bagian 2 (10 soal/minggu, akurasi foto, biaya). Tulis hasilnya untuk memutuskan fitur v2.
 - Done when: trial running; results noted.
