@@ -188,6 +188,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Admin melihat semua laporan kesalahan AI.
 
 **F-10 Pengaman**
+- Admin membuat sepasang kunci cadangan di aplikasi. Kunci rahasianya tidak dikirim ke mana pun.
 - Foto lebih dari 7 hari terhapus otomatis. Teks hasil bacaan tetap ada.
 - "Hapus semua dataku" menghapus akun, riwayat, sesi foto, dan foto.
 - Link hapus di email orang tua melakukan hal yang sama setelah dikonfirmasi.

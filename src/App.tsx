@@ -140,6 +140,12 @@ const router = createBrowserRouter([
                             Component: m.default,
                           })),
                       },
+                      {
+                        path: 'cadangan',
+                        lazy: page(
+                          () => import('@/routes/admin/AdminCadangan'),
+                        ),
+                      },
                     ],
                   },
                 ],

@@ -1,0 +1,66 @@
+name: Backup
+
+# Weekly copy of accounts, answers and questions, locked with the owner's
+# public key before it leaves the job. The repository is public, so anyone can
+# download the artifact: never upload the plain file. Photos are not included.
+# How to open and restore one: docs/OPERASIONAL.md.
+
+on:
+  schedule:
+    - cron: '43 19 * * 6' # Sunday 02:43 WIB
+  push:
+    branches: [main]
+    paths: ['.github/backup-key.txt', '.github/workflows/backup.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: backup
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+      SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+      # Sign-in sessions, one-time links and hashed IP logs are not worth keeping.
+      SKIP: auth.audit_log_entries,auth.flow_state,auth.sessions,auth.refresh_tokens,auth.mfa_amr_claims,auth.one_time_tokens,public.request_log
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the public key
+        id: key
+        run: |
+          if grep -qE '^age1[a-z0-9]{58}$' .github/backup-key.txt 2>/dev/null; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning title=Belum ada cadangan::Kunci cadangan belum dibuat (LANGKAH-PEMILIK langkah 8)."
+          fi
+      - if: steps.key.outputs.ok == 'true'
+        uses: supabase/setup-cli@v1
+        with:
+          version: 3.6.0
+      - if: steps.key.outputs.ok == 'true'
+        run: sudo apt-get install -y -q age
+      - if: steps.key.outputs.ok == 'true'
+        run: supabase link --project-ref "$SUPABASE_PROJECT_REF"
+      - name: Dump and lock
+        if: steps.key.outputs.ok == 'true'
+        run: |
+          supabase db dump --remote --password "$SUPABASE_DB_PASSWORD" --data-only --use-copy \
+            --schema auth,public -x "$SKIP" -f "$RUNNER_TEMP/carikes.sql"
+          # An empty or half dump must fail the job, not pass as a backup.
+          grep -q '^COPY "auth"."users"' "$RUNNER_TEMP/carikes.sql"
+          grep -q '^COPY "public"."attempts"' "$RUNNER_TEMP/carikes.sql"
+          grep -q 'PostgreSQL database dump complete' "$RUNNER_TEMP/carikes.sql"
+          gzip "$RUNNER_TEMP/carikes.sql"
+          age -R .github/backup-key.txt -o carikes.sql.gz.age "$RUNNER_TEMP/carikes.sql.gz"
+          rm "$RUNNER_TEMP/carikes.sql.gz"
+      - if: steps.key.outputs.ok == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: carikes-${{ github.run_id }}
+          path: carikes.sql.gz.age
+          retention-days: 14
+          if-no-files-found: error

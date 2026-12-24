@@ -37,7 +37,7 @@ export default function Privasi() {
       <div className="mt-3 flex flex-wrap items-center gap-2">
         <Badge variant="muted">Draf</Badge>
         <p className="text-muted-foreground text-sm">
-          Terakhir diubah 17 Desember 2026
+          Terakhir diubah 24 Desember 2026
         </p>
       </div>
       <p className="mt-4">
@@ -94,6 +94,11 @@ export default function Privasi() {
           Kalau akun dihapus, semua data di atas ikut dihapus, termasuk foto
           yang belum 7 hari.
         </p>
+        <p>
+          Seminggu sekali kami membuat salinan cadangan yang terkunci, tanpa
+          foto. Salinan itu terhapus otomatis setelah 14 hari, jadi data yang
+          dihapus hilang juga dari sana.
+        </p>
       </Part>
 
       <Part id="siapa" title="Siapa yang bisa melihat">
@@ -112,6 +117,10 @@ export default function Privasi() {
             hanya foto dan teks soal, tanpa nama atau email.
           </li>
           <li>Vercel: tempat aplikasi ini berjalan.</li>
+          <li>
+            GitHub: menyimpan salinan cadangan yang terkunci. Hanya tim carikes
+            yang punya kuncinya.
+          </li>
           <li>Resend: mengirim email masuk dan email ke orang tua.</li>
         </ul>
       </Part>

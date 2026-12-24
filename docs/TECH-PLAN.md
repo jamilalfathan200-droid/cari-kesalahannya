@@ -376,8 +376,6 @@ Never commit real values. `.env.example` lists the frontend ones.
 | `CRON_SECRET` | Supabase function secrets + Vault `cron_secret` | **yes** | Protects `cleanup-photos` |
 | `VITE_CONTACT_EMAIL` | Vercel, `.env.local` | no | Contact shown on `/privasi` |
 | `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | auto-provided in Edge Functions | **yes** (service role) | Never in frontend code |
-| `SUPABASE_DB_URL` | GitHub Actions secret | **yes** | Weekly backup |
-| `BACKUP_AGE_RECIPIENT` | GitHub Actions secret | no (public key) | Encrypts backups; private key kept offline by the owner |
 
 ## 8. Folder structure
 
@@ -413,10 +411,17 @@ cari-kesalahannya/
 ├── tests/
 │   ├── e2e/              Playwright specs
 │   └── fixtures/         math-cases.json
-├── .github/workflows/    ci.yml, backup.yml
+├── .github/workflows/    ci.yml, db.yml, functions.yml, settings.yml, backup.yml
 ├── vercel.json
 └── .env.example
 ```
+
+### Backup and settings check (T-33)
+
+- `backup.yml` (weekly, and when the key file changes): `supabase db dump --data-only` of `auth` and `public` with the secrets the `Database` workflow already has, without sessions, one-time links and `request_log`; gzip; `age` with the public key in `.github/backup-key.txt`; artifact for 14 days. No key file yet: the job warns and makes nothing. The table structure is not in the dump, the migrations are.
+- The owner makes the key pair in `/admin/cadangan` (`age-encryption`, loaded on click). The secret key is never stored or sent. The public key is public by design, so it lives in the repository instead of a GitHub secret.
+- `scripts/restore-backup.sh` loads a decrypted dump into a new project and refuses one that already has accounts. Steps: `docs/OPERASIONAL.md`.
+- `settings.yml` + `scripts/check-settings.sh` name the Edge Function secrets that are missing, never a value.
 
 ### Question bank (T-49)
 

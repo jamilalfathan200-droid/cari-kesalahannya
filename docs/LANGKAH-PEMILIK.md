@@ -12,7 +12,7 @@ Kodenya sudah siap. Yang tersisa adalah pengaturan di akun-akun Anda, yang hanya
 
 Selama langkah 3 belum selesai, app di Vercel tetap berjalan sebagai prototipe dengan data contoh. Jadi Anda tidak merusak apa pun dengan mengerjakan langkah 1–2 pelan-pelan.
 
-**Urutan:** 1 Supabase → 2 Login Google → 3 Nyalakan app → 4 Jadi admin → 5 AI Gemini → 6 Domain dan email → 7 Periksa soal dan uji foto. Setelah langkah 4, app sudah bisa dipakai dengan login Google. Langkah 5 menyalakan fitur foto. Langkah 6 menyalakan login lewat email dan email ke orang tua.
+**Urutan:** 1 Supabase → 2 Login Google → 3 Nyalakan app → 4 Jadi admin → 5 AI Gemini → 6 Domain dan email → 7 Periksa soal dan uji foto → 8 Kunci cadangan. Setelah langkah 4, app sudah bisa dipakai dengan login Google. Langkah 5 menyalakan fitur foto. Langkah 6 menyalakan login lewat email dan email ke orang tua.
 
 ---
 
@@ -268,7 +268,22 @@ Kirim fotonya ke Claude Code, satu soal per pesan, atau betulkan sendiri lewat b
 
 ---
 
+## 8. Kunci cadangan (T-33)
+
+Seminggu sekali data app disalin dan dikunci. Anda memegang kuncinya. Cukup dikerjakan sekali.
+
+1. Buka https://cari-kesalahannya.vercel.app/admin/cadangan → tekan **Buat kunci**.
+2. Tekan **Salin kunci rahasia** → simpan di catatan pribadi. Kunci ini diawali `AGE-SECRET-KEY-`. **Jangan** ditempel di chat.
+3. Centang **Kunci rahasia sudah saya simpan** → tekan **Salin kunci publik**. Kunci ini diawali `age1` dan bukan rahasia.
+4. Tempel kunci publik di chat Claude Code. Claude Code memasangnya dan membuat cadangan pertama.
+
+**Cek:** https://github.com/jamilalfathan200-droid/cari-kesalahannya/actions/workflows/backup.yml bertanda centang hijau, dan di dalamnya ada berkas `carikes-...`.
+
+Cara melihat error, biaya AI, dan memulihkan cadangan: [OPERASIONAL.md](OPERASIONAL.md).
+
+---
+
 ## Belum ada di versi ini
 
-Semua fitur sudah dibuat. Yang tersisa: uji 15 foto PR sungguhan (T-32, langkah 7C di atas), pengaturan produksi dan cadangan (T-33), lalu pemeriksaan akhir bersama siswa (T-34).
+Semua fitur sudah dibuat. Yang tersisa: uji 15 foto PR sungguhan (T-32, langkah 7C di atas), kunci cadangan (T-33, langkah 8 di atas), lalu pemeriksaan akhir bersama siswa (T-34).
 

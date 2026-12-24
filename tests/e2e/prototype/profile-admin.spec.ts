@@ -112,6 +112,16 @@ test('Profil, buku kesalahan, pengaturan, hapus data, admin', async ({
   await page.goto(BASE + '/profil')
   await expectText(page, 'Belum ada hasil')
 
+  // T-33: the public key shows only after the secret one is saved.
+  await page.goto(BASE + '/admin/cadangan')
+  await page.getByRole('button', { name: 'Buat kunci' }).click()
+  await page.getByText(/^AGE-SECRET-KEY-1[0-9A-Z]{58}$/).waitFor()
+  expect(await page.getByText(/^age1/).count()).toBe(0)
+  await page.getByLabel('Kunci rahasia sudah saya simpan').click()
+  await page.getByText(/^age1[a-z0-9]{58}$/).waitFor()
+  await audit(page, 'Admin cadangan')
+  await page.screenshot({ path: `${OUT}/t33-cadangan.png`, fullPage: true })
+
   // Retry from error.
   await setState(page, base({ view: 'error' }))
   await page.goto(BASE + '/profil')

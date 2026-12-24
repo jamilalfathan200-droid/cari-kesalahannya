@@ -19,7 +19,7 @@ React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/
 - Remote migrations: the `Database` GitHub Actions workflow runs `supabase db push` (secrets `SUPABASE_ACCESS_TOKEN`, `SUPABASE_DB_PASSWORD`, `SUPABASE_PROJECT_REF`) · types: `npx supabase gen types typescript --local > src/types/database.ts`
 
 ## Layout
-- `docs/`: PRD.md (what), TECH-PLAN.md (how), TASKS.md (order), DESIGN.md (look), BAB.md (chapter list), LANGKAH-PEMILIK.md (owner's click-by-click steps, in order)
+- `docs/`: PRD.md (what), TECH-PLAN.md (how), TASKS.md (order), DESIGN.md (look), BAB.md (chapter list), LANGKAH-PEMILIK.md (owner's click-by-click steps, in order), OPERASIONAL.md (errors, AI usage, backups)
 - `src/routes/` pages · `src/components/player/` the shared ItemPlayer · `src/lib/check/` answer checker
 - `supabase/migrations/`, `supabase/seed.sql`, `supabase/functions/` (`_shared/` for AI, limits, auth, prompts)
 - `tests/e2e/`, `tests/fixtures/`
