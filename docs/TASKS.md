@@ -239,7 +239,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 ## Phase 2 Backend
 
 ### T-12 Buat project Supabase
-- [ ] status
+- [x] status
 - Phase: 2 Backend · Depends on: T-11 · Feature: - · **Owner: user**
 - Goal: A Supabase project exists and the app knows its address.
 - Do (click by click):
@@ -255,7 +255,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): dashboard Supabase menampilkan project berstatus hijau.
 
 ### T-13 Skema database
-- [ ] status
+- [x] status
 - Phase: 2 Backend · Depends on: T-12 · Feature: F-01–F-10
 - Goal: All tables, constraints, indexes and views from TECH-PLAN §3 as migrations.
 - Do:
@@ -417,7 +417,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 ## Phase 4 Integration
 
 ### T-24 Kunci API Gemini
-- [ ] status
+- [x] status
 - Phase: 4 Integration · Depends on: T-12 · Feature: F-05, F-06, F-09 · **Owner: user**
 - Goal: The app can call Gemini, with a spending cap.
 - Do (click by click):
@@ -456,7 +456,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Notes: checked with the fake Gemini: ring on step 1, hint 1 only, hints 2-3 and the final answer never reach the browser before they are shown (column grants hide `ai_result`), a wrong fix gets only "Belum tepat", the right fix shows the final answer and saves the photo attempt. `check-step` checks locally first (shared `src/lib/check`). Admin "Buat draf dengan AI" makes 3 drafts; invalid ones are dropped by `validateItem`. Live mode hides "Aku belum paham" until the staircase (T-29). The real F-05 examples need T-24's key.
 
 ### T-27 Email: domain dan Resend
-- [ ] status
+- [x] status
 - Phase: 4 Integration · Depends on: T-18 · Feature: F-01, F-02, F-10 · **Owner: user**
 - Goal: The app can email anyone (magic links, parent notices).
 - Do (click by click):
