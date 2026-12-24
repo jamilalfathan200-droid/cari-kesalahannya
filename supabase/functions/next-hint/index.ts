@@ -23,11 +23,16 @@ Deno.serve(
     const hints = [1, 2, 3]
       .slice(0, level)
       .map((n) => String(session.ai_result?.[`hint_${n}`] ?? ''))
+    // The reply carries the new state, so the page needs no second request.
+    const state = {
+      hint_level: level,
+      revealed: { ...session.revealed, hints },
+    }
     const { error } = await db
       .from('photo_sessions')
-      .update({ hint_level: level, revealed: { ...session.revealed, hints } })
+      .update(state)
       .eq('id', session.id)
     if (error) throw error
-    return { hint_level: level, hint: hints[level - 1] }
+    return state
   }),
 )

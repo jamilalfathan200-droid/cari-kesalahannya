@@ -19,8 +19,6 @@ import {
 // before T-42 upload it first and send `image_path` instead. `{ session_id, reread: true }` reads the same photo
 // again, more carefully (T-37).
 
-export const MAX_REREADS = 2
-
 Deno.serve(
   handler(async (body, req) => {
     const db = serviceClient()
@@ -150,15 +148,7 @@ async function reread(db: Db, user: Caller, sessionId: unknown) {
     )
   }
   const rereads = Number(session.revealed?.rereads ?? 0)
-  if (rereads >= MAX_REREADS) {
-    throw new HttpError(
-      429,
-      'reread_limit',
-      'Aku sudah membaca ulang 2 kali. Ketik sendiri bagian yang keliru, ya.',
-    )
-  }
   const photo = await loadPhoto(db, session.image_path)
-  // Monthly cap only: a re-read fixes the same photo, it is not a new one.
   await assertAiAllowed(usageStore(db), user.id, 'read-photo-retry', aiConfig())
   const subject = session.subjects as unknown as { name: string }
   const previous = String(session.transcription?.question ?? '')

@@ -4,6 +4,7 @@ import { toDraft } from './drafts.ts'
 import type { CheckWorkReply } from './prompts.ts'
 import {
   fixIsCorrect,
+  localVerdict,
   mistakeIdFor,
   needsReview,
   surelyWrong,
@@ -167,3 +168,23 @@ Deno.test('sums are judged by their result without the AI', () => {
   assertEquals(surelyWrong('matematika', '3/2', '1 1/2'), false)
   assertEquals(surelyWrong('matematika', '2^5', '5'), false)
 })
+
+Deno.test(
+  'the computer decides what it can; the rest stays with the AI',
+  () => {
+    const verdict = (c: string, a: string, also?: string[]) =>
+      localVerdict('matematika', c, a, also)
+    assertEquals(verdict('x = 4', '4'), true)
+    assertEquals(verdict('x = 4', '5'), false)
+    assertEquals(verdict('2^5', '5'), null)
+    // The plan's other spellings count too.
+    assertEquals(verdict('2^5', '5', ['5']), true)
+    assertEquals(localVerdict('biologi', 'mitosis', 'pembelahan mitosis'), null)
+    assertEquals(
+      localVerdict('biologi', 'mitosis', 'Pembelahan mitosis', [
+        'pembelahan mitosis',
+      ]),
+      true,
+    )
+  },
+)

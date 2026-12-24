@@ -77,6 +77,18 @@ export function fixIsCorrect(
   ).correct
 }
 
+/** What the computer can decide about an answer; null leaves it to the AI. */
+export function localVerdict(
+  subject: string,
+  correct: string,
+  answer: string,
+  also: string[] = [],
+): boolean | null {
+  if ([correct, ...also].some((c) => fixIsCorrect(subject, c, answer)))
+    return true
+  return surelyWrong(subject, correct, answer) ? false : null
+}
+
 // "x = 12", "f(2) = 12" or "12": the whole number, else null.
 const wholeNumber = (s: string) =>
   /^\s*(?:[a-z]\w*\s*(?:\([^()=]*\))?\s*=)?\s*(-?\d+)\s*$/i.exec(s)?.[1]

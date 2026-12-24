@@ -33,7 +33,7 @@ React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/
 - All UI text and AI replies to students in Bahasa Indonesia (English subject content stays English). Code, comments, DB names in English.
 - Never commit secrets. Secrets live in Supabase function secrets, Vercel env vars or GitHub Actions secrets. The service role key and `GEMINI_API_KEY` must never reach frontend code.
 - Every table has RLS. Never weaken a policy to make a feature work.
-- AI is called only from Edge Functions, through `_shared/limits.ts` (daily + monthly limits) and `_shared/ai.ts` (zod-validated JSON).
+- AI is called only from Edge Functions, through `_shared/limits.ts` (kill switch + monthly cap; students have no daily or per-photo limits, owner's decision T-48) and `_shared/ai.ts` (zod-validated JSON).
 - AI must never reveal a final answer before the student has tried after hint 3. Hints 2-3 and final answers stay server-side.
 - Collect minimal personal data (children). Do not add fields like phone, address, school or face photos.
 - Follow `docs/DESIGN.md` for every UI change. Use only its tokens (`bg-primary`, `text-muted-foreground`, ...), never raw hex in components.

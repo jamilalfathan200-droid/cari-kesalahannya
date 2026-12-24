@@ -72,18 +72,18 @@ Deno.test('config: AI is off unless AI_ENABLED is exactly true', () => {
 })
 
 Deno.test(
-  'the 6th photo of the day is refused; other students are not affected',
+  'students have no daily cap; the 51st admin draft of the day is refused',
   async () => {
     const store = memoryStore()
-    for (let i = 0; i < 5; i++)
-      await assertAiAllowed(store, 'a', 'read-photo', on)
+    for (const fn of ['read-photo', 'guide-plan', 'stepping-stones'])
+      for (let i = 0; i < 60; i++) await assertAiAllowed(store, 'a', fn, on)
+    for (let i = 0; i < 50; i++)
+      await assertAiAllowed(store, 'a', 'draft-items', on)
     assertEquals(
-      await code(assertAiAllowed(store, 'a', 'read-photo', on)),
+      await code(assertAiAllowed(store, 'a', 'draft-items', on)),
       '429 daily_limit',
     )
-    await assertAiAllowed(store, 'b', 'read-photo', on)
-    await assertAiAllowed(store, 'a', 'check-work', on)
-    assertEquals(store.rows.length, 7)
+    await assertAiAllowed(store, 'b', 'draft-items', on)
   },
 )
 
@@ -91,13 +91,13 @@ Deno.test('yesterday (WIB) does not count toward today', async () => {
   const now = new Date('2026-12-17T03:00:00Z') // 10:00 WIB
   const yesterday = new Date('2026-12-16T16:00:00Z') // 23:00 WIB the day before
   const store = memoryStore(
-    Array.from({ length: 5 }, () => ({
+    Array.from({ length: 50 }, () => ({
       userId: 'a',
-      fn: 'read-photo',
+      fn: 'draft-items',
       at: yesterday,
     })),
   )
-  await assertAiAllowed(store, 'a', 'read-photo', on, now)
+  await assertAiAllowed(store, 'a', 'draft-items', on, now)
 })
 
 Deno.test(

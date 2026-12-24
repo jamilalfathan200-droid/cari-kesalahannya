@@ -1,6 +1,6 @@
 import { callAi } from '../_shared/ai.ts'
 import { requireUser, serviceClient } from '../_shared/auth.ts'
-import { badRequest, handler, HttpError } from '../_shared/cors.ts'
+import { badRequest, handler } from '../_shared/cors.ts'
 import {
   advance,
   canShow,
@@ -13,7 +13,7 @@ import {
   withOffers,
   type GuideRevealed,
 } from '../_shared/guide.ts'
-import { judge } from '../_shared/judge.ts'
+import { judge, judgeAllowed } from '../_shared/judge.ts'
 import { aiConfig, checkAiAllowed, usageStore } from '../_shared/limits.ts'
 import {
   guideCheckPrompt,
@@ -21,12 +21,10 @@ import {
   guidePlanReply,
   type GuidePlan,
 } from '../_shared/prompts.ts'
-import { fixIsCorrect, surelyWrong } from '../_shared/tutor.ts'
+import { localVerdict } from '../_shared/tutor.ts'
 
 // F-20 guide mode (T-38): the AI plans the question's steps once; the student
 // gets one task at a time and opens formulas, never the answers up front.
-
-const MAX_CHECKS = 20
 
 // Supabase keeps the function alive for work handed to waitUntil.
 declare const EdgeRuntime: { waitUntil(work: Promise<unknown>): void }
@@ -38,6 +36,7 @@ Deno.serve(
     const { session_id, action } = input
     if (typeof session_id !== 'string') throw badRequest()
 
+    const allowed = action === 'answer' ? judgeAllowed(db) : null
     // Side by side to save a round trip; the owner is compared right after.
     const [user, { data: session }] = await Promise.all([
       requireUser(req, db),
@@ -179,23 +178,16 @@ Deno.serve(
 
     const answer = typeof input.answer === 'string' ? input.answer.trim() : ''
     if (!answer || answer.length > 500) throw badRequest()
-    if (session.check_step_count >= MAX_CHECKS) {
-      throw new HttpError(
-        429,
-        'step_limit',
-        'Batas pemeriksaan untuk soal ini sudah habis. Coba tanya gurumu, ya.',
-      )
-    }
     const step = plan.steps[r.step]
-    let isCorrect = fixIsCorrect(subject.slug, step.answer, answer)
-    if (!isCorrect && !surelyWrong(subject.slug, step.answer, answer)) {
-      isCorrect = await judge(
+    const isCorrect =
+      localVerdict(subject.slug, step.answer, answer, step.also) ??
+      (await judge(
         db,
         user.id,
         guideCheckPrompt(subject.name, r.question, step.task, step.answer),
         `Jawaban siswa: ${answer}`,
-      )
-    }
+        allowed!,
+      ))
     return save(
       isCorrect ? advance(plan, r, answer) : { ...r, tries: r.tries + 1 },
       { check_step_count: session.check_step_count + 1 },

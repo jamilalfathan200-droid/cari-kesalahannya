@@ -127,7 +127,6 @@ Deno.serve(
     )
     let made = await make()
     if (made.good.length < made.all || made.good.length < 2) {
-      // The retry counts toward the monthly cap, not the 3 sets a day.
       await assertAiAllowed(
         usageStore(db),
         user.id,

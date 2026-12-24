@@ -211,22 +211,17 @@ test('Batu loncatan dari AI tiruan', async ({ browser }) => {
   await page.waitForURL(new RegExp(`/tangga/${photoSet}`), { timeout: 30000 })
   expectEq('same set reused, no new AI call', usage('stepping-stones'), '2')
 
-  // 3. Third set fine, fourth refused.
-  await (await wrongThrice(page)).click()
-  await page.waitForURL(/\/tangga\/[0-9a-f-]{36}\?kembali=/, { timeout: 30000 })
-  await (await wrongThrice(page)).click()
-  await page
-    .getByText(
-      'Jatah soal batu loncatan hari ini sudah habis. Coba lagi besok, ya!',
-    )
-    .waitFor({ timeout: 30000 })
-  await page.getByText('Anak tangga belum siap').waitFor()
-  await page.screenshot({ path: `${OUT}/t29-limit.png` })
-  await audit(page, 'tangga limit')
+  // 3. No daily limit: a third and a fourth set are fine too.
+  for (let i = 0; i < 2; i++) {
+    await (await wrongThrice(page)).click()
+    await page.waitForURL(/\/tangga\/[0-9a-f-]{36}\?kembali=/, {
+      timeout: 30000,
+    })
+  }
   expectEq(
-    'three sets',
+    'four sets',
     sql(`select count(*) from stepping_stone_sets where user_id='${uid()}'`),
-    '3',
+    '4',
   )
 
   // 4. AI keeps writing wrong steps: explanation instead.
@@ -243,7 +238,7 @@ test('Batu loncatan dari AI tiruan', async ({ browser }) => {
   expectEq(
     'no set stored for bad steps',
     sql(`select count(*) from stepping_stone_sets where user_id='${uid()}'`),
-    '3',
+    '4',
   )
 
   // 5. Someone else's set is not readable.

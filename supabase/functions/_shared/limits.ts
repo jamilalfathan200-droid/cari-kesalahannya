@@ -1,23 +1,15 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { HttpError } from './cors.ts'
 
-// Cost guard (PRD 10): a kill switch, a monthly cap on all AI calls, and daily
-// caps per student. Every AI call goes through assertAiAllowed first.
+// Cost guard (PRD 10): a kill switch and a monthly cap on all AI calls. Students
+// have no caps of their own (owner's decision, T-48); only admin drafts do.
+// Every AI call goes through checkAiAllowed first.
 
 export const DAILY_LIMITS: Record<string, number> = {
-  'read-photo': 5,
-  'stepping-stones': 3,
-  // Plans are made ahead while the student checks the reading; a corrected question needs another.
-  'guide-plan': 10,
   'draft-items': 50,
 }
 
 const dailyMessages: Record<string, string> = {
-  'read-photo':
-    'Jatah foto hari ini sudah habis. Coba latihan dari bank soal dulu, ya!',
-  'stepping-stones':
-    'Jatah soal batu loncatan hari ini sudah habis. Coba lagi besok, ya!',
-  'guide-plan': 'Jatah bimbingan hari ini sudah habis. Coba lagi besok, ya!',
   'draft-items': 'Batas draf AI hari ini sudah tercapai. Lanjutkan besok.',
 }
 
