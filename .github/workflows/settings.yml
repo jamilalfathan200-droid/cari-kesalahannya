@@ -1,12 +1,12 @@
 name: Settings
 
-# Names the Edge Function secrets that are still missing. The log is public:
-# it shows names only, never values.
+# Names the Edge Function secrets that are still missing and checks the email
+# DNS records. The log is public: it shows secret names only, never values.
 
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/settings.yml', 'scripts/check-settings.sh']
+    paths: ['.github/workflows/settings.yml', 'scripts/check-*.sh']
   workflow_dispatch:
 
 permissions:
@@ -26,3 +26,4 @@ jobs:
       - run: |
           set -o pipefail
           supabase secrets list --remote="$SUPABASE_PROJECT_REF" --output json | scripts/check-settings.sh
+      - run: scripts/check-email-dns.sh carikes.my.id

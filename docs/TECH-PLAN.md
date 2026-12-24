@@ -421,7 +421,7 @@ cari-kesalahannya/
 - `backup.yml` (weekly, and when the key file changes): `supabase db dump --data-only` of `auth` and `public` with the secrets the `Database` workflow already has, without sessions, one-time links and `request_log`; gzip; `age` with the public key in `.github/backup-key.txt`; artifact for 14 days. No key file yet: the job warns and makes nothing. The table structure is not in the dump, the migrations are.
 - The owner makes the key pair in `/admin/cadangan` (`age-encryption`, loaded on click). The secret key is never stored or sent. The public key is public by design, so it lives in the repository instead of a GitHub secret.
 - `scripts/restore-backup.sh` loads a decrypted dump into a new project and refuses one that already has accounts. Steps: `docs/OPERASIONAL.md`.
-- `settings.yml` + `scripts/check-settings.sh` name the Edge Function secrets that are missing, never a value.
+- `settings.yml` + `scripts/check-settings.sh` name the Edge Function secrets that are missing, never a value. `scripts/check-email-dns.sh` checks the Resend DNS records of `carikes.my.id`.
 
 ### Question bank (T-49)
 
