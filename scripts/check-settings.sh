@@ -10,7 +10,7 @@ need() {
   missing=$((missing + 1))
   echo "::warning title=$1 belum ada::$2"
 }
-need GEMINI_API_KEY 'Foto PR dan petunjuk AI tidak jalan (LANGKAH-PEMILIK langkah 5).'
+need ANTHROPIC_API_KEY 'Foto PR dan petunjuk AI tidak jalan (LANGKAH-PEMILIK langkah 5).'
 need AI_ENABLED 'Tombol darurat AI belum dibuat (langkah 5).'
 need CRON_SECRET 'Foto PR lama TIDAK terhapus otomatis (langkah 6E).'
 need RESEND_API_KEY 'Email ke orang tua tidak terkirim (langkah 6D).'

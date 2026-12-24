@@ -16,7 +16,7 @@ Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indones
 | Answer checking | mathjs (lazy-loaded) | Numeric and unit equivalence without AI |
 | Validation | zod | Same schemas for forms and AI output |
 | Backend | Supabase: Postgres + Row Level Security, Auth (magic link + Google), Storage, Edge Functions (Deno), Cron | One managed service, free tier, RLS protects children's data |
-| AI | Google Gemini Flash (model id in `AI_MODEL`), REST, called only from Edge Functions | Cheap, vision-capable, JSON output mode |
+| AI | Claude API: Haiku 5.5 (fast) and Sonnet 5.6 (stronger), official SDK, called only from Edge Functions | Terms allow an app for minors with safeguards (T-51), reads photos, JSON output |
 | Email | Resend (SMTP for Supabase Auth + API for parent emails) | Supabase's built-in SMTP only reaches project team addresses |
 | Hosting | Vercel (static SPA) | Free, deploys on every push |
 | Tests | Vitest (unit), Playwright (e2e, mobile viewport 360x740) | Vitest fits Vite; Playwright is pre-installed in Claude Code cloud |
@@ -263,14 +263,15 @@ Vercel SPA rewrite: `vercel.json` with `{"rewrites":[{"source":"/(.*)","destinat
 ## 5. Server endpoints (Supabase Edge Functions)
 
 All in `supabase/functions/`. Shared code in `supabase/functions/_shared/`:
-- `ai.ts`: `callGemini({ system, parts, schema })`: Gemini REST `generateContent`, `responseMimeType: application/json`, temperature 0.2, parse + zod-validate, retry once on invalid JSON, throw typed error after.
-- Speed (T-41): `callAi` takes `effort` `fast` | `normal` | `careful`, which picks the model and the thinking level. New Flash models refuse `minimal` and may refuse `thinkingBudget` (HTTP 400), so each model starts with a level it accepts. A busy, missing, slow (10 s on the fast model, 60 s on the other) or confused model hands over to the other one. No `temperature`: Gemini 3 can loop below its default. Login, profile, limit counts and the photo download run side by side.
+- `ai.ts` (T-51): `callAi({ system, parts, schema, effort })`: Claude Messages API through `@anthropic-ai/sdk`. The zod schema is sent as the output format and the reply is checked with zod again. Only `stop_reason: end_turn` counts. No SDK retries: the other model is the retry, then a typed 502.
+- Speed (T-41): `effort` `fast` | `quick` | `normal` | `careful` picks the first model and how long each thinks (`THINKING` in `ai.ts`). A busy, missing, slow (20 s on the fast model, 60 s on the other) or confused model hands over to the other one. The stronger model also sends `fallbacks: "default"`, so a lesson its safety check stops by mistake is answered by another Claude model; Haiku does not take that setting. Login, profile, limit counts and the photo download run side by side.
 - Speed of answer checks (T-48): the cost check starts beside the first queries, a silent fast model gets the stronger one after 1.5 s, judge prompts are short, the guide plan lists other accepted spellings (`also`) so more answers need no AI, step replies carry the new state (no second request), and focusing the answer box wakes the function.
 - `limits.ts`: `assertAiAllowed(userId, fn)`: checks `AI_ENABLED`, monthly total in `ai_usage` < `AI_MONTHLY_CALL_LIMIT`, the daily limit of admin drafts (day boundary in `Asia/Jakarta`). Inserts the `ai_usage` row on success.
 - `auth.ts`: get user from the `Authorization` header; reject if missing.
 - `tutor.ts`: imports the app's checker from `src/lib/check` (one copy; `math.test.ts` runs `tests/fixtures/math-cases.json` under Deno): `needsReview`, `fixIsCorrect` (local check before AI), `mistakeIdFor` (unknown code → `other`). `drafts.ts`: AI draft → `ItemDraft`, then `validateItem` from `src/lib/schemas/item.ts`.
 - Gateway `verify_jwt` is off for every function (`supabase/config.jsonc`): it does not understand the new asymmetric signing keys. Each function calls `requireUser` itself.
-- `GEMINI_BASE_URL` (optional) points `ai.ts` at a fake server in local tests; never set it in production.
+- `ANTHROPIC_BASE_URL` (optional) points `ai.ts` at a fake server in local tests; never set it in production.
+- Safeguards for minors (T-51, https://support.claude.com/en/articles/9307344): grade and parent consent at onboarding, content rules in `COMMON_RULES`, a distress rule in the coach prompt, AI labels, Laporkan → `/admin/laporan`, safe-use tips and the privacy law on `/privasi`.
 - Deploy: `.github/workflows/functions.yml` (`supabase functions deploy`, same secrets as the Database workflow). Tests: `npm run test:functions` (Deno check + test); CI job `functions`.
 - `prompts.ts`: system prompts below.
 - `cors.ts`.
@@ -363,11 +364,11 @@ Never commit real values. `.env.example` lists the frontend ones.
 | --- | --- | --- | --- |
 | `VITE_SUPABASE_URL` | Vercel, `.env.local` | no | Supabase project URL |
 | `VITE_SUPABASE_PUBLISHABLE_KEY` | Vercel, `.env.local` | no (public by design, RLS protects data) | Supabase publishable (anon) key |
-| `GEMINI_API_KEY` | Supabase function secrets | **yes** | Gemini API |
-| `AI_MODEL` | Supabase function secrets | no | Stronger Gemini model (default `gemini-flash-latest`): plans, checking work, careful re-reads |
-| `AI_FAST_MODEL` | Supabase function secrets | no | Quick Gemini model (default `gemini-flash-lite-latest`): first reading, judging one answer |
+| `ANTHROPIC_API_KEY` | Supabase function secrets | **yes** | Claude API; without it the AI features show the "sedang istirahat" message |
+| `CLAUDE_MODEL` | Supabase function secrets | no | Stronger model (default `claude-sonnet-5-6`): plans, checking work, careful re-reads |
+| `CLAUDE_FAST_MODEL` | Supabase function secrets | no | Quick model (default `claude-haiku-5-5`): first reading, judging one answer |
 | `AI_ENABLED` | Supabase function secrets | no | `true`/`false` kill switch |
-| `AI_MONTHLY_CALL_LIMIT` | Supabase function secrets | no | Default 5000; tune after checking Gemini pricing vs Rp 300.000 |
+| `AI_MONTHLY_CALL_LIMIT` | Supabase function secrets | no | Default 5000; the real spending cap is the prepaid balance in the Claude Console (auto-reload off) |
 | `RESEND_API_KEY` | Supabase function secrets + Auth SMTP settings | **yes** | Email |
 | `EMAIL_FROM` | Supabase function secrets | no | e.g. `carikes <halo@domain.my.id>` |
 | `SITE_URL` | Supabase function secrets | no | Links in emails |
@@ -445,6 +446,6 @@ cari-kesalahannya/
 
 - `prototype` (`npm run e2e`): built with empty Supabase keys, served on port 4173. Onboarding (SMP 8, SMA 10, SMA 11 electives), every item type, checker equivalences in the UI, the sample photo flow and staircase, profile, mistake book filters, settings, delete, admin screens, decoration and sounds.
 - `live` (`npm run e2e:live`, after `npx supabase start -x edge-runtime`, since the specs serve the functions with their own env): built against the local stack, served on 4174, one worker because specs share the database. Magic link via Mailpit, onboarding, admin guard, drafts hidden from students, practice saving attempts, mistake book, "Latih ini", admin review, photo tutoring, limits, AI drafts, stepping stones, parent email, both deletion paths, photo cleanup.
-- AI and email are mocked without a production code path: `tests/e2e/functions.env` points `GEMINI_BASE_URL` and `RESEND_BASE_URL` at `tests/e2e/support/fake-services.mjs` (reached from the edge runtime as `host.docker.internal`). This replaces the `AI_MOCK` flag first planned in T-30. Machine-only settings for `functions serve` (a proxy CA) go in the gitignored `supabase/functions/.local/extra.env`.
+- AI and email are mocked without a production code path: `tests/e2e/functions.env` points `ANTHROPIC_BASE_URL` and `RESEND_BASE_URL` at `tests/e2e/support/fake-services.mjs` (reached from the edge runtime as `host.docker.internal`). This replaces the `AI_MOCK` flag first planned in T-30. Machine-only settings for `functions serve` (a proxy CA) go in the gitignored `supabase/functions/.local/extra.env`.
 - Users are created through the real sign-in (Mailpit) with unique emails; admin rights and test rows are set with `psql` on the local database only. Keys come from `npx supabase status`, never from a hosted project.
 - Each spec gathers problems (including the `audit` checks: one h1 and main, no sideways scroll, 44px targets, named controls, no em dash) and fails once at the end with the full list. CI runs both projects (`e2e-prototype`, `e2e-live`).

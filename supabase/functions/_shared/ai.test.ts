@@ -1,168 +1,172 @@
-import { assertEquals, assertRejects } from '@std/assert'
+import { assert, assertEquals, assertRejects } from '@std/assert'
+import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod'
 import { z } from 'zod'
 import { callAi } from './ai.ts'
 import { HttpError } from './cors.ts'
+import * as prompts from './prompts.ts'
 
 const schema = z.object({ ok: z.boolean() })
 const env: Record<string, string> = {
-  GEMINI_API_KEY: 'test-key',
-  AI_MODEL: 'm',
-  AI_FAST_MODEL: 'm-lite',
+  ANTHROPIC_API_KEY: 'test-key',
+  CLAUDE_MODEL: 'm',
+  CLAUDE_FAST_MODEL: 'm-lite',
 }
 const get = (k: string) => env[k]
-
-/** A fake Gemini that answers with each text in turn. */
-function fakeGemini(texts: string[]) {
-  const calls: { url: string; init: RequestInit }[] = []
-  const fetch = (url: string | URL | Request, init?: RequestInit) => {
-    calls.push({ url: String(url), init: init! })
-    const text = texts[calls.length - 1] ?? ''
-    return Promise.resolve(
-      Response.json({ candidates: [{ content: { parts: [{ text }] } }] }),
-    )
-  }
-  return { fetch: fetch as typeof globalThis.fetch, calls }
+const ask = {
+  system: 's',
+  parts: [{ type: 'text' as const, text: 'q' }],
+  schema,
 }
 
-Deno.test(
-  'valid JSON passes on the first call; the key goes in a header',
-  async () => {
-    const g = fakeGemini(['{"ok":true}'])
-    const out = await callAi(
-      { system: 's', parts: [{ text: 'q' }], schema },
-      { fetch: g.fetch, get },
-    )
-    assertEquals(out, { ok: true })
-    assertEquals(g.calls.length, 1)
-    assertEquals(g.calls[0].url.includes('test-key'), false)
-    assertEquals(
-      (g.calls[0].init.headers as Record<string, string>)['x-goog-api-key'],
-      'test-key',
-    )
-    const body = JSON.parse(String(g.calls[0].init.body))
-    assertEquals(body.generationConfig.responseMimeType, 'application/json')
-    assertEquals(g.calls[0].url.endsWith('/models/m:generateContent'), true)
-  },
-)
+const message = (text: string, stop_reason = 'end_turn') =>
+  Response.json({
+    type: 'message',
+    role: 'assistant',
+    stop_reason,
+    content: [
+      { type: 'thinking', thinking: '', signature: 'x' },
+      { type: 'text', text },
+    ],
+  })
 
-Deno.test('bad JSON, then a valid reply from the other model', async () => {
-  const g = fakeGemini(['not json', '{"ok":false}'])
-  assertEquals(
-    await callAi({ system: 's', parts: [], schema }, { fetch: g.fetch, get }),
-    { ok: false },
-  )
-  assertEquals(g.calls.length, 2)
-})
+type Reply = Response | 'timeout' | 'silent'
 
-Deno.test('wrong shape twice: a friendly 502', async () => {
-  const g = fakeGemini(['{"ok":"yes"}', '{"nope":1}'])
-  const e = await assertRejects(
-    () => callAi({ system: 's', parts: [], schema }, { fetch: g.fetch, get }),
-    HttpError,
-  )
-  assertEquals([e.status, e.code], [502, 'ai_error'])
-  assertEquals(g.calls.length, 2)
-})
-
-Deno.test('no API key: fails without calling out', async () => {
-  const g = fakeGemini(['{"ok":true}'])
-  await assertRejects(
-    () =>
-      callAi(
-        { system: 's', parts: [], schema },
-        { fetch: g.fetch, get: () => undefined },
-      ),
-    HttpError,
-  )
-  assertEquals(g.calls.length, 0)
-})
-
-/** Replies with each status in turn (200 = a good reply); records model and thinking. */
-function scripted(statuses: number[]) {
-  const seen: unknown[] = []
+/** A fake Claude API that gives each reply in turn and records what it was asked. */
+function fake(replies: Reply[]) {
+  // deno-lint-ignore no-explicit-any
+  const calls: { url: string; headers: Headers; body: any }[] = []
   const fetch = (url: string | URL | Request, init?: RequestInit) => {
-    const status = statuses[seen.length]
-    seen.push([
-      /models\/(.+):/.exec(String(url))![1],
-      JSON.parse(String(init!.body)).generationConfig.thinkingConfig,
-    ])
-    if (status === 0) {
+    calls.push({
+      url: String(url),
+      headers: new Headers(init!.headers),
+      body: JSON.parse(String(init!.body)),
+    })
+    const reply = replies[calls.length - 1]
+    if (reply === 'timeout') {
       return Promise.reject(new DOMException('slow', 'TimeoutError'))
     }
-    return Promise.resolve(
-      status === 200
-        ? Response.json({
-            candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }],
-          })
-        : new Response('no', { status }),
-    )
-  }
-  return { deps: { fetch: fetch as typeof globalThis.fetch, get }, seen }
-}
-
-Deno.test('each effort starts with a setting its model accepts', async () => {
-  const s = scripted([200, 200, 200, 200])
-  const ask = { system: 's', parts: [], schema }
-  await callAi({ ...ask, effort: 'fast' }, s.deps)
-  await callAi({ ...ask, effort: 'quick' }, s.deps)
-  await callAi(ask, s.deps)
-  await callAi({ ...ask, effort: 'careful' }, s.deps)
-  assertEquals(s.seen, [
-    ['m-lite', { thinkingLevel: 'minimal' }],
-    ['m-lite', { thinkingLevel: 'low' }],
-    ['m', { thinkingLevel: 'low' }],
-    ['m', { thinkingLevel: 'medium' }],
-  ])
-})
-
-Deno.test(
-  'a refused thinking setting moves to the next one, same model',
-  async () => {
-    const s = scripted([400, 400, 200])
-    await callAi({ system: 's', parts: [], schema }, s.deps)
-    assertEquals(s.seen, [
-      ['m', { thinkingLevel: 'low' }],
-      ['m', { thinkingBudget: 1024 }],
-      ['m', undefined],
-    ])
-  },
-)
-
-Deno.test(
-  'a busy or slow model hands over to the other one at once',
-  async () => {
-    for (const status of [429, 503, 404, 0]) {
-      const s = scripted([status, 200])
-      await callAi({ system: 's', parts: [], schema, effort: 'fast' }, s.deps)
-      assertEquals(s.seen, [
-        ['m-lite', { thinkingLevel: 'minimal' }],
-        ['m', { thinkingLevel: 'low' }],
-      ])
-    }
-  },
-)
-
-Deno.test('a silent fast model does not keep the student waiting', async () => {
-  const asked: string[] = []
-  const fetch = (url: string | URL | Request, init?: RequestInit) => {
-    asked.push(/models\/(.+):/.exec(String(url))![1])
-    if (asked.length === 1) {
+    if (reply === 'silent') {
       return new Promise<Response>((_, reject) =>
         init!.signal!.addEventListener('abort', () =>
-          reject(init!.signal!.reason),
+          reject(new DOMException('stopped', 'AbortError')),
         ),
       )
     }
-    return Promise.resolve(
-      Response.json({
-        candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }],
-      }),
-    )
+    return Promise.resolve(reply)
   }
-  const out = await callAi(
-    { system: 's', parts: [], schema, effort: 'quick' },
-    { fetch: fetch as typeof globalThis.fetch, get, backupAfterMs: 5 },
+  return {
+    deps: { fetch: fetch as typeof globalThis.fetch, get },
+    calls,
+    asked: () => calls.map((c) => [c.body.model, c.body.output_config.effort]),
+  }
+}
+
+const ok = () => message('{"ok":true}')
+
+Deno.test('one good reply: right address, key in a header only', async () => {
+  const f = fake([ok()])
+  assertEquals(await callAi(ask, f.deps), { ok: true })
+  assertEquals(f.calls.length, 1)
+  const [{ url, headers, body }] = f.calls
+  assertEquals(new URL(url).pathname, '/v1/messages')
+  assertEquals(headers.get('authorization'), 'Bearer test-key')
+  assertEquals((url + JSON.stringify(body)).includes('test-key'), false)
+  assertEquals(body.system, 's')
+  assertEquals(body.output_config.format.type, 'json_schema')
+  assertEquals(body.output_config.format.schema.required, ['ok'])
+})
+
+Deno.test('only the stronger model gets the refusal fallback', async () => {
+  const f = fake([message('', 'refusal'), ok()])
+  await callAi(ask, f.deps)
+  assertEquals(
+    f.calls.map((c) => [c.body.model, c.body.fallbacks]),
+    [
+      ['m', 'default'],
+      ['m-lite', undefined],
+    ],
   )
-  assertEquals(out, { ok: true })
-  assertEquals(asked, ['m-lite', 'm'])
+  assertEquals(
+    f.calls.map((c) => c.headers.get('anthropic-beta')),
+    ['server-side-fallback-2026-07-01', null],
+  )
+})
+
+Deno.test('an unusable reply moves on to the other model', async () => {
+  for (const bad of [
+    message('not json'),
+    message('{"ok":"yes"}'),
+    message('{"ok":true}', 'max_tokens'),
+    message('{"ok":true}', 'schema_enforcement_failed'),
+  ]) {
+    const f = fake([bad, message('{"ok":false}')])
+    assertEquals(await callAi(ask, f.deps), { ok: false })
+    assertEquals(f.calls.length, 2)
+  }
+})
+
+Deno.test('wrong shape twice: a friendly 502', async () => {
+  const f = fake([message('{"ok":"yes"}'), message('{"nope":1}')])
+  const e = await assertRejects(() => callAi(ask, f.deps), HttpError)
+  assertEquals([e.status, e.code], [502, 'ai_error'])
+  assertEquals(f.calls.length, 2)
+})
+
+Deno.test('no API key: fails without calling out', async () => {
+  const f = fake([ok()])
+  await assertRejects(
+    () => callAi(ask, { ...f.deps, get: () => undefined }),
+    HttpError,
+  )
+  assertEquals(f.calls.length, 0)
+})
+
+Deno.test('each effort picks its model and how long it thinks', async () => {
+  const f = fake([ok(), ok(), ok(), ok()])
+  for (const effort of ['fast', 'quick', 'normal', 'careful'] as const) {
+    await callAi({ ...ask, effort }, f.deps)
+  }
+  assertEquals(f.asked(), [
+    ['m-lite', 'low'],
+    ['m-lite', 'medium'],
+    ['m', 'medium'],
+    ['m', 'high'],
+  ])
+})
+
+Deno.test('a busy or slow model hands over at once', async () => {
+  const no = (status: number) => new Response('{}', { status })
+  for (const bad of [no(429), no(529), no(404), no(400), 'timeout' as const]) {
+    const f = fake([bad, ok()])
+    await callAi({ ...ask, effort: 'fast' }, f.deps)
+    assertEquals(f.asked(), [
+      ['m-lite', 'low'],
+      ['m', 'low'],
+    ])
+  }
+})
+
+Deno.test('a silent fast model does not keep the student waiting', async () => {
+  const f = fake(['silent', ok()])
+  assertEquals(
+    await callAi({ ...ask, effort: 'quick' }, { ...f.deps, backupAfterMs: 5 }),
+    { ok: true },
+  )
+  assertEquals(
+    f.asked().map(([model]) => model),
+    ['m-lite', 'm'],
+  )
+})
+
+Deno.test('every reply shape can be sent as an output format', () => {
+  const shapes = Object.entries(prompts).filter(([n]) => n.endsWith('Reply'))
+  assertEquals(shapes.length, 8)
+  for (const [name, shape] of shapes) {
+    const { schema } = betaZodOutputFormat(shape as z.ZodType)
+    const text = JSON.stringify(schema)
+    // The API refuses these keywords; the SDK turns them into descriptions.
+    for (const word of ['maxLength', 'minimum', 'maxItems', 'default']) {
+      assert(!text.includes(`"${word}":`), `${name} still has ${word}`)
+    }
+  }
 })

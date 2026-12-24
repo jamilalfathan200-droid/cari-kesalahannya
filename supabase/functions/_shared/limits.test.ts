@@ -65,6 +65,9 @@ Deno.test('config: AI is off unless AI_ENABLED is exactly true', () => {
     AI_ENABLED: 'true',
     AI_MONTHLY_CALL_LIMIT: '100',
   }
+  // No key yet: the AI rests instead of failing.
+  assertEquals(aiConfig((k) => env[k]).enabled, false)
+  env.ANTHROPIC_API_KEY = 'k'
   assertEquals(
     aiConfig((k) => env[k]),
     { enabled: true, monthlyLimit: 100 },

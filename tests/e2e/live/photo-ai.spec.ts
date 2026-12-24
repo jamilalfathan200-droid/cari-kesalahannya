@@ -294,18 +294,18 @@ test('Foto PR dengan AI tiruan: petunjuk, tanpa batas harian, batas bulanan, dra
 
   // The API key never reaches the browser.
   expectEq(
-    'no Gemini key in browser traffic',
+    'no AI key in browser traffic',
     sent.filter((s) => s.includes('fake-local-key')).length +
       received.filter((r) => r.body.includes('fake-local-key')).length,
     0,
   )
   const calls = await (await fetch(FAKE + '/calls', { method: 'POST' })).json()
   expectEq(
-    'gemini got the key in a header',
-    calls.every((c) => c.key === 'fake-local-key'),
+    'the AI got the key in a header',
+    calls.every((c) => c.key === 'Bearer fake-local-key'),
     true,
   )
-  log('gemini calls:', calls.map((c) => c.system.slice(0, 12)).join(', '))
+  log('AI calls:', calls.map((c) => c.system.slice(0, 12)).join(', '))
 
   expect(problems).toEqual([])
 })

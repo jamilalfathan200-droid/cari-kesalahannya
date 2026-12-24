@@ -55,7 +55,7 @@ Deno.serve(
         chapter: chapter.title,
         codes: (types ?? []).map((t) => t.code),
       }),
-      parts: [{ text: `Buat ${count} soal.` }],
+      parts: [{ type: 'text', text: `Buat ${count} soal.` }],
       schema: draftReply,
     })
 

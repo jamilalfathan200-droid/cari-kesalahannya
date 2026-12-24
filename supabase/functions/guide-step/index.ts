@@ -90,7 +90,7 @@ Deno.serve(
       const store = usageStore(db)
       await checkAiAllowed(store, user.id, fn, aiConfig())
       const [reply] = await Promise.all([
-        callAi({ system, parts: [{ text }], schema, effort }),
+        callAi({ system, parts: [{ type: 'text', text }], schema, effort }),
         store.add(user.id, fn),
       ])
       return reply
@@ -205,7 +205,7 @@ Deno.serve(
     }
     if (action === 'split') {
       if (!canSplit(plan, r)) throw badRequest()
-      const subs = await askAi(
+      const { steps: subs } = await askAi(
         'guide-split',
         guideSplitPrompt(facts),
         `Jawaban siswa yang belum tepat: ${r.wrong?.join(' | ') || 'belum mencoba'}`,

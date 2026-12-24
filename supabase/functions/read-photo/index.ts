@@ -82,7 +82,12 @@ async function jpegBytes(file: File) {
 }
 
 const toPart = (bytes: Uint8Array): Part => ({
-  inlineData: { mimeType: 'image/jpeg', data: encodeBase64(bytes) },
+  type: 'image',
+  source: {
+    type: 'base64',
+    media_type: 'image/jpeg',
+    data: encodeBase64(bytes),
+  },
 })
 
 async function storePhoto(db: Db, path: string, bytes: Uint8Array) {

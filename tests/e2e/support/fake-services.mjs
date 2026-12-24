@@ -1,5 +1,5 @@
-// Stand-in for Gemini (generateContent) and Resend (/emails) in the live e2e
-// specs. The Edge Functions reach it through GEMINI_BASE_URL and
+// Stand-in for the Claude API (/v1/messages) and Resend (/emails) in the live e2e
+// specs. The Edge Functions reach it through ANTHROPIC_BASE_URL and
 // RESEND_BASE_URL (tests/e2e/functions.env). Replies are picked by the start of
 // the system prompt. Test controls: POST /mode {mode: 'school'|'cat'} for
 // read-photo, POST /stones {mode: 'good'|'onebad'|'bad'}, POST /email-fail
@@ -62,7 +62,13 @@ const reply = (res, obj) => {
   res.writeHead(200, { 'Content-Type': 'application/json' })
   res.end(
     JSON.stringify({
-      candidates: [{ content: { parts: [{ text: JSON.stringify(obj) }] } }],
+      type: 'message',
+      role: 'assistant',
+      stop_reason: 'end_turn',
+      content: [
+        { type: 'thinking', thinking: '', signature: 'x' },
+        { type: 'text', text: JSON.stringify(obj) },
+      ],
     }),
   )
 }
@@ -110,13 +116,13 @@ http
         return
       }
       const b = JSON.parse(body || '{}')
-      const system = b.systemInstruction?.parts?.[0]?.text ?? ''
-      const user = (b.contents?.[0]?.parts ?? [])
+      const system = b.system ?? ''
+      const user = (b.messages?.[0]?.content ?? [])
         .map((p) => p.text ?? '[image]')
         .join('\n')
       calls.push({
         url: req.url,
-        key: req.headers['x-goog-api-key'],
+        key: req.headers.authorization,
         system: system.slice(0, 40),
         user: user.slice(0, 80),
       })
@@ -276,4 +282,4 @@ http
       res.end('{}')
     })
   })
-  .listen(8787, '0.0.0.0', () => console.log('fake gemini on 8787'))
+  .listen(8787, '0.0.0.0', () => console.log('fake services on 8787'))

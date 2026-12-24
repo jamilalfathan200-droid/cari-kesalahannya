@@ -1,3 +1,4 @@
+import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod'
 import { assert, assertEquals } from '@std/assert'
 import {
   advance,
@@ -206,9 +207,11 @@ Deno.test('coaching and small tasks with the answer are refused', () => {
     ],
   })
   assertEquals(
-    kept.data?.map((s) => s.answer),
+    kept.data?.steps.map((s) => s.answer),
     ['8'],
   )
+  // Both checks can also be sent to the AI as the shape of its reply.
+  for (const shape of [coach, subs]) betaZodOutputFormat(shape)
   assertEquals(
     subs.safeParse({ steps: [small('32 = ?', '2^5')] }).success,
     false,

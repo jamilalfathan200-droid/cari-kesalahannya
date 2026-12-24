@@ -270,9 +270,10 @@ export const safeSubs = (plan: GuidePlan, r: GuideRevealed) => {
       compact(resultOf(s)),
     ),
   )
+  // overwrite, not transform: a transform cannot be sent to the AI as a shape.
   return guideSubsReply
-    .transform(({ steps }) =>
-      steps
+    .overwrite(({ steps }) => ({
+      steps: steps
         .filter(
           (s) =>
             !same.has(compact(resultOf(s.answer))) &&
@@ -283,6 +284,6 @@ export const safeSubs = (plan: GuidePlan, r: GuideRevealed) => {
             ),
         )
         .slice(0, 3),
-    )
-    .refine((steps) => steps.length > 0)
+    }))
+    .refine(({ steps }) => steps.length > 0)
 }

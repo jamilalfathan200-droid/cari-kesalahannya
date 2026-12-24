@@ -85,7 +85,7 @@ Deno.serve(
             subject.name,
             types.map((t) => t.code),
           ),
-          parts: [{ text }],
+          parts: [{ type: 'text', text }],
           schema: checkWorkReply,
         }),
         store.add(user.id, 'check-work'),

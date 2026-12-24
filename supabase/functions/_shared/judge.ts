@@ -23,7 +23,12 @@ export async function judge(
     await (effort === 'fast' ? allowed : judgeAllowed(db))
     const [reply] = await Promise.all([
       callAi(
-        { system, parts: [{ text }], schema: checkStepReply, effort },
+        {
+          system,
+          parts: [{ type: 'text', text }],
+          schema: checkStepReply,
+          effort,
+        },
         // A verdict is one short sentence: silence this long means trouble.
         { backupAfterMs: 1500 },
       ),

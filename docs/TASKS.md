@@ -720,12 +720,13 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 
 ### T-51 AI yang boleh dipakai siswa di bawah 18 tahun
 - [ ] status
-- Phase: 4 Integration · Depends on: T-50 · Feature: F-05, F-06, F-20 · **Waits for the owner's decision**
+- Phase: 4 Integration · Depends on: T-50 · Feature: F-05, F-06, F-20 · **Waits for the owner's key (LANGKAH-PEMILIK step 5)**
 - Goal: The AI provider's terms allow an app made for students under 18.
 - Why (found 2026-12-24): Google's Gemini API Additional Terms (https://ai.google.dev/gemini-api/terms) do not allow use in an app directed at, or likely to be used by, people under 18. Read through search results; the page itself is not reachable from the build environment.
-- Do: owner picks a provider whose terms allow minors with safeguards; replace the call in `_shared/ai.ts`, keep the zod schemas and limits; meet the provider's safeguards; update Privasi, the owner steps and the settings check. Until then, trials run with `AI_ENABLED=false` (the question bank keeps working).
+- Do: replace the call in `_shared/ai.ts` with the Claude API (owner's choice, 2026-12-24), keep the zod schemas and limits; meet Anthropic's guidelines for organizations serving minors (https://support.claude.com/en/articles/9307344); update Privasi, the owner steps and the settings check.
 - Done when: reading, checking, guide, coaching, stairs and drafts work with the new provider; no call goes to Gemini.
 - How to check (for the user): Foto PR berjalan seperti biasa, dan halaman Privasi menyebut layanan AI yang baru.
+- Notes (code done 2026-12-24): tested with a fake Claude API only; reading quality, speed and cost with the real one are not measured yet. Sonnet 5.6 is the stronger model to stay near the Rp 300.000 a month in the PRD; set `CLAUDE_MODEL` to `claude-opus-5-6` for a stronger, twice as expensive one. Without the key the AI features rest with a clear message. T-24 describes the old Gemini key.
 
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
@@ -736,4 +737,4 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   2. Bagikan alamat app ke 10–20 siswa SMP dan SMA beserta orang tuanya.
   3. Setelah 2 minggu, periksa tujuan di PRD bagian 2 (10 soal/minggu, akurasi foto, biaya). Tulis hasilnya untuk memutuskan fitur v2.
 - Done when: trial running; results noted.
-- How to check (for the user): siswa uji coba bisa masuk dan mengerjakan soal, dan tagihan Gemini di bawah batas.
+- How to check (for the user): siswa uji coba bisa masuk dan mengerjakan soal, dan biaya Claude di bawah batas.

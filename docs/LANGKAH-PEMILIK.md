@@ -12,7 +12,7 @@ Kodenya sudah siap. Yang tersisa adalah pengaturan di akun-akun Anda, yang hanya
 
 Selama langkah 3 belum selesai, app di Vercel tetap berjalan sebagai prototipe dengan data contoh. Jadi Anda tidak merusak apa pun dengan mengerjakan langkah 1–2 pelan-pelan.
 
-**Urutan:** 1 Supabase → 2 Login Google → 3 Nyalakan app → 4 Jadi admin → 5 AI Gemini → 6 Domain dan email → 7 Periksa soal dan uji foto → 8 Kunci cadangan. Setelah langkah 4, app sudah bisa dipakai dengan login Google. Langkah 5 menyalakan fitur foto. Langkah 6 menyalakan login lewat email dan email ke orang tua.
+**Urutan:** 1 Supabase → 2 Login Google → 3 Nyalakan app → 4 Jadi admin → 5 AI Claude → 6 Domain dan email → 7 Periksa soal dan uji foto → 8 Kunci cadangan. Setelah langkah 4, app sudah bisa dipakai dengan login Google. Langkah 5 menyalakan fitur foto. Langkah 6 menyalakan login lewat email dan email ke orang tua.
 
 ---
 
@@ -161,18 +161,20 @@ Admin bisa memeriksa dan menyetujui soal. Anda harus sudah masuk ke app sekali (
 
 **Cek:** di HP, tutup lalu buka lagi app → **Profil** → muncul tombol **Halaman admin**.
 
-## 5. AI Gemini (fitur foto PR)
+## 5. AI Claude (fitur foto PR)
 
-Kunci ini menyalakan Foto PR, petunjuk AI, batu loncatan, dan "Buat draf dengan AI". Pemakaian AI berbayar, tapi app punya batas bulanan (siswa tidak dibatasi per hari).
+Kunci ini menyalakan Foto PR, petunjuk AI, batu loncatan, dan "Buat draf dengan AI". Sebelumnya memakai Google Gemini. Gemini diganti karena syarat Google melarang aplikasi untuk pengguna di bawah 18 tahun.
 
-1. Buka https://aistudio.google.com/apikey → masuk dengan akun Google yang sama → tekan **Create API key**.
-2. Pilih project `cari-kesalahannya` (dari 2A) → **Create key**. Salin kuncinya ke catatan pribadi.
-3. Aktifkan penagihan: di baris kunci tadi, tekan **Set up billing**, lalu ikuti sampai kartu atau metode bayar terdaftar. Ini perlu karena di paket gratis Google boleh memakai isi foto untuk melatih AI-nya. Foto PR anak tidak boleh dipakai begitu.
-4. Pasang batas belanja: buka https://console.cloud.google.com/billing/budgets → **Create budget** → nama `carikes` → **Next** → jumlah `300000` (Rp 300.000 per bulan) → **Next** → biarkan peringatan 50%, 90%, 100% ke email Anda → **Finish**.
-5. Buka https://supabase.com/dashboard/project/_/functions/secrets. Di kartu **Add new secrets**:
-   - **Key** `GEMINI_API_KEY` · **Value**: kunci dari nomor 2
-   - tekan **Add another** · **Key** `AI_ENABLED` · **Value** `true`
+Pemakaian dibayar dari saldo yang Anda isi dulu. Kalau saldo habis, AI berhenti dan tidak ada tagihan tambahan, asalkan isi ulang otomatis dimatikan.
+
+1. Buka https://platform.claude.com → daftar atau masuk. Akun ini terpisah dari langganan aplikasi Claude.
+2. Buka https://platform.claude.com/spending/billing → isi saldo 5 dolar (jumlah terkecil). Pastikan **Auto reload** mati.
+3. Buka https://platform.claude.com/keys/api-keys → **Create key** → nama `carikes` → salin kuncinya. Kunci hanya tampil sekali. Jangan kirim ke chat.
+4. Buka https://supabase.com/dashboard/project/_/functions/secrets. Di kartu **Add new secrets**:
+   - **Key** `ANTHROPIC_API_KEY` · **Value**: kunci dari nomor 3
+   - Kalau `AI_ENABLED` belum ada di daftar: **Add another** · **Key** `AI_ENABLED` · **Value** `true`
    - tekan **Save**.
+5. Setelah Foto PR berhasil dengan kunci baru, hapus `GEMINI_API_KEY` dari daftar itu, lalu hapus kunci lamanya di https://aistudio.google.com/apikey.
 
 **Cek:**
 - Di halaman secrets tadi, dua nama itu ada di daftar.

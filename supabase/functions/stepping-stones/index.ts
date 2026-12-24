@@ -108,7 +108,7 @@ Deno.serve(
     const make = async () => {
       const reply = await callAi({
         system,
-        parts: [{ text: 'Buat anak tangganya.' }],
+        parts: [{ type: 'text', text: 'Buat anak tangganya.' }],
         schema: stonesReply,
       })
       const stones = reply.steps.map((raw) =>

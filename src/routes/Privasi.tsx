@@ -113,9 +113,9 @@ export default function Privasi() {
         <ul>
           <li>Supabase: menyimpan data dan mengurus login.</li>
           <li>
-            Google Gemini: membaca foto PR, memeriksa jawaban, dan menyusun
-            petunjuk. Yang dikirim hanya foto, teks soal, jawaban yang kamu
-            ketik, jenjang, dan kelas, tanpa nama atau email.
+            Claude dari Anthropic: membaca foto PR, memeriksa jawaban, dan
+            menyusun petunjuk. Yang dikirim hanya foto, teks soal, jawaban yang
+            kamu ketik, jenjang, dan kelas, tanpa nama atau email.
           </li>
           <li>Vercel: tempat aplikasi ini berjalan.</li>
           <li>
@@ -123,6 +123,30 @@ export default function Privasi() {
             yang punya kuncinya.
           </li>
           <li>Resend: mengirim email masuk dan email ke orang tua.</li>
+        </ul>
+      </Part>
+
+      <Part id="pakai-ai" title="Memakai AI dengan aman">
+        <ul>
+          <li>
+            Bacaan foto, petunjuk, dan tanggapan di Foto PR ditulis oleh AI,
+            bukan manusia. Bagian itu selalu diberi label AI.
+          </li>
+          <li>
+            AI bisa salah. Cocokkan dengan buku atau tanya gurumu kalau ragu.
+          </li>
+          <li>
+            Jangan menulis nama lengkap, alamat, nomor HP, atau kata sandi di
+            kotak jawaban. Tutup nama di kertas PR sebelum memotret.
+          </li>
+          <li>
+            Kalau jawaban AI keliru atau membuatmu tidak nyaman, tekan Laporkan.
+            Tim carikes membaca laporan itu.
+          </li>
+          <li>
+            AI bukan tempat curhat. Untuk masalah pribadi, bicara dengan orang
+            tua, guru BK, atau orang dewasa yang kamu percaya.
+          </li>
         </ul>
       </Part>
 
