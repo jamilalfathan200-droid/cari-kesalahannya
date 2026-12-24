@@ -30,6 +30,8 @@ export type GuideRevealed = {
   asked?: string[]
   /** Why each finished step was done. */
   whys?: string[]
+  /** No small tasks could be made for this step; its formula and clues are open instead (T-56). */
+  unsplit?: boolean
   // What the page may offer now; set by withOffers.
   clues_left?: number
   can_show?: boolean
@@ -72,6 +74,7 @@ const freshStep = {
   wrong: [],
   coach: undefined,
   asked: [],
+  unsplit: undefined,
 }
 
 /** Records the current step's answer and opens the next task, or finishes. */
@@ -153,7 +156,14 @@ export const openClue = (plan: GuidePlan, r: GuideRevealed): GuideRevealed => {
 
 /** A step can be split once; the small tasks themselves cannot. */
 export const canSplit = (plan: GuidePlan, r: GuideRevealed) =>
-  !plan.steps[r.step].sub && !plan.steps[r.step - 1]?.sub
+  !plan.steps[r.step].sub && !plan.steps[r.step - 1]?.sub && !r.unsplit
+
+/** No small tasks came: the student gets the formula and every clue at once. */
+export const unsplit = (plan: GuidePlan, r: GuideRevealed): GuideRevealed => ({
+  ...openFormula(plan, r),
+  clues: plan.steps[r.step].clues ?? [],
+  unsplit: true,
+})
 
 /** Puts the small tasks in front of the current step, which comes back after them. */
 export function splitStep(
@@ -263,14 +273,10 @@ export const safeCoach = (plan: GuidePlan, r: GuideRevealed) =>
     (c) => !leaks(`${c.look} ${c.ask}`, secretsFrom(plan, r.step), seenBy(r)),
   )
 
-/** Small tasks that do not hold the step's answer; at least one has to be left. */
+/** Small tasks that do not hold the step's or the final answer; at least one has to be left. Words of later steps are fine (T-56). */
 export const safeSubs = (plan: GuidePlan, r: GuideRevealed) => {
-  const secrets = secretsFrom(plan, r.step)
-  const same = new Set(
-    [plan.steps[r.step].answer, plan.final_answer].map((s) =>
-      compact(resultOf(s)),
-    ),
-  )
+  const secrets = [plan.steps[r.step].answer, plan.final_answer]
+  const same = new Set(secrets.map((s) => compact(resultOf(s))))
   // overwrite, not transform: a transform cannot be sent to the AI as a shape.
   return guideSubsReply
     .overwrite(({ steps }) => ({

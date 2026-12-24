@@ -199,10 +199,18 @@ export const stonesPrompt = (p: {
 
 // ---- guide-step (T-38) ----
 
+// The AI sometimes writes a bare number: 8 instead of "8".
+const typed = (max: number) =>
+  z.preprocess(
+    (v) => (typeof v === 'number' ? String(v) : v),
+    z.string().min(1).max(max),
+  )
+
 const guideStepReply = z.object({
   task: z.string().min(1).max(500),
-  formula: z.string().max(500),
-  answer: z.string().min(1).max(300),
+  // Without one the student reads that this step has no special formula.
+  formula: z.string().max(500).catch(''),
+  answer: typed(300),
   // Other ways to write the same answer: accepted without asking the AI.
   // A messy list only costs an AI call later, so it never fails the plan.
   also: z.array(z.string().max(300)).optional().catch(undefined),
@@ -222,7 +230,7 @@ export const guideFirstReply = guideStepReply
 export const guideRestReply = z.object({
   first: guideStepReply.pick({ clues: true, why: true }),
   steps: z.array(guideStepReply).min(1).max(7),
-  final_answer: z.string().max(300),
+  final_answer: typed(300),
 })
 export type GuidePlan = {
   overview: string
@@ -296,8 +304,7 @@ export type GuideCoach = z.infer<typeof guideCoachReply>
 export const guideSubsReply = z.object({
   steps: z
     .array(guideStepReply.pick({ task: true, formula: true, answer: true }))
-    .min(1)
-    .max(4),
+    .min(1),
 })
 export type SmallTask = z.infer<typeof guideSubsReply>['steps'][number]
 

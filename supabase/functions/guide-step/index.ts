@@ -1,7 +1,7 @@
 import type { z } from 'zod'
 import { callAi } from '../_shared/ai.ts'
 import { requireUser, serviceClient } from '../_shared/auth.ts'
-import { badRequest, handler } from '../_shared/cors.ts'
+import { badRequest, handler, HttpError } from '../_shared/cors.ts'
 import {
   advance,
   canShow,
@@ -16,6 +16,7 @@ import {
   showAnswer,
   splitStep,
   startGuide,
+  unsplit,
   withOffers,
   type GuideRevealed,
 } from '../_shared/guide.ts'
@@ -255,16 +256,28 @@ Deno.serve(
       if (!canSplit(plan, r)) throw badRequest()
       const { task } = plan.steps[r.step]
       const ready = plan.split?.task === task ? plan.split.steps : null
+      const makeSubs = async () => {
+        const { steps } = await askAi(
+          'guide-split',
+          guideSplitPrompt(facts),
+          `Jawaban siswa yang belum tepat: ${r.wrong?.join(' | ') || 'belum mencoba'}`,
+          safeSubs(plan, r),
+        )
+        return steps
+      }
       const subs =
         ready ??
-        (
-          await askAi(
-            'guide-split',
-            guideSplitPrompt(facts),
-            `Jawaban siswa yang belum tepat: ${r.wrong?.join(' | ') || 'belum mencoba'}`,
-            safeSubs(plan, r),
+        (await makeSubs().catch((e) => {
+          // The student who asked for help gets some, not an error (T-56).
+          if (
+            action === 'split' &&
+            e instanceof HttpError &&
+            e.code === 'ai_error'
           )
-        ).steps
+            return null
+          throw e
+        }))
+      if (!subs) return save(unsplit(plan, r))
       if (action === 'prepare-split') {
         if (ready) return { ok: true }
         // Only while this step is still open and whole: the stored plan must

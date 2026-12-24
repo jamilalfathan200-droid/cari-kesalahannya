@@ -3,13 +3,14 @@
 // RESEND_BASE_URL (tests/e2e/functions.env). Replies are picked by the start of
 // the system prompt. Test controls: POST /mode {mode: 'school'|'cat'} for
 // read-photo, POST /stones {mode: 'good'|'onebad'|'bad'}, POST /email-fail
-// {fail}, GET /emails, GET /calls.
+// {fail}, POST /split {leaks}, GET /emails, GET /calls.
 import http from 'node:http'
 let mode = 'school'
 const calls = []
 const emails = []
 let emailFail = false
 let stonesMode = 'good'
+let splitLeaks = false
 let stonesCalls = 0
 const S1 = {
   idea: 'Uang bertambah lalu dikurangi lagi',
@@ -104,6 +105,11 @@ http
         res.end('ok')
         return
       }
+      if (req.url === '/split') {
+        splitLeaks = JSON.parse(body).leaks
+        res.end('ok')
+        return
+      }
       if (req.url === '/stones') {
         stonesMode = JSON.parse(body).mode
         stonesCalls = 0
@@ -190,6 +196,10 @@ http
       }
       if (system.startsWith('Kamu memecah satu langkah')) {
         const small = { formula: '', also: [], clues: [], why: '' }
+        if (splitLeaks)
+          return reply(res, {
+            steps: [{ ...small, task: 'BOCOR: tulis x = 2.', answer: 'x = 2' }],
+          })
         return reply(res, {
           steps: [
             { ...small, task: 'KECIL-1: 2 x 2 x 2 berapa?', answer: '8' },

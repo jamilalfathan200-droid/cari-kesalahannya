@@ -764,6 +764,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): jawab satu langkah; tombolnya bertuliskan "Memeriksa" dengan tiga titik naik turun.
 - Notes (2026-12-24): tested with a fake AI; real times are in "Waktu AI" (admin only).
 
+### T-56 Pecah langkah selalu memberi bantuan
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-55 · Feature: F-20
+- Goal: "Pecah jadi lebih kecil" no longer ends in "AI-nya belum bisa menjawab" (owner's report, 2026-12-24).
+- Do: stop dropping harmless small tasks; accept small slips in the AI's JSON; open the formula and clues when no small task can be made.
+- Done when: the button gives small tasks, or the formula and clues with one plain sentence.
+- How to check (for the user): di Bimbingan, tekan "Pecah jadi lebih kecil".
+- Notes (2026-12-24): the likely causes were reproduced with made-up replies; what the real model wrote is not known.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

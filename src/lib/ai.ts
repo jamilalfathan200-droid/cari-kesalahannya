@@ -129,6 +129,7 @@ export type Revealed = {
   /** The tutor's reply to the newest wrong answer (T-50). */
   coach?: Coach
   whys?: string[]
+  unsplit?: boolean
   labels?: string[]
   total?: number
   can_split?: boolean

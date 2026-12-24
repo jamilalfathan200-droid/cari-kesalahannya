@@ -126,7 +126,12 @@ export async function callAi<T>(
         .trim()
         .replace(/^```(?:json)?\s*|\s*```$/g, '')
       const parsed = opts.schema.safeParse(JSON.parse(reply))
-      if (!parsed.success) throw aiFailed()
+      if (!parsed.success) {
+        // Which field was wrong, never what it said.
+        const [{ path, code }] = parsed.error.issues
+        result = ['bad reply', path.join('.'), code].filter(Boolean).join(' ')
+        throw aiFailed()
+      }
       result = 'ok'
       return parsed.data
     } catch (e) {

@@ -12,6 +12,7 @@ import {
   openFormula,
   safeCoach,
   safeSubs,
+  unsplit,
   showAnswer,
   splitStep,
   startGuide,
@@ -227,6 +228,35 @@ Deno.test('coaching and small tasks with the answer are refused', () => {
     subs.safeParse({ steps: [small('32 = ?', '2^5')] }).success,
     false,
   )
+})
+
+Deno.test('small tasks survive the slips an AI makes', () => {
+  const steps = [
+    { ...plan.steps[0], answer: 'pengurangan' },
+    { ...plan.steps[1], answer: '4', also: ['dibagi', 'bagi 2'] },
+  ]
+  const p = { ...plan, steps, final_answer: 'x = 4' }
+  const subs = safeSubs(p, startGuide(p, '2x + 5 = 13', false))
+  const kept = (...s: unknown[]) =>
+    subs.safeParse({ steps: s }).data?.steps.map((t) => t.answer)
+  // A word from a later step, a bare number, no formula, too many tasks.
+  const later = { task: 'Dibagi atau dikali?', formula: '', answer: 'dikali' }
+  assertEquals(kept(later), ['dikali'])
+  assertEquals(kept({ task: 'Angka di depan x?', answer: 2 }), ['2'])
+  assertEquals(kept(later, later, later, later, later)?.length, 3)
+  // Still refused: the final answer and this step's own.
+  assertEquals(kept({ ...later, answer: 'x = 4' }), undefined)
+  assertEquals(kept({ ...later, task: 'Pakai pengurangan.' }), undefined)
+})
+
+Deno.test('no small tasks: formula and clues open, no second split', () => {
+  const r = withOffers(plan, unsplit(plan, startGuide(plan, 'q', false)))
+  assertEquals(r.formulas, [plan.steps[0].formula])
+  assertEquals([r.clues, r.clues_left], [['CLUE-A', 'CLUE-B'], 0])
+  assertEquals(r.can_split, false)
+  // The next step can be split again.
+  const next = withOffers(plan, advance(plan, r, '2^5'))
+  assertEquals([next.can_split, next.unsplit], [true, undefined])
 })
 
 Deno.test('the reason after a step does not give the next answer away', () => {

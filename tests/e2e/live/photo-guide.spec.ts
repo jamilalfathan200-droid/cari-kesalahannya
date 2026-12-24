@@ -176,6 +176,9 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
   )
 
   // Wrong answer (AI says no), then the formula, then a right answer checked locally.
+  const splitLeaks = (leaks) =>
+    fetch(FAKE + '/split', { method: 'POST', body: JSON.stringify({ leaks }) })
+  await splitLeaks(true)
   await page.getByLabel('Jawaban langkah 1').fill('33')
   await page.getByRole('button', { name: 'Periksa jawaban' }).click()
   await expect.poll(isOpen).toBe('whole')
@@ -211,6 +214,22 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
     .getByRole('button', { name: 'Rumus langkah ini', exact: true })
     .click()
   await page.getByText(/RUMUS-1/).waitFor()
+  // No usable small task: help instead of an error, and no second offer.
+  await page
+    .getByRole('button', { name: 'Pecah jadi lebih kecil', exact: true })
+    .click()
+  await page.getByText(/Tugas kecilnya belum bisa dibuat/).waitFor()
+  expectEq(
+    'no second split offer',
+    await page
+      .getByRole('button', { name: 'Pecah jadi lebih kecil', exact: true })
+      .count(),
+    0,
+  )
+  await page.screenshot({ path: `${OUT}/t56-unsplit.png`, fullPage: true })
+  await audit(page, 'guide unsplit')
+  await splitLeaks(false)
+
   // The later steps are still on their way: a right answer waits for them.
   const restsMade = () =>
     sql(

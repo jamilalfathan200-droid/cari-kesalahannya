@@ -159,7 +159,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Jawaban langkah yang salah dibalas "Belum tepat" tanpa menyebut jawaban benar. Setelah sekali salah muncul dua pilihan: "Minta petunjuk" (petunjuk tidak menyebut jawabannya) dan "Lihat jawaban". Jawaban langkah terakhir baru bisa dibuka setelah rumusnya dibuka dan 3 kali mencoba.
 - Jawaban yang setara dianggap benar (misalnya 2^5 dan 32).
 - Jawaban salah yang berbeda mendapat arahan yang berbeda, tanpa menyebut jawabannya. Jawaban siswa langsung dinilai; arahannya menyusul (T-50).
-- "Pecah jadi lebih kecil" memunculkan Langkah 2a, 2b, lalu kembali ke Langkah 2. Tugas kecil yang memuat jawaban langkah itu dibuang. Satu langkah hanya bisa dipecah sekali (T-50).
+- "Pecah jadi lebih kecil" memunculkan Langkah 2a, 2b, lalu kembali ke Langkah 2. Tugas kecil yang memuat jawaban langkah itu dibuang. Kalau tugas kecil tidak bisa dibuat, rumus dan semua petunjuk langkah itu langsung dibuka (T-56). Satu langkah hanya bisa dipecah sekali (T-50).
 - Setelah langkah benar, muncul satu kalimat alasan kenapa langkah itu dilakukan (T-50).
 - Setelah langkah terakhir benar, app memberi selamat dan menampilkan jawaban akhir.
 - Bisa meminta petunjuk begitu rumus langkahnya dibuka, atau setelah sekali salah (T-42)

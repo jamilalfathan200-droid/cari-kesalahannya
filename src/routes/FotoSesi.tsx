@@ -666,6 +666,12 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                     pretty
                   />
                 ))}
+                {r.unsplit && (
+                  <p className="text-muted-foreground text-sm">
+                    Tugas kecilnya belum bisa dibuat untuk langkah ini. Coba
+                    pakai rumus dan petunjuk di atas, ya.
+                  </p>
+                )}
               </div>
               <AnswerForm
                 key={label(i)}
