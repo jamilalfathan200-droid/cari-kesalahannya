@@ -222,6 +222,8 @@ export const guidePlanReply = z.object({
 })
 export type GuidePlan = Omit<z.infer<typeof guidePlanReply>, 'steps'> & {
   steps: GuideStep[]
+  /** Small tasks made ahead for the step with this task (T-53). */
+  split?: { task: string; steps: SmallTask[] }
 }
 
 const stepRules = `Isi setiap langkah:
@@ -262,9 +264,14 @@ export const guideCoachReply = z.object({
 })
 export type GuideCoach = z.infer<typeof guideCoachReply>
 
+// Only what a small task needs: every extra field is seconds of waiting (T-53).
 export const guideSubsReply = z.object({
-  steps: z.array(guideStepReply).min(1).max(4),
+  steps: z
+    .array(guideStepReply.pick({ task: true, formula: true, answer: true }))
+    .min(1)
+    .max(4),
 })
+export type SmallTask = z.infer<typeof guideSubsReply>['steps'][number]
 
 /** What the tutor knows about the step; `answer` is for the AI only. */
 type StepFacts = {
@@ -311,10 +318,12 @@ ${stepFacts(p)}
 Buat 2 atau 3 tugas kecil yang membawa siswa ke sana. Setelah itu siswa mengerjakan "Tugas sekarang" sendiri, jadi tugas kecil terakhir berhenti TEPAT SEBELUM hasil itu.
 - Tugas kecil pertama sangat mudah: cukup melihat soal atau hitungan satu operasi.
 - Setiap tugas kecil hanya satu pekerjaan dan memakai angka atau kalimat dari soal ini.
-- Jangan mengulang langkah yang sudah benar. Hasil yang benar di atas tidak boleh muncul di task, formula, answer, clues, atau why mana pun.
-
-${stepRules}`,
-    `{ "steps": [${stepShape}] (2-3) }`,
+- Jangan mengulang langkah yang sudah benar. Hasil yang benar di atas tidak boleh muncul di task, formula, atau answer mana pun.
+- task: satu perintah atau pertanyaan pendek, paling banyak 20 kata, dijawab dengan angka, ekspresi, atau beberapa kata.
+- formula: aturan yang dipakai tanpa hasilnya, paling banyak 12 kata, atau "" kalau tidak perlu.
+- answer: hasilnya saja, sesingkat mungkin.
+- Rumus dengan teks biasa seperti 2^(x+3), (a+b)/2, akar(9); jangan pakai LaTeX atau tanda $.`,
+    '{ "steps": [{ "task": string, "formula": string, "answer": string }] (2-3) }',
   )
 
 export const guideCheckPrompt = (

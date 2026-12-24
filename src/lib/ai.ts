@@ -261,11 +261,22 @@ export async function guideStep(
   id: string,
   body:
     | { action: 'start'; question: string; overview: boolean }
-    | { action: 'overview' | 'formula' | 'clue' | 'show' | 'split' }
+    | { action: 'overview' | 'formula' | 'clue' | 'show' }
+    | { action: 'split'; task: string }
     | { action: 'answer'; answer: string },
 ) {
   if (body.action === 'start') await prepareGuide(id, body.question)
+  if (body.action === 'split') await early.get(splitKey(id, body.task))
   await step(id, invoke('guide-step', { session_id: id, ...body }))
+}
+
+const splitKey = (id: string, task: string) => `split ${id} ${task}`
+
+/** Splits a step the student is struggling with before they ask for it (T-53). */
+export function prepareSplit(id: string, task: string) {
+  void ahead(splitKey(id, task), () =>
+    invoke('guide-step', { session_id: id, action: 'prepare-split' }),
+  )
 }
 
 /** Asks the tutor to look at the newest wrong answer (T-50). Silent on failure: formula, clues and splitting still help. */

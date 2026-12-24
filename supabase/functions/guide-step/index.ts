@@ -187,14 +187,34 @@ Deno.serve(
       done: r.answers.map((a, i) => `${r.tasks[i]}: ${a}`),
       step: plan.steps[r.step],
     }
-    if (action === 'split') {
+    if (action === 'split' || action === 'prepare-split') {
       if (!canSplit(plan, r)) throw badRequest()
-      const { steps: subs } = await askAi(
-        'guide-split',
-        guideSplitPrompt(facts),
-        `Jawaban siswa yang belum tepat: ${r.wrong?.join(' | ') || 'belum mencoba'}`,
-        safeSubs(plan, r),
-      )
+      const { task } = plan.steps[r.step]
+      const ready = plan.split?.task === task ? plan.split.steps : null
+      const subs =
+        ready ??
+        (
+          await askAi(
+            'guide-split',
+            guideSplitPrompt(facts),
+            `Jawaban siswa yang belum tepat: ${r.wrong?.join(' | ') || 'belum mencoba'}`,
+            safeSubs(plan, r),
+          )
+        ).steps
+      if (action === 'prepare-split') {
+        if (ready) return { ok: true }
+        // Only while this step is still open and whole: the stored plan must
+        // not go back to before a split or a later step.
+        const { error } = await db
+          .from('photo_sessions')
+          .update({ ai_result: { ...plan, split: { task, steps: subs } } })
+          .eq('id', session.id)
+          .eq('status', 'tutoring')
+          .eq('revealed->>step', String(r.step))
+          .eq('revealed->>can_split', 'true')
+        if (error) throw error
+        return { ok: true }
+      }
       const next = splitStep(plan, r, subs)
       return save(next.revealed, { ai_result: next.plan })
     }

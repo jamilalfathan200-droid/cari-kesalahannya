@@ -51,6 +51,7 @@ import {
   guideStep,
   nextHint,
   prepareGuide,
+  prepareSplit,
   prepareWork,
   rereadPhoto,
   usePhotoSession,
@@ -531,6 +532,12 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
       here = false
     }
   }, [coaching, row.id, r, thisTry])
+  // A student who opens the formula or answers wrong may split the step next.
+  const task = tasks[step]
+  const maySplit = !done && r.can_split && (tries > 0 || formulas[step] != null)
+  useEffect(() => {
+    if (maySplit) prepareSplit(row.id, task)
+  }, [maySplit, row.id, task])
   // A step answered by the student; the last one is announced by Done.
   const heard = useRef(step)
   useEffect(() => {
@@ -552,7 +559,7 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
     }
   }
 
-  const help = (action: 'overview' | 'formula' | 'clue' | 'show' | 'split') =>
+  const help = (action: 'overview' | 'formula' | 'clue' | 'show') =>
     void run(action, () => guideStep(row.id, { action }))
 
   return (
@@ -717,7 +724,11 @@ function Guide({ row, report }: { row: PhotoSession; report: ReportRef }) {
                         size="sm"
                         variant="outline"
                         disabled={busy !== null}
-                        onClick={() => help('split')}
+                        onClick={() =>
+                          void run('split', () =>
+                            guideStep(row.id, { action: 'split', task }),
+                          )
+                        }
                       >
                         <StairsIcon aria-hidden="true" />
                         {busy === 'split'

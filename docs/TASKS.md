@@ -729,13 +729,22 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Notes (code done 2026-12-24): tested with a fake Claude API only; reading quality, speed and cost with the real one are not measured yet. The owner chose Haiku 5.5 for everything to keep the cost low; if hints are often wrong on hard questions, set `CLAUDE_MODEL` to `claude-sonnet-5-6` (about 20 times the price per token) without a code change. Without the key the AI features rest with a clear message. T-24 describes the old Gemini key.
 
 ### T-52 AI gratis dari Cloudflare
-- [ ] status
-- Phase: 4 Integration · Depends on: T-51 · Feature: F-05, F-06, F-20 · **Waits for the owner's token (LANGKAH-PEMILIK step 5)**
+- [x] status
+- Phase: 4 Integration · Depends on: T-51 · Feature: F-05, F-06, F-20
 - Goal: The AI features run without paying (owner's decision, 2026-12-24: no prepaid balance).
 - Do: call Workers AI (Gemma 4 26B) in `_shared/ai.ts` instead of Claude; tell students when the daily free allocation is spent; stop paying twice (no second plan, no second model beside a slow one); update Privasi, the owner steps and the settings check. The safeguards of T-51 stay.
 - Done when: reading, checking, guide, coaching, stairs and drafts work with a real token.
 - How to check (for the user): Foto PR berjalan, dan halaman Privasi menyebut Cloudflare.
-- Notes (code done 2026-12-24): tested with a fake server only; quality, speed and photos per day with the real model are not measured. Checked in Cloudflare's own docs: free plan, no training on inputs, inputs not kept. Not checked: the full subscription agreement (cloudflare.com is not reachable from the build environment); searches found no rule against apps for students under 18. Read it before the trial (T-34).
+- Notes (code done 2026-12-24): the owner confirmed on 2026-12-24 that Foto PR works with the real token. Photos per day are not measured. Checked in Cloudflare's own docs: free plan, no training on inputs, inputs not kept. Not checked: the full subscription agreement (cloudflare.com is not reachable from the build environment); searches found no rule against apps for students under 18. Read it before the trial (T-34).
+
+### T-53 Pecah langkah lebih cepat
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-52 · Feature: F-20
+- Goal: "Pecah jadi lebih kecil" answers quickly (owner's report, 2026-12-24).
+- Do: ask the AI only for task, formula and answer; prepare the small tasks once the student opens the formula or answers wrong.
+- Done when: a prepared split makes no new AI call on the tap.
+- How to check (for the user): di Bimbingan, buka rumus atau jawab salah, tunggu sebentar, tekan "Pecah jadi lebih kecil": tugas kecil langsung muncul.
+- Notes (2026-12-24): tested with a fake AI; the real waiting time is in "Waktu AI" on the photo page (admin only).
 
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status

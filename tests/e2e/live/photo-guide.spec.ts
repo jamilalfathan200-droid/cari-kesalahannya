@@ -208,12 +208,27 @@ test('Bimbingan langkah demi langkah: baca ulang, rumus per langkah, jawaban tet
 
   await page.getByText(/ALASAN-1/).waitFor()
 
+  // Opening the formula prepares the split, so the tap needs no new AI call.
+  const splitsMade = () =>
+    Number(
+      sql(
+        `select count(*) from ai_usage where user_id='${uid()}' and function_name='guide-split'`,
+      ),
+    )
+  const splitsBefore = splitsMade()
+  await page
+    .getByRole('button', { name: 'Rumus langkah ini', exact: true })
+    .click()
+  await page.getByText(/RUMUS-2/).waitFor()
+  await expect.poll(splitsMade).toBe(splitsBefore + 1)
+
   // The last step splits into small tasks, then comes back.
   await page
     .getByRole('button', { name: 'Pecah jadi lebih kecil', exact: true })
     .click()
   await page.getByRole('heading', { name: 'Langkah 2a' }).waitFor()
   await page.getByText(/KECIL-1/).waitFor()
+  expectEq('the split was ready', splitsMade(), splitsBefore + 1)
   expectEq('the small task with the answer is dropped', seen('BOCOR'), false)
   expectEq('the next small task stays hidden', seen('KECIL-2'), false)
   expectEq(

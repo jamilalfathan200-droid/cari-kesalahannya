@@ -3,7 +3,7 @@ import {
   guideSubsReply,
   type GuideCoach,
   type GuidePlan,
-  type GuideStep,
+  type SmallTask,
 } from './prompts.ts'
 
 // T-38 guide mode: which parts of the stored plan the student has been shown.
@@ -158,7 +158,7 @@ export const canSplit = (plan: GuidePlan, r: GuideRevealed) =>
 export function splitStep(
   plan: GuidePlan,
   r: GuideRevealed,
-  subs: GuideStep[],
+  subs: SmallTask[],
 ): { plan: GuidePlan; revealed: GuideRevealed } {
   const at = r.step
   return {
@@ -166,7 +166,7 @@ export function splitStep(
       ...plan,
       steps: [
         ...plan.steps.slice(0, at),
-        ...subs.map((s) => ({ ...s, sub: true })),
+        ...subs.map((s) => ({ ...s, clues: [], sub: true })),
         ...plan.steps.slice(at),
       ],
     },
@@ -277,11 +277,7 @@ export const safeSubs = (plan: GuidePlan, r: GuideRevealed) => {
         .filter(
           (s) =>
             !same.has(compact(resultOf(s.answer))) &&
-            !leaks(
-              [s.task, s.formula, s.why ?? '', ...s.clues].join(' \n '),
-              secrets,
-              seenBy(r),
-            ),
+            !leaks(`${s.task} \n ${s.formula}`, secrets, seenBy(r)),
         )
         .slice(0, 3),
     }))
