@@ -783,7 +783,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 
 ### T-58 Alamat carikes.my.id
 - [ ] status
-- Phase: 6 Deploy · Depends on: T-24 · Feature: F-01 · Owner: user + agent
+- Phase: 6 Deploy · Depends on: T-27 · Feature: F-01 · Owner: user + agent
 - Goal: `carikes.my.id` opens the app and sign-in works there.
 - Do: (1) owner adds the domain in Vercel; (2) in Hostinger only the record `A @` changes, from the parking page `2.57.91.91` to Vercel's `76.76.21.21`; the email records stay; (3) owner adds `https://www.carikes.my.id/**` to Supabase **Redirect URLs**.
 - Done when: a student types `carikes.my.id`, signs in with Google or the email link, and stays on the new address.
