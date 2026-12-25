@@ -790,6 +790,14 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): buka https://carikes.my.id, lalu masuk dengan Google.
 - Notes: done on 2026-12-25; the owner signed in with Google on the new address. Vercel forwards `carikes.my.id` to `www.carikes.my.id`. The old address `cari-kesalahannya.vercel.app` keeps working, and `SITE_URL` still uses it.
 
+### T-59 Muncul di pencarian Google
+- [ ] status
+- Phase: 6 Deploy · Depends on: T-58 · Feature: F-01 · Owner: user + agent
+- Goal: someone who searches Google for "carikes" can find the app.
+- Do: (1) page title, canonical address and `robots.txt`; (2) owner adds `https://www.carikes.my.id` in Google Search Console as a URL prefix, and the agent puts its HTML tag in `index.html`; (3) owner presses Verify, then asks Google to index the address.
+- Done when: Search Console says the address is on Google.
+- How to check (for the user): cari `site:carikes.my.id` di Google. Biasanya baru muncul setelah beberapa hari sampai beberapa minggu.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**
