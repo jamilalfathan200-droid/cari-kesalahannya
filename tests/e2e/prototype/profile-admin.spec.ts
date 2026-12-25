@@ -282,12 +282,13 @@ test('Profil, buku kesalahan, pengaturan, hapus data, admin', async ({
   // Public pages while signed out.
   await page.goto(BASE + '/privasi')
   await page
-    .getByRole('heading', { level: 1, name: 'Kebijakan privasi' })
+    .getByRole('heading', { level: 1, name: 'Aturan pakai dan privasi' })
     .waitFor()
   for (const t of [
     '7 hari',
     '[email kontak belum diisi]',
     'UU Nomor 27 Tahun 2022',
+    'bukan untuk menentukan nilai rapor',
     'tidak bisa melihat foto PR',
   ])
     await expectText(page, t)

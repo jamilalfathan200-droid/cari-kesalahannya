@@ -32,9 +32,9 @@ const contact =
 export default function Privasi() {
   return (
     <>
-      <PageHeader title="Kebijakan privasi" back="/" />
+      <PageHeader title="Aturan pakai dan privasi" back="/" />
       <p className="text-muted-foreground mt-3 text-sm">
-        Terakhir diubah 24 Desember 2026
+        Terakhir diubah 25 Desember 2026
       </p>
       <p className="mt-4">
         carikes (Cari Kesalahannya) dipakai siswa SMP dan SMA, jadi kami hanya
@@ -145,6 +145,28 @@ export default function Privasi() {
             AI bukan tempat curhat. Untuk masalah pribadi, bicara dengan orang
             tua, guru BK, atau orang dewasa yang kamu percaya.
           </li>
+        </ul>
+      </Part>
+
+      <Part id="aturan-pakai" title="Aturan pakai">
+        <ul>
+          <li>
+            Pakai carikes untuk belajar. Yang boleh difoto hanya soal dan
+            pekerjaanmu.
+          </li>
+          <li>
+            Jangan mengirim foto orang, data pribadi orang lain, atau isi yang
+            kasar, tidak senonoh, atau melanggar hukum.
+          </li>
+          <li>
+            Jangan memakai AI di sini untuk menipu, mengganggu, atau menyakiti
+            orang lain. Jangan mencoba membobol atau mengakali pengamannya.
+          </li>
+          <li>
+            Hasil periksa AI untuk latihan saja, bukan untuk menentukan nilai
+            rapor atau kelulusan.
+          </li>
+          <li>Akun yang melanggar aturan ini bisa kami tutup.</li>
         </ul>
       </Part>
 

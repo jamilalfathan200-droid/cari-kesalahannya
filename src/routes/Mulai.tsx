@@ -130,7 +130,8 @@ export default function Mulai() {
               aria-describedby={describe('consent')}
             />
             <Label htmlFor="field-consent" className="text-base leading-snug">
-              Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini.
+              Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini, dan
+              aku mengikuti aturan pakainya.
             </Label>
           </div>
           {errors.consent && (
@@ -140,7 +141,7 @@ export default function Mulai() {
             to="/privasi"
             className="text-primary focus-visible:ring-ring mt-1 ml-9 inline-flex min-h-11 items-center rounded-md font-medium underline underline-offset-4 outline-none focus-visible:ring-[3px]"
           >
-            Baca kebijakan privasi
+            Baca aturan pakai dan privasi
           </Link>
         </div>
 

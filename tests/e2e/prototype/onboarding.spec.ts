@@ -98,7 +98,7 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
   await page.getByText('Kelas 8', { exact: true }).click()
   await page.getByLabel('Email orang tua atau wali').fill('ortu@example.com')
   await page
-    .getByLabel('Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini.')
+    .getByLabel('Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini')
     .click()
   await page.getByRole('button', { name: 'Simpan dan mulai' }).click()
   await page.waitForURL((u) => new URL(u).pathname === '/')
@@ -192,7 +192,7 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
   await page.getByText('Kelas 11', { exact: true }).click()
   await page.getByLabel('Email orang tua atau wali').fill('wali@example.com')
   await page
-    .getByLabel('Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini.')
+    .getByLabel('Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini')
     .click()
   await page.getByRole('button', { name: 'Simpan dan mulai' }).click()
   await page.getByText('Pilih minimal 1 mapel pilihan.').waitFor()

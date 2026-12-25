@@ -88,7 +88,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | F-07 | Profil kesalahan + "Latih ini" | 3 jenis kesalahan tersering per mapel (30 hari terakhir) dan latihan 5 soal untuk tiap jenis | MVP |
 | F-08 | Riwayat & buku kesalahan | Total dan akurasi per mapel; semua soal yang pernah salah beserta pembahasannya, bisa disaring | MVP |
 | F-09 | Halaman admin | Antrean persetujuan, form soal dengan pratinjau, draf soal dengan AI, daftar laporan AI | MVP |
-| F-10 | Pengaman | Batas bulanan AI, tombol lapor kesalahan AI, foto terhapus otomatis setelah 7 hari, "Hapus semua dataku", halaman privasi, email orang tua | MVP |
+| F-10 | Pengaman | Batas bulanan AI, tombol lapor kesalahan AI, foto terhapus otomatis setelah 7 hari, "Hapus semua dataku", halaman aturan pakai dan privasi, email orang tua | MVP |
 | F-20 | Bimbingan langkah demi langkah | Foto soal saja → AI memberi tugas per langkah, rumus bisa dibuka per langkah atau di awal, siswa mengerjakan sendiri sampai selesai | MVP |
 | F-19 | Efek suara, animasi & hiasan | Animasi pembuka dari logo, geser halaman yang halus, tombol yang bereaksi saat ditekan. Suara lembut di setiap tombol, dan suara khusus untuk jawaban benar/salah dan bab selesai; bisa dimatikan di Pengaturan. Hiasan coretan tangan yang tidak menutupi teks | MVP |
 | F-11 | Rangkuman & soal dari link YouTube atau foto halaman buku | - | v2 |

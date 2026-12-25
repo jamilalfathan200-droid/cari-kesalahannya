@@ -773,6 +773,14 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): di Bimbingan, tekan "Pecah jadi lebih kecil".
 - Notes (2026-12-24): the likely causes were reproduced with made-up replies; what the real model wrote is not known.
 
+### T-57 Aturan pakai
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-52 · Feature: F-10
+- Goal: Students agree to plain use rules, which Cloudflare's AI Acceptable Use Policy (6.4) asks of apps built on Workers AI.
+- Do: an "Aturan pakai" part on `/privasi`; the consent line and link in onboarding name it.
+- Done when: a new student sees and accepts the rules before starting.
+- How to check (for the user): buka halaman Privasi, cari bagian "Aturan pakai".
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**
@@ -783,4 +791,4 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   3. Setelah 2 minggu, periksa tujuan di PRD bagian 2 (10 soal/minggu, akurasi foto, biaya). Tulis hasilnya untuk memutuskan fitur v2.
 - Done when: trial running; results noted.
 - How to check (for the user): siswa uji coba bisa masuk dan mengerjakan soal, dan jatah AI harian cukup.
-- Notes (2026-12-25): the owner approved the privacy text, so the "Draf" label is gone; all 7 settings are present after the old AI keys were deleted. Cloudflare's terms, read on 2026-12-25: the Self-Serve Agreement, the Workers AI terms and the AI Services Acceptable Use Policy (all updated 2026-12-14 or undated) have no rule against end users under 18. The privacy policy says the Services are "not intended for" people under 18, and under 16 from 2027-01-15, but also that it does not cover customers' own apps. That is unclear for SMP students, so the owner asks Cloudflare in writing before Foto PR goes to them. The AI policy also asks for (6.3) a lawful basis and notice, which the parent email and Privasi give, and (6.4) use rules for the app's users, which are still missing. Gemma 4's licence link leads to Apache 2.0; the page itself was not readable.
+- Notes (2026-12-25): the owner approved the privacy text, so the "Draf" label is gone; all 7 settings are present after the old AI keys were deleted. Cloudflare's terms, read on 2026-12-25: the Self-Serve Agreement, the Workers AI terms and the AI Services Acceptable Use Policy (all updated 2026-12-14 or undated) have no rule against end users under 18. The privacy policy says the Services are "not intended for" people under 18, and under 16 from 2027-01-15, but also that it does not cover customers' own apps. That is unclear for SMP students, so the owner asks Cloudflare in writing before Foto PR goes to them. The AI policy also asks for (6.3) a lawful basis and notice, which the parent email and Privasi give, and (6.4) use rules for the app's users (T-57). The owner sent the question to Cloudflare on 2026-12-25; no answer yet. Gemma 4's licence link leads to Apache 2.0; the page itself was not readable.

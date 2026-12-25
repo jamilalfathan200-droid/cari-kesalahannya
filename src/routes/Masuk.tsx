@@ -203,7 +203,7 @@ export default function Masuk() {
                 to="/privasi"
                 className="text-primary font-medium underline underline-offset-4"
               >
-                kebijakan privasi
+                aturan pakai dan kebijakan privasi
               </Link>
               .
               {!live &&
