@@ -129,7 +129,7 @@ Supaya siswa bisa menekan **Masuk dengan Google** di app.
 
 1. Buka https://supabase.com/dashboard/project/_/auth/url-configuration
 2. **Site URL**: hapus isinya, ketik `https://cari-kesalahannya.vercel.app` → **Save changes**.
-3. Di **Redirect URLs** → **Add URL** → ketik `https://cari-kesalahannya.vercel.app/**` → **Save URLs**.
+3. Di **Redirect URLs** → **Add URL** → ketik `https://cari-kesalahannya.vercel.app/**` → **Save URLs**. Tambahkan juga `https://www.carikes.my.id/**`, supaya login jalan di alamat baru.
 
 **Cek:** buka https://supabase.com/dashboard/project/_/auth/providers. Baris **Google** bertuliskan **Enabled**.
 

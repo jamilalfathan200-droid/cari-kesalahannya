@@ -781,6 +781,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Done when: a new student sees and accepts the rules before starting.
 - How to check (for the user): buka halaman Privasi, cari bagian "Aturan pakai".
 
+### T-58 Alamat carikes.my.id
+- [ ] status
+- Phase: 6 Deploy · Depends on: T-24 · Feature: F-01 · Owner: user + agent
+- Goal: `carikes.my.id` opens the app and sign-in works there.
+- Do: (1) owner adds the domain in Vercel; (2) in Hostinger only the record `A @` changes, from the parking page `2.57.91.91` to Vercel's `76.76.21.21`; the email records stay; (3) owner adds `https://www.carikes.my.id/**` to Supabase **Redirect URLs**.
+- Done when: a student types `carikes.my.id`, signs in with Google or the email link, and stays on the new address.
+- How to check (for the user): buka https://carikes.my.id, lalu masuk dengan Google.
+- Notes: (1) and (2) done on 2026-12-25. Vercel forwards `carikes.my.id` to `www.carikes.my.id`. The old address `cari-kesalahannya.vercel.app` keeps working, and `SITE_URL` still uses it.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**
