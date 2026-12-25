@@ -1,9 +1,8 @@
 import type { ReactNode } from 'react'
 import { PageHeader } from '@/components/layout/PageHeader'
-import { Badge } from '@/components/ui/badge'
 
-// Draft text for PRD F-10. The contact email comes from VITE_CONTACT_EMAIL.
-// Have the text checked before launch (T-34). Plain words: students and parents both read it.
+// Text for PRD F-10, approved by the owner on 2026-12-25. The contact email comes from
+// VITE_CONTACT_EMAIL. Plain words: students and parents both read it.
 
 function Part({
   id,
@@ -34,12 +33,9 @@ export default function Privasi() {
   return (
     <>
       <PageHeader title="Kebijakan privasi" back="/" />
-      <div className="mt-3 flex flex-wrap items-center gap-2">
-        <Badge variant="muted">Draf</Badge>
-        <p className="text-muted-foreground text-sm">
-          Terakhir diubah 24 Desember 2026
-        </p>
-      </div>
+      <p className="text-muted-foreground mt-3 text-sm">
+        Terakhir diubah 24 Desember 2026
+      </p>
       <p className="mt-4">
         carikes (Cari Kesalahannya) dipakai siswa SMP dan SMA, jadi kami hanya
         menyimpan data yang benar-benar perlu. Halaman ini menjelaskan data apa

@@ -783,3 +783,4 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   3. Setelah 2 minggu, periksa tujuan di PRD bagian 2 (10 soal/minggu, akurasi foto, biaya). Tulis hasilnya untuk memutuskan fitur v2.
 - Done when: trial running; results noted.
 - How to check (for the user): siswa uji coba bisa masuk dan mengerjakan soal, dan jatah AI harian cukup.
+- Notes (2026-12-25): the owner approved the privacy text, so the "Draf" label is gone; all 7 settings are present after the old AI keys were deleted. Before the app goes to students: read Cloudflare's agreement for users under 18.

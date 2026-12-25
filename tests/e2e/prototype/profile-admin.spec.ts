@@ -288,7 +288,6 @@ test('Profil, buku kesalahan, pengaturan, hapus data, admin', async ({
     '7 hari',
     '[email kontak belum diisi]',
     'UU Nomor 27 Tahun 2022',
-    'Draf',
     'tidak bisa melihat foto PR',
   ])
     await expectText(page, t)
