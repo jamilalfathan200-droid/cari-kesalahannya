@@ -348,3 +348,135 @@ Urutan kerja mesin PCR adalah denaturasi, {annealing, lalu ekstensi|ekstensi, la
 @ Urutkan pembuatan tanaman transgenik. ~ Mengambil gen yang diinginkan >> Menyambung gen ke plasmid >> Memasukkan plasmid ke sel tanaman >> Menumbuhkan sel lewat kultur jaringan >> Menguji sifat tanaman baru ~ Plasmid masuk ke sel sebelum atau sesudah gennya disambung? ~ Ambil gen, sambung, masukkan ke sel, tumbuhkan, lalu uji.
 @ Urutkan proses bayi tabung. ~ Mengambil sel telur >> Mempertemukan sel telur dan sperma di cawan >> Embrio berkembang beberapa hari >> Embrio ditanam di rahim ~ Embrio ditanam setelah berkembang. ~ Ambil ovum, pembuahan di luar tubuh, embrio berkembang, lalu ditanam.
 Baca catatan tentang Agrobacterium. || Agrobacterium tumefaciens dipakai untuk {memasukkan gen ke sel tumbuhan|mencerna makanan|membuat keju|membunuh virus}. || Bakteri ini punya plasmid Ti yang bisa bergabung dengan DNA tumbuhan. ~ Bakteri ini berperan sebagai kendaraan gen. ~ Plasmid Ti membawa gen asing ke dalam sel tumbuhan.
+
+# ch-biologi-10-6
+Bakteri termasuk makhluk hidup prokariotik karena {tidak memiliki membran inti|tidak memiliki sel|berukuran besar|tidak memiliki DNA}. ~ Materi genetiknya tetap ada, tetapi tidak terbungkus. ~ DNA bakteri berada bebas di sitoplasma.
+Bakteri yang berbentuk batang disebut {basil|kokus|spiril|vibrio}. ~ Kokus berbentuk bulat. ~ Basil berbentuk batang, kokus bulat, dan spiril berpilin.
+Bakteri yang berbentuk bulat disebut {kokus|basil|spiril|vibrio}. ~ Contohnya Streptococcus. ~ Nama Streptococcus dan Staphylococcus memuat kata "coccus", bulat.
+Dalam pewarnaan Gram, bakteri Gram positif berwarna {ungu|merah muda|hijau|bening}. ~ Dinding selnya tebal sehingga menahan warna pertama. ~ Peptidoglikan yang tebal menahan kristal violet. Gram negatif menjadi merah muda.
+Dinding sel bakteri tersusun dari {peptidoglikan|selulosa|kitin|lignin}. ~ Selulosa ada pada tumbuhan dan kitin pada jamur. ~ Peptidoglikan adalah gabungan gula dan peptida.
+Dinding sel jamur tersusun dari {kitin|selulosa|peptidoglikan|protein saja}. ~ Zat ini juga ada pada kulit udang. ~ Kitin membedakan jamur dari tumbuhan.
+Bakteri berkembang biak secara aseksual dengan {pembelahan biner|spora seksual|bertelur|tunas akar}. ~ Satu sel menjadi dua sel. ~ Pembelahan biner menghasilkan dua sel yang identik.
+Perpindahan materi genetik lewat kontak langsung antara dua bakteri disebut {konjugasi|transformasi|transduksi|mitosis}. ~ Kedua sel dihubungkan oleh pilus. ~ Transduksi memakai virus, transformasi mengambil DNA dari lingkungan.
+Perpindahan DNA bakteri dengan perantara virus disebut {transduksi|konjugasi|transformasi|replikasi}. ~ Virusnya disebut bakteriofag. ~ Bakteriofag membawa potongan DNA dari satu bakteri ke bakteri lain.
+Bakteri Lactobacillus dimanfaatkan untuk membuat {yoghurt|tempe|roti|oncom}. ~ Bahan dasarnya susu. ~ Lactobacillus mengubah gula susu menjadi asam laktat.
+Jamur Rhizopus dimanfaatkan untuk membuat {tempe|yoghurt|kecap ikan|keju}. ~ Bahan dasarnya kedelai. ~ Benang jamur Rhizopus mengikat biji kedelai menjadi tempe.
+Jamur yang dipakai untuk mengembangkan roti adalah {Saccharomyces|Rhizopus|Penicillium|Aspergillus}. ~ Sering disebut ragi. ~ Saccharomyces menghasilkan karbon dioksida yang mengembangkan adonan.
+Antibiotik penisilin dihasilkan oleh jamur {Penicillium|Rhizopus|Saccharomyces|Volvariella}. ~ Nama jamurnya mirip dengan nama obatnya. ~ Alexander Fleming menemukan penisilin dari Penicillium.
+Benang-benang halus penyusun tubuh jamur disebut {hifa|akar|rizoid lumut|flagela}. ~ Kumpulannya disebut miselium. ~ Hifa menyerap makanan dari lingkungannya.
+Simbiosis antara jamur dan alga disebut {lichen|mikoriza|parasit|bintil akar}. ~ Sering menempel di batang pohon atau batu. ~ Lichen atau lumut kerak: alga membuat makanan, jamur menyediakan air dan perlindungan.
+Simbiosis antara jamur dan akar tumbuhan disebut {mikoriza|lichen|miselium|nodul}. ~ "Riza" berarti akar. ~ Jamur membantu akar menyerap air dan mineral.
+Jamur memperoleh makanan secara {heterotrof|autotrof|fotosintesis|kemosintesis}. ~ Jamur tidak punya klorofil. ~ Jamur menyerap zat organik dari makhluk hidup lain atau sisanya.
+Bakteri Rhizobium di bintil akar kacang berfungsi {mengikat nitrogen dari udara|menghasilkan oksigen|mengurai plastik|membuat antibiotik}. ~ Tanaman kacang menjadi subur walau sedikit pupuk. ~ Rhizobium mengubah nitrogen udara menjadi bentuk yang bisa dipakai tanaman.
+@ Urutkan pembelahan biner bakteri. ~ DNA bakteri digandakan >> Kedua DNA bergerak ke ujung berlawanan >> Membran dan dinding sel membentuk sekat di tengah >> Sel terpisah menjadi dua ~ Materi genetik harus digandakan lebih dulu. ~ Gandakan DNA, pisahkan, bentuk sekat, lalu terbelah.
+Baca catatan tentang antibiotik. || Antibiotik tidak bisa mengobati flu karena flu disebabkan oleh {virus|bakteri|jamur|cacing}. || Pemakaian yang salah membuat bakteri menjadi kebal. ~ Antibiotik hanya bekerja pada bakteri. ~ Flu disebabkan virus, jadi antibiotik tidak berpengaruh.
+
+# ch-biologi-11-9
+Perpindahan zat dari konsentrasi tinggi ke konsentrasi rendah disebut {difusi|osmosis|transpor aktif|endositosis}. ~ Contohnya bau parfum yang menyebar di ruangan. ~ Difusi berlangsung sampai konsentrasinya merata.
+Perpindahan air melalui membran semipermeabel disebut {osmosis|transpor aktif|fagositosis|eksositosis}. ~ Yang bergerak adalah pelarutnya. ~ Air bergerak dari larutan encer ke larutan pekat.
+Transpor yang memerlukan energi ATP disebut transpor {aktif|pasif|bebas|osmotik}. ~ Zatnya bergerak melawan perbedaan konsentrasi. ~ Transpor aktif memindahkan zat dari konsentrasi rendah ke tinggi, jadi perlu energi.
+Membran sel tersusun terutama dari {lapisan ganda fosfolipid dan protein|selulosa|kitin|asam nukleat}. ~ Modelnya disebut mosaik cair. ~ Fosfolipid membentuk dua lapis dan protein tersebar di dalamnya.
+Bagian fosfolipid yang menyukai air disebut {hidrofilik|hidrofobik|lipofilik|isotonik}. ~ "Filik" berarti suka. ~ Kepala fosfolipid hidrofilik, ekornya hidrofobik.
+Sel darah merah yang dimasukkan ke dalam air murni akan {menggembung lalu pecah|mengerut|tetap|membelah}. ~ Air masuk atau keluar dari sel? ~ Air murni hipotonik, jadi air masuk ke sel. Pecahnya sel darah merah disebut hemolisis.
+Sel darah merah yang dimasukkan ke dalam larutan garam pekat akan {mengerut|menggembung|pecah|membelah}. ~ Larutan di luar lebih pekat daripada di dalam sel. ~ Air keluar dari sel sehingga sel mengerut. Ini disebut krenasi.
+Lepasnya membran sel tumbuhan dari dinding selnya karena kehilangan air disebut {plasmolisis|hemolisis|krenasi|turgor}. ~ Terjadi saat sel tumbuhan direndam larutan pekat. ~ Vakuola menyusut dan membran tertarik dari dinding sel.
+Larutan yang konsentrasinya lebih tinggi daripada isi sel disebut {hipertonik|hipotonik|isotonik|netral}. ~ "Hiper" berarti lebih. ~ Di larutan hipertonik, air keluar dari sel.
+Larutan yang konsentrasinya sama dengan isi sel disebut {isotonik|hipertonik|hipotonik|jenuh}. ~ "Iso" berarti sama. ~ Air masuk dan keluar sama banyak, jadi ukuran sel tetap.
+Difusi yang dibantu protein membran disebut difusi {terfasilitasi|sederhana|aktif|osmotik}. ~ "Difasilitasi" berarti dibantu. ~ Glukosa masuk ke sel lewat protein pembawa tanpa memakai ATP.
+Pompa natrium-kalium mengeluarkan 3 ion Na⁺ dan memasukkan {2 ion K⁺|3 ion K⁺|1 ion K⁺|2 ion Na⁺}. ~ Jumlah ion yang masuk lebih sedikit dari yang keluar. ~ Setiap siklus memakai 1 ATP: 3 Na⁺ keluar dan 2 K⁺ masuk.
+Pemasukan zat padat berukuran besar ke dalam sel disebut {fagositosis|pinositosis|eksositosis|osmosis}. ~ "Fago" berarti makan. ~ Sel darah putih menelan bakteri dengan fagositosis.
+Pemasukan cairan ke dalam sel dengan membentuk kantong disebut {pinositosis|fagositosis|eksositosis|difusi}. ~ "Pino" berarti minum. ~ Membran melekuk dan membungkus tetesan cairan.
+Pengeluaran zat dari sel dengan vesikel disebut {eksositosis|endositosis|fagositosis|osmosis}. ~ "Ekso" berarti luar. ~ Sel kelenjar mengeluarkan hormon dengan cara ini.
+Difusi berlangsung lebih cepat jika suhunya {lebih tinggi|lebih rendah|nol derajat|tidak berubah}. ~ Bandingkan teh celup di air panas dan air dingin. ~ Suhu tinggi membuat partikel bergerak lebih cepat.
+Gas oksigen melewati membran sel dengan cara {difusi sederhana|transpor aktif|fagositosis|pompa ion}. ~ Molekulnya kecil dan tidak bermuatan. ~ Oksigen bisa langsung menembus lapisan fosfolipid.
+Sifat membran sel yang hanya melewatkan zat tertentu disebut {selektif permeabel|impermeabel|kaku|elastis}. ~ Membran memilih zat yang boleh lewat. ~ Sebagian zat bisa lewat dan sebagian lain tidak.
+@ Urutkan proses fagositosis bakteri oleh sel darah putih. ~ Bakteri menempel pada membran >> Membran melekuk membungkus bakteri >> Terbentuk kantong berisi bakteri >> Lisosom bergabung dengan kantong itu >> Bakteri dicerna enzim ~ Enzim pencerna dibawa oleh lisosom. ~ Menempel, dibungkus, menjadi kantong, bergabung dengan lisosom, lalu dicerna.
+Baca catatan tentang percobaan kentang. || Irisan kentang yang direndam air garam pekat beratnya {berkurang|bertambah|tetap|menjadi dua kali}. || Kentangnya juga menjadi lembek. ~ Air bergerak ke larutan yang lebih pekat. ~ Air keluar dari sel kentang secara osmosis, jadi beratnya berkurang.
+
+# ch-biologi-11-10
+Pertukaran oksigen dan karbon dioksida di paru-paru terjadi di {alveolus|bronkus|trakea|laring}. ~ Bentuknya gelembung kecil yang dikelilingi kapiler. ~ Dinding alveolus sangat tipis sehingga gas mudah berdifusi.
+Otot utama yang membantu pernapasan perut adalah {diafragma|bisep|otot jantung|otot polos usus}. ~ Letaknya di antara rongga dada dan rongga perut. ~ Diafragma mendatar saat menarik napas dan melengkung saat mengembuskan napas.
+Saat menarik napas, volume rongga dada {membesar|mengecil|tetap|menjadi nol}. ~ Udara mengalir ke tempat yang tekanannya lebih rendah. ~ Rongga dada membesar, tekanannya turun, lalu udara masuk.
+Pernapasan dada memakai otot {antartulang rusuk|diafragma saja|perut saja|lengan}. ~ Tulang rusuk terangkat saat menarik napas. ~ Otot antartulang rusuk mengangkat dan menurunkan rusuk.
+Zat dalam sel darah merah yang mengikat oksigen adalah {hemoglobin|fibrinogen|insulin|albumin}. ~ Zat ini mengandung besi. ~ Hemoglobin mengikat oksigen menjadi oksihemoglobin.
+Sebagian besar karbon dioksida diangkut darah dalam bentuk {ion bikarbonat|gas bebas|karbon monoksida|glukosa}. ~ Karbon dioksida bereaksi dulu dengan air di sel darah merah. ~ Sekitar 70% CO₂ diangkut sebagai HCO₃⁻ di plasma.
+Volume udara pada satu kali napas biasa disebut volume {tidal|residu|cadangan inspirasi|kapasitas total}. ~ Besarnya sekitar 500 mL. ~ Volume tidal adalah udara yang keluar masuk saat bernapas santai.
+Udara yang selalu tersisa di paru-paru setelah embusan paling kuat disebut volume {residu|tidal|cadangan ekspirasi|kapasitas vital}. ~ "Residu" berarti sisa. ~ Volume residu mencegah paru-paru mengempis.
+Kapasitas vital paru-paru adalah jumlah volume tidal, cadangan inspirasi, dan {cadangan ekspirasi|volume residu|volume jantung|volume darah}. ~ Udara sisa tidak ikut dihitung karena tidak bisa dikeluarkan. ~ Kapasitas vital adalah udara maksimum yang bisa dikeluarkan setelah menarik napas sekuatnya.
+Rambut hidung dan lendir berfungsi untuk {menyaring debu dan kuman|mengikat oksigen|menghasilkan suara|menukar gas}. ~ Udara dibersihkan sebelum masuk paru-paru. ~ Debu menempel di lendir dan rambut hidung.
+Pita suara terdapat di {laring|faring|bronkiolus|alveolus}. ~ Letaknya di pangkal tenggorokan. ~ Udara yang lewat menggetarkan pita suara di laring.
+Katup yang menutup saluran napas saat menelan disebut {epiglotis|diafragma|pleura|trakea}. ~ Kalau katup ini terlambat menutup, kita tersedak. ~ Epiglotis menutup laring supaya makanan masuk ke kerongkongan.
+Selaput yang membungkus paru-paru disebut {pleura|perikardium|meninges|peritoneum}. ~ Perikardium membungkus jantung. ~ Pleura terdiri dari dua lapis dengan cairan di antaranya.
+Penyempitan saluran napas yang menyebabkan sesak dan bunyi mengi adalah gejala {asma|anemia|diabetes|hepatitis}. ~ Sering dipicu debu atau udara dingin. ~ Pada asma, bronkus menyempit dan menghasilkan banyak lendir.
+Tuberkulosis disebabkan oleh {bakteri|virus|jamur|cacing}. ~ Nama penyebabnya Mycobacterium tuberculosis. ~ TBC adalah infeksi bakteri dan diobati dengan antibiotik jangka panjang.
+Kerusakan dinding alveolus sehingga luas permukaannya berkurang disebut {emfisema|asma|influenza|sinusitis}. ~ Sering dialami perokok berat. ~ Alveolus yang rusak membuat pertukaran gas berkurang.
+Laju napas meningkat saat berolahraga karena kadar {karbon dioksida|nitrogen|glukosa|kalsium} dalam darah naik. ~ Gas ini dihasilkan otot yang bekerja. ~ Otak mendeteksi kenaikan CO₂ lalu mempercepat napas.
+Pusat pengatur pernapasan terdapat di {medula oblongata|otak kecil|sumsum tulang|hati}. ~ Bagian ini ada di batang otak. ~ Medula oblongata mengatur irama napas tanpa kita sadari.
+@ Urutkan jalan udara saat menarik napas. ~ Rongga hidung >> Faring >> Laring >> Trakea >> Bronkus >> Alveolus ~ Pita suara dilewati sebelum batang tenggorokan. ~ Hidung, faring, laring, trakea, bronkus, lalu alveolus.
+@ Urutkan mekanisme menarik napas pada pernapasan perut. ~ Diafragma berkontraksi dan mendatar >> Rongga dada membesar >> Tekanan di paru-paru turun >> Udara masuk ke paru-paru ~ Tekanan berubah setelah volumenya berubah. ~ Diafragma mendatar, rongga membesar, tekanan turun, lalu udara masuk.
+
+# ch-biologi-11-11
+Unit penyaring darah terkecil di ginjal disebut {nefron|neuron|alveolus|lobulus}. ~ Neuron adalah sel saraf. ~ Setiap ginjal memiliki sekitar satu juta nefron.
+Penyaringan darah di ginjal terjadi di {glomerulus|tubulus kontortus|ureter|kandung kemih}. ~ Bentuknya gulungan pembuluh kapiler. ~ Tekanan darah mendorong cairan keluar dari glomerulus ke kapsula Bowman.
+Hasil penyaringan di glomerulus disebut {urine primer|urine sekunder|urine sesungguhnya|empedu}. ~ Ini urine tahap pertama. ~ Urine primer masih mengandung glukosa dan asam amino.
+Penyerapan kembali zat yang masih berguna di ginjal disebut {reabsorpsi|filtrasi|augmentasi|defekasi}. ~ Awalan "re" berarti kembali. ~ Glukosa, asam amino, dan sebagian besar air diserap kembali di tubulus.
+Penambahan zat sisa ke dalam urine di tubulus distal disebut {augmentasi|filtrasi|reabsorpsi|respirasi}. ~ "Augment" berarti menambah. ~ Augmentasi menambahkan urea dan ion H⁺ ke urine.
+Urine orang sehat tidak mengandung {glukosa|urea|air|garam}. ~ Zat ini seharusnya diserap kembali seluruhnya. ~ Glukosa di dalam urine adalah tanda diabetes melitus.
+Hormon yang mengatur penyerapan air di ginjal adalah {ADH|insulin|tiroksin|adrenalin}. ~ Singkatannya berarti hormon antidiuretik. ~ ADH membuat lebih banyak air diserap kembali sehingga urine menjadi pekat.
+Saat kurang minum, urine menjadi {sedikit dan pekat|banyak dan encer|tidak berwarna|mengandung gula}. ~ Tubuh berusaha menghemat air. ~ ADH meningkat sehingga air banyak diserap kembali.
+Saluran dari ginjal ke kandung kemih disebut {ureter|uretra|trakea|esofagus}. ~ Uretra adalah saluran ke luar tubuh. ~ Ureter membawa urine dari ginjal ke kandung kemih.
+Organ ekskresi yang mengeluarkan karbon dioksida dan uap air adalah {paru-paru|hati|kulit|ginjal}. ~ Organ ini juga organ pernapasan. ~ Karbon dioksida adalah zat sisa respirasi sel.
+Kulit mengeluarkan zat sisa berupa {keringat|empedu|urine|karbon dioksida}. ~ Zat ini juga mendinginkan tubuh. ~ Keringat mengandung air, garam, dan sedikit urea.
+Hati mengubah amonia yang beracun menjadi {urea|glukosa|protein|oksigen}. ~ Zat hasilnya dibuang lewat ginjal. ~ Urea kurang beracun dan larut dalam air.
+Zat warna empedu berasal dari perombakan {hemoglobin|insulin|keratin|kolagen}. ~ Zat ini berasal dari sel darah merah yang sudah tua. ~ Hemoglobin dirombak di hati menjadi bilirubin.
+Endapan mineral yang mengeras di ginjal disebut {batu ginjal|gagal ginjal|nefritis|albuminuria}. ~ Bisa dicegah dengan cukup minum. ~ Kurang minum membuat mineral mengendap menjadi batu.
+Adanya protein di dalam urine disebut {albuminuria|hematuria|diabetes insipidus|anuria}. ~ Albumin adalah nama protein darah. ~ Albuminuria menandakan glomerulus rusak.
+Cuci darah dengan mesin untuk pasien gagal ginjal disebut {hemodialisis|transfusi|endoskopi|vaksinasi}. ~ "Hemo" berarti darah. ~ Mesin dialisis menyaring zat sisa menggantikan ginjal.
+Penyakit kuning terjadi karena penumpukan {bilirubin|glukosa|urea|kalsium} dalam darah. ~ Ini zat warna yang seharusnya dibuang lewat empedu. ~ Hati yang terganggu tidak bisa membuang bilirubin.
+Ginjal terletak di {pinggang, di kanan dan kiri tulang belakang|rongga dada|leher|bagian depan perut bawah}. ~ Bentuknya seperti kacang merah, jumlahnya dua. ~ Ginjal berada di rongga perut bagian belakang.
+@ Urutkan pembentukan urine. ~ Darah disaring di glomerulus >> Urine primer terbentuk >> Zat berguna diserap kembali di tubulus >> Zat sisa ditambahkan di tubulus distal >> Urine terkumpul di kandung kemih ~ Filtrasi, reabsorpsi, lalu augmentasi. ~ Saring, serap kembali, tambahkan zat sisa, lalu tampung.
+@ Urutkan jalan keluar urine dari tubuh. ~ Ginjal >> Ureter >> Kandung kemih >> Uretra ~ Uretra adalah saluran terakhir. ~ Ginjal, ureter, kandung kemih, lalu uretra.
+
+# ch-biologi-11-12
+Sel tulang dewasa disebut {osteosit|kondrosit|eritrosit|miosit}. ~ "Osteo" berarti tulang. ~ Kondrosit adalah sel tulang rawan.
+Sel yang membentuk tulang baru disebut {osteoblas|osteoklas|kondrosit|fibroblas}. ~ Huruf b di akhir bisa diingat sebagai "bangun". ~ Osteoblas membangun, osteoklas merombak tulang.
+Sel yang merombak jaringan tulang disebut {osteoklas|osteoblas|osteosit|leukosit}. ~ Lawan dari sel pembentuk tulang. ~ Osteoklas melarutkan tulang lama dan melepas kalsium.
+Unit kontraksi terkecil pada otot lurik disebut {sarkomer|nefron|neuron|osteon}. ~ Letaknya di antara dua garis Z. ~ Sarkomer memendek saat otot berkontraksi.
+Dua protein utama yang bergeser saat otot berkontraksi adalah {aktin dan miosin|kolagen dan keratin|insulin dan glukagon|albumin dan globulin}. ~ Satu filamen tipis dan satu filamen tebal. ~ Filamen tipis aktin bergeser di antara filamen tebal miosin.
+Ion yang memicu kontraksi otot adalah ion {kalsium|natrium|klorida|besi}. ~ Ion ini juga ada pada tulang dan susu. ~ Ion Ca²⁺ membuka tempat ikatan miosin pada aktin.
+Sumber energi langsung untuk kontraksi otot adalah {ATP|asam laktat|oksigen|kalsium}. ~ Singkatannya terdiri dari tiga huruf. ~ Kepala miosin memakai ATP untuk menarik aktin.
+Zat yang menumpuk saat otot bekerja tanpa cukup oksigen adalah {asam laktat|asam amino|asam lemak|asam urat}. ~ Hasil dari respirasi anaerob. ~ Kekurangan oksigen membuat glukosa diubah menjadi asam laktat.
+Saat berkontraksi, panjang filamen aktin dan miosin {tetap, hanya saling bergeser|memendek menjadi setengah|memanjang|menghilang}. ~ Teorinya disebut pergeseran filamen. ~ Yang memendek adalah sarkomernya, bukan filamennya.
+Persendian yang tidak bisa digerakkan disebut {sinartrosis|diartrosis|amfiartrosis|artritis}. ~ Contohnya sambungan tulang tengkorak. ~ Diartrosis bebas bergerak, amfiartrosis sedikit bergerak.
+Persendian yang bebas bergerak disebut {diartrosis|sinartrosis|amfiartrosis|osifikasi}. ~ Contohnya lutut dan bahu. ~ Diartrosis memiliki rongga sendi berisi cairan pelumas.
+Cairan pelumas di dalam sendi disebut cairan {sinovial|limfa|empedu|serebrospinal}. ~ Cairan ini mengurangi gesekan antartulang. ~ Cairan sinovial dihasilkan membran sinovial.
+Sendi pada pangkal ibu jari tangan adalah sendi {pelana|engsel|peluru|putar}. ~ Bentuknya seperti dudukan pada kuda. ~ Sendi pelana membuat ibu jari bergerak ke dua arah.
+Sendi antara tulang atlas dan tulang leher kedua adalah sendi {putar|engsel|pelana|peluru}. ~ Gerakannya seperti menggeleng. ~ Sendi putar memungkinkan kepala menoleh ke kanan dan kiri.
+Proses pengerasan tulang rawan menjadi tulang disebut {osifikasi|kontraksi|fermentasi|filtrasi}. ~ Katanya berhubungan dengan "os", tulang. ~ Pada osifikasi, kalsium mengendap di tulang rawan.
+Rangka aksial terdiri dari tengkorak, tulang belakang, dan {tulang rusuk serta tulang dada|tulang lengan|tulang kaki|tulang panggul}. ~ "Aksial" berarti di sumbu tubuh. ~ Lengan, kaki, bahu, dan panggul termasuk rangka apendikular.
+Peradangan pada sendi disebut {artritis|osteoporosis|skoliosis|tetanus}. ~ Akhiran "itis" berarti radang. ~ Artritis membuat sendi nyeri dan bengkak.
+Otot yang terus menegang karena racun bakteri terjadi pada penyakit {tetanus|polio|rakitis|artritis}. ~ Kumannya bisa masuk lewat luka tertusuk paku. ~ Racun Clostridium tetani membuat otot kejang.
+@ Urutkan kontraksi otot. ~ Rangsang saraf sampai ke otot >> Ion kalsium dilepaskan >> Miosin berikatan dengan aktin >> Aktin tertarik ke tengah >> Sarkomer memendek ~ Miosin baru bisa berikatan setelah ada kalsium. ~ Rangsang, kalsium, ikatan, tarikan, lalu memendek.
+@ Urutkan penyembuhan patah tulang. ~ Darah membeku di sekitar patahan >> Terbentuk kalus tulang rawan >> Kalus berubah menjadi tulang keras >> Tulang dibentuk ulang seperti semula ~ Tulang rawan terbentuk lebih dulu daripada tulang keras. ~ Pembekuan, kalus lunak, kalus keras, lalu pembentukan ulang.
+
+# ch-biologi-12-5
+Pembelahan mitosis menghasilkan {2 sel anak|4 sel anak|1 sel anak|8 sel anak}. ~ Pembelahannya terjadi satu kali. ~ Kedua sel anaknya identik dengan sel induk.
+Pembelahan meiosis menghasilkan {4 sel anak|2 sel anak|3 sel anak|1 sel anak}. ~ Pembelahannya terjadi dua kali berturut-turut. ~ Meiosis I dan meiosis II menghasilkan empat sel haploid.
+Jumlah kromosom sel anak hasil meiosis adalah {setengah dari sel induk|sama dengan sel induk|dua kali sel induk|seperempat dari sel induk}. ~ Saat pembuahan jumlahnya harus kembali utuh. ~ Sel induk 2n menghasilkan sel anak n.
+Sel tubuh manusia memiliki {46|23|48|92} kromosom. ~ Terdiri dari 23 pasang. ~ 23 pasang berarti 46 kromosom.
+Sel sperma dan sel telur manusia memiliki {23|46|92|12} kromosom. ~ Setelah bergabung jumlahnya menjadi 46. ~ Gamet bersifat haploid, yaitu setengah dari 46.
+Kromosom berjajar di bidang tengah sel pada tahap {metafase|profase|anafase|telofase}. ~ M bisa diingat sebagai "middle", tengah. ~ Pada metafase, kromosom terlihat paling jelas untuk dihitung.
+Kromatid ditarik ke kutub yang berlawanan pada tahap {anafase|metafase|profase|telofase}. ~ A bisa diingat sebagai "away", menjauh. ~ Benang spindel memendek dan menarik kromatid ke kutub.
+Penggandaan DNA terjadi pada tahap {interfase|profase|metafase|telofase}. ~ Tahap ini berlangsung sebelum sel mulai membelah. ~ DNA digandakan pada fase S di interfase.
+Membran inti mulai menghilang pada tahap {profase|telofase|interfase|sitokinesis}. ~ Ini tahap pertama mitosis. ~ Pada profase, kromatin menebal dan membran inti menghilang.
+Pembagian sitoplasma setelah pembelahan inti disebut {sitokinesis|kariokinesis|interfase|replikasi}. ~ "Sito" berarti sel atau sitoplasma. ~ Kariokinesis adalah pembelahan inti, sitokinesis pembelahan sitoplasma.
+Pindah silang terjadi pada tahap {profase I|metafase II|anafase II|telofase I}. ~ Terjadi saat kromosom homolog berpasangan. ~ Kromosom homolog bertukar bagian pada profase I meiosis.
+Pindah silang penting karena {menambah variasi genetik|mempercepat pertumbuhan|menambah jumlah kromosom|menghentikan pembelahan}. ~ Anak-anak dari orang tua yang sama tetap berbeda. ~ Pertukaran bagian kromosom menghasilkan kombinasi gen baru.
+Mitosis berperan dalam {pertumbuhan dan perbaikan jaringan|pembentukan sel telur|pembentukan sperma|penyerbukan}. ~ Luka di kulit bisa menutup karena proses ini. ~ Mitosis menghasilkan sel baru yang sama dengan sel lama.
+Pembentukan sperma di testis disebut {spermatogenesis|oogenesis|mitosis|fertilisasi}. ~ "Genesis" berarti pembentukan. ~ Spermatogenesis menghasilkan empat sperma dari satu sel induk.
+Satu oosit primer pada oogenesis menghasilkan {1 ovum dan badan polar|4 ovum|2 ovum|8 ovum}. ~ Hanya satu sel yang mendapat hampir seluruh sitoplasma. ~ Badan polar akan mati, hanya ovum yang bisa dibuahi.
+Pada sel tumbuhan, sitokinesis terjadi dengan membentuk {sekat atau pelat sel di tengah|lekukan pada membran|silia|vakuola baru}. ~ Dinding selnya kaku, jadi tidak bisa melekuk. ~ Pelat sel tumbuh dari tengah ke tepi. Sel hewan membentuk lekukan.
+Sel yang membelah tanpa kendali dapat membentuk {tumor|gamet|zigot|spora}. ~ Benjolannya bisa jinak atau ganas. ~ Kanker terjadi saat pengendali siklus sel rusak.
+Sel dengan 8 kromosom mengalami mitosis. Setiap sel anaknya memiliki {8|4|16|2} kromosom. ~ Hasil mitosis identik dengan induknya. ~ Mitosis tidak mengubah jumlah kromosom.
+@ Urutkan perubahan kromosom selama mitosis. ~ Kromatin menebal menjadi kromosom >> Kromosom berjajar di tengah sel >> Kromatid ditarik ke kutub >> Membran inti baru terbentuk ~ Kromosom berjajar di tengah sebelum ditarik ke kutub. ~ Urutannya sesuai dengan profase, metafase, anafase, lalu telofase.
+@ Urutkan siklus sel mulai dari sel yang baru terbentuk. ~ G1: sel tumbuh >> S: DNA digandakan >> G2: sel menyiapkan pembelahan >> M: inti sel membelah >> Sitokinesis: sel terbagi dua ~ DNA digandakan di antara dua fase tumbuh. ~ G1, S, G2, M, lalu sitokinesis.

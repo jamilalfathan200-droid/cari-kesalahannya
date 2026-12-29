@@ -15,6 +15,17 @@ export const subjects: Subject[] = [
     sort_order: 1,
   },
   {
+    id: 'sub-matematika-lanjut',
+    slug: 'matematika-lanjut',
+    name: 'Matematika Tingkat Lanjut',
+    levels: ['SMA'],
+    smp_group: null,
+    is_sma_elective: true,
+    color: 'subject-matematika-lanjut',
+    icon: 'function',
+    sort_order: 2,
+  },
+  {
     id: 'sub-fisika',
     slug: 'fisika',
     name: 'Fisika',
@@ -23,7 +34,7 @@ export const subjects: Subject[] = [
     is_sma_elective: true,
     color: 'subject-fisika',
     icon: 'atom',
-    sort_order: 2,
+    sort_order: 3,
   },
   {
     id: 'sub-kimia',
@@ -34,7 +45,7 @@ export const subjects: Subject[] = [
     is_sma_elective: true,
     color: 'subject-kimia',
     icon: 'flask',
-    sort_order: 3,
+    sort_order: 4,
   },
   {
     id: 'sub-biologi',
@@ -45,7 +56,7 @@ export const subjects: Subject[] = [
     is_sma_elective: true,
     color: 'subject-biologi',
     icon: 'dna',
-    sort_order: 4,
+    sort_order: 5,
   },
   {
     id: 'sub-ekonomi',
@@ -56,7 +67,7 @@ export const subjects: Subject[] = [
     is_sma_elective: true,
     color: 'subject-ekonomi',
     icon: 'coins',
-    sort_order: 5,
+    sort_order: 6,
   },
   {
     id: 'sub-geografi',
@@ -67,7 +78,7 @@ export const subjects: Subject[] = [
     is_sma_elective: true,
     color: 'subject-geografi',
     icon: 'globe',
-    sort_order: 6,
+    sort_order: 7,
   },
   {
     id: 'sub-sosiologi',
@@ -78,7 +89,7 @@ export const subjects: Subject[] = [
     is_sma_elective: true,
     color: 'subject-sosiologi',
     icon: 'users',
-    sort_order: 7,
+    sort_order: 8,
   },
   {
     id: 'sub-bahasa-indonesia',
@@ -89,7 +100,7 @@ export const subjects: Subject[] = [
     is_sma_elective: false,
     color: 'subject-bahasa-indonesia',
     icon: 'text',
-    sort_order: 8,
+    sort_order: 9,
   },
   {
     id: 'sub-bahasa-inggris',
@@ -100,7 +111,7 @@ export const subjects: Subject[] = [
     is_sma_elective: false,
     color: 'subject-bahasa-inggris',
     icon: 'translate',
-    sort_order: 9,
+    sort_order: 10,
   },
   {
     id: 'sub-informatika',
@@ -111,6 +122,6 @@ export const subjects: Subject[] = [
     is_sma_elective: true,
     color: 'subject-informatika',
     icon: 'code',
-    sort_order: 10,
+    sort_order: 11,
   },
 ]

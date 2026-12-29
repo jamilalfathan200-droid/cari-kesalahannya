@@ -1,0 +1,58 @@
+# ch-matematika-lanjut-11-1
+Konjugat dari 3 + 4i adalah {3 - 4i|-3 + 4i|-3 - 4i|4 + 3i}. ~ Hanya satu tanda yang berubah. ~ Konjugat mengubah tanda bagian imajinernya saja.
+Pada bidang kompleks, sumbu mendatar menunjukkan bagian {real|imajiner|modulus|konjugat}. ~ Bilangan 5 tanpa i terletak di sumbu ini. ~ Bagian real di sumbu mendatar, bagian imajiner di sumbu tegak.
+Bagian imajiner dari 7 - 2i adalah {-2|7|2|-7}. ~ Ambil koefisien i beserta tandanya. ~ Bentuknya a + bi dengan a = 7 dan b = -2.
+Modulus bilangan kompleks menunjukkan {jarak titik ke pusat|sudut dengan sumbu real|bagian realnya|banyak akarnya}. ~ Dihitung dengan rumus seperti Pythagoras. ~ |a + bi| = √(a² + b²), yaitu jarak titik (a, b) ke titik asal.
+Hasil penjumlahan bilangan kompleks dengan konjugatnya selalu {bilangan real|bilangan imajiner murni|nol|satu}. ~ Apa yang terjadi pada bagian i saat dijumlahkan? ~ (a + bi) + (a - bi) = 2a, bagian imajinernya habis.
+
+# ch-matematika-lanjut-11-2
+Teorema faktor menyatakan (x - k) adalah faktor P(x) jika {P(k) = 0|P(0) = k|P(k) = 1|P(-k) = 0}. ~ Kalau habis dibagi, berapa sisanya? ~ Sisa pembagian oleh (x - k) adalah P(k). Faktor berarti sisanya nol.
+Derajat polinomial 4x³ - 2x⁵ + 7 adalah {5|3|4|7}. ~ Cari pangkat tertinggi, bukan yang ditulis paling depan. ~ Pangkat tertinggi x adalah 5.
+Polinomial berderajat 3 memiliki paling banyak {3|2|4|6} akar real. ~ Persamaan kuadrat berderajat 2 punya paling banyak 2 akar. ~ Banyak akar real tidak melebihi derajat polinomialnya.
+Bentuk yang bukan polinomial adalah {√x + 2|x² + 1|3x - 5|x³}. ~ Pangkat x pada polinomial harus bilangan cacah. ~ √x = x pangkat 1/2, dan 1/2 bukan bilangan cacah.
+Jika P(x) dibagi (2x - 6), sisanya adalah {P(3)|P(6)|P(-3)|P(2)}. ~ Cari x yang membuat 2x - 6 = 0. ~ 2x - 6 = 0 memberi x = 3, jadi sisanya P(3).
+
+# ch-matematika-lanjut-11-3
+Matriks yang determinannya nol disebut matriks {singular|identitas|diagonal|satuan}. ~ Matriks ini tidak punya invers. ~ Invers memuat pembagian dengan determinan, jadi determinan nol berarti tidak ada invers.
+Perkalian matriks pada umumnya bersifat {tidak komutatif|komutatif|selalu nol|selalu simetris}. ~ Coba bandingkan AB dan BA. ~ AB umumnya berbeda dengan BA, jadi urutannya tidak boleh ditukar.
+Matriks A dikali matriks identitas I menghasilkan {A|I|matriks nol|invers A}. ~ Matriks I berperan seperti angka 1 pada perkalian. ~ AI = IA = A.
+
+# ch-matematika-lanjut-11-4
+Matriks [1 0; 0 -1] mewakili pencerminan terhadap {sumbu X|sumbu Y|garis y = x|titik asal}. ~ Koordinat mana yang berubah tanda? ~ Titik (x, y) menjadi (x, -y), yaitu cerminan terhadap sumbu X.
+Matriks [0 1; 1 0] mewakili pencerminan terhadap {garis y = x|sumbu X|sumbu Y|garis y = -x}. ~ Kalikan dengan titik (2, 5). Apa hasilnya? ~ Koordinat x dan y bertukar tempat.
+Pada komposisi transformasi, matriks transformasi yang dikerjakan pertama ditulis {paling kanan, dekat dengan titiknya|paling kiri|di mana saja|di penyebut}. ~ Matriks yang menempel pada titik bekerja lebih dulu. ~ Jika A dikerjakan dulu lalu B, matriksnya BA.
+
+# ch-matematika-lanjut-11-5
+Fungsi yang rumusnya berbeda pada bagian domain yang berbeda disebut fungsi {sepotong-sepotong|konstan|linear|identitas}. ~ Contohnya tarif listrik yang berubah setelah batas tertentu. ~ Fungsi sepotong-sepotong (piecewise) memakai aturan berbeda untuk setiap selang.
+Grafik fungsi y = |x| berbentuk seperti huruf {V|U|S|L}. ~ Untuk x negatif garisnya turun, untuk x positif garisnya naik. ~ Dua garis lurus bertemu di titik (0, 0) sehingga membentuk V.
+Domain fungsi f(x) = log x adalah {x > 0|x ≥ 0|x < 0|semua bilangan real}. ~ Adakah pangkat yang membuat 10 menjadi nol atau negatif? ~ Logaritma hanya terdefinisi untuk bilangan positif.
+
+# ch-matematika-lanjut-11-6
+Nilai sin² 25° + cos² 25° adalah {1|0|2|25}. ~ Identitas ini berlaku untuk sudut berapa pun. ~ sin² A + cos² A = 1 untuk setiap A.
+Aturan cosinus cocok dipakai jika diketahui {dua sisi dan sudut apitnya|tiga sudutnya saja|satu sisi saja|satu sudut saja}. ~ Lihat rumusnya: c² = a² + b² - 2ab cos C. ~ Rumusnya memerlukan sisi a, sisi b, dan sudut C di antaranya.
+Bentuk sin A / cos A sama dengan {tan A|cot A|sec A|cosec A}. ~ Bandingkan depan/miring dengan samping/miring. ~ (depan/miring) : (samping/miring) = depan/samping = tan A.
+
+# ch-matematika-lanjut-11-7
+Besaran yang memiliki besar dan arah disebut {vektor|skalar|konstanta|matriks}. ~ Contohnya perpindahan 5 meter ke utara. ~ Skalar hanya punya besar, vektor punya besar dan arah.
+Vektor yang panjangnya satu disebut vektor {satuan|nol|posisi|negatif}. ~ Namanya berasal dari kata satu. ~ Vektor satuan diperoleh dengan membagi vektor dengan panjangnya.
+Dua vektor bukan nol saling tegak lurus jika hasil kali titiknya {nol|satu|negatif satu|sama dengan jumlah panjangnya}. ~ Berapa cos 90 derajat? ~ u · v = |u||v| cos 90° = 0.
+
+# ch-matematika-lanjut-12-2
+Limit fungsi di x = a ada jika {limit kiri sama dengan limit kanan|nilai f(a) nol|grafiknya naik|limit kiri lebih besar}. ~ Dekati a dari dua arah. ~ Nilai yang didekati dari kiri dan dari kanan harus sama.
+Bentuk 0/0 pada limit disebut bentuk {tak tentu|tak hingga|kontinu|konstan}. ~ Nilainya belum bisa disimpulkan, jadi harus diubah dulu. ~ Bentuk tak tentu diselesaikan dengan memfaktorkan atau merasionalkan.
+Limit (3x + 1) untuk x mendekati 2 adalah {7|6|5|3}. ~ Fungsinya kontinu, jadi x bisa langsung diganti. ~ 3 × 2 + 1 = 7.
+
+# ch-matematika-lanjut-12-3
+Turunan fungsi konstan adalah {0|1|konstanta itu sendiri|x}. ~ Berapa kemiringan garis mendatar? ~ Nilainya tidak pernah berubah, jadi laju perubahannya nol.
+Fungsi naik pada selang yang turunannya {positif|negatif|nol|tidak ada}. ~ Garis singgungnya miring ke atas. ~ Turunan positif berarti nilai fungsi bertambah saat x bertambah.
+Turunan pertama dari fungsi posisi terhadap waktu adalah {kecepatan|percepatan|jarak|gaya}. ~ Besaran ini menunjukkan seberapa cepat posisi berubah. ~ Kecepatan = turunan posisi, percepatan = turunan kecepatan.
+
+# ch-matematika-lanjut-12-4
+Konstanta C pada integral tak tentu ditulis karena {turunan konstanta adalah nol|luas selalu positif|x tidak boleh nol|hasilnya harus genap}. ~ x² + 1 dan x² + 5 punya turunan yang sama. ~ Banyak fungsi punya turunan yang sama dan hanya berbeda konstanta.
+Integral cos x dx adalah {sin x + C|-sin x + C|cos x + C|-cos x + C}. ~ Fungsi apa yang turunannya cos x? ~ Turunan sin x adalah cos x, jadi integral cos x adalah sin x + C.
+Integral tentu fungsi positif dari a sampai b menunjukkan {luas daerah di bawah kurva|kemiringan kurva|titik puncak kurva|panjang sumbu X}. ~ Bayangkan daerah dibagi menjadi banyak persegi panjang tipis. ~ Jumlah luas persegi panjang yang sangat tipis mendekati luas di bawah kurva.
+
+# ch-matematika-lanjut-12-5
+Jumlah semua peluang pada distribusi peluang adalah {1|0|100|tidak tentu}. ~ Salah satu hasilnya pasti terjadi. ~ Peluang kejadian yang pasti adalah 1, jadi totalnya 1.
+Kurva distribusi normal berbentuk {lonceng yang simetris|garis lurus|huruf V|tangga}. ~ Data paling banyak ada di sekitar rata-rata. ~ Kurvanya tertinggi di rata-rata dan menurun sama di kedua sisinya.
+Percobaan binomial hanya memiliki {dua hasil: sukses atau gagal|tiga hasil|enam hasil|hasil tak terbatas} pada setiap percobaan. ~ Awalan "bi" berarti berapa? ~ Setiap percobaan sukses atau gagal, dengan peluang sukses yang tetap.

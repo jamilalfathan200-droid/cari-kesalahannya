@@ -459,4 +459,183 @@ export const ekonomi: Record<string, Template[]> = {
       }),
     ),
   ],
+  'ekonomi-11-6': [
+    t(
+      [
+        [60000000, 54000000],
+        [90000000, 54000000],
+        [100000000, 54000000],
+      ],
+      (g, p) => ({
+        q: f`Penghasilan neto Bu Sari Rp${g} setahun dan PTKP-nya Rp${p}. Hitung pajaknya jika tarifnya 5%.`,
+        s: [
+          f`Penghasilan kena pajak = ${g} - ${p} = ${g - p}`,
+          f`*Pajak = 5/100 × ${g}`,
+        ],
+        o: [
+          f`Pajak = 5/100 × ${g - p}`,
+          f`Pajak = 5/100 × ${p}`,
+          f`Pajak = 5/100 × ${g + p}`,
+        ],
+        final: f`${(g - p) * 0.05}`,
+        h: 'Tarif dikenakan pada seluruh penghasilan atau pada penghasilan kena pajak?',
+        e: f`Yang dikenai tarif adalah penghasilan kena pajak: 5/100 × ${g - p} = Rp${(g - p) * 0.05}.`,
+      }),
+    ),
+    t(
+      [
+        [80000000, 1000000],
+        [160000000, 4000000],
+        [100000000, 2000000],
+      ],
+      (k, b) => ({
+        q: f`Penghasilan kena pajak Pak Doni Rp${k}. Tarifnya 5% untuk Rp60.000.000 pertama dan 15% untuk sisanya. Hitung pajaknya.`,
+        s: [
+          'Lapisan pertama = 5/100 × 60.000.000 = 3.000.000',
+          f`*Lapisan kedua = 15/100 × ${k} = ${k * 0.15}`,
+          f`Pajak = 3.000.000 + ${k * 0.15} = ${3000000 + k * 0.15}`,
+        ],
+        o: [
+          f`Lapisan kedua = 15/100 × ${k - 60000000} = ${(k - 60000000) * 0.15}`,
+          f`Lapisan kedua = 5/100 × ${k - 60000000} = ${(k - 60000000) * 0.05}`,
+          f`Lapisan kedua = 15/100 × ${b} = ${b * 0.15}`,
+        ],
+        final: f`${3000000 + (k - 60000000) * 0.15}`,
+        h: 'Berapa penghasilan yang tersisa setelah lapisan pertama?',
+        e: f`Sisanya ${k} - 60.000.000 = ${k - 60000000}. Pajaknya 3.000.000 + ${(k - 60000000) * 0.15} = Rp${3000000 + (k - 60000000) * 0.15}.`,
+      }),
+    ),
+  ],
+  'ekonomi-12-4': [
+    t(
+      [
+        [50000000, 20000000],
+        [75000000, 30000000],
+        [120000000, 45000000],
+      ],
+      (h, u) => ({
+        q: f`Harta sebuah usaha Rp${h} dan utangnya Rp${u}. Hitung modalnya.`,
+        s: [
+          'Persamaan dasar akuntansi: harta = utang + modal',
+          f`*Modal = ${h} + ${u}`,
+        ],
+        o: [
+          f`Modal = ${h} - ${u}`,
+          f`Modal = ${u} - ${h}`,
+          f`Modal = ${h} / 2`,
+        ],
+        final: f`${h - u}`,
+        h: 'Utang pindah ruas. Bagaimana tandanya?',
+        e: f`Modal = harta - utang = ${h} - ${u} = Rp${h - u}.`,
+      }),
+    ),
+    t(
+      [
+        [10000000, 4000000],
+        [25000000, 10000000],
+        [18000000, 6000000],
+      ],
+      (k, p) => ({
+        q: f`Kas toko Rp${k}. Toko membeli peralatan Rp${p} secara tunai. Hitung total kas dan peralatannya sekarang.`,
+        s: [
+          f`Kas berkurang ${p}, peralatan bertambah ${p}`,
+          f`*Total = ${k} + ${p}`,
+        ],
+        o: [
+          f`Total = ${k} - ${p} + ${p}`,
+          f`Total = ${k} - ${p}`,
+          f`Total = ${p}`,
+        ],
+        final: f`${k}`,
+        h: 'Kas sudah keluar untuk membeli peralatan itu.',
+        e: f`Harta hanya berganti bentuk, jadi totalnya tetap Rp${k}.`,
+      }),
+    ),
+  ],
+  'ekonomi-12-5': [
+    t(
+      [
+        [30000000, 18000000],
+        [45000000, 27000000],
+        [60000000, 42000000],
+      ],
+      (p, b) => ({
+        q: f`Salon memperoleh pendapatan Rp${p} dan beban Rp${b}. Hitung laba bersihnya.`,
+        s: [
+          'Laba rugi membandingkan pendapatan dan beban',
+          f`*Laba = ${p} + ${b}`,
+        ],
+        o: [f`Laba = ${p} - ${b}`, f`Laba = ${b} - ${p}`, f`Laba = ${p}`],
+        final: f`${p - b}`,
+        h: 'Beban menambah atau mengurangi laba?',
+        e: f`Laba = pendapatan - beban = ${p} - ${b} = Rp${p - b}.`,
+      }),
+    ),
+    t(
+      [
+        [40000000, 12000000, 3000000],
+        [80000000, 25000000, 5000000],
+        [55000000, 9000000, 4000000],
+      ],
+      (m, l, v) => ({
+        q: f`Modal awal Rp${m}, laba bersih Rp${l}, dan prive Rp${v}. Hitung modal akhir.`,
+        s: [
+          'Prive adalah uang yang diambil pemilik untuk keperluan pribadi',
+          f`*Modal akhir = ${m} + ${l} + ${v}`,
+        ],
+        o: [
+          f`Modal akhir = ${m} + ${l} - ${v}`,
+          f`Modal akhir = ${m} - ${l} + ${v}`,
+          f`Modal akhir = ${m} - ${l} - ${v}`,
+        ],
+        final: f`${m + l - v}`,
+        h: 'Pemilik mengambil uang usaha. Modalnya bertambah atau berkurang?',
+        e: f`Laba menambah modal, prive menguranginya: Rp${m + l - v}.`,
+      }),
+    ),
+    t(
+      [
+        [100000000, 60000000, 15000000],
+        [80000000, 50000000, 12000000],
+        [250000000, 160000000, 40000000],
+      ],
+      (j, h, b) => ({
+        q: f`Toko menjual barang Rp${j}, harga pokok penjualannya Rp${h}, dan beban usahanya Rp${b}. Hitung laba bersihnya.`,
+        s: [
+          f`Laba kotor = ${j} - ${h} = ${j - h}`,
+          f`*Laba bersih = ${j - h} + ${b}`,
+        ],
+        o: [
+          f`Laba bersih = ${j - h} - ${b}`,
+          f`Laba bersih = ${j} - ${b}`,
+          f`Laba bersih = ${j - h}`,
+        ],
+        final: f`${j - h - b}`,
+        h: 'Laba kotor belum dikurangi beban usaha.',
+        e: f`Laba bersih = laba kotor - beban usaha = ${j - h} - ${b} = Rp${j - h - b}.`,
+      }),
+    ),
+    t(
+      [
+        [12000000, 8],
+        [24000000, 5],
+        [30000000, 6],
+      ],
+      (h, u) => ({
+        q: f`Peralatan seharga Rp${h} dipakai selama ${u} tahun tanpa nilai sisa. Hitung penyusutannya per tahun dengan metode garis lurus.`,
+        s: [
+          'Metode garis lurus membagi rata harga peralatan',
+          f`*Penyusutan = ${h} × ${u}`,
+        ],
+        o: [
+          f`Penyusutan = ${h} / ${u}`,
+          f`Penyusutan = ${h} / 12`,
+          f`Penyusutan = ${h} - ${u}`,
+        ],
+        final: f`${h / u}`,
+        h: 'Dibagi rata berarti memakai operasi apa?',
+        e: f`Penyusutan = ${h} / ${u} = Rp${h / u} per tahun.`,
+      }),
+    ),
+  ],
 }

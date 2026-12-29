@@ -129,7 +129,7 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
   const mathTile = await page
     .locator('section[aria-labelledby="mapel"] a', { hasText: 'Matematika' })
     .innerText()
-  for (const t of ['6 bab', '1 siap dilatih'])
+  for (const t of ['8 bab', '1 siap dilatih'])
     if (!mathTile.includes(t)) problems.push('matematika tile missing ' + t)
   // Since T-10 the card shows the sample history; t10 checks its empty view.
   if (
@@ -161,7 +161,7 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
     .evaluateAll((els) =>
       els.map((e) => (e.innerText.match(/Bab (\d+)/) || [])[1]),
     )
-  expectEq('IPA book order', subs.join(','), '1,2,3,4,5,6,7')
+  expectEq('IPA book order', subs.join(','), '1,2,3,4,5,6,7,8,9,10,11,12')
   expectEq('IPA playable links', await page.locator('main li a').count(), 1)
   await page.screenshot({ path: `${OUT}/t05-mapel-ipa.png` })
   await page.goto(BASE + '/mapel/informatika')
@@ -203,6 +203,7 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
   )
   await page.getByText('Fisika', { exact: true }).click()
   await page.getByText('Ekonomi', { exact: true }).click()
+  await page.getByText('Matematika Tingkat Lanjut', { exact: true }).click()
   await audit(page, '/mulai SMA 11')
   await page.screenshot({ path: `${OUT}/t05-mulai-sma.png`, fullPage: true })
   await page.getByRole('button', { name: 'Simpan dan mulai' }).click()
@@ -210,6 +211,7 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
   await page.getByText('Ayo cari kesalahannya').waitFor()
   expectEq('SMA 11 tiles', await tileNames(page), [
     'Matematika',
+    'Matematika Tingkat Lanjut',
     'Fisika',
     'Ekonomi',
     'Bahasa Indonesia',
@@ -220,6 +222,16 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
     path: `${OUT}/t05-beranda-sma11.png`,
     fullPage: true,
   })
+  expectEq(
+    'link to change electives',
+    await page
+      .getByRole('link', { name: 'Ubah mapel pilihan' })
+      .getAttribute('href'),
+    '/pengaturan',
+  )
+  await page.goto(BASE + '/mapel/matematika-lanjut')
+  await page.getByText('Bilangan Kompleks').waitFor()
+  await audit(page, '/mapel/matematika-lanjut')
   await page.goto(BASE + '/mapel/ipa')
   if (
     !(await page.innerText('main')).includes('Mapel ini tidak ada di kelasmu')

@@ -235,3 +235,48 @@ Pajak pertambahan nilai (PPN) termasuk pajak {tidak langsung|langsung|daerah|ken
 Pajak penghasilan (PPh) termasuk pajak {langsung|tidak langsung|daerah|barang mewah}. ~ Tidak bisa dialihkan ke orang lain. ~ PPh ditanggung wajib pajak sendiri.
 Defisit APBN dapat ditutup dengan {pinjaman atau penerbitan surat utang|menghapus belanja sekolah|menutup bank|mencetak uang tanpa batas}. ~ Negara mencari pembiayaan. ~ Surat Berharga Negara menjadi sumber pembiayaan defisit.
 @ Urutkan penyusunan APBN. ~ Pemerintah menyusun RAPBN >> Presiden menyampaikan RAPBN ke DPR >> DPR membahas RAPBN >> RAPBN disahkan menjadi undang-undang >> APBN dilaksanakan ~ Pembahasan dilakukan sebelum pengesahan. ~ Susun, sampaikan, bahas, sahkan, lalu laksanakan.
+
+# ch-ekonomi-11-6
+Pajak adalah iuran wajib kepada negara yang bersifat {memaksa berdasarkan undang-undang|sukarela|dibayar jika mau|dikembalikan setiap bulan}. ~ Wajib pajak yang tidak membayar bisa dikenai sanksi. ~ Pajak diatur undang-undang dan imbalannya tidak diterima langsung.
+Fungsi pajak sebagai sumber penerimaan negara disebut fungsi {anggaran|mengatur|stabilitas|pemerataan}. ~ Uangnya masuk ke APBN. ~ Fungsi anggaran (budgeter) membiayai pengeluaran negara.
+Pajak tinggi pada rokok untuk mengurangi konsumsi adalah contoh fungsi {mengatur|anggaran|pemerataan|tabungan}. ~ Pemerintah ingin mengubah perilaku masyarakat. ~ Fungsi mengatur (regulerend) memakai pajak untuk mengarahkan perilaku.
+Tarif pajak yang makin tinggi saat penghasilan makin besar disebut tarif {progresif|proporsional|degresif|tetap}. ~ Contohnya pajak penghasilan orang pribadi. ~ Progresif naik, proporsional sama, dan degresif turun.
+Tarif pajak dengan persentase yang selalu sama disebut tarif {proporsional|progresif|degresif|tetap}. ~ Contohnya PPN: berapa pun belanjanya, persentasenya sama. ~ Persentasenya sama, jumlah rupiahnya mengikuti nilai barang.
+Pajak yang bebannya bisa dialihkan kepada orang lain disebut pajak {tidak langsung|langsung|pusat|progresif}. ~ Contohnya PPN yang ditanggung pembeli. ~ Penjual menyetor PPN, tetapi pembeli yang menanggungnya.
+Contoh pajak daerah adalah {pajak kendaraan bermotor|pajak penghasilan|pajak pertambahan nilai|bea masuk}. ~ Pajak ini dibayar di Samsat provinsi. ~ PPh dan PPN dipungut pemerintah pusat.
+Pungutan daerah dengan imbalan langsung, seperti parkir di tepi jalan, disebut {retribusi|pajak|cukai|sumbangan}. ~ Pembayarnya langsung mendapat layanan. ~ Pajak tidak memberi imbalan langsung, retribusi memberi imbalan langsung.
+Pungutan pada barang tertentu seperti rokok dan minuman beralkohol disebut {cukai|retribusi|bea masuk|iuran}. ~ Pada bungkus rokok ada pitanya. ~ Cukai dikenakan pada barang yang konsumsinya perlu dikendalikan.
+Penghasilan yang tidak dikenai pajak bagi orang pribadi disebut {PTKP|PKP|NPWP|SPT}. ~ Huruf T di singkatannya berarti "tidak". ~ PTKP adalah Penghasilan Tidak Kena Pajak.
+Nomor identitas wajib pajak disebut {NPWP|PTKP|SPT|NIS}. ~ Singkatan dari Nomor Pokok Wajib Pajak. ~ NPWP dipakai untuk semua urusan perpajakan.
+Surat untuk melaporkan perhitungan pajak setiap tahun disebut {SPT|NPWP|STNK|KTP}. ~ Singkatannya Surat Pemberitahuan. ~ Wajib pajak melaporkan penghasilan dan pajaknya lewat SPT.
+Sistem yang memberi wajib pajak wewenang menghitung sendiri pajaknya disebut {self assessment|official assessment|withholding|auditing}. ~ "Self" berarti sendiri. ~ Pada official assessment petugas yang menghitung, pada withholding pihak ketiga yang memotong.
+Dasar pengenaan pajak bumi dan bangunan adalah {NJOP|gaji pemilik|umur pemilik|jumlah penghuni}. ~ Singkatannya memuat "Nilai Jual". ~ NJOP adalah Nilai Jual Objek Pajak.
+@ Urutkan cara menghitung pajak penghasilan orang pribadi. ~ Menghitung penghasilan bruto setahun >> Mengurangi biaya untuk mendapat penghasilan neto >> Mengurangi PTKP untuk mendapat PKP >> Mengalikan PKP dengan tarif pajak ~ Tarif dikalikan paling akhir. ~ Bruto, neto, PKP, lalu dikali tarif.
+
+# ch-ekonomi-12-4
+Persamaan dasar akuntansi adalah {harta = utang + modal|harta = utang - modal|utang = harta + modal|modal = harta + utang}. ~ Harta dibiayai dari dua sumber. ~ Harta berasal dari pinjaman dan dari pemilik.
+Tahap pertama siklus akuntansi adalah {mengumpulkan bukti transaksi|menyusun neraca|membuat jurnal penutup|membuat neraca saldo}. ~ Pencatatan harus punya dasar. ~ Kuitansi dan faktur menjadi dasar pencatatan di jurnal.
+Catatan transaksi menurut urutan tanggal disebut {jurnal|buku besar|neraca|laporan laba rugi}. ~ Transaksi dicatat di sini lebih dulu. ~ Jurnal mencatat akun debit dan kredit sesuai tanggal.
+Pemindahan catatan dari jurnal ke buku besar disebut {posting|penyesuaian|penutupan|audit}. ~ Kata ini juga dipakai di media sosial. ~ Posting mengelompokkan transaksi menurut akunnya.
+Kumpulan akun yang mencatat perubahan setiap pos disebut {buku besar|jurnal umum|faktur|kuitansi}. ~ Setiap akun punya halamannya sendiri. ~ Buku besar menunjukkan saldo setiap akun.
+Bertambahnya harta dicatat di sisi {debit|kredit|modal|utang}. ~ Kas yang masuk dicatat di sebelah kiri. ~ Harta dan beban bertambah di debit.
+Bertambahnya utang dicatat di sisi {kredit|debit|harta|beban}. ~ Utang berada di sisi kanan persamaan. ~ Utang, modal, dan pendapatan bertambah di kredit.
+Pendapatan yang diterima usaha akan {menambah modal|mengurangi modal|menambah utang|mengurangi harta}. ~ Pendapatan menjadi milik pemilik usaha. ~ Pendapatan menambah modal, beban menguranginya.
+Pembelian perlengkapan secara kredit membuat harta bertambah dan {utang bertambah|modal bertambah|kas berkurang|beban berkurang}. ~ Kredit berarti belum dibayar. ~ Perlengkapan masuk ke harta, kewajiban membayarnya masuk ke utang.
+Pengambilan uang usaha oleh pemilik untuk keperluan pribadi disebut {prive|laba|pendapatan|piutang}. ~ Kata ini mirip dengan "private", pribadi. ~ Prive mengurangi modal pemilik.
+Daftar saldo semua akun buku besar pada waktu tertentu disebut {neraca saldo|jurnal umum|laporan arus kas|faktur}. ~ Jumlah debit dan kreditnya harus sama. ~ Neraca saldo dipakai untuk memeriksa keseimbangan pencatatan.
+Jurnal yang dibuat di akhir periode supaya saldo akun sesuai keadaan sebenarnya disebut jurnal {penyesuaian|umum|pembalik|khusus}. ~ Contohnya mencatat perlengkapan yang sudah terpakai. ~ Penyesuaian memperbarui nilai perlengkapan, sewa, dan penyusutan.
+Jurnal yang mengosongkan akun pendapatan dan beban disebut jurnal {penutup|penyesuaian|umum|pembelian}. ~ Dibuat pada akhir periode supaya periode baru mulai dari nol. ~ Saldo pendapatan dan beban dipindahkan ke modal.
+Tagihan usaha kepada pelanggan yang belum membayar disebut {piutang|utang|modal|beban}. ~ Usaha yang akan menerima uangnya. ~ Piutang termasuk harta karena akan menjadi kas.
+@ Urutkan siklus akuntansi. ~ Mengumpulkan bukti transaksi >> Mencatat di jurnal >> Memindahkan ke buku besar >> Menyusun neraca saldo >> Membuat jurnal penyesuaian >> Menyusun laporan keuangan ~ Laporan keuangan disusun setelah saldo disesuaikan. ~ Bukti, jurnal, buku besar, neraca saldo, penyesuaian, lalu laporan.
+
+# ch-ekonomi-12-5
+Laporan yang menunjukkan pendapatan dan beban selama satu periode disebut laporan {laba rugi|posisi keuangan|arus kas|perubahan modal}. ~ Hasil akhirnya untung atau rugi. ~ Laba rugi = pendapatan - beban.
+Laporan yang menunjukkan harta, utang, dan modal pada tanggal tertentu disebut laporan {posisi keuangan|laba rugi|arus kas|perubahan modal}. ~ Nama lainnya neraca. ~ Jumlah harta harus sama dengan jumlah utang dan modal.
+Laporan yang menunjukkan uang masuk dan uang keluar disebut laporan {arus kas|laba rugi|posisi keuangan|perubahan modal}. ~ Yang dicatat hanya kas. ~ Arus kas dibagi menjadi kegiatan operasi, investasi, dan pendanaan.
+Pembelian mesin pada laporan arus kas termasuk kegiatan {investasi|operasi|pendanaan|penjualan}. ~ Mesin adalah harta jangka panjang. ~ Membeli atau menjual aset tetap termasuk kegiatan investasi.
+Harta yang diharapkan menjadi kas dalam waktu satu tahun disebut aset {lancar|tetap|tidak berwujud|jangka panjang}. ~ Contohnya persediaan dan piutang. ~ Gedung dan mesin termasuk aset tetap.
+Contoh aset tetap adalah {gedung|kas|piutang|persediaan}. ~ Dipakai lebih dari satu tahun. ~ Kas, piutang, dan persediaan termasuk aset lancar.
+Pembagian nilai aset tetap menjadi beban selama masa pakainya disebut {penyusutan|pelunasan|penagihan|pendanaan}. ~ Nilai mesin berkurang setiap tahun. ~ Nama lainnya depresiasi.
+Pinjaman bank selama lima tahun termasuk utang jangka {panjang|pendek|lancar|harian}. ~ Batasnya satu tahun. ~ Utang yang jatuh tempo lebih dari setahun adalah utang jangka panjang.
+@ Urutkan penyusunan laporan keuangan perusahaan jasa. ~ Menyusun laporan laba rugi >> Memasukkan laba ke laporan perubahan modal >> Memasukkan modal akhir ke laporan posisi keuangan ~ Modal akhir baru diketahui setelah labanya dihitung. ~ Laba rugi, perubahan modal, lalu posisi keuangan.

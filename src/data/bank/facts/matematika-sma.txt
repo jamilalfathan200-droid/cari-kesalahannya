@@ -93,3 +93,26 @@ Jumlah semua peluang pada satu distribusi peluang adalah {1|0|100|banyak kejadia
 Pengambilan dengan pengembalian membuat peluang pengambilan kedua {tetap sama|selalu mengecil|selalu membesar|menjadi nol}. ~ Isi kotak setelah dikembalikan berubah atau tidak? ~ Isi kotak kembali seperti semula, jadi peluangnya tidak berubah.
 P(A | B) dibaca {peluang A dengan syarat B terjadi|peluang A atau B|peluang A dikali B|peluang A tanpa B}. ~ Garis tegak dibaca "dengan syarat". ~ P(A | B) adalah peluang A jika B sudah diketahui terjadi.
 Nilai harapan satu lemparan dadu adil adalah {3,5|3|6|21}. ~ Rata-ratakan angka 1 sampai 6. ~ (1 + 2 + 3 + 4 + 5 + 6) / 6 = 3,5.
+
+# ch-matematika-10-9
+Persamaan kuadrat dengan diskriminan negatif memiliki {akar imajiner|dua akar real berbeda|satu akar real kembar|akar bilangan bulat}. ~ Akar kuadrat dari bilangan negatif bukan bilangan real. ~ Jika D < 0, akar-akarnya memuat bilangan imajiner i.
+Pada bilangan imajiner, nilai i² adalah {-1|1|0|2}. ~ i adalah akar dari bilangan negatif. ~ i didefinisikan sebagai √(-1), jadi i² = -1.
+Persamaan kuadrat memiliki akar kembar jika diskriminannya {nol|positif|negatif|satu}. ~ Dua akar akan sama jika bagian ± √D tidak mengubah apa pun. ~ Jika D = 0, kedua akarnya sama, yaitu -b / 2a.
+
+# ch-matematika-10-10
+Grafik fungsi y = 2^x memotong sumbu Y di titik {(0, 1)|(0, 2)|(0, 0)|(1, 0)}. ~ Berapa 2 pangkat 0? ~ Saat x = 0, y = 1.
+Fungsi f(x) = a^x disebut pertumbuhan jika {a lebih dari 1|a antara 0 dan 1|a sama dengan 0|a negatif}. ~ Hasilnya harus makin besar setiap kali dikali a. ~ Jika a > 1, nilainya bertambah saat x bertambah.
+Grafik y = 3^x memiliki asimtot datar {y = 0|y = 1|x = 0|y = 3}. ~ Masukkan x yang sangat negatif. Nilainya mendekati berapa? ~ Nilai 3^x mendekati 0 untuk x yang sangat kecil, tetapi tidak pernah menyentuhnya.
+Bunga majemuk adalah contoh pertumbuhan {eksponensial|linear|kuadrat|konstan}. ~ Setiap tahun uangnya dikali faktor yang sama. ~ Perkalian berulang dengan faktor tetap menghasilkan fungsi eksponen.
+Fungsi f(x) = (1/2)^x makin {kecil|besar|tetap|negatif} saat x bertambah. ~ Bandingkan f(1) dan f(2). ~ f(1) = 1/2 dan f(2) = 1/4, jadi nilainya turun. Ini peluruhan.
+Nilai x yang memenuhi 2^x = 32 adalah {5|4|16|6}. ~ Kalikan 2 berulang-ulang sampai hasilnya 32. ~ 2 × 2 × 2 × 2 × 2 = 32, jadi x = 5.
+
+# ch-matematika-12-5
+Transformasi yang menggeser grafik tanpa mengubah bentuknya disebut {translasi|dilatasi|rotasi|refleksi}. ~ Grafiknya hanya pindah tempat. ~ Translasi memindahkan setiap titik sejauh dan searah yang sama.
+Grafik y = f(x) + 3 diperoleh dengan menggeser y = f(x) sejauh 3 satuan ke {atas|bawah|kanan|kiri}. ~ Angka 3 ditambahkan ke nilai y. ~ Setiap nilai y bertambah 3, jadi grafiknya naik.
+Grafik y = f(-x) adalah pencerminan y = f(x) terhadap {sumbu Y|sumbu X|garis y = x|titik asal}. ~ Yang berubah tanda adalah x. ~ Titik (a, b) menjadi (-a, b), yaitu cerminan terhadap sumbu Y.
+
+# ch-matematika-12-6
+Satu putaran penuh sama dengan {2π radian|π radian|4π radian|π/2 radian}. ~ Setengah putaran sama dengan π radian. ~ 360 derajat = 2π radian.
+Panjang busur s pada lingkaran berjari-jari r dengan sudut pusat θ radian adalah {s = rθ|s = r + θ|s = θ/r|s = r²θ}. ~ Untuk satu putaran penuh, hasilnya harus 2πr. ~ Jika θ = 2π, s = 2πr, sama dengan keliling lingkaran.
+Daerah lingkaran yang dibatasi tali busur dan busurnya disebut {tembereng|juring|apotema|diameter}. ~ Juring dibatasi dua jari-jari. Daerah ini tidak memakai jari-jari. ~ Tembereng adalah juring dikurangi segitiganya.

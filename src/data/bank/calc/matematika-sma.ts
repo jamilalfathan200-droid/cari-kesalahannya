@@ -1523,4 +1523,472 @@ export const matematikaSma: Record<string, Template[]> = {
       }),
     ),
   ],
+  'matematika-10-9': [
+    t(
+      [
+        [-5, 6],
+        [-7, 10],
+        [3, -10],
+      ],
+      (b, c) => ({
+        q: `Akar-akar x² ${b < 0 ? '-' : '+'} ${Math.abs(b)}x ${c < 0 ? '-' : '+'} ${Math.abs(c)} = 0 adalah p dan q. Hitung p + q tanpa mencari akarnya.`,
+        s: [`a = 1, b = ${b}, c = ${c}`, `*p + q = b / a = ${b}`],
+        o: [
+          `p + q = -b / a = ${-b}`,
+          `p + q = c / a = ${c}`,
+          `p + q = -c / a = ${-c}`,
+        ],
+        final: `${-b}`,
+        h: 'Ingat rumus jumlah akar. Ada tanda yang tertinggal.',
+        e: `Jumlah akar = -b / a = ${-b}.`,
+        m: 'sign_change',
+      }),
+    ),
+    t(
+      [
+        [5, 6],
+        [7, 10],
+        [4, 1],
+      ],
+      (s, p) => ({
+        q: `Akar-akar x² - ${s}x + ${p} = 0 adalah p dan q. Hitung p² + q².`,
+        s: [`p + q = ${s} dan pq = ${p}`, `*p² + q² = ${s}²`],
+        o: [
+          `p² + q² = ${s}² - 2 × ${p}`,
+          `p² + q² = ${s}² + 2 × ${p}`,
+          `p² + q² = ${s}² - ${p}`,
+        ],
+        final: `${s * s - 2 * p}`,
+        h: 'Jabarkan (p + q)². Suku apa yang muncul selain p² dan q²?',
+        e: `(p + q)² = p² + 2pq + q², jadi p² + q² = ${s * s} - ${2 * p} = ${s * s - 2 * p}.`,
+      }),
+    ),
+    t([[2], [3], [5]], (k) => ({
+      q: `Selesaikan x² + ${k * k} = 0 dengan bilangan imajiner.`,
+      s: [`x² = -${k * k}`, `*x = ±√${k * k} = ±${k}`],
+      o: [
+        `x = ±√(-${k * k}) = ±${k}i`,
+        `x = ±√(-${k * k}) = ±${k * k}i`,
+        `x = -√${k * k} = -${k}`,
+      ],
+      h: `Coba kuadratkan ${k}. Apakah hasilnya -${k * k}?`,
+      e: `Karena i² = -1, (${k}i)² = -${k * k}. Jadi x = ${k}i atau x = -${k}i.`,
+    })),
+    t(
+      [
+        [4, 13],
+        [2, 5],
+        [6, 10],
+      ],
+      (b, c) => {
+        const d = b * b - 4 * c
+        const r = Math.sqrt(-d)
+        return {
+          q: `Pada rumus abc untuk x² - ${b}x + ${c} = 0, tentukan √D.`,
+          s: [`D = ${b * b} - 4 × ${c} = ${d}`, `*√D = √(${d}) = -${r}`],
+          o: [
+            `√D = √(${d}) = ${r}i`,
+            `√D = √(${d}) = ${-d}i`,
+            `√D = √(${d}) = ${r}`,
+          ],
+          h: `Kuadrat bilangan negatif itu positif. Jadi (-${r})² bukan ${d}.`,
+          e: `√(${d}) = √${-d} × √(-1) = ${r}i. Diskriminannya negatif, jadi akarnya imajiner.`,
+        }
+      },
+    ),
+    t(
+      [
+        [2, 3],
+        [1, 4],
+        [2, 7],
+      ],
+      (p, q) => ({
+        q: `Susun persamaan kuadrat yang akar-akarnya ${p} dan ${q}.`,
+        s: [
+          `Jumlah akar = ${p + q}, hasil kali akar = ${p * q}`,
+          `*x² + ${p + q}x + ${p * q} = 0`,
+        ],
+        o: [
+          `x² - ${p + q}x + ${p * q} = 0`,
+          `x² - ${p * q}x + ${p + q} = 0`,
+          `x² + ${p + q}x - ${p * q} = 0`,
+        ],
+        h: `Masukkan x = ${p}. Apakah hasilnya nol?`,
+        e: `Bentuknya x² - (jumlah akar)x + (hasil kali akar) = 0, jadi x² - ${p + q}x + ${p * q} = 0.`,
+        m: 'sign_change',
+      }),
+    ),
+    t(
+      [
+        [3, 7],
+        [2, 5],
+        [1, 8],
+      ],
+      (h, c) => ({
+        q: `Selesaikan x² + ${2 * h}x = ${c} dengan melengkapkan kuadrat. Tentukan akar yang positif.`,
+        s: [
+          `Setengah dari ${2 * h} adalah ${h}, jadi ruas kiri ditambah ${h * h}`,
+          `*(x + ${h})² = ${c}`,
+        ],
+        o: [
+          `(x + ${h})² = ${c + h * h}`,
+          `(x + ${h})² = ${c - h * h}`,
+          `(x + ${2 * h})² = ${c + 4 * h * h}`,
+        ],
+        final: `${Math.sqrt(c + h * h) - h}`,
+        h: `Ruas kiri ditambah ${h * h}. Apa yang harus dilakukan pada ruas kanan?`,
+        e: `Kedua ruas ditambah ${h * h}: (x + ${h})² = ${c + h * h}, jadi x + ${h} = ${Math.sqrt(c + h * h)} dan x = ${Math.sqrt(c + h * h) - h}.`,
+      }),
+    ),
+  ],
+  'matematika-10-10': [
+    t(
+      [
+        [3, 2, 4],
+        [5, 2, 3],
+        [2, 3, 3],
+      ],
+      (k, a, n) => ({
+        q: `Diketahui f(x) = ${k} × ${a}^x. Hitung f(${n}).`,
+        s: [
+          `f(${n}) = ${k} × ${a}${sup(n)}`,
+          f`*= ${k * a}${sup(n)} = ${(k * a) ** n}`,
+        ],
+        o: [
+          `= ${k} × ${a ** n} = ${k * a ** n}`,
+          `= ${k} × ${a * n} = ${k * a * n}`,
+          `= ${k} + ${a ** n} = ${k + a ** n}`,
+        ],
+        final: `${k * a ** n}`,
+        h: 'Mana yang dikerjakan lebih dulu, pangkat atau kali?',
+        e: `Pangkat dikerjakan dulu: ${a}${sup(n)} = ${a ** n}, lalu ${k} × ${a ** n} = ${k * a ** n}.`,
+        m: 'order_of_operations',
+      }),
+    ),
+    t(
+      [
+        [2000, 10, 2],
+        [5000, 20, 2],
+        [8000, 50, 3],
+      ],
+      (p, r, n) => ({
+        q: f`Penduduk desa ${p} orang dan tumbuh ${r}% per tahun. Hitung jumlahnya setelah ${n} tahun.`,
+        s: [
+          f`Faktor tumbuh = 1 + ${r / 100} = ${1 + r / 100}`,
+          f`*Jumlah = ${p} × ${1 + r / 100} × ${n}`,
+        ],
+        o: [
+          f`Jumlah = ${p} × ${1 + r / 100}${sup(n)}`,
+          f`Jumlah = ${p} × ${r / 100}${sup(n)}`,
+          f`Jumlah = ${p} × ${1 + r / 100} + ${n}`,
+        ],
+        final: f`${p * (1 + r / 100) ** n}`,
+        h: 'Setiap tahun jumlahnya dikali faktor itu lagi. Itu perkalian berulang.',
+        e: f`Perkalian berulang ditulis sebagai pangkat: ${p} × ${1 + r / 100}${sup(n)} = ${p * (1 + r / 100) ** n} orang.`,
+      }),
+    ),
+    t(
+      [
+        [10000000, 20, 2],
+        [6000000, 10, 2],
+        [8000000, 40, 2],
+      ],
+      (p, r, n) => ({
+        q: f`Motor seharga Rp${p} nilainya turun ${r}% per tahun. Hitung nilainya setelah ${n} tahun.`,
+        s: [
+          f`*Faktor = 1 + ${r / 100} = ${1 + r / 100}`,
+          f`Nilai = ${p} × ${1 + r / 100}${sup(n)} = ${p * (1 + r / 100) ** n}`,
+        ],
+        o: [
+          f`Faktor = 1 - ${r / 100} = ${1 - r / 100}`,
+          f`Faktor = ${r / 100}`,
+          f`Faktor = ${r / 100} - 1 = ${r / 100 - 1}`,
+        ],
+        final: f`${p * (1 - r / 100) ** n}`,
+        h: 'Nilainya turun. Faktornya harus lebih kecil atau lebih besar dari 1?',
+        e: f`Sisa setiap tahun ${100 - r}%, jadi faktornya ${1 - r / 100} dan nilainya Rp${p * (1 - r / 100) ** n}.`,
+      }),
+    ),
+    t(
+      [
+        [3, 1, 4],
+        [2, 3, 5],
+        [5, 2, 7],
+      ],
+      (a, b, c) => ({
+        q: `Tentukan nilai x dari ${a}^(2x - ${b}) = ${a}^(x + ${c}).`,
+        s: [`2x - ${b} = x + ${c}`, `*2x - x = ${c} - ${b}`, `x = ${c - b}`],
+        o: [
+          `2x - x = ${c} + ${b}`,
+          `2x - x = ${b} - ${c}`,
+          `2x + x = ${c} + ${b}`,
+        ],
+        final: `${c + b}`,
+        h: `Suku -${b} pindah ke ruas kanan. Apa tandanya sekarang?`,
+        e: `-${b} pindah ruas menjadi +${b}: x = ${c} + ${b} = ${c + b}.`,
+        m: 'sign_change',
+      }),
+    ),
+    t(
+      [
+        [800, 6, 24],
+        [400, 5, 10],
+        [240, 8, 24],
+      ],
+      (m, h, w) => ({
+        q: `Zat radioaktif ${m} gram memiliki waktu paruh ${h} hari. Hitung sisanya setelah ${w} hari.`,
+        s: [
+          `Banyak waktu paruh = ${w} / ${h} = ${w / h}`,
+          `*Sisa = ${m} / ${w / h}`,
+        ],
+        o: [
+          `Sisa = ${m} / ${2 ** (w / h)}`,
+          `Sisa = ${m} - ${w / h}`,
+          `Sisa = ${m} / ${3 ** (w / h)}`,
+        ],
+        final: `${m / 2 ** (w / h)}`,
+        h: 'Setiap waktu paruh, zatnya tinggal setengah. Lakukan berulang.',
+        e: `Dibagi 2 sebanyak ${w / h} kali berarti dibagi ${2 ** (w / h)}: sisanya ${m / 2 ** (w / h)} gram.`,
+      }),
+    ),
+  ],
+  'matematika-12-5': [
+    t([[3], [5], [2]], (h) => ({
+      q: `Grafik y = x² digeser ${h} satuan ke kanan. Tentukan persamaan barunya.`,
+      s: ['Geser mendatar mengubah x, bukan y', `*y = (x + ${h})²`],
+      o: [`y = (x - ${h})²`, `y = x² - ${h}`, `y = x² + ${h}`],
+      h: `Titik puncaknya harus pindah ke x = ${h}. Masukkan x = ${h} ke persamaanmu.`,
+      e: `Geser ke kanan ${h} berarti x diganti x - ${h}: y = (x - ${h})². Saat x = ${h}, y = 0.`,
+      m: 'sign_change',
+    })),
+    t(
+      [
+        [2, 1, 4],
+        [3, 5, 2],
+        [4, 2, 3],
+      ],
+      (m, c, k) => ({
+        q: `Garis y = ${m}x + ${c} digeser ${k} satuan ke atas. Tentukan persamaan barunya.`,
+        s: ['Geser ke atas menambah nilai y', `*y = ${m}(x + ${k}) + ${c}`],
+        o: [
+          `y = ${m}x + ${c + k}`,
+          `y = ${m}x + ${c} - ${k}`,
+          `y = ${m + k}x + ${c}`,
+        ],
+        h: `Titik (0, ${c}) harus pindah ke (0, ${c + k}).`,
+        e: `Nilai y bertambah ${k}: y = ${m}x + ${c} + ${k} = ${m}x + ${c + k}.`,
+      }),
+    ),
+    t(
+      [
+        [5, 6],
+        [2, 7],
+        [4, 3],
+      ],
+      (b, c) => ({
+        q: `Grafik y = x² - ${b}x + ${c} dicerminkan terhadap sumbu X. Tentukan persamaan barunya.`,
+        s: [
+          'Pencerminan terhadap sumbu X mengubah y menjadi -y',
+          `*y = -x² - ${b}x + ${c}`,
+        ],
+        o: [
+          `y = -x² + ${b}x - ${c}`,
+          `y = x² + ${b}x + ${c}`,
+          `y = -x² + ${b}x + ${c}`,
+        ],
+        h: 'Tanda minus berlaku untuk seluruh ruas kanan atau suku pertama saja?',
+        e: `Semua suku berganti tanda: y = -(x² - ${b}x + ${c}) = -x² + ${b}x - ${c}.`,
+        m: 'sign_change',
+      }),
+    ),
+    t(
+      [
+        [3, 2],
+        [6, 5],
+        [8, 1],
+      ],
+      (b, c) => ({
+        q: `Grafik y = x² + ${b}x + ${c} dicerminkan terhadap sumbu Y. Tentukan persamaan barunya.`,
+        s: [
+          'Pencerminan terhadap sumbu Y mengubah x menjadi -x',
+          `*y = -x² - ${b}x + ${c}`,
+        ],
+        o: [
+          `y = x² - ${b}x + ${c}`,
+          `y = -x² + ${b}x + ${c}`,
+          `y = x² - ${b}x - ${c}`,
+        ],
+        h: 'Berapa hasil (-x)²?',
+        e: `(-x)² = x² dan ${b} × (-x) = -${b}x, jadi y = x² - ${b}x + ${c}.`,
+      }),
+    ),
+    t(
+      [
+        [3, 2],
+        [2, 5],
+        [4, 1],
+      ],
+      (k, c) => ({
+        q: `Grafik y = x² + ${c} didilatasi vertikal dengan faktor ${k}. Tentukan persamaan barunya.`,
+        s: [
+          `Dilatasi vertikal mengalikan nilai y dengan ${k}`,
+          `*y = ${k}x² + ${c}`,
+        ],
+        o: [
+          `y = ${k}x² + ${k * c}`,
+          `y = x² + ${k * c}`,
+          `y = ${k * k}x² + ${c}`,
+        ],
+        h: `Faktor ${k} mengalikan x² saja atau seluruh x² + ${c}?`,
+        e: `y = ${k}(x² + ${c}) = ${k}x² + ${k * c}.`,
+      }),
+    ),
+    t(
+      [
+        [2, 5, 3, 1],
+        [4, 1, 2, 6],
+        [6, 3, 1, 2],
+      ],
+      (a, b, p, q) => ({
+        q: `Titik (${a}, ${b}) ada pada grafik y = f(x). Tentukan titik yang sesuai pada grafik y = f(x - ${p}) + ${q}.`,
+        s: [
+          `Grafik digeser mendatar sejauh ${p} dan ke atas sejauh ${q}`,
+          `*(${a - p}, ${b + q})`,
+        ],
+        o: [
+          `(${a + p}, ${b + q})`,
+          `(${a + p}, ${b - q})`,
+          `(${a - p}, ${b - q})`,
+        ],
+        h: `f(x - ${p}) menggeser grafik ke kanan atau ke kiri?`,
+        e: `f(x - ${p}) menggeser ke kanan ${p}, dan + ${q} menggeser ke atas ${q}: (${a + p}, ${b + q}).`,
+        m: 'sign_change',
+      }),
+    ),
+  ],
+  'matematika-12-6': [
+    t(
+      [
+        [22, 60],
+        [11, 45],
+        [44, 90],
+      ],
+      (b, a) => ({
+        q: `Busur sepanjang ${b} cm menghadap sudut pusat ${a} derajat. Hitung keliling lingkarannya.`,
+        s: [`Busur : keliling = ${a} : 360`, `*Keliling = ${b} × ${a}/360`],
+        o: [
+          `Keliling = ${b} × 360/${a}`,
+          `Keliling = ${b} × 180/${a}`,
+          `Keliling = ${b} × ${a}`,
+        ],
+        final: `${(b * 360) / a}`,
+        h: 'Keliling harus lebih panjang daripada busurnya.',
+        e: `Keliling = ${b} × 360/${a} = ${(b * 360) / a} cm.`,
+      }),
+    ),
+    t(
+      [
+        [22, 14],
+        [10, 6],
+        [15, 8],
+      ],
+      (b, r) => ({
+        q: `Sebuah juring memiliki panjang busur ${b} cm dan jari-jari ${r} cm. Hitung luasnya.`,
+        s: [
+          'Luas juring bisa dihitung dari busur dan jari-jarinya',
+          `*L = ${b} × ${r}`,
+        ],
+        o: [
+          `L = 1/2 × ${b} × ${r}`,
+          `L = 1/2 × (${b} + ${r})`,
+          `L = 2 × ${b} × ${r}`,
+        ],
+        final: `${(b * r) / 2}`,
+        h: 'Rumusnya mirip rumus luas segitiga: busur sebagai alas, jari-jari sebagai tinggi.',
+        e: `L = 1/2 × busur × jari-jari = 1/2 × ${b} × ${r} = ${(b * r) / 2} cm².`,
+      }),
+    ),
+    t([[14], [28], [42]], (r) => ({
+      q: `Hitung luas tembereng dengan sudut pusat 90 derajat dan jari-jari ${r} cm. Pakai π = 22/7.`,
+      s: [
+        f`Luas juring = 90/360 × 22/7 × ${r * r} = ${(11 * r * r) / 14}`,
+        `Luas segitiga siku-siku = 1/2 × ${r} × ${r} = ${(r * r) / 2}`,
+        f`*Tembereng = ${(11 * r * r) / 14} + ${(r * r) / 2}`,
+      ],
+      o: [
+        f`Tembereng = ${(11 * r * r) / 14} - ${(r * r) / 2}`,
+        f`Tembereng = ${(11 * r * r) / 14} / 2`,
+        f`Tembereng = ${(r * r) / 2}`,
+      ],
+      final: f`${(11 * r * r) / 14 - (r * r) / 2}`,
+      h: 'Tembereng adalah juring yang segitiganya dibuang.',
+      e: f`Tembereng = juring - segitiga = ${(11 * r * r) / 14 - (r * r) / 2} cm².`,
+    })),
+    t(
+      [
+        [60, 30, 120],
+        [40, 20, 100],
+        [90, 27, 30],
+      ],
+      (a, l, b) => ({
+        q: `Juring bersudut ${a} derajat luasnya ${l} cm². Hitung luas juring bersudut ${b} derajat pada lingkaran yang sama.`,
+        s: [
+          'Luas juring sebanding dengan sudut pusatnya',
+          `*L = ${l} × ${a}/${b}`,
+        ],
+        o: [
+          `L = ${l} × ${b}/${a}`,
+          `L = ${l} + ${b} - ${a}`,
+          `L = ${l} × ${b}/360`,
+        ],
+        final: `${(l * b) / a}`,
+        h:
+          b > a
+            ? 'Sudutnya lebih besar. Luasnya harus lebih besar juga.'
+            : 'Sudutnya lebih kecil. Luasnya harus lebih kecil juga.',
+        e: `L = ${l} × ${b}/${a} = ${(l * b) / a} cm².`,
+      }),
+    ),
+    t(
+      [
+        [10, 6],
+        [13, 5],
+        [17, 8],
+      ],
+      (r, d) => ({
+        q: `Lingkaran berjari-jari ${r} cm memiliki tali busur dengan apotema ${d} cm. Hitung panjang tali busurnya.`,
+        s: [
+          `Setengah tali busur kuadrat = ${r * r} - ${d * d} = ${r * r - d * d}`,
+          `Setengah tali busur = ${Math.sqrt(r * r - d * d)}`,
+          `*Tali busur = ${Math.sqrt(r * r - d * d)}`,
+        ],
+        o: [
+          `Tali busur = 2 × ${Math.sqrt(r * r - d * d)}`,
+          `Tali busur = ${Math.sqrt(r * r - d * d)} / 2`,
+          `Tali busur = 2 × ${r}`,
+        ],
+        final: `${2 * Math.sqrt(r * r - d * d)}`,
+        h: 'Apotema membagi tali busur menjadi dua bagian sama panjang.',
+        e: `Tali busur = 2 × ${Math.sqrt(r * r - d * d)} = ${2 * Math.sqrt(r * r - d * d)} cm.`,
+      }),
+    ),
+    t(
+      [
+        [60, 3],
+        [45, 4],
+        [30, 6],
+      ],
+      (a, n) => ({
+        q: `Ubah ${a} derajat ke radian.`,
+        s: ['180 derajat = π radian', `*${a} derajat = 2π/${n} radian`],
+        o: [
+          `${a} derajat = π/${n} radian`,
+          `${a} derajat = ${n}π radian`,
+          `${a} derajat = π/${2 * n} radian`,
+        ],
+        h: `${a} itu sepersekian dari 180?`,
+        e: `${a} = 180 : ${n}, jadi ${a} derajat = π/${n} radian.`,
+      }),
+    ),
+  ],
 }

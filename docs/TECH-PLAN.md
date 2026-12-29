@@ -26,11 +26,12 @@ Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indones
 
 ### 2.1 Subjects and visibility
 
-10 disciplines stored in `subjects`. Display rules:
+11 disciplines stored in `subjects`. Display rules:
 
 | slug | name | levels | smp_group | is_sma_elective |
 | --- | --- | --- | --- | --- |
 | matematika | Matematika | SMP, SMA | null | false |
+| matematika-lanjut | Matematika Tingkat Lanjut | SMA (grades 11-12) | null | true |
 | fisika | Fisika | SMP, SMA | IPA | true |
 | kimia | Kimia | SMP, SMA | IPA | true |
 | biologi | Biologi | SMP, SMA | IPA | true |
@@ -42,9 +43,9 @@ Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indones
 | informatika | Informatika | SMP, SMA | null | true |
 
 - SMP (grade 7-9): show tiles Matematika, IPA, IPS, Bahasa Indonesia, Bahasa Inggris, Informatika. IPA tile lists chapters of fisika+kimia+biologi for the grade, each labeled with its discipline. Same for IPS (ekonomi+geografi).
-- SMA grade 10: all 10 subjects.
+- SMA grade 10: every subject except `matematika-lanjut`, which starts in grade 11 (`FROM_GRADE_11` in `src/lib/visibility.ts`).
 - SMA grade 11-12: subjects where `is_sma_elective = false` plus those in `profiles.elective_subject_ids`.
-- Every chapter of the student's grade is listed (267 chapters for grades 7-12, from `docs/BAB.md`), in book order by `sort_order`. SMP IPA/IPS mix disciplines in one book, so the tile's chapters are sorted by `sort_order` across disciplines, and each shows its discipline.
+- Every chapter of the student's grade is listed (309 chapters for grades 7-12, from `docs/BAB.md`), in book order by `sort_order`. New chapters are appended after the last one, because question ids contain the chapter number. SMP IPA/IPS mix disciplines in one book, so the tile's chapters are sorted by `sort_order` across disciplines, and each shows its discipline.
 - A chapter with no item where `status = 'approved'` is shown muted, cannot be opened, and says "Soal sedang disiapkan". A subject tile says "N bab" and "X siap dilatih" (or "Soal sedang disiapkan" when X = 0); it is clickable whenever it has chapters.
 - Implement once in `src/lib/visibility.ts` (`visibleSubjectTiles(profile, subjects)`) with unit tests.
 

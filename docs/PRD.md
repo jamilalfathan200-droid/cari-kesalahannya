@@ -4,7 +4,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 
 ## 1. Ringkasan
 
-**carikes** (nama lengkap: Cari Kesalahannya) adalah web app belajar untuk HP, bagi siswa SMP dan SMA (kelas 7–12) sesuai Kurikulum Merdeka. Aplikasi menampilkan pembahasan soal yang sengaja diberi satu kesalahan. Siswa mencari bagian yang salah, memperbaikinya, lalu menyelesaikan soal. Kalau keliru, siswa mendapat petunjuk bertahap, bukan langsung jawabannya. Siswa juga bisa memotret PR-nya sendiri, lalu AI menemukan kesalahan pertama dan menuntunnya. Versi pertama mencakup 10 mapel dan ditujukan untuk siswa yang belajar sendiri.
+**carikes** (nama lengkap: Cari Kesalahannya) adalah web app belajar untuk HP, bagi siswa SMP dan SMA (kelas 7–12) sesuai Kurikulum Merdeka. Aplikasi menampilkan pembahasan soal yang sengaja diberi satu kesalahan. Siswa mencari bagian yang salah, memperbaikinya, lalu menyelesaikan soal. Kalau keliru, siswa mendapat petunjuk bertahap, bukan langsung jawabannya. Siswa juga bisa memotret PR-nya sendiri, lalu AI menemukan kesalahan pertama dan menuntunnya. Versi pertama mencakup 11 mapel dan ditujukan untuk siswa yang belajar sendiri.
 
 ## 2. Masalah & tujuan
 
@@ -17,7 +17,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Minimal 60% soal bank selesai tanpa membuka petunjuk ketiga.
 - Minimal 80% hasil bacaan foto disetujui siswa tanpa diedit atau hanya dengan sedikit edit.
 - Biaya AI Rp 0 (paket gratis, T-52); tidak pernah di atas Rp 300.000 per bulan.
-- Bank soal berisi minimal 20 soal yang sudah disetujui di **setiap bab** (267 bab, SMP dan SMA). Keputusan pemilik 24 Des 2026, menggantikan target lama 5 soal per mapel per jenjang.
+- Bank soal berisi minimal 20 soal yang sudah disetujui di **setiap bab** (309 bab, SMP dan SMA). Keputusan pemilik 24 Des 2026, menggantikan target lama 5 soal per mapel per jenjang.
 
 ## 3. Pengguna & peran
 
@@ -119,7 +119,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 
 **F-03 Pilih mapel & bab**
 - Siswa SMP melihat 6 kotak: Matematika, IPA, IPS, Bahasa Indonesia, Bahasa Inggris, Informatika.
-- Siswa SMA kelas 10 melihat 10 mapel.
+- Siswa SMA kelas 10 melihat 10 mapel (semua kecuali Matematika Tingkat Lanjut, yang baru mulai di kelas 11).
 - Siswa SMA kelas 11 dengan pilihan Fisika dan Ekonomi hanya melihat Matematika, Bahasa Indonesia, Bahasa Inggris, Fisika, dan Ekonomi.
 - Setiap mapel menampilkan semua bab di kelas siswa, urut sesuai nomor bab di buku siswa ("Bab 1", "Bab 2", ...). Untuk IPA dan IPS SMP, setiap bab diberi label bidang (Fisika, Kimia, Biologi, Ekonomi, Geografi).
 - Bab tanpa soal yang disetujui tetap tampil, redup, tidak bisa dibuka, dengan tulisan "Soal sedang disiapkan".
@@ -276,7 +276,7 @@ Dipakai karena Anda memilih "ikut saran semua":
 2. Izin orang tua: centang + email orang tua. Orang tua mendapat email pemberitahuan dan link hapus data.
 3. Login lewat link email dan Google.
 4. Admin: Anda + 1–2 guru. Target awal 5 soal disetujui per mapel per jenjang (±95), lalu naik ke 20 (±400).
-5. Daftar bab (267 bab, kelas 7-12) disusun Claude Code dari daftar isi Buku Siswa Kurikulum Merdeka di `docs/BAB.md`, lalu diperiksa Anda atau guru (bagian "Perlu dicek guru").
+5. Daftar bab (309 bab, kelas 7-12) disusun Claude Code dari daftar isi Buku Siswa Kurikulum Merdeka di `docs/BAB.md`, lalu diperiksa Anda atau guru (bagian "Perlu dicek guru").
 6. Dibangun dengan Claude Code di repo GitHub `cari-kesalahannya`.
 7. AI: Cloudflare Workers AI paket gratis dengan model Gemma 4 (sejak 24 Desember 2026, T-52), karena pemilik mau yang gratis. Jatahnya 10.000 neuron per hari untuk seluruh app; perkiraan 20–30 foto PR per hari, belum diukur. Google Gemini tidak dipakai karena syaratnya melarang aplikasi untuk pengguna di bawah 18 tahun.
 8. Biaya: maksimal Rp 300.000/bulan untuk AI. Supabase dan Vercel paket gratis. Siswa tidak dibatasi per hari (T-48).

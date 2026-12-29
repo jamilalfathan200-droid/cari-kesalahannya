@@ -817,6 +817,19 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): buka Bahasa Indonesia kelas 11, bab pertama. Soal pertama menampilkan bacaan di kotak.
 - Notes: the texts are new and written for the app; a teacher has not reviewed them.
 
+### T-62 Lengkapi bab sesuai Capaian Pembelajaran 2025
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-49, T-61 · Feature: F-03
+- Goal: No main topic of the 2025 curriculum is missing from the chapter list of a subject the app covers (owner's request; a grade 12 student missed chapters in Matematika).
+- Do:
+  1. Compare every chapter and its questions with the official CP 2025; record sources in `docs/BAB.md`.
+  2. Append 42 chapters (267 to 309) and the elective Matematika Tingkat Lanjut (12 of them, grades 11-12).
+  3. Write at least 20 questions for each new chapter in `src/data/bank/`.
+  4. Beranda, grades 11-12: link to Pengaturan for choosing electives.
+- Done when: `node scripts/bank.mjs` reports 0 problems and no chapter under 20; grade 10 does not see the new elective, grades 11-12 see it once chosen.
+- How to check (for the user): masuk sebagai kelas 12, tekan "Ubah mapel pilihan" di Beranda, centang Matematika Tingkat Lanjut, simpan. Kartunya muncul di Beranda dengan 5 bab. Matematika kelas 12 sekarang 6 bab.
+- Notes: no teacher has reviewed the new questions. Still outside the app: Sejarah, Pendidikan Pancasila, Agama, Antropologi, Koding dan KA, Bahasa Indonesia/Inggris Tingkat Lanjut.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

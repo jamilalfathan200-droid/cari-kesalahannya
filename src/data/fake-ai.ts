@@ -18,7 +18,8 @@ export function sampleSubject(id: string | undefined): SubjectSlug | null {
 }
 
 function sourceItem(slug: SubjectSlug): Item {
-  const subjectId = `sub-${slug}`
+  // The elective has no example item of its own; Matematika's stands in.
+  const subjectId = `sub-${slug === 'matematika-lanjut' ? 'matematika' : slug}`
   const chapterIds = new Set(
     chapters.filter((c) => c.subject_id === subjectId).map((c) => c.id),
   )

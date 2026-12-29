@@ -23,6 +23,12 @@ const rows: [SubjectSlug, string, string, string][] = [
     'Samakan penyebutnya dulu, lalu jumlahkan pembilangnya saja.',
   ],
   [
+    'matematika-lanjut',
+    'sign_change',
+    'Tanda plus dan minus tertukar',
+    'Periksa tanda setiap suku saat memakai rumus, membuka kurung, atau memindahkan ruas.',
+  ],
+  [
     'fisika',
     'unit_conversion',
     'Satuan tidak dikonversi',

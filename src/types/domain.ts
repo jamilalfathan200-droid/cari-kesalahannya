@@ -15,6 +15,7 @@ export type SubjectSlug =
   | 'bahasa-indonesia'
   | 'bahasa-inggris'
   | 'informatika'
+  | 'matematika-lanjut'
 
 export type Subject = {
   id: string

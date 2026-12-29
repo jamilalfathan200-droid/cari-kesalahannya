@@ -7,6 +7,7 @@ import type { CheckWorkReply } from './prompts.ts'
 /** Subjects whose answers are numbers, so mathjs can double-check the AI. */
 export const MATH_SUBJECTS = new Set<string>([
   'matematika',
+  'matematika-lanjut',
   'fisika',
   'kimia',
   'ekonomi',

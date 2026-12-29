@@ -105,6 +105,14 @@ export default function Beranda() {
             )}
           </ul>
         )}
+        {profile.grade > 10 && (
+          <Link
+            to="/pengaturan"
+            className="text-primary focus-visible:ring-ring mt-3 inline-flex min-h-11 items-center rounded-md font-medium underline underline-offset-4 outline-none focus-visible:ring-[3px]"
+          >
+            Ubah mapel pilihan
+          </Link>
+        )}
       </section>
 
       <section

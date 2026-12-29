@@ -71,9 +71,9 @@ test('Bab dari database, latihan tersimpan, buku kesalahan, Latih ini, admin', a
     .first()
     .waitFor()
   expectEq(
-    'six chapters open',
+    'eight chapters open',
     ((await page.innerText('main')).match(/0 dari 2\d soal/g) || []).length,
-    6,
+    8,
   )
   await page.getByRole('link', { name: /Linear Satu Variabel/ }).click()
   await page.getByText(/^Soal 1 dari 2\d$/).waitFor()
@@ -88,12 +88,12 @@ test('Bab dari database, latihan tersimpan, buku kesalahan, Latih ini, admin', a
   await page.waitForURL('**/mapel/matematika')
   await page.getByText('0 dari 1 soal').waitFor()
   const mapel = await page.innerText('main')
-  expectEq('six chapters listed', (mapel.match(/Bab \d/g) || []).length, 6)
+  expectEq('eight chapters listed', (mapel.match(/Bab \d/g) || []).length, 8)
   expectEq('one ready, progress 0', mapel.includes('0 dari 1 soal'), true)
   expectEq(
     'others muted',
     (mapel.match(/Soal sedang disiapkan/g) || []).length,
-    5,
+    7,
   )
 
   // Play it; the first save fails (offline), then "Coba simpan lagi" works.

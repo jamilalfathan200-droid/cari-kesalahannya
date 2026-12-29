@@ -705,4 +705,177 @@ export const kimia: Record<string, Template[]> = {
       }),
     ),
   ],
+  'kimia-10-4': [
+    t(
+      [
+        ['CO₂', 44, 88],
+        ['NaOH', 40, 20],
+        ['CaCO₃', 100, 25],
+      ],
+      (z, mr, g) => ({
+        q: `Hitung jumlah mol dari ${g} gram ${z} (Mr = ${mr}).`,
+        s: ['Mol dihitung dari massa dan Mr', f`*n = ${mr} / ${g}`],
+        o: [f`n = ${g} / ${mr}`, f`n = ${g} × ${mr}`, f`n = ${mr} - ${g}`],
+        final: f`${g / mr}`,
+        h: 'Mana yang dibagi, massa atau Mr?',
+        e: f`n = massa / Mr = ${g} / ${mr} = ${g / mr} mol.`,
+        m: 'mole_calc',
+      }),
+    ),
+    t(
+      [
+        ['H₂O', 18, 0.5],
+        ['glukosa', 180, 0.2],
+        ['urea', 60, 1.5],
+      ],
+      (z, mr, n) => ({
+        q: f`Hitung massa dari ${n} mol ${z} (Mr = ${mr}).`,
+        s: ['Mr sama dengan massa 1 mol dalam gram', f`*massa = ${mr} / ${n}`],
+        o: [
+          f`massa = ${n} × ${mr}`,
+          f`massa = ${n} / ${mr}`,
+          f`massa = ${mr} + ${n}`,
+        ],
+        final: f`${n * mr}`,
+        h: f`Massa 1 mol adalah ${mr} gram. Bagaimana dengan ${n} mol?`,
+        e: f`massa = n × Mr = ${n} × ${mr} = ${n * mr} gram.`,
+        m: 'mole_calc',
+      }),
+    ),
+    t(
+      [
+        ['O₂', 2],
+        ['N₂', 0.5],
+        ['CO₂', 0.25],
+      ],
+      (z, n) => ({
+        q: f`Hitung volume ${n} mol gas ${z} pada keadaan standar (0 °C, 1 atm).`,
+        s: [
+          'Pada keadaan standar, 1 mol gas bervolume 22,4 liter',
+          f`*V = 22,4 / ${n}`,
+        ],
+        o: [f`V = ${n} × 22,4`, f`V = ${n} / 22,4`, f`V = ${n} + 22,4`],
+        final: f`${n * 22.4}`,
+        h: 'Makin banyak mol, volumenya makin besar atau makin kecil?',
+        e: f`V = n × 22,4 = ${n} × 22,4 = ${n * 22.4} liter.`,
+        m: 'mole_calc',
+      }),
+    ),
+    t(
+      [
+        ['2H₂ + O₂ → 2H₂O', 'O₂', 'H₂O', 1, 2, 3],
+        ['N₂ + 3H₂ → 2NH₃', 'N₂', 'H₂', 1, 3, 2],
+        ['4Fe + 3O₂ → 2Fe₂O₃', 'Fe', 'O₂', 4, 3, 8],
+      ],
+      (r, a, b, ka, kb, n) => ({
+        q: `Pada reaksi ${r}, tersedia ${n} mol ${a}. Hitung mol ${b} yang terlibat.`,
+        s: [
+          `Perbandingan koefisien ${a} : ${b} = ${ka} : ${kb}`,
+          `*mol ${b} adalah ${ka}/${kb} × ${n}`,
+        ],
+        o: [
+          `mol ${b} adalah ${kb}/${ka} × ${n}`,
+          `mol ${b} adalah ${n} + ${kb}`,
+          `mol ${b} adalah ${n}`,
+        ],
+        final: `${(kb / ka) * n}`,
+        h: 'Koefisien zat yang ditanya ditulis di atas.',
+        e: `mol ${b} = ${kb}/${ka} × ${n} = ${(kb / ka) * n} mol.`,
+        m: 'mole_calc',
+      }),
+    ),
+    t(
+      [
+        [0.5, 2],
+        [0.2, 4],
+        [1.5, 3],
+      ],
+      (n, v) => ({
+        q: f`Sebanyak ${n} mol gula dilarutkan sampai volumenya ${v} liter. Hitung molaritasnya.`,
+        s: [
+          'Molaritas adalah mol zat terlarut tiap liter larutan',
+          f`*M = ${n} × ${v}`,
+        ],
+        o: [f`M = ${n} / ${v}`, f`M = ${v} / ${n}`, f`M = ${n} + ${v}`],
+        final: f`${n / v}`,
+        h: 'Kata "tiap liter" berarti dikali atau dibagi?',
+        e: f`M = n / V = ${n} / ${v} = ${n / v} mol/L.`,
+        m: 'mole_calc',
+      }),
+    ),
+  ],
+  'kimia-12-5': [
+    t(
+      [
+        [0.5, 2],
+        [0.1, 0.5],
+        [0.3, 1.5],
+      ],
+      (n, p) => ({
+        q: f`Sebanyak ${n} mol gula dilarutkan dalam ${p} kg air. Hitung molalitasnya.`,
+        s: ['Molalitas memakai massa pelarut dalam kg', f`*m = ${n} × ${p}`],
+        o: [
+          f`m = ${n} / ${p}`,
+          f`m = ${p} / ${n}`,
+          f`m = ${n} / (${n} + ${p})`,
+        ],
+        final: f`${n / p}`,
+        h: 'Molalitas adalah mol zat terlarut tiap kg pelarut.',
+        e: f`m = ${n} / ${p} = ${n / p} mol/kg.`,
+        m: 'mole_calc',
+      }),
+    ),
+    t(
+      [
+        [0.5, 2, 'NaCl'],
+        [0.2, 3, 'CaCl₂'],
+        [1, 2, 'KCl'],
+      ],
+      (m, i, z) => ({
+        q: f`Hitung kenaikan titik didih larutan ${z} ${m} molal. Zat ini terurai sempurna (Kb air = 0,52).`,
+        s: [
+          f`${z} terurai menjadi ${i} ion, jadi i = ${i}`,
+          f`*ΔTb = ${m} × 0,52`,
+        ],
+        o: [
+          f`ΔTb = ${m} × 0,52 × ${i}`,
+          f`ΔTb = ${m} × 0,52 / ${i}`,
+          f`ΔTb = ${m} × 0,52 + ${i}`,
+        ],
+        final: f`${m * 0.52 * i}`,
+        h: 'Banyaknya partikel dalam larutan belum diperhitungkan.',
+        e: f`ΔTb = m × Kb × i = ${m} × 0,52 × ${i} = ${m * 0.52 * i} °C.`,
+      }),
+    ),
+    t(
+      [
+        [1, 1.86],
+        [0.5, 0.93],
+        [2, 3.72],
+      ],
+      (m, d) => ({
+        q: f`Larutan urea ${m} molal dalam air mengalami penurunan titik beku ${d} °C. Tentukan titik beku larutannya.`,
+        s: ['Titik beku air murni 0 °C', f`*Tf = 0 + ${d}`],
+        o: [f`Tf = 0 - ${d}`, f`Tf = 100 - ${d}`, f`Tf = 100 + ${d}`],
+        final: f`${-d}`,
+        h: 'Namanya penurunan titik beku. Di atas atau di bawah 0 °C?',
+        e: f`Titik beku turun dari 0 °C menjadi -${d} °C.`,
+      }),
+    ),
+    t(
+      [
+        [0.1, 300],
+        [0.2, 300],
+        [0.5, 300],
+      ],
+      (M, T) => ({
+        q: f`Hitung tekanan osmosis larutan glukosa ${M} M pada 27 °C (R = 0,082).`,
+        s: [f`*T = 27`, f`π = ${M} × 0,082 × 27 = ${M * 0.082 * 27}`],
+        o: ['T = 27 + 273', 'T = 273 - 27', 'T = 27 × 273'],
+        final: f`${M * 0.082 * T}`,
+        h: 'Pada rumus ini suhu memakai satuan apa?',
+        e: f`Suhu harus dalam kelvin: 27 + 273 = 300 K. Jadi π = ${M} × 0,082 × 300 = ${M * 0.082 * T} atm.`,
+      }),
+    ),
+  ],
 }

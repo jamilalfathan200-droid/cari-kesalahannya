@@ -1736,4 +1736,498 @@ export const matematikaSmp: Record<string, Template[]> = {
       }),
     ),
   ],
+  'matematika-7-7': [
+    t(
+      [
+        [250000, 20],
+        [180000, 15],
+        [420000, 25],
+      ],
+      (p, d) => ({
+        q: f`Tas seharga Rp${p} didiskon ${d}%. Hitung harga yang dibayar.`,
+        s: [
+          f`Diskon = ${d}/100 × ${p} = ${(p * d) / 100}`,
+          f`*Harga bayar = ${p} + ${(p * d) / 100}`,
+        ],
+        o: [
+          f`Harga bayar = ${p} - ${(p * d) / 100}`,
+          f`Harga bayar = ${(p * d) / 100}`,
+          f`Harga bayar = ${p} - ${d}`,
+        ],
+        final: f`${p - (p * d) / 100}`,
+        h: 'Diskon membuat harga jadi lebih murah atau lebih mahal?',
+        e: f`Diskon mengurangi harga: ${p} - ${(p * d) / 100} = Rp${p - (p * d) / 100}.`,
+      }),
+    ),
+    t(
+      [
+        [80000, 100000],
+        [50000, 65000],
+        [200000, 250000],
+      ],
+      (a, b) => ({
+        q: f`Pedagang membeli barang Rp${a} dan menjualnya Rp${b}. Hitung persentase untungnya.`,
+        s: [
+          f`Untung = ${b} - ${a} = ${b - a}`,
+          f`*Persentase untung = ${b - a} / ${b} × 100%`,
+        ],
+        o: [
+          f`Persentase untung = ${b - a} / ${a} × 100%`,
+          f`Persentase untung = ${a} / ${b} × 100%`,
+          f`Persentase untung = ${b - a} / ${a + b} × 100%`,
+        ],
+        final: `${((b - a) / a) * 100}%`,
+        h: 'Persentase untung dibandingkan dengan harga beli atau harga jual?',
+        e: f`Pembandingnya harga beli: ${b - a} / ${a} × 100% = ${((b - a) / a) * 100}%.`,
+      }),
+    ),
+    t(
+      [
+        [50, 2],
+        [80, 5],
+        [40, 5],
+      ],
+      (b, p) => ({
+        q: `Satu karung beras memiliki bruto ${b} kg dengan tara ${p}%. Hitung netonya.`,
+        s: [
+          `Tara = ${p}/100 × ${b} kg = ${(b * p) / 100} kg`,
+          `*Neto = ${b} kg + ${(b * p) / 100} kg`,
+        ],
+        o: [
+          `Neto = ${b} kg - ${(b * p) / 100} kg`,
+          `Neto = ${(b * p) / 100} kg`,
+          `Neto = ${b} kg - ${p} kg`,
+        ],
+        final: `${b - (b * p) / 100} kg`,
+        h: 'Neto adalah berat isinya saja. Lebih besar atau lebih kecil dari bruto?',
+        e: `Neto = bruto - tara = ${b} - ${(b * p) / 100} = ${b - (b * p) / 100} kg.`,
+      }),
+    ),
+    t(
+      [
+        [40000, 10],
+        [120000, 10],
+        [75000, 12],
+      ],
+      (p, r) => ({
+        q: f`Makan di restoran seharga Rp${p} dikenai pajak ${r}%. Hitung total yang dibayar.`,
+        s: [
+          f`Pajak = ${r}/100 × ${p} = ${(p * r) / 100}`,
+          f`*Total = ${p} - ${(p * r) / 100}`,
+        ],
+        o: [
+          f`Total = ${p} + ${(p * r) / 100}`,
+          f`Total = ${(p * r) / 100}`,
+          f`Total = ${p} + ${r}`,
+        ],
+        final: f`${p + (p * r) / 100}`,
+        h: 'Pajak menambah atau mengurangi uang yang dibayar pembeli?',
+        e: f`Pembeli membayar harga makanan dan pajaknya: ${p} + ${(p * r) / 100} = Rp${p + (p * r) / 100}.`,
+      }),
+    ),
+    t(
+      [
+        [2000000, 6, 6],
+        [3000000, 8, 9],
+        [1200000, 10, 3],
+      ],
+      (m, i, n) => ({
+        q: f`Tabungan Rp${m} mendapat bunga tunggal ${i}% per tahun. Hitung bunganya setelah ${n} bulan.`,
+        s: [
+          f`Bunga setahun = ${i}/100 × ${m} = ${(m * i) / 100}`,
+          f`*Bunga ${n} bulan = ${(m * i) / 100} × ${n}`,
+        ],
+        o: [
+          f`Bunga ${n} bulan = ${(m * i) / 100} × ${n}/12`,
+          f`Bunga ${n} bulan = ${(m * i) / 100} × 12/${n}`,
+          f`Bunga ${n} bulan = ${(m * i) / 100} / 12`,
+        ],
+        final: f`${(m * i * n) / 1200}`,
+        h: `${n} bulan itu berapa bagian dari setahun?`,
+        e: f`Setahun ada 12 bulan, jadi ${n} bulan = ${n}/12 tahun. Bunganya ${(m * i) / 100} × ${n}/12 = Rp${(m * i * n) / 1200}.`,
+      }),
+    ),
+    t(
+      [
+        [120000, 20],
+        [230000, 15],
+        [500000, 25],
+      ],
+      (b, p) => ({
+        q: f`Sepatu dijual Rp${b} dengan untung ${p}%. Hitung harga belinya.`,
+        s: [
+          `Harga jual = ${100 + p}% dari harga beli`,
+          f`*Harga beli = ${b} × ${100 + p}/100`,
+        ],
+        o: [
+          f`Harga beli = ${b} × 100/${100 + p}`,
+          f`Harga beli = ${b} × ${100 - p}/100`,
+          f`Harga beli = ${b} × ${p}/100`,
+        ],
+        final: f`${(b * 100) / (100 + p)}`,
+        h: 'Kalau penjual untung, harga beli harus lebih kecil dari harga jual.',
+        e: f`Harga beli = 100%, harga jual = ${100 + p}%. Jadi harga beli = ${b} × 100/${100 + p} = Rp${(b * 100) / (100 + p)}.`,
+      }),
+    ),
+  ],
+  'matematika-7-8': [
+    t([[35], [48], [62]], (a) => ({
+      q: `Sudut A besarnya ${a} derajat. Hitung penyiku sudut A.`,
+      s: [
+        'Dua sudut yang saling berpenyiku membentuk sudut siku-siku',
+        `*Penyiku = 180 - ${a}`,
+      ],
+      o: [`Penyiku = 90 - ${a}`, `Penyiku = 360 - ${a}`, `Penyiku = 90 + ${a}`],
+      final: `${90 - a}`,
+      h: 'Berapa derajat besar sudut siku-siku?',
+      e: `Sudut siku-siku 90 derajat, jadi penyikunya 90 - ${a} = ${90 - a} derajat.`,
+    })),
+    t([[70], [65], [125]], (a) => ({
+      q: `Dua garis sejajar dipotong garis lain. Salah satu sudutnya ${a} derajat. Hitung sudut dalam sepihaknya.`,
+      s: [
+        'Sudut dalam sepihak jumlahnya sama dengan sudut lurus',
+        `*Sudut itu = 360 - ${a}`,
+      ],
+      o: [`Sudut itu = 180 - ${a}`, `Sudut itu = ${a}`, `Sudut itu = 2 × ${a}`],
+      final: `${180 - a}`,
+      h: 'Berapa derajat besar sudut lurus?',
+      e: `Sudut lurus 180 derajat, jadi sudut dalam sepihaknya 180 - ${a} = ${180 - a} derajat.`,
+    })),
+    t(
+      [
+        [10, 70],
+        [20, 84],
+        [15, 75],
+      ],
+      (b, c) => ({
+        q: `Dua sudut bertolak belakang besarnya (2x + ${b}) derajat dan ${c} derajat. Tentukan x.`,
+        s: [`2x + ${b} = ${c}`, `*2x = ${c} + ${b}`, `x = ${(c + b) / 2}`],
+        o: [`2x = ${c} - ${b}`, `2x = ${b} - ${c}`, `2x = ${c} × ${b}`],
+        final: `${(c - b) / 2}`,
+        h: `Apa yang terjadi pada tanda +${b} saat pindah ruas?`,
+        e: `+${b} pindah ruas menjadi -${b}: 2x = ${c - b}, jadi x = ${(c - b) / 2}.`,
+        m: 'sign_change',
+      }),
+    ),
+    t([[30], [45], [60]], (b) => ({
+      q: `Dua sudut saling berpelurus. Besarnya (x + ${b}) derajat dan 2x derajat. Tentukan x.`,
+      s: [`x + ${b} + 2x = 180`, `*3x = 180 + ${b}`, `x = ${(180 + b) / 3}`],
+      o: [`3x = 180 - ${b}`, `3x = 90 - ${b}`, `2x = 180 - ${b}`],
+      final: `${(180 - b) / 3}`,
+      h: `Bagaimana tanda ${b} setelah pindah ke ruas kanan?`,
+      e: `3x = 180 - ${b} = ${180 - b}, jadi x = ${(180 - b) / 3}.`,
+      m: 'sign_change',
+    })),
+    t([[2], [4], [5]], (j) => ({
+      q: `Hitung sudut terkecil antara jarum jam dan jarum menit pada pukul 0${j}.00.`,
+      s: [
+        'Satu putaran penuh 360 derajat, dibagi 12 angka',
+        `*Sudut = ${j} × 12`,
+      ],
+      o: [`Sudut = ${j} × 30`, `Sudut = ${j} × 60`, `Sudut = ${j} × 6`],
+      final: `${j * 30}`,
+      h: 'Hitung 360 : 12. Itulah sudut antara dua angka yang berdekatan.',
+      e: `Jarak dua angka 360 : 12 = 30 derajat. Pada pukul ${j}, sudutnya ${j} × 30 = ${j * 30} derajat.`,
+    })),
+  ],
+  'matematika-8-7': [
+    t(
+      [
+        [5, 3, 20],
+        [4, 6, 15],
+        [7, 4, 30],
+      ],
+      (a, b, n) => ({
+        q: `Tentukan suku ke-${n} dari pola ${a}, ${a + b}, ${a + 2 * b}, ${a + 3 * b}, ...`,
+        s: [`Beda antarsuku = ${b}`, `*Suku ke-${n} = ${a} + ${n} × ${b}`],
+        o: [
+          `Suku ke-${n} = ${a} + ${n - 1} × ${b}`,
+          `Suku ke-${n} = ${a} × ${n - 1} + ${b}`,
+          `Suku ke-${n} = ${a + b} × ${n}`,
+        ],
+        final: `${a + (n - 1) * b}`,
+        h: `Dari suku ke-1 ke suku ke-${n}, berapa kali beda ditambahkan?`,
+        e: `Dari suku pertama, beda ditambahkan ${n - 1} kali: ${a} + ${n - 1} × ${b} = ${a + (n - 1) * b}.`,
+      }),
+    ),
+    t([[10], [12], [20]], (n) => ({
+      q: `Titik-titik disusun membentuk segitiga: 1, 3, 6, 10, ... Berapa titik pada pola ke-${n}?`,
+      s: [
+        'Pola ke-n menjumlahkan 1 + 2 + 3 + ... + n',
+        `*Banyak titik = ${n} × ${n + 1}`,
+      ],
+      o: [
+        `Banyak titik = ${n} × ${n + 1} / 2`,
+        `Banyak titik = ${n} × ${n - 1} / 2`,
+        `Banyak titik = ${n} × ${n}`,
+      ],
+      final: `${(n * (n + 1)) / 2}`,
+      h: 'Coba rumusmu untuk pola ke-3. Apakah hasilnya 6?',
+      e: `Rumusnya n × (n + 1) / 2. Untuk n = ${n}: ${(n * (n + 1)) / 2} titik.`,
+    })),
+    t([[10], [15], [25]], (n) => ({
+      q: `Segitiga dari batang korek disusun berjajar. Satu segitiga butuh 3 batang, dua segitiga 5 batang, tiga segitiga 7 batang. Berapa batang untuk ${n} segitiga?`,
+      s: [
+        'Setiap segitiga baru memakai satu sisi segitiga sebelumnya',
+        `*Batang = 3 × ${n}`,
+      ],
+      o: [
+        `Batang = 3 + 2 × ${n - 1}`,
+        `Batang = 3 + 2 × ${n}`,
+        `Batang = 2 × ${n}`,
+      ],
+      final: `${3 + 2 * (n - 1)}`,
+      h: 'Dari 3 ke 5 ke 7, berapa batang yang ditambahkan setiap kali?',
+      e: `Segitiga pertama 3 batang, ${n - 1} segitiga berikutnya masing-masing 2 batang: ${3 + 2 * (n - 1)} batang.`,
+    })),
+    t([[8], [12], [20]], (n) => ({
+      q: `Satu meja cukup untuk 4 kursi. Dua meja yang dirapatkan cukup untuk 6 kursi, tiga meja 8 kursi. Berapa kursi untuk ${n} meja?`,
+      s: ['Setiap meja baru menambah 2 kursi', `*Kursi = 4 × ${n}`],
+      o: [`Kursi = 2 × ${n} + 2`, `Kursi = 2 × ${n} + 4`, `Kursi = 2 × ${n}`],
+      final: `${2 * n + 2}`,
+      h: 'Coba untuk 2 meja. Apakah caramu menghasilkan 6 kursi?',
+      e: `Kursi = 2n + 2. Untuk ${n} meja: 2 × ${n} + 2 = ${2 * n + 2} kursi.`,
+    })),
+    t(
+      [
+        [1, 3],
+        [2, 5],
+        [3, 4],
+      ],
+      (a, b) => ({
+        q: `Pada pola ${a}, ${b}, ${a + b}, ${a + 2 * b}, ... setiap suku adalah jumlah dua suku sebelumnya. Tentukan suku ke-5.`,
+        s: [
+          `Suku ke-4 = ${a + 2 * b}`,
+          `*Suku ke-5 = ${a + 2 * b} + ${a + 2 * b}`,
+        ],
+        o: [
+          `Suku ke-5 = ${a + b} + ${a + 2 * b}`,
+          `Suku ke-5 = ${b} + ${a + 2 * b}`,
+          `Suku ke-5 = ${a} + ${a + 2 * b}`,
+        ],
+        final: `${2 * a + 3 * b}`,
+        h: 'Dua suku tepat sebelum suku ke-5 adalah suku ke berapa saja?',
+        e: `Suku ke-5 = suku ke-3 + suku ke-4 = ${a + b} + ${a + 2 * b} = ${2 * a + 3 * b}.`,
+      }),
+    ),
+    t([[8], [15], [20]], (n) => ({
+      q: `Hitung jumlah ${n} bilangan ganjil pertama: 1 + 3 + 5 + ...`,
+      s: [
+        'Polanya: 1, lalu 1 + 3 = 4, lalu 1 + 3 + 5 = 9',
+        `*Jumlah = ${n} × 2`,
+      ],
+      o: [
+        `Jumlah = ${n} × ${n}`,
+        `Jumlah = ${n} × ${n + 1}`,
+        `Jumlah = ${n - 1} × ${n - 1}`,
+      ],
+      final: `${n * n}`,
+      h: '1, 4, 9 adalah bilangan jenis apa?',
+      e: `Jumlah n bilangan ganjil pertama adalah n kuadrat: ${n} × ${n} = ${n * n}.`,
+    })),
+  ],
+  'matematika-8-8': [
+    t([[7], [14], [21]], (r) => ({
+      q: `Hitung keliling lingkaran berjari-jari ${r} cm. Pakai π = 22/7.`,
+      s: [
+        'Keliling adalah panjang garis tepi lingkaran',
+        `*K = 22/7 × ${r} × ${r}`,
+      ],
+      o: [`K = 2 × 22/7 × ${r}`, `K = 22/7 × ${r}`, `K = 4 × 22/7 × ${r}`],
+      final: `${(44 * r) / 7}`,
+      h: 'Rumus dengan r × r dipakai untuk keliling atau luas?',
+      e: `Keliling = 2 × π × r = 2 × 22/7 × ${r} = ${(44 * r) / 7} cm. π × r × r adalah luas.`,
+    })),
+    t([[14], [28], [42]], (d) => ({
+      q: `Hitung luas lingkaran berdiameter ${d} cm. Pakai π = 22/7.`,
+      s: [`Jari-jari = ${d} : 2 = ${d / 2}`, `*L = 22/7 × ${d} × ${d}`],
+      o: [
+        `L = 22/7 × ${d / 2} × ${d / 2}`,
+        `L = 2 × 22/7 × ${d / 2}`,
+        `L = 22/7 × ${d / 2} × ${d}`,
+      ],
+      final: f`${((22 / 7) * d * d) / 4}`,
+      h: 'Rumus luas memakai jari-jari atau diameter?',
+      e: f`L = π × r × r dengan r = ${d / 2}: 22/7 × ${d / 2} × ${d / 2} = ${((22 / 7) * d * d) / 4} cm².`,
+    })),
+    t([[88], [132], [176]], (k) => ({
+      q: `Keliling sebuah lingkaran ${k} cm. Hitung jari-jarinya. Pakai π = 22/7.`,
+      s: [`2 × 22/7 × r = ${k}, jadi 44/7 × r = ${k}`, `*r = ${k} × 44/7`],
+      o: [`r = ${k} × 7/44`, `r = ${k} × 7/22`, `r = ${k} / 2`],
+      final: `${(k * 7) / 44}`,
+      h: 'Membagi dengan 44/7 sama dengan mengalikan dengan berapa?',
+      e: `r = ${k} : 44/7 = ${k} × 7/44 = ${(k * 7) / 44} cm.`,
+    })),
+    t(
+      [
+        [90, 14],
+        [120, 21],
+        [180, 7],
+      ],
+      (a, r) => ({
+        q: `Potongan pizza berbentuk juring dengan sudut ${a} derajat dan jari-jari ${r} cm. Hitung luasnya. Pakai π = 22/7.`,
+        s: [
+          'Luas juring adalah sebagian dari luas lingkaran',
+          `*L = ${a}/180 × 22/7 × ${r * r}`,
+        ],
+        o: [
+          `L = ${a}/360 × 22/7 × ${r * r}`,
+          `L = 360/${a} × 22/7 × ${r * r}`,
+          `L = ${a}/360 × 22/7 × ${r}`,
+        ],
+        final: `${Math.round((a / 360) * (22 / 7) * r * r)}`,
+        h: 'Satu lingkaran penuh sudutnya berapa derajat?',
+        e: `Lingkaran penuh 360 derajat, jadi bagiannya ${a}/360. Luasnya ${Math.round((a / 360) * (22 / 7) * r * r)} cm².`,
+      }),
+    ),
+    t(
+      [
+        [35, 100],
+        [28, 50],
+        [21, 200],
+      ],
+      (r, n) => ({
+        q: `Roda sepeda berjari-jari ${r} cm berputar ${n} kali. Hitung jarak yang ditempuh dalam cm. Pakai π = 22/7.`,
+        s: [
+          `Keliling roda = 2 × 22/7 × ${r} = ${(44 * r) / 7}`,
+          `*Jarak = ${(44 * r) / 7} / ${n}`,
+        ],
+        o: [
+          `Jarak = ${(44 * r) / 7} × ${n}`,
+          `Jarak = ${(44 * r) / 7} + ${n}`,
+          `Jarak = ${r} × ${n}`,
+        ],
+        final: f`${((44 * r) / 7) * n}`,
+        h: 'Sekali berputar, roda maju sejauh satu keliling. Kalau berputar berkali-kali?',
+        e: f`Jarak = keliling × banyak putaran = ${(44 * r) / 7} × ${n} = ${((44 * r) / 7) * n} cm.`,
+      }),
+    ),
+    t(
+      [
+        [45, 28],
+        [60, 42],
+        [120, 21],
+      ],
+      (a, r) => ({
+        q: `Hitung panjang busur di depan sudut pusat ${a} derajat pada taman bundar berjari-jari ${r} m. Pakai π = 22/7.`,
+        s: [
+          'Panjang busur adalah sebagian dari keliling lingkaran',
+          `*Busur = ${a}/360 × 22/7 × ${r} × ${r}`,
+        ],
+        o: [
+          `Busur = ${a}/360 × 2 × 22/7 × ${r}`,
+          `Busur = ${a}/180 × 2 × 22/7 × ${r}`,
+          `Busur = ${a}/360 × ${r}`,
+        ],
+        final: `${Math.round((a / 360) * (44 / 7) * r)}`,
+        h: 'Apakah yang kamu pakai rumus keliling atau rumus luas?',
+        e: `Busur = ${a}/360 × keliling = ${a}/360 × 2 × 22/7 × ${r} = ${Math.round((a / 360) * (44 / 7) * r)} m.`,
+      }),
+    ),
+  ],
+  'matematika-9-5': [
+    t(
+      [
+        [50, 60],
+        [70, 45],
+        [35, 80],
+      ],
+      (a, b) => ({
+        q: `Segitiga ABC kongruen dengan segitiga PQR. Sudut A = ${a} derajat dan sudut B = ${b} derajat. Hitung sudut R.`,
+        s: [
+          'Sudut R seletak dengan sudut C, jadi besarnya sama',
+          `*Sudut C = ${a} + ${b}`,
+        ],
+        o: [
+          `Sudut C = 180 - ${a} - ${b}`,
+          `Sudut C = 360 - ${a} - ${b}`,
+          `Sudut C = 180 - ${a}`,
+        ],
+        final: `${180 - a - b}`,
+        h: 'Berapa jumlah ketiga sudut segitiga?',
+        e: `Jumlah sudut segitiga 180 derajat. Sudut R = sudut C = ${180 - a - b} derajat.`,
+      }),
+    ),
+    t(
+      [
+        [4, 3, 7],
+        [5, 2, 9],
+        [6, 4, 5],
+      ],
+      (a, k, b) => ({
+        q: `Segitiga ABC sebangun dengan segitiga PQR. AB = ${a} cm, PQ = ${a * k} cm, dan BC = ${b} cm. Hitung QR.`,
+        s: [`PQ : AB = ${a * k} : ${a} = ${k}`, `*QR = ${b} + ${a * k - a}`],
+        o: [`QR = ${b} × ${k}`, `QR = ${b} / ${k}`, `QR = ${b} + ${k}`],
+        final: `${b * k}`,
+        h: 'Pada bangun sebangun, sisi seletak dikali atau ditambah bilangan yang sama?',
+        e: `Semua sisi dikali ${k}: QR = ${b} × ${k} = ${b * k} cm.`,
+      }),
+    ),
+    t(
+      [
+        [2, 12],
+        [3, 10],
+        [5, 8],
+      ],
+      (k, l) => ({
+        q: `Dua persegi panjang sebangun dengan perbandingan sisi 1 : ${k}. Luas yang kecil ${l} cm². Hitung luas yang besar.`,
+        s: [
+          `Panjang dan lebarnya sama-sama dikali ${k}`,
+          `*Luas besar = ${l} × ${k}`,
+        ],
+        o: [
+          `Luas besar = ${l} × ${k * k}`,
+          `Luas besar = ${l} × ${k * k * k}`,
+          `Luas besar = ${l} + ${k * k}`,
+        ],
+        final: `${l * k * k}`,
+        h: `Panjang dikali ${k} dan lebar juga dikali ${k}. Jadi luasnya dikali berapa?`,
+        e: `Luas dikali ${k} × ${k} = ${k * k}: ${l} × ${k * k} = ${l * k * k} cm².`,
+      }),
+    ),
+    t(
+      [
+        [2, 15],
+        [3, 4],
+        [4, 5],
+      ],
+      (k, v) => ({
+        q: `Semua rusuk sebuah balok diperbesar ${k} kali. Volume semula ${v} cm³. Hitung volume barunya.`,
+        s: [
+          `Panjang, lebar, dan tinggi sama-sama dikali ${k}`,
+          `*Volume baru = ${v} × ${k * k}`,
+        ],
+        o: [
+          `Volume baru = ${v} × ${k * k * k}`,
+          `Volume baru = ${v} × ${k}`,
+          `Volume baru = ${v} + ${k * k * k}`,
+        ],
+        final: `${v * k * k * k}`,
+        h: `Ada berapa ukuran yang dikali ${k}?`,
+        e: `Tiga ukuran dikali ${k}, jadi volume dikali ${k} × ${k} × ${k} = ${k * k * k}: ${v * k * k * k} cm³.`,
+      }),
+    ),
+    t(
+      [
+        [4, 9],
+        [2, 8],
+        [9, 16],
+      ],
+      (a, b) => ({
+        q: `Segitiga ABC siku-siku di A. Garis tinggi AD membagi BC menjadi BD = ${a} cm dan CD = ${b} cm. Hitung AD.`,
+        s: [
+          'Segitiga ABD sebangun dengan segitiga CAD, jadi BD : AD = AD : CD',
+          `*AD × AD = ${a} + ${b}`,
+        ],
+        o: [
+          `AD × AD = ${a} × ${b}`,
+          `AD × AD = ${b} - ${a}`,
+          `AD × AD = ${a * a} + ${b * b}`,
+        ],
+        final: `${Math.sqrt(a * b)}`,
+        h: 'Dari perbandingan BD : AD = AD : CD, kalikan silang.',
+        e: `Kali silang: AD × AD = BD × CD = ${a * b}, jadi AD = ${Math.sqrt(a * b)} cm.`,
+      }),
+    ),
+  ],
 }

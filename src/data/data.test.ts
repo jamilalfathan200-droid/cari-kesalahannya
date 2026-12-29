@@ -49,6 +49,8 @@ describe('prototype data', () => {
     for (const s of subjects) {
       for (const level of s.levels) {
         for (const grade of level === 'SMP' ? [7, 8, 9] : [10, 11, 12]) {
+          // Matematika Tingkat Lanjut starts in grade 11 (src/lib/visibility.ts).
+          if (s.slug === 'matematika-lanjut' && grade === 10) continue
           const list = chapters.filter(
             (c) => c.subject_id === s.id && c.grade === grade,
           )

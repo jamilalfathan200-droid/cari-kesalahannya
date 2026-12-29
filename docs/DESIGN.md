@@ -52,7 +52,7 @@ All text pairs checked with `.claude/skills/antislop-human/contrast-check.py` (W
 
 On `ink` and `primary`, secondary text is white at 80% opacity or more. Never put `muted-foreground` on either.
 
-**Subject colors** are a small, defined system (R-29): one color per subject, used as the full background of its Beranda tile (white text), as an icon chip (white Phosphor icon, 44px circle) on list cards, and as a 6px dot in lists, always next to the subject name. They never color a button or text. Reason: students recognize their subject at a glance in a grid of up to 10. Tokens are `--subject-<slug>` in `src/index.css`; the `subjects.color` column stores the token name (e.g. `subject-matematika`), never a hex value.
+**Subject colors** are a small, defined system (R-29): one color per subject, used as the full background of its Beranda tile (white text), as an icon chip (white Phosphor icon, 44px circle) on list cards, and as a 6px dot in lists, always next to the subject name. They never color a button or text. Reason: students recognize their subject at a glance in a grid of up to 11. White on the newest one, `--subject-matematika-lanjut` `#4338ca`, is 7.9:1. Tokens are `--subject-<slug>` in `src/index.css`; the `subjects.color` column stores the token name (e.g. `subject-matematika`), never a hex value.
 
 | Subject | Token value | White text on it |
 | --- | --- | --- |

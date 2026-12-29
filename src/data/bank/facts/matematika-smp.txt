@@ -77,3 +77,34 @@ Seluruh objek yang ingin diteliti disebut {populasi|sampel|data|ruang}. ~ Sampel
 Peneliti ingin tahu minat baca seluruh siswa sekolah. ~ Sampel yang baik diambil dari {siswa berbagai kelas secara acak|pengunjung perpustakaan saja|teman dekat peneliti|satu kelas unggulan}. ~ Sampel harus mewakili semua siswa. Siapa yang mungkin terlewat? ~ Pengambilan acak dari berbagai kelas membuat setiap siswa punya kesempatan terpilih.
 Makin banyak percobaan dilakukan, peluang empirik makin {mendekati peluang teoretis|menjauhi peluang teoretis|mendekati nol|mendekati dua}. ~ Bandingkan 10 kali dan 10.000 kali lemparan koin. ~ Percobaan yang sangat banyak membuat frekuensi relatif mendekati peluang teoretis.
 Dua koin dilempar bersama. Banyak anggota ruang sampelnya {4|2|3|8}. ~ Tulis semua hasilnya: AA, AG, dan seterusnya. ~ Hasilnya AA, AG, GA, dan GG, jadi ada 4.
+
+# ch-matematika-7-7
+Pedagang mengalami rugi jika harga jual {lebih rendah dari harga beli|lebih tinggi dari harga beli|sama dengan harga beli|lebih rendah dari pajak}. ~ Rugi berarti uangnya berkurang setelah berdagang. ~ Rugi terjadi saat uang hasil jual tidak menutup harga beli.
+Berat barang beserta kemasannya disebut {bruto|neto|tara|rabat}. ~ Tulisan di kemasan yang hanya menghitung isi memakai istilah lain. ~ Bruto = neto + tara, yaitu isi ditambah kemasan.
+Potongan harga yang diberikan toko kepada pembeli disebut {diskon|pajak|bunga|tara}. ~ Pembeli membayar lebih murah karena hal ini. ~ Diskon atau rabat mengurangi harga yang dibayar pembeli.
+
+# ch-matematika-7-8
+Sudut yang besarnya antara 90 dan 180 derajat disebut sudut {tumpul|lancip|siku-siku|lurus}. ~ Sudut ini lebih lebar daripada sudut kertas. ~ Sudut lancip kurang dari 90 derajat, sudut tumpul antara 90 dan 180 derajat.
+Dua garis pada satu bidang yang tidak pernah berpotongan disebut garis {sejajar|tegak lurus|berimpit|bersilangan}. ~ Contohnya rel kereta. ~ Garis sejajar selalu berjarak sama sehingga tidak pernah bertemu.
+Dua sudut yang bertolak belakang besarnya selalu {sama|berjumlah 90 derajat|berjumlah 180 derajat|berbeda}. ~ Bayangkan gunting yang dibuka. ~ Dua garis berpotongan membentuk dua pasang sudut bertolak belakang yang sama besar.
+Sudut sehadap pada dua garis sejajar besarnya {sama|berjumlah 180 derajat|berjumlah 90 derajat|berjumlah 360 derajat}. ~ Geser sudut yang satu sepanjang garis pemotong sampai menempel di sudut lainnya. ~ Sudut sehadap menghadap arah yang sama, jadi besarnya sama jika garisnya sejajar.
+Jumlah dua sudut yang saling berpelurus adalah {180 derajat|90 derajat|270 derajat|360 derajat}. ~ Keduanya membentuk garis lurus. ~ Sudut lurus besarnya 180 derajat, jadi dua sudut berpelurus berjumlah 180 derajat.
+Bagian garis yang dibatasi dua titik ujung disebut {ruas garis|sinar garis|garis lurus|sudut}. ~ Panjangnya bisa diukur. ~ Ruas garis punya dua ujung, sinar garis hanya punya satu pangkal.
+
+# ch-matematika-8-7
+Pola 2, 4, 6, 8 adalah pola bilangan {genap|ganjil|kuadrat|segitiga}. ~ Semua bilangannya habis dibagi 2. ~ Bilangan genap habis dibagi 2 dan bertambah 2 setiap suku.
+Pola 1, 4, 9, 16 adalah pola bilangan {kuadrat|ganjil|segitiga|Fibonacci}. ~ Coba tulis 9 sebagai perkalian dua bilangan yang sama. ~ Sukunya 1 × 1, 2 × 2, 3 × 3, dan 4 × 4.
+Suku berikutnya dari pola 3, 6, 12, 24 adalah {48|30|36|27}. ~ Dari 3 ke 6 ditambah 3. Dari 6 ke 12, apakah masih ditambah 3? ~ Setiap suku dikali 2, jadi 24 × 2 = 48.
+
+# ch-matematika-8-8
+Garis lurus yang menghubungkan dua titik pada lingkaran disebut {tali busur|jari-jari|apotema|juring}. ~ Garis ini tidak harus melewati pusat. ~ Tali busur yang melewati pusat punya nama khusus, yaitu diameter.
+Bagian lingkaran di antara dua jari-jari dan busurnya disebut {juring|tembereng|tali busur|apotema}. ~ Bentuknya seperti potongan pizza. ~ Tembereng dibatasi tali busur dan busur, juring dibatasi dua jari-jari dan busur.
+Sudut pusat besarnya {dua kali|setengah kali|sama dengan|tiga kali} sudut keliling yang menghadap busur yang sama. ~ Sudut keliling pada setengah lingkaran 90 derajat. Berapa sudut pusatnya? ~ Setengah lingkaran bersudut pusat 180 derajat dan sudut kelilingnya 90 derajat, jadi dua kali.
+
+# ch-matematika-9-5
+Dua bangun yang bentuk dan ukurannya sama persis disebut {kongruen|sebangun saja|simetris|sejajar}. ~ Keduanya bisa saling menutupi dengan tepat. ~ Bangun kongruen punya sudut dan sisi seletak yang sama.
+Pada dua bangun yang sebangun, sudut yang seletak besarnya {sama|berbanding 1 : 2|berjumlah 180 derajat|berjumlah 90 derajat}. ~ Foto yang diperbesar tidak mengubah kemiringan garisnya. ~ Sebangun berarti sudutnya sama dan sisinya sebanding.
+Semua {persegi|persegi panjang|segitiga|trapesium} pasti sebangun satu sama lain. ~ Bangun ini hanya bisa berbeda ukuran, tidak bisa berbeda bentuk. ~ Sudut persegi selalu 90 derajat dan keempat sisinya sama, jadi perbandingannya selalu tetap.
+Dua segitiga pasti sebangun jika {dua pasang sudutnya sama besar|satu pasang sisinya sama panjang|luasnya sama|kelilingnya sama}. ~ Kalau dua sudut sama, bagaimana dengan sudut ketiganya? ~ Jumlah sudut segitiga 180 derajat, jadi sudut ketiganya juga sama.
+Syarat kongruen sisi - sudut - sisi meminta sudut yang {diapit kedua sisi itu|paling besar|di luar segitiga|berhadapan dengan sisi terpanjang}. ~ Lihat urutan katanya: sudut ditulis di tengah. ~ Sudutnya harus berada di antara dua sisi yang sama panjang.
+Dua bangun yang kongruen pasti {sebangun|berbeda luas|berbeda sudut|berbeda keliling}. ~ Perbandingan sisinya 1 : 1. ~ Kongruen adalah sebangun dengan perbandingan 1 : 1, jadi bangun kongruen pasti sebangun.

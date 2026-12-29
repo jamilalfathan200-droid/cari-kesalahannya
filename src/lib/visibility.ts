@@ -40,6 +40,9 @@ export function countApproved(items: Pick<Item, 'chapter_id' | 'status'>[]) {
   return counts
 }
 
+// Starts in grade 11, so grade 10 (which sees every other SMA subject) skips it.
+const FROM_GRADE_11: ReadonlySet<string> = new Set(['matematika-lanjut'])
+
 /** Disciplines the student may use, in display order; SMP IPA/IPS members stay separate (photo subject picker). */
 export function allowedSubjects(
   profile: Pick<Profile, 'level' | 'grade' | 'elective_subject_ids'>,
@@ -48,6 +51,7 @@ export function allowedSubjects(
   return [...subjects]
     .sort((a, b) => a.sort_order - b.sort_order)
     .filter((s) => s.levels.includes(profile.level))
+    .filter((s) => profile.grade > 10 || !FROM_GRADE_11.has(s.slug))
     .filter(
       (s) =>
         profile.level === 'SMP' ||

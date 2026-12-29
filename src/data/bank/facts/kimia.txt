@@ -253,3 +253,66 @@ Selulosa tidak bisa dicerna manusia karena {tubuh tidak punya enzim selulase|sel
 Margarin dibuat dari minyak nabati lewat proses {hidrogenasi|vulkanisasi|penyulingan|fermentasi}. ~ Minyak cair dijadikan lebih padat dengan menambah hidrogen. ~ Ikatan rangkap diubah menjadi tunggal sehingga minyak memadat.
 Plastik jenis termoset {tidak bisa dilelehkan kembali|mudah dilelehkan berulang|larut dalam air|berbentuk cair}. ~ Contohnya gagang panci. ~ Ikatan silang termoset membuatnya tidak meleleh saat dipanaskan.
 @ Urutkan karbohidrat dari yang paling sederhana. ~ Glukosa (monosakarida) >> Sukrosa (disakarida) >> Amilum (polisakarida) ~ Mono berarti satu, di berarti dua, poli berarti banyak. ~ Monosakarida, disakarida, lalu polisakarida.
+
+# ch-kimia-8-2
+Zat tunggal yang tidak bisa diuraikan menjadi zat lebih sederhana dengan reaksi kimia biasa disebut {unsur|senyawa|campuran|larutan}. ~ Contohnya emas dan oksigen. ~ Unsur hanya tersusun dari satu jenis atom.
+Zat yang terbentuk dari dua unsur atau lebih yang berikatan secara kimia disebut {senyawa|unsur|campuran|suspensi}. ~ Contohnya air, H₂O. ~ Senyawa punya perbandingan unsur yang tetap.
+Air gula yang gulanya sudah larut termasuk {campuran homogen|campuran heterogen|unsur|senyawa}. ~ Gulanya tersebar merata dan tidak terlihat. ~ Campuran homogen tampak sama di semua bagiannya.
+Air bercampur pasir termasuk {campuran heterogen|campuran homogen|senyawa|unsur}. ~ Butir pasirnya masih terlihat. ~ Bagian-bagian campuran heterogen masih bisa dibedakan.
+Lambang unsur natrium adalah {Na|N|Nt|Ne}. ~ Lambangnya berasal dari nama Latinnya, natrium. ~ N adalah nitrogen dan Ne adalah neon.
+Lambang unsur besi adalah {Fe|Be|B|Bs}. ~ Nama Latinnya ferrum. ~ Fe berasal dari ferrum, Be adalah berilium.
+Rumus kimia garam dapur adalah {NaCl|KCl|HCl|NaOH}. ~ Terdiri dari natrium dan klorin. ~ Na = natrium, Cl = klorin.
+Satu molekul H₂O tersusun dari {2 atom hidrogen dan 1 atom oksigen|1 atom hidrogen dan 2 atom oksigen|2 atom hidrogen dan 2 atom oksigen|1 atom hidrogen dan 1 atom oksigen}. ~ Angka kecil 2 menempel pada huruf apa? ~ Angka di belakang lambang menunjukkan banyak atom unsur itu.
+Pemisahan air dan pasir paling mudah dilakukan dengan {penyaringan|penyulingan|kromatografi|sublimasi}. ~ Ukuran butir pasir jauh lebih besar dari partikel air. ~ Pasir tertahan di saringan, air lewat.
+Garam diperoleh dari air laut dengan cara {penguapan|penyaringan|sublimasi|dekantasi}. ~ Petani garam menjemur air laut. ~ Air menguap dan garamnya tertinggal.
+Penyulingan memisahkan campuran berdasarkan perbedaan {titik didih|ukuran partikel|warna|massa}. ~ Campurannya dipanaskan sampai salah satunya menguap. ~ Zat yang titik didihnya lebih rendah menguap lebih dulu.
+Tinta hitam bisa dipisahkan menjadi beberapa warna dengan {kromatografi|penyaringan|penyulingan|penguapan}. ~ Caranya memakai kertas yang ujungnya dicelup air. ~ Setiap zat warna merambat dengan kecepatan berbeda di kertas.
+Logam pada umumnya bersifat {menghantarkan listrik|tidak mengilap|mudah rapuh|berwujud gas}. ~ Kabel dibuat dari tembaga. ~ Logam menghantarkan listrik dan panas serta mengilap.
+Satu-satunya logam yang cair pada suhu ruang adalah {raksa|besi|perak|aluminium}. ~ Dulu dipakai di dalam termometer. ~ Raksa atau merkuri membeku pada sekitar -39 °C.
+Unsur nonlogam contohnya {karbon|tembaga|besi|perak}. ~ Unsur ini terdapat pada arang. ~ Karbon bukan logam, sedangkan tembaga, besi, dan perak adalah logam.
+Sifat senyawa jika dibandingkan dengan unsur pembentuknya adalah {berbeda|selalu sama|setengahnya|gabungan keduanya}. ~ Hidrogen mudah terbakar, tetapi air memadamkan api. ~ Reaksi kimia menghasilkan zat baru dengan sifat baru.
+Udara termasuk {campuran|unsur|senyawa|atom}. ~ Di dalamnya ada nitrogen, oksigen, dan gas lain. ~ Gas-gas di udara tidak berikatan kimia satu sama lain.
+Partikel terkecil dari suatu unsur yang masih memiliki sifat unsur itu adalah {atom|molekul|sel|senyawa}. ~ Besi tersusun dari partikel ini, sejenis semua. ~ Molekul adalah gabungan dua atom atau lebih.
+@ Urutkan cara memisahkan campuran pasir, garam, dan air. ~ Mengaduk campuran sampai garamnya larut >> Menyaring campuran >> Pasir tertahan di kertas saring >> Memanaskan air garam >> Garam tertinggal setelah air menguap ~ Pasir dipisahkan lebih dulu karena tidak larut. ~ Larutkan, saring, ambil pasir, uapkan, lalu ambil garam.
+Baca catatan tentang air. || Air adalah {senyawa|unsur|campuran|logam}. || Air bisa diuraikan menjadi hidrogen dan oksigen dengan listrik. ~ Kalau bisa diuraikan menjadi dua zat, apakah itu unsur? ~ Air terbentuk dari dua unsur yang berikatan, jadi air adalah senyawa.
+
+# ch-kimia-8-3
+Zat yang ditambahkan ke makanan untuk memperbaiki rasa, warna, atau daya simpan disebut zat {aditif|adiktif|radioaktif|katalis}. ~ Kata ini mirip dengan kata Inggris "add", menambah. ~ Aditif adalah zat tambahan, adiktif adalah zat yang membuat ketagihan.
+Zat yang membuat pemakainya ketagihan disebut zat {adiktif|aditif|pewarna|pengawet}. ~ Kata ini mirip dengan "adiksi", kecanduan. ~ Zat adiktif menimbulkan ketergantungan.
+Kunyit adalah pewarna alami untuk warna {kuning|hijau|biru|ungu}. ~ Ingat warna nasi pada tumpeng. ~ Zat kurkumin dalam kunyit memberi warna kuning.
+Daun pandan atau daun suji memberi warna {hijau|kuning|merah|cokelat} pada kue. ~ Warnanya sama dengan warna daunnya. ~ Klorofil di dalam daun memberi warna hijau.
+Contoh pemanis buatan adalah {aspartam|gula aren|madu|gula tebu}. ~ Tiga pilihan lain berasal dari tumbuhan atau lebah. ~ Aspartam, sakarin, dan siklamat adalah pemanis buatan.
+Pengawetan ikan secara tradisional memakai {garam|formalin|boraks|pewarna tekstil}. ~ Ikan asin dibuat dengan bahan dapur ini. ~ Garam menarik air sehingga bakteri sulit tumbuh.
+Bahan yang dilarang untuk mengawetkan makanan adalah {formalin|garam|gula|cuka}. ~ Bahan ini dipakai untuk mengawetkan mayat. ~ Formalin beracun dan dilarang untuk makanan.
+Boraks dilarang pada bakso karena {merusak ginjal dan hati|membuat bakso pahit|mengubah warna bakso|membuat bakso cepat basi}. ~ Boraks sebenarnya bahan pembersih dan pengawet kayu. ~ Boraks menumpuk di tubuh dan merusak organ.
+Rhodamin B adalah pewarna untuk {tekstil|makanan|obat|minuman}. ~ Pewarna ini sering disalahgunakan pada jajanan merah mencolok. ~ Rhodamin B dilarang pada makanan karena bisa memicu kanker.
+Zat dalam rokok yang menyebabkan ketagihan adalah {nikotin|tar|karbon monoksida|asap}. ~ Tar menyebabkan kanker, tetapi bukan penyebab ketagihannya. ~ Nikotin bekerja pada otak dan menimbulkan ketergantungan.
+Zat dalam rokok yang mengendap di paru-paru dan memicu kanker adalah {tar|kafein|gula|garam}. ~ Bentuknya lengket dan berwarna cokelat kehitaman. ~ Tar mengandung banyak zat pemicu kanker.
+Karbon monoksida dari asap rokok berbahaya karena {menggantikan oksigen di dalam darah|membuat darah menjadi manis|menambah jumlah oksigen|memperkuat paru-paru}. ~ Hemoglobin lebih mudah mengikat gas ini. ~ Hemoglobin mengikat CO lebih kuat daripada oksigen, jadi tubuh kekurangan oksigen.
+Zat adiktif ringan yang terdapat pada kopi adalah {kafein|nikotin|morfin|alkohol}. ~ Zat ini membuat orang sulit mengantuk. ~ Kafein merangsang sistem saraf.
+Contoh narkotika adalah {morfin|kafein|aspartam|sakarin}. ~ Dokter memakainya untuk nyeri berat dengan pengawasan ketat. ~ Morfin adalah narkotika yang berasal dari opium.
+Obat yang menekan kerja sistem saraf disebut {depresan|stimulan|halusinogen|vitamin}. ~ "Depres" berarti menekan. ~ Depresan memperlambat, stimulan mempercepat kerja sistem saraf.
+Zat yang membuat pemakainya melihat atau mendengar hal yang tidak nyata disebut {halusinogen|depresan|pengawet|antioksidan}. ~ Perhatikan awal katanya. ~ Halusinogen mengacaukan persepsi pemakainya.
+Penyedap rasa yang umum dipakai di dapur adalah {MSG|boraks|formalin|natrium benzoat}. ~ Sering disebut micin atau vetsin. ~ MSG adalah monosodium glutamat.
+Natrium benzoat pada saus dan minuman berfungsi sebagai {pengawet|pewarna|pemanis|penyedap}. ~ Zat ini menghambat jamur dan bakteri. ~ Natrium benzoat membuat makanan tahan lebih lama.
+Cara menolak ajakan mencoba narkoba yang tepat adalah {berkata tidak dengan tegas lalu pergi|mencoba sedikit saja|menyimpannya untuk nanti|merahasiakannya dari semua orang}. ~ Mencoba sekali saja sudah berisiko. ~ Tolak dengan tegas, pergi, lalu ceritakan kepada orang dewasa yang dipercaya.
+@ Urutkan bahaya ketergantungan rokok. ~ Mencoba rokok pertama kali >> Nikotin sampai ke otak >> Tubuh terbiasa dengan nikotin >> Muncul rasa ketagihan >> Sulit berhenti merokok ~ Ketagihan muncul setelah tubuh terbiasa. ~ Mencoba, nikotin bekerja, terbiasa, ketagihan, lalu sulit berhenti.
+
+# ch-kimia-10-4
+Satu mol zat mengandung partikel sebanyak {6,02 × 10²³|6,02 × 10²²|3,01 × 10²³|22,4 × 10²³}. ~ Bilangan ini disebut tetapan Avogadro. ~ Tetapan Avogadro = 6,02 × 10²³ partikel tiap mol.
+Massa satu mol zat yang dinyatakan dalam gram disebut massa {molar|jenis|atom relatif|total}. ~ Satuannya gram per mol. ~ Nilai massa molar sama dengan Ar atau Mr zat itu.
+Pereaksi yang habis lebih dulu dalam reaksi disebut pereaksi {pembatas|berlebih|katalis|inhibitor}. ~ Setelah zat ini habis, reaksinya berhenti. ~ Jumlah produk dibatasi oleh pereaksi ini.
+Mr H₂O adalah {18|17|10|20} jika Ar H = 1 dan Ar O = 16. ~ Ada berapa atom H di dalamnya? ~ Mr = 2 × 1 + 16 = 18.
+Rumus yang menunjukkan perbandingan paling sederhana atom dalam senyawa disebut rumus {empiris|molekul|struktur|Lewis}. ~ Glukosa C₆H₁₂O₆ menjadi CH₂O. ~ Rumus molekul menunjukkan jumlah atom sebenarnya, rumus empiris perbandingan terkecilnya.
+@ Urutkan cara menghitung massa produk dari massa pereaksi. ~ Menyetarakan persamaan reaksi >> Mengubah massa pereaksi menjadi mol >> Membandingkan koefisien untuk mendapat mol produk >> Mengalikan mol produk dengan Mr-nya ~ Koefisien membandingkan mol, bukan gram. ~ Setarakan, ubah ke mol, bandingkan koefisien, lalu ubah ke gram.
+
+# ch-kimia-12-5
+Sifat koligatif larutan bergantung pada {jumlah partikel zat terlarut|warna zat terlarut|jenis zat terlarut|bentuk wadahnya}. ~ Gula dan urea dengan jumlah mol sama memberi pengaruh yang sama. ~ Yang berpengaruh adalah banyak partikelnya, bukan jenisnya.
+Menambahkan garam ke dalam air membuat titik bekunya {turun|naik|tetap|menjadi 100 °C}. ~ Di negara bersalju, garam ditaburkan di jalan. ~ Zat terlarut menurunkan titik beku sehingga es mencair.
+Menambahkan zat terlarut yang sukar menguap membuat tekanan uap pelarut {turun|naik|tetap|menjadi dua kali}. ~ Sebagian permukaan larutan ditempati zat terlarut. ~ Lebih sedikit partikel pelarut yang bisa menguap, jadi tekanan uapnya turun.
+Perpindahan pelarut melalui membran semipermeabel ke larutan yang lebih pekat disebut {osmosis|difusi gas|sublimasi|elektrolisis}. ~ Ini juga cara akar menyerap air. ~ Pelarut bergerak dari larutan encer ke larutan pekat.
+Larutan yang menghantarkan listrik dengan baik karena terionisasi sempurna disebut elektrolit {kuat|lemah|netral|jenuh}. ~ Lampu uji menyala terang. ~ Contohnya larutan NaCl, HCl, dan NaOH.
+Larutan gula tidak menghantarkan listrik karena {tidak menghasilkan ion|rasanya manis|warnanya bening|massanya besar}. ~ Yang membawa muatan listrik dalam larutan adalah partikel bermuatan. ~ Gula larut sebagai molekul netral, jadi termasuk nonelektrolit.
+Larutan asam cuka termasuk elektrolit {lemah|kuat|nonelektrolit|jenuh}. ~ Lampu uji menyala redup. ~ Asam cuka hanya terionisasi sebagian.
+Cairan infus harus {isotonik|hipertonik|hipotonik|jenuh} dengan darah. ~ Sel darah tidak boleh mengerut atau pecah. ~ Isotonik berarti tekanan osmosisnya sama dengan darah.
+Pada konsentrasi yang sama, larutan NaCl menurunkan titik beku lebih besar daripada larutan gula karena {NaCl terurai menjadi dua ion|gula lebih berat|NaCl berwarna putih|gula lebih manis}. ~ Hitung jumlah partikel setelah larut. ~ Satu NaCl menghasilkan dua partikel, satu gula tetap satu partikel.

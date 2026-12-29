@@ -1797,4 +1797,286 @@ export const fisika: Record<string, Template[]> = {
       }),
     ),
   ],
+  'fisika-10-4': [
+    t([[20], [30], [50]], (v) => ({
+      q: `Bola ditendang ${v} m/s dengan sudut elevasi α. Diketahui sin α = 0,6 dan g = 10 m/s². Hitung waktu untuk mencapai titik tertinggi.`,
+      s: ['Di titik tertinggi, kecepatan vertikalnya nol', `*t = ${v} / 10`],
+      o: [`t = ${v} × 0,6 / 10`, `t = ${v} × 0,6 × 10`, `t = 10 / ${v}`],
+      final: f`${(v * 0.6) / 10}`,
+      h: 'Yang diperlambat gravitasi hanya komponen vertikal kecepatannya.',
+      e: f`Kecepatan vertikal awal ${v} × 0,6 = ${v * 0.6} m/s, jadi t = ${(v * 0.6) / 10} s.`,
+      m: 'formula_swap',
+    })),
+    t(
+      [
+        [10, 20, 2],
+        [15, 45, 3],
+        [8, 80, 4],
+      ],
+      (v, h, w) => ({
+        q: `Benda dilempar mendatar ${v} m/s dari ketinggian ${h} m (g = 10 m/s²). Hitung jarak mendatar saat benda sampai di tanah.`,
+        s: [`Waktu jatuh = √(2 × ${h} / 10) = ${w}`, `*Jarak = ${v} × ${h}`],
+        o: [
+          `Jarak = ${v} × ${w}`,
+          `Jarak = ${v} / ${w}`,
+          `Jarak = ${v} + ${w}`,
+        ],
+        final: `${v * w}`,
+        h: 'Jarak = kecepatan × waktu. Apakah yang kamu pakai waktu?',
+        e: `Arah mendatar bergerak beraturan: ${v} × ${w} = ${v * w} m.`,
+        m: 'formula_swap',
+      }),
+    ),
+    t(
+      [
+        [6, 3],
+        [10, 5],
+        [8, 4],
+      ],
+      (v, r) => ({
+        q: `Mobil mainan bergerak melingkar dengan kelajuan ${v} m/s pada lintasan berjari-jari ${r} m. Hitung percepatan sentripetalnya.`,
+        s: [
+          'Percepatan sentripetal mengarah ke pusat lingkaran',
+          `*a = ${v} / ${r}`,
+        ],
+        o: [`a = ${v}² / ${r}`, `a = ${v}² × ${r}`, `a = ${v} × ${r}`],
+        final: `${(v * v) / r}`,
+        h: 'Ada pangkat yang tertinggal pada kelajuannya.',
+        e: `a = v² / r = ${v * v} / ${r} = ${(v * v) / r} m/s².`,
+        m: 'formula_swap',
+      }),
+    ),
+  ],
+  'fisika-11-8': [
+    t(
+      [
+        [2, 6],
+        [4, 5],
+        [10, 3],
+      ],
+      (m, v) => ({
+        q: `Benda ${m} kg bergerak ${v} m/s. Hitung energi kinetiknya.`,
+        s: [
+          'Energi kinetik bergantung pada massa dan kelajuan',
+          `*Ek = 1/2 × ${m} × ${v}`,
+        ],
+        o: [
+          `Ek = 1/2 × ${m} × ${v}²`,
+          `Ek = ${m} × ${v}²`,
+          `Ek = 1/2 × ${m}² × ${v}`,
+        ],
+        final: `${(m * v * v) / 2}`,
+        h: 'Pada rumus energi kinetik, besaran mana yang dikuadratkan?',
+        e: `Ek = 1/2 mv² = 1/2 × ${m} × ${v * v} = ${(m * v * v) / 2} J.`,
+        m: 'formula_swap',
+      }),
+    ),
+    t(
+      [
+        [2, 3, 7],
+        [4, 2, 5],
+        [6, 1, 4],
+      ],
+      (m, a, b) => ({
+        q: `Benda ${m} kg dipercepat dari ${a} m/s menjadi ${b} m/s. Hitung usaha totalnya.`,
+        s: [
+          'Usaha total sama dengan perubahan energi kinetik',
+          `*W = 1/2 × ${m} × (${b} - ${a})²`,
+        ],
+        o: [
+          `W = 1/2 × ${m} × (${b}² - ${a}²)`,
+          `W = 1/2 × ${m} × (${b}² + ${a}²)`,
+          `W = ${m} × (${b} - ${a})`,
+        ],
+        final: `${(m * (b * b - a * a)) / 2}`,
+        h: 'Kuadratkan dulu setiap kelajuan, baru dikurangkan.',
+        e: `W = 1/2 × ${m} × (${b * b} - ${a * a}) = ${(m * (b * b - a * a)) / 2} J.`,
+        m: 'formula_swap',
+      }),
+    ),
+    t(
+      [
+        [0.5, 20, 0.1],
+        [0.2, 30, 0.02],
+        [0.4, 10, 0.05],
+      ],
+      (m, v, w) => ({
+        q: f`Bola ${m} kg yang diam ditendang sehingga bergerak ${v} m/s. Kaki menyentuh bola selama ${w} s. Hitung gaya rata-ratanya.`,
+        s: [
+          f`Impuls = perubahan momentum = ${m} × ${v} = ${m * v}`,
+          f`*F = ${m * v} × ${w}`,
+        ],
+        o: [
+          f`F = ${m * v} / ${w}`,
+          f`F = ${w} / ${m * v}`,
+          f`F = ${m * v} + ${w}`,
+        ],
+        final: f`${(m * v) / w}`,
+        h: 'Impuls = F × t. Jadi F didapat dengan mengali atau membagi?',
+        e: f`F = impuls / waktu = ${m * v} / ${w} = ${(m * v) / w} N.`,
+        m: 'formula_swap',
+      }),
+    ),
+    t(
+      [
+        [2, 6, 4],
+        [3, 8, 1],
+        [1, 10, 4],
+      ],
+      (a, v, b) => ({
+        q: `Troli ${a} kg bergerak ${v} m/s menabrak troli ${b} kg yang diam, lalu keduanya menempel. Hitung kecepatan akhirnya.`,
+        s: [`Momentum awal = ${a} × ${v} = ${a * v}`, `*v = ${a * v} / ${b}`],
+        o: [
+          `v = ${a * v} / (${a} + ${b})`,
+          `v = ${a * v} / ${a}`,
+          `v = ${a * v} × (${a} + ${b})`,
+        ],
+        final: f`${(a * v) / (a + b)}`,
+        h: 'Setelah menempel, berapa massa yang bergerak bersama?',
+        e: f`Massa gabungan ${a + b} kg, jadi v = ${a * v} / ${a + b} = ${(a * v) / (a + b)} m/s.`,
+      }),
+    ),
+    t(
+      [
+        [5, 10],
+        [20, 20],
+        [45, 30],
+      ],
+      (h, v) => ({
+        q: `Benda dilepas dari ketinggian ${h} m (g = 10 m/s²). Hitung kelajuannya saat sampai di tanah dengan kekekalan energi.`,
+        s: ['m × g × h = 1/2 × m × v²', `*v² = 10 × ${h}`],
+        o: [`v² = 2 × 10 × ${h}`, `v² = 1/2 × 10 × ${h}`, `v² = 10 × ${h}²`],
+        final: `${v}`,
+        h: 'Pindahkan 1/2 ke ruas lain. Menjadi berapa?',
+        e: `v² = 2gh = ${20 * h}, jadi v = ${v} m/s.`,
+        m: 'formula_swap',
+      }),
+    ),
+  ],
+  'fisika-11-9': [
+    t(
+      [
+        [20, 0.3],
+        [50, 0.4],
+        [15, 0.2],
+      ],
+      (F, d) => ({
+        q: f`Gaya ${F} N bekerja tegak lurus pada kunci inggris sejauh ${d} m dari poros. Hitung momen gayanya.`,
+        s: ['Momen gaya adalah penyebab benda berputar', f`*τ = ${F} / ${d}`],
+        o: [f`τ = ${F} × ${d}`, f`τ = ${d} / ${F}`, f`τ = ${F} + ${d}`],
+        final: f`${F * d}`,
+        h: 'Kunci yang lebih panjang membuat momen gaya lebih besar atau lebih kecil?',
+        e: f`τ = F × d = ${F} × ${d} = ${F * d} Nm.`,
+        m: 'formula_swap',
+      }),
+    ),
+    t(
+      [
+        [300, 2, 400],
+        [250, 2, 200],
+        [450, 1, 300],
+      ],
+      (a, d, b) => ({
+        q: `Ani dengan berat ${a} N duduk ${d} m dari poros jungkat-jungkit. Berapa jauh Budi dengan berat ${b} N harus duduk supaya seimbang?`,
+        s: [
+          `Momen gaya kiri = momen gaya kanan: ${a} × ${d} = ${b} × x`,
+          `*x = ${a * d} × ${b}`,
+        ],
+        o: [
+          f`x = ${a * d} / ${b}`,
+          f`x = ${b} / ${a * d}`,
+          `x = ${b} × ${d} / ${a}`,
+        ],
+        final: f`${(a * d) / b}`,
+        h: `Untuk mendapat x, ruas kiri dikali atau dibagi ${b}?`,
+        e: f`x = ${a * d} / ${b} = ${(a * d) / b} m.`,
+      }),
+    ),
+    t(
+      [
+        [40, 0.5],
+        [60, 2],
+        [100, 0.4],
+      ],
+      (F, d) => ({
+        q: f`Gaya ${F} N bekerja pada batang sejauh ${d} m dari poros dan membentuk sudut 30 derajat dengan batang (sin 30 derajat = 0,5). Hitung momen gayanya.`,
+        s: [
+          'Hanya komponen gaya yang tegak lurus batang yang memutar',
+          f`*τ = ${F} × ${d}`,
+        ],
+        o: [
+          f`τ = ${F} × ${d} × 0,5`,
+          f`τ = ${F} × ${d} / 0,5`,
+          f`τ = ${F} × ${d} × 30`,
+        ],
+        final: f`${F * d * 0.5}`,
+        h: 'Gayanya miring. Berapa bagian yang tegak lurus batang?',
+        e: f`τ = F × d × sin 30 = ${F * d * 0.5} Nm.`,
+      }),
+    ),
+    t(
+      [
+        [4, 0.5],
+        [2, 0.2],
+        [10, 0.4],
+      ],
+      (m, r) => ({
+        q: f`Silinder pejal ${m} kg berjari-jari ${r} m berputar pada sumbunya. Hitung momen inersianya (I = 1/2 mr²).`,
+        s: [
+          'Momen inersia bergantung pada massa dan jari-jari',
+          f`*I = 1/2 × ${m} × ${r}`,
+        ],
+        o: [
+          f`I = 1/2 × ${m} × ${r}²`,
+          f`I = ${m} × ${r}²`,
+          f`I = 1/2 × ${m}² × ${r}`,
+        ],
+        final: f`${0.5 * m * r * r}`,
+        h: 'Periksa pangkat pada jari-jarinya.',
+        e: f`I = 1/2 × ${m} × ${r * r} = ${0.5 * m * r * r} kg m².`,
+        m: 'formula_swap',
+      }),
+    ),
+  ],
+  'fisika-12-10': [
+    t(
+      [
+        ['1011', 11, 7, 13],
+        ['1101', 13, 11, 14],
+        ['10010', 18, 9, 20],
+      ],
+      (b, v, x, y) => ({
+        q: `Ubah bilangan biner ${b} ke desimal.`,
+        s: [
+          'Nilai tempat biner dari kanan: 1, 2, 4, 8, 16, ...',
+          `*Nilainya ${[...b].filter((c) => c === '1').length}`,
+        ],
+        o: [`Nilainya ${v}`, `Nilainya ${x}`, `Nilainya ${y}`],
+        final: `${v}`,
+        h: 'Jumlahkan nilai tempatnya, bukan banyak angka 1.',
+        e: `Jumlahkan nilai tempat yang berisi angka 1. Hasilnya ${v}.`,
+      }),
+    ),
+    t(
+      [
+        [5, '101', '111', '110'],
+        [6, '110', '011', '101'],
+        [12, '1100', '1010', '0011'],
+      ],
+      (n, b, x, y) => ({
+        q: `Ubah bilangan desimal ${n} ke biner.`,
+        s: [
+          `Tulis ${n} sebagai jumlah dari 8, 4, 2, dan 1`,
+          `*Bilangan binernya 1${n}`,
+        ],
+        o: [
+          `Bilangan binernya ${b}`,
+          `Bilangan binernya ${x}`,
+          `Bilangan binernya ${y}`,
+        ],
+        h: 'Biner hanya memakai dua angka: 0 dan 1.',
+        e: `${n} dalam biner adalah ${b}.`,
+      }),
+    ),
+  ],
 }

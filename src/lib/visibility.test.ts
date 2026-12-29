@@ -35,6 +35,16 @@ describe('visibleSubjectTiles', () => {
     expect(tiles('SMA', 10)).toHaveLength(10)
   })
 
+  it('offers Matematika Tingkat Lanjut from grade 11, once chosen', () => {
+    const lanjut = ['sub-matematika-lanjut']
+    expect(keys(tiles('SMA', 10, lanjut))).not.toContain('matematika-lanjut')
+    expect(keys(tiles('SMA', 12))).not.toContain('matematika-lanjut')
+    const tile = tiles('SMA', 12, lanjut).find(
+      (t) => t.key === 'matematika-lanjut',
+    )
+    expect(tile?.chapters).toHaveLength(5)
+  })
+
   it('shows SMA grade 11 only required subjects plus chosen electives', () => {
     expect(keys(tiles('SMA', 11, ['sub-fisika', 'sub-ekonomi']))).toEqual([
       'matematika',
@@ -54,7 +64,7 @@ describe('visibleSubjectTiles', () => {
   it('lists every chapter of the grade in book order, ready or not', () => {
     const math = tiles('SMP', 8).find((t) => t.key === 'matematika')
     expect(math?.chapters.map((c) => c.chapter.sort_order)).toEqual([
-      1, 2, 3, 4, 5, 6,
+      1, 2, 3, 4, 5, 6, 7, 8,
     ])
     const ready = math?.chapters.filter((c) => c.approvedCount > 0)
     expect(ready?.map((c) => c.chapter.title)).toEqual([
@@ -69,7 +79,7 @@ describe('visibleSubjectTiles', () => {
     const ipa = tiles('SMP', 8).find((t) => t.key === 'ipa')
     expect(ipa?.isGroup).toBe(true)
     expect(ipa?.chapters.map((c) => c.chapter.sort_order)).toEqual([
-      1, 2, 3, 4, 5, 6, 7,
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
     ])
     expect(ipa?.chapters.map((c) => c.subject.name)).toEqual([
       'Biologi',
@@ -79,6 +89,11 @@ describe('visibleSubjectTiles', () => {
       'Fisika',
       'Kimia',
       'Biologi',
+      'Biologi',
+      'Biologi',
+      'Kimia',
+      'Kimia',
+      'Fisika',
     ])
   })
 })

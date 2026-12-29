@@ -4,6 +4,8 @@ import type { Chapter, Level, SubjectSlug } from '@/types/domain'
 // Merdeka Buku Siswa; see the sources and open checks there).
 // SMP IPA and IPS are one book each: every chapter carries the discipline it
 // is filed under, and sort_order keeps the book's chapter number.
+// Chapters added in T-62 (from CP 2025) come after the book's own chapters.
+// Always append: a chapter's id holds its place in the list.
 
 type Row = [SubjectSlug, Level, number, string, number]
 
@@ -28,6 +30,8 @@ const rows: Row[] = [
     'Bentuk Aljabar',
     'Kesebangunan',
     'Data dan Diagram',
+    'Aritmetika Sosial',
+    'Garis dan Sudut',
   ]),
   ...book('matematika', 'SMP', 8, [
     'Bilangan Berpangkat',
@@ -36,12 +40,15 @@ const rows: Row[] = [
     'Relasi dan Fungsi',
     'Persamaan Garis Lurus',
     'Statistika',
+    'Pola Bilangan',
+    'Lingkaran',
   ]),
   ...book('matematika', 'SMP', 9, [
     'Sistem Persamaan Linear Dua Variabel',
     'Bangun Ruang',
     'Transformasi Geometri',
     'Peluang dan Pemilihan Sampel',
+    'Kekongruenan dan Kesebangunan',
   ]),
   ...book('matematika', 'SMA', 10, [
     'Eksponen dan Logaritma',
@@ -52,6 +59,8 @@ const rows: Row[] = [
     'Fungsi Kuadrat',
     'Statistika',
     'Peluang',
+    'Persamaan Kuadrat',
+    'Fungsi Eksponen',
   ]),
   ...book('matematika', 'SMA', 11, [
     'Komposisi Fungsi dan Fungsi Invers',
@@ -63,6 +72,26 @@ const rows: Row[] = [
     'Investasi dan Pinjaman',
     'Kaidah Pencacahan',
     'Peluang',
+    'Transformasi Fungsi',
+    'Busur dan Juring Lingkaran',
+  ]),
+
+  // Matematika Tingkat Lanjut (elective, grades 11-12)
+  ...book('matematika-lanjut', 'SMA', 11, [
+    'Bilangan Kompleks',
+    'Polinomial',
+    'Matriks',
+    'Transformasi Geometri dengan Matriks',
+    'Fungsi dan Pemodelannya',
+    'Identitas Trigonometri, Aturan Sinus dan Cosinus',
+    'Vektor pada Bidang Datar',
+  ]),
+  ...book('matematika-lanjut', 'SMA', 12, [
+    'Geometri Analitik',
+    'Limit Fungsi',
+    'Turunan Fungsi',
+    'Integral',
+    'Distribusi Peluang',
   ]),
 
   // IPA SMP (Fisika, Kimia, Biologi in one book)
@@ -86,6 +115,11 @@ const rows: Row[] = [
     ['fisika', 'Manfaat Gelombang dan Cahaya bagi Manusia'],
     ['kimia', 'Pemisahan Campuran di Sekitar Kita'],
     ['biologi', 'Tanah bagi Kehidupan Berkelanjutan'],
+    ['biologi', 'Pengenalan Sel'],
+    ['biologi', 'Sistem Gerak Manusia'],
+    ['kimia', 'Unsur, Senyawa, dan Campuran'],
+    ['kimia', 'Zat Aditif dan Zat Adiktif'],
+    ['fisika', 'Struktur Bumi dan Perkembangannya'],
   ]),
   ...mixed(9, [
     ['biologi', 'Pertumbuhan dan Perkembangan'],
@@ -103,6 +137,7 @@ const rows: Row[] = [
     ['geografi', 'Keberagaman Lingkungan Sekitar'],
     ['ekonomi', 'Potensi Ekonomi Lingkungan'],
     ['ekonomi', 'Pemberdayaan Masyarakat'],
+    ['ekonomi', 'Harga, Pasar, dan Lembaga Keuangan'],
   ]),
   ...mixed(8, [
     ['geografi', 'Kondisi Geografis dan Pelestarian Sumber Daya Alam'],
@@ -122,6 +157,7 @@ const rows: Row[] = [
     'Pengukuran dalam Kerja Ilmiah',
     'Energi Terbarukan',
     'Pemanasan Global: Konsep dan Solusi',
+    'Gerak Dua Dimensi',
   ]),
   ...book('fisika', 'SMA', 11, [
     'Vektor',
@@ -131,6 +167,8 @@ const rows: Row[] = [
     'Gelombang, Bunyi, dan Cahaya',
     'Kalor',
     'Termodinamika',
+    'Usaha, Energi, dan Momentum',
+    'Momen Gaya dan Kesetimbangan Benda Tegar',
   ]),
   ...book('fisika', 'SMA', 12, [
     'Listrik Statis',
@@ -142,6 +180,7 @@ const rows: Row[] = [
     'Relativitas',
     'Gejala Kuantum',
     'Fisika Inti dan Radioaktivitas',
+    'Pengantar Instrumen Digital',
   ]),
 
   // Kimia SMA
@@ -149,6 +188,7 @@ const rows: Row[] = [
     'Kimia Hijau dalam Pembangunan Berkelanjutan 2030',
     'Hukum Dasar Kimia di Sekitar Kita',
     'Struktur Atom dan Keunggulan Nanomaterial',
+    'Konsep Mol dan Stoikiometri',
   ]),
   ...book('kimia', 'SMA', 11, [
     'Struktur Atom dan Sistem Periodik Unsur',
@@ -164,6 +204,7 @@ const rows: Row[] = [
     'Elektrokimia',
     'Gugus Fungsi dalam Senyawa Karbon',
     'Makromolekul Organik',
+    'Sifat Koligatif dan Daya Hantar Larutan',
   ]),
 
   // Biologi SMA
@@ -173,6 +214,7 @@ const rows: Row[] = [
     'Inovasi Teknologi Biologi',
     'Komponen Ekosistem dan Interaksinya',
     'Perubahan dan Pelestarian Lingkungan Hidup',
+    'Bakteri dan Jamur',
   ]),
   ...book('biologi', 'SMA', 11, [
     'Sel',
@@ -183,12 +225,17 @@ const rows: Row[] = [
     'Sistem Koordinasi',
     'Sistem Reproduksi',
     'Tumbuh Kembang Makhluk Hidup',
+    'Pergerakan Zat melalui Membran Sel',
+    'Sistem Pernapasan',
+    'Sistem Ekskresi',
+    'Sistem Gerak',
   ]),
   ...book('biologi', 'SMA', 12, [
     'Enzim dan Metabolisme',
     'Genetik dan Pewarisan Sifat',
     'Teori Evolusi',
     'Inovasi Bioteknologi',
+    'Pembelahan Sel',
   ]),
 
   // Ekonomi SMA
@@ -206,11 +253,14 @@ const rows: Row[] = [
     'Ketenagakerjaan',
     'Teori Uang, Indeks Harga, dan Inflasi',
     'Kebijakan Moneter dan Kebijakan Fiskal',
+    'Perpajakan',
   ]),
   ...book('ekonomi', 'SMA', 12, [
     'Pertumbuhan dan Pembangunan Ekonomi',
     'Ekonomi Internasional',
     'APBN dan APBD',
+    'Persamaan Dasar dan Siklus Akuntansi',
+    'Laporan Keuangan',
   ]),
 
   // Geografi SMA

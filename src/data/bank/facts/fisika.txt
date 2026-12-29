@@ -293,3 +293,75 @@ Karbon-14 dipakai untuk {menentukan umur fosil|mengobati kelenjar tiroid|menyala
 Yodium-131 dipakai di bidang kedokteran untuk memeriksa {kelenjar tiroid|tulang patah|gigi|kulit}. ~ Kelenjar ini menyerap yodium. ~ Kelenjar tiroid menyerap yodium, jadi I-131 berkumpul di sana.
 Waktu paruh adalah waktu sampai {setengah inti radioaktif meluruh|seluruh inti meluruh|inti bertambah dua kali|suhu turun setengah}. ~ Kata "paruh" berarti setengah. ~ Setelah satu waktu paruh, tersisa 50% zat radioaktif.
 Peluruhan beta minus membuat nomor atom inti {bertambah 1|berkurang 1|berkurang 2|tetap}. ~ Satu neutron berubah menjadi proton. ~ Neutron menjadi proton dan elektron, jadi nomor atom naik 1 dan nomor massa tetap.
+
+# ch-fisika-10-4
+Pada titik tertinggi gerak parabola, kecepatan vertikal benda {nol|maksimum|sama dengan kecepatan awal|sama dengan g}. ~ Di titik itu benda berhenti naik dan mulai turun. ~ Kecepatan vertikal nol, tetapi kecepatan mendatarnya tetap ada.
+Tanpa hambatan udara, kecepatan mendatar pada gerak parabola selalu {tetap|bertambah|berkurang|nol}. ~ Adakah gaya yang bekerja ke arah mendatar? ~ Gravitasi hanya bekerja ke bawah, jadi arah mendatar bergerak beraturan.
+Tanpa hambatan udara, jarak terjauh gerak parabola dicapai pada sudut elevasi {45 derajat|30 derajat|60 derajat|90 derajat}. ~ Sudutnya tepat di tengah antara mendatar dan tegak. ~ Jangkauan sebanding dengan sin 2α, dan nilainya terbesar saat α = 45 derajat.
+Gerak parabola adalah gabungan gerak lurus beraturan dan gerak {lurus berubah beraturan|melingkar beraturan|harmonik|acak}. ~ Bagaimana gerak benda pada arah vertikal? ~ Arah mendatar berkecepatan tetap, arah vertikal dipercepat gravitasi.
+Percepatan sentripetal selalu mengarah ke {pusat lingkaran|luar lingkaran|arah gerak benda|atas}. ~ Bayangkan tali yang menahan batu yang diputar. ~ Percepatan ini membelokkan arah gerak benda ke pusat.
+Waktu untuk satu kali putaran disebut {periode|frekuensi|kecepatan sudut|amplitudo}. ~ Satuannya sekon. ~ Periode adalah waktu satu putaran, frekuensi adalah banyak putaran tiap sekon.
+Jika frekuensi putaran 5 Hz, periodenya {0,2 s|5 s|0,5 s|2 s}. ~ Lima putaran selesai dalam 1 sekon. Berapa lama satu putaran? ~ T = 1/f = 1/5 = 0,2 s.
+Pada gerak melingkar beraturan, besaran yang tetap adalah {kelajuannya|arah kecepatannya|posisinya|arah percepatannya}. ~ Jarum spidometer diam, tetapi mobilnya terus berbelok. ~ Besar kecepatannya tetap, arahnya selalu berubah.
+Satuan kecepatan sudut dalam SI adalah {rad/s|m/s|m/s²|Hz·m}. ~ Yang diukur adalah sudut tiap sekon. ~ Kecepatan sudut = sudut dalam radian dibagi waktu.
+Bola A dijatuhkan dan bola B dilempar mendatar dari ketinggian yang sama. Tanpa hambatan udara, keduanya sampai di tanah {bersamaan|dengan A lebih dulu|dengan B lebih dulu|dengan selisih dua kali}. ~ Bandingkan gerak vertikalnya saja. ~ Kecepatan vertikal awal keduanya nol dan percepatannya sama, jadi waktunya sama.
+Dua roda yang dihubungkan tali atau rantai memiliki {kelajuan linear|kecepatan sudut|jari-jari|periode} tepi yang sama. ~ Setiap bagian rantai bergerak sama cepat. ~ Rantai yang sama melewati tepi kedua roda, jadi kelajuan linearnya sama.
+@ Urutkan cara menghitung jarak mendatar benda yang dilempar mendatar dari gedung. ~ Mencatat tinggi gedung dan kecepatan awal >> Menghitung waktu jatuh dari tingginya >> Mengalikan kecepatan mendatar dengan waktu jatuh >> Menulis jaraknya dalam meter ~ Jarak baru bisa dihitung kalau waktunya sudah diketahui. ~ Tinggi memberi waktu, lalu waktu memberi jarak.
+
+# ch-fisika-11-8
+Satuan usaha dan energi dalam SI adalah {joule|newton|watt|pascal}. ~ Newton adalah satuan gaya. ~ Satu joule sama dengan satu newton meter.
+Gaya yang tegak lurus dengan arah perpindahan melakukan usaha sebesar {nol|maksimum|negatif|dua kali gaya}. ~ Berapa cos 90 derajat? ~ W = F s cos 90° = 0.
+Jumlah energi kinetik dan energi potensial disebut energi {mekanik|kimia|listrik|panas}. ~ Energi ini berhubungan dengan gerak dan posisi benda. ~ Tanpa gesekan, jumlah keduanya selalu tetap.
+Momentum adalah hasil kali massa dan {kecepatan|percepatan|gaya|waktu}. ~ Satuannya kg m/s. ~ p = m × v.
+Pada tumbukan lenting sempurna, besaran yang kekal adalah {momentum dan energi kinetik|momentum saja|energi kinetik saja|kecepatan masing-masing benda}. ~ Tidak ada energi gerak yang berubah menjadi panas. ~ Momentum kekal pada semua tumbukan, energi kinetik kekal hanya pada tumbukan lenting sempurna.
+Kantong udara mobil mengurangi cedera karena {waktu benturannya menjadi lebih lama|momentumnya bertambah|massanya berkurang|impulsnya hilang}. ~ Impulsnya sama. Apa yang membuat gayanya kecil? ~ F = impuls / waktu, jadi waktu yang lebih lama membuat gayanya lebih kecil.
+
+# ch-fisika-11-9
+Satuan momen gaya adalah {newton meter|newton per meter|joule per sekon|kilogram}. ~ Momen gaya adalah gaya dikali lengan. ~ τ = F × d, jadi satuannya N m.
+Benda tegar setimbang jika resultan gaya dan resultan {momen gayanya|massanya|energinya|suhunya} sama dengan nol. ~ Benda tidak boleh bergeser dan juga tidak boleh berputar. ~ Gaya total nol mencegah geser, momen gaya total nol mencegah putaran.
+Titik tempat seluruh berat benda seolah-olah bekerja disebut {titik berat|titik didih|titik poros|titik fokus}. ~ Penggaris bisa seimbang jika ditumpu di titik ini. ~ Titik berat mewakili gaya gravitasi pada seluruh bagian benda.
+Gagang pintu dipasang jauh dari engsel supaya {gaya yang dibutuhkan lebih kecil|pintunya lebih ringan|engselnya lebih kuat|sudut bukanya lebih besar}. ~ Lengan gayanya makin panjang. ~ Dengan lengan lebih panjang, momen gaya yang sama tercapai dengan gaya lebih kecil.
+Penari es berputar lebih cepat saat merapatkan tangan karena momen inersianya {berkurang|bertambah|tetap|menjadi nol}. ~ Massanya menjadi lebih dekat ke sumbu putar. ~ Momentum sudut kekal. Momen inersia turun, jadi kecepatan sudutnya naik.
+Momentum sudut adalah hasil kali momen inersia dan {kecepatan sudut|gaya|massa|lengan gaya}. ~ Bandingkan dengan momentum linear: massa × kecepatan. ~ L = I × ω.
+Benda lebih stabil jika titik beratnya {rendah dan alasnya lebar|tinggi dan alasnya sempit|di luar alasnya|di ujung atasnya}. ~ Bandingkan mobil balap dengan bus tingkat. ~ Benda baru terguling saat garis beratnya keluar dari alas.
+Gaya yang garis kerjanya tepat melalui poros menghasilkan momen gaya {nol|terbesar|sama dengan beratnya|negatif}. ~ Berapa panjang lengan gayanya? ~ Lengannya nol, jadi momen gayanya nol.
+@ Urutkan cara menyelesaikan soal kesetimbangan batang. ~ Menggambar semua gaya pada batang >> Memilih satu titik sebagai poros >> Menghitung momen setiap gaya terhadap poros >> Menyamakan jumlah momennya dengan nol >> Menghitung gaya yang ditanyakan ~ Momen gaya baru bisa dihitung setelah porosnya dipilih. ~ Gambar, pilih poros, hitung momen, samakan dengan nol, lalu selesaikan.
+
+# ch-fisika-12-10
+Sinyal yang nilainya berubah secara kontinu disebut sinyal {analog|digital|biner|diskret}. ~ Contohnya suara asli yang belum direkam. ~ Sinyal analog bisa bernilai berapa saja, sinyal digital hanya bernilai tertentu.
+Sinyal digital hanya memakai dua keadaan, yaitu {0 dan 1|1 dan 2|0 dan 10|A dan B}. ~ Bayangkan lampu mati dan lampu menyala. ~ Keadaan rendah ditulis 0 dan keadaan tinggi ditulis 1.
+Gerbang AND menghasilkan 1 jika {semua masukannya 1|salah satu masukannya 1|semua masukannya 0|masukannya berbeda}. ~ AND berarti "dan". ~ Kedua syarat harus terpenuhi supaya keluarannya 1.
+Gerbang OR menghasilkan 0 hanya jika {semua masukannya 0|salah satu masukannya 1|semua masukannya 1|masukannya berbeda}. ~ OR berarti "atau". ~ Cukup satu masukan bernilai 1 untuk membuat keluaran 1.
+Gerbang NOT {membalik nilai masukan|menjumlahkan masukan|menyimpan masukan|menguatkan masukan}. ~ NOT berarti "bukan". ~ Masukan 0 menjadi 1 dan masukan 1 menjadi 0.
+Gerbang NAND adalah gabungan gerbang AND dan {NOT|OR|XOR|NOR}. ~ Huruf N di depannya berasal dari kata apa? ~ NAND = NOT AND, yaitu keluaran AND yang dibalik.
+Gerbang XOR menghasilkan 1 jika kedua masukannya {berbeda|sama-sama 1|sama-sama 0|sama}. ~ XOR berarti "salah satu saja". ~ Masukan 0 dan 1 menghasilkan 1, masukan yang sama menghasilkan 0.
+Alat yang mengubah sinyal analog menjadi digital disebut {ADC|DAC|LED|LDR}. ~ Huruf A di depan berarti analog, huruf D di belakangnya berarti digital. ~ ADC adalah singkatan dari Analog to Digital Converter.
+Delapan bit sama dengan satu {byte|kilobyte|piksel|hertz}. ~ Satuan ini dipakai untuk ukuran file terkecil. ~ 1 byte = 8 bit.
+Komponen yang menyala saat dialiri arus dan sering dipakai sebagai indikator adalah {LED|LDR|termistor|kapasitor}. ~ Lampu kecil pada remote memakai komponen ini. ~ LED adalah dioda yang memancarkan cahaya.
+Sensor yang hambatannya berubah karena cahaya adalah {LDR|LED|termistor|mikrofon}. ~ Huruf L di depannya berarti light. ~ LDR adalah Light Dependent Resistor, dipakai pada lampu jalan otomatis.
+Sensor yang hambatannya berubah karena suhu adalah {termistor|LDR|LED|transistor}. ~ "Termo" berarti panas. ~ Termistor dipakai pada termometer digital.
+Papan elektronik yang bisa diprogram untuk membaca sensor dan mengatur alat disebut {mikrokontroler|transformator|generator|osiloskop}. ~ Contohnya Arduino. ~ Mikrokontroler menjalankan program untuk membaca masukan dan mengatur keluaran.
+Dengan 4 bit, banyak nilai berbeda yang bisa ditulis adalah {16|4|8|32}. ~ Setiap bit punya dua kemungkinan. ~ 2 × 2 × 2 × 2 = 16, yaitu 0 sampai 15.
+@ Urutkan cara kerja termometer digital. ~ Sensor merasakan suhu tubuh >> Sensor menghasilkan sinyal analog >> ADC mengubahnya menjadi sinyal digital >> Prosesor menghitung suhunya >> Layar menampilkan angka ~ Prosesor hanya bisa mengolah sinyal digital. ~ Sensor, sinyal analog, ADC, prosesor, lalu layar.
+
+# ch-fisika-8-4
+Lapisan terluar Bumi yang kita pijak disebut {kerak|mantel|inti luar|inti dalam}. ~ Lapisan ini paling tipis. ~ Susunannya dari luar: kerak, mantel, inti luar, inti dalam.
+Lapisan Bumi yang paling tebal adalah {mantel|kerak|inti dalam|litosfer}. ~ Letaknya di antara kerak dan inti. ~ Mantel tebalnya sekitar 2.900 km.
+Inti luar Bumi berwujud {cair|padat|gas|plasma}. ~ Gerakannya menghasilkan medan magnet Bumi. ~ Inti luar terdiri dari besi dan nikel cair.
+Inti dalam Bumi tetap padat karena {tekanannya sangat besar|suhunya sangat rendah|tersusun dari es|jauh dari kerak}. ~ Suhunya justru paling panas. ~ Tekanan di pusat Bumi sangat besar sehingga besi tetap padat.
+Teori yang menyatakan benua-benua dulu menyatu disebut teori {pergeseran benua|gravitasi|evolusi|relativitas}. ~ Teori ini diajukan Alfred Wegener. ~ Benua dulu menyatu sebagai Pangea, lalu bergeser terpisah.
+Benua raksasa yang dulu menyatu disebut {Pangea|Atlantis|Sahul|Oseania}. ~ Namanya berarti "seluruh daratan". ~ Pangea terpecah menjadi benua-benua sekarang.
+Lempeng tektonik bergerak karena {arus konveksi di mantel|angin di atmosfer|rotasi Bulan|air laut pasang}. ~ Bahan yang panas naik dan yang dingin turun, seperti air mendidih. ~ Arus konveksi di mantel membawa lempeng di atasnya.
+Batas lempeng yang saling bertumbukan disebut batas {konvergen|divergen|transform|ekuator}. ~ Awalannya mirip dengan kata "kumpul". ~ Konvergen saling mendekat, divergen saling menjauh, transform saling bergeser.
+Batas lempeng yang saling menjauh disebut batas {divergen|konvergen|transform|subduksi}. ~ Di sini terbentuk kerak baru. ~ Magma naik mengisi celah dan membentuk kerak samudra baru.
+Alat untuk mencatat getaran gempa adalah {seismograf|termometer|barometer|anemometer}. ~ "Seismo" berarti getaran bumi. ~ Hasil catatannya disebut seismogram.
+Titik di permukaan Bumi tepat di atas pusat gempa disebut {episentrum|hiposentrum|magnitudo|kaldera}. ~ Hiposentrum ada di dalam Bumi. ~ Hiposentrum adalah sumber gempa di dalam, episentrum ada di permukaan.
+Magma yang sudah keluar ke permukaan Bumi disebut {lava|lahar|abu|geiser}. ~ Lahar adalah campuran material gunung api dengan air. ~ Selama di dalam Bumi disebut magma, setelah keluar disebut lava.
+Indonesia sering mengalami gempa karena {terletak di pertemuan beberapa lempeng|dekat dengan kutub|memiliki banyak hutan|beriklim tropis}. ~ Indonesia berada di Cincin Api Pasifik. ~ Lempeng Indo-Australia, Eurasia, dan Pasifik bertemu di sekitar Indonesia.
+Tsunami paling sering disebabkan oleh {gempa besar di bawah laut|hujan deras|angin kencang|pasang purnama}. ~ Dasar laut harus bergerak naik atau turun tiba-tiba. ~ Gerakan dasar laut mendorong air dan membentuk gelombang besar.
+Lava yang mendingin dan mengeras menjadi batuan batuan {beku|sedimen|metamorf|kapur}. ~ Contohnya basal dan granit. ~ Magma atau lava yang mendingin menjadi batuan beku.
+Saat gempa terjadi dan kamu di dalam ruangan, tindakan pertama adalah {berlindung di bawah meja yang kuat|naik lift ke bawah|berdiri di dekat kaca|berlari sambil mendorong}. ~ Lindungi dulu kepala dari benda yang jatuh. ~ Lindungi kepala dulu, lalu keluar setelah guncangan berhenti.
+Setelah gempa kuat di tepi pantai, warga sebaiknya {segera menuju tempat tinggi|melihat air laut surut|menunggu di pantai|berenang ke tengah}. ~ Tsunami bisa datang beberapa menit setelah gempa. ~ Tempat tinggi menjauhkan warga dari gelombang tsunami.
+Litosfer terdiri dari {kerak dan mantel bagian atas|inti luar dan inti dalam|air dan udara|atmosfer dan kerak}. ~ "Lithos" berarti batu. ~ Litosfer adalah lapisan batuan padat yang terpecah menjadi lempeng.
+@ Urutkan lapisan Bumi dari luar ke dalam. ~ Kerak >> Mantel >> Inti luar >> Inti dalam ~ Mulai dari lapisan yang kita pijak. ~ Kerak, mantel, inti luar, lalu inti dalam.
+@ Urutkan proses terjadinya tsunami. ~ Lempeng di bawah laut bergerak tiba-tiba >> Dasar laut naik atau turun >> Air laut terdorong membentuk gelombang >> Gelombang merambat ke pantai >> Gelombang meninggi di air dangkal ~ Gelombang baru tinggi saat airnya dangkal. ~ Gempa, dasar laut berubah, air terdorong, merambat, lalu meninggi.

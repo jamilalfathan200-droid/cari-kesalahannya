@@ -4,6 +4,7 @@ import {
   CoinsIcon,
   DnaIcon,
   FlaskIcon,
+  FunctionIcon,
   GlobeHemisphereEastIcon,
   MapTrifoldIcon,
   MathOperationsIcon,
@@ -16,6 +17,7 @@ import {
 
 export const subjectIcons: Record<string, Icon> = {
   math: MathOperationsIcon,
+  function: FunctionIcon,
   atom: AtomIcon,
   flask: FlaskIcon,
   dna: DnaIcon,

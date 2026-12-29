@@ -180,3 +180,47 @@ Air bersih makin langka karena {pencemaran dan pemakaian berlebihan|terlalu bany
 Ketergantungan pada satu jenis makanan pokok berisiko karena {gagal panen membuat pangan langka|makanan menjadi murah|gizi selalu lengkap|lahan menjadi subur}. ~ Bagaimana kalau tanaman itu terserang hama? ~ Keanekaragaman pangan membuat persediaan lebih aman.
 @ Urutkan terjadinya eutrofikasi. ~ Pupuk hanyut ke danau >> Alga tumbuh sangat banyak >> Cahaya tidak menembus air >> Alga mati dan diuraikan bakteri >> Oksigen habis dan ikan mati ~ Bakteri pengurai memakai oksigen untuk apa? ~ Zat hara menyuburkan alga, alga mati diurai, dan oksigen habis dipakai.
 @ Urutkan cara menangani masalah sampah di sekolah. ~ Mengamati jenis sampah yang ada >> Menentukan penyebab masalahnya >> Membuat rencana pemilahan sampah >> Menjalankan rencana bersama >> Mengevaluasi hasilnya ~ Rencana dibuat setelah masalahnya diketahui. ~ Amati, cari penyebab, rencanakan, laksanakan, lalu evaluasi.
+
+# ch-biologi-8-4
+Unit terkecil penyusun makhluk hidup disebut {sel|jaringan|organ|atom}. ~ Jaringan tersusun dari banyak bagian ini. ~ Semua makhluk hidup tersusun dari satu sel atau lebih.
+Bagian sel yang mengatur seluruh kegiatan sel adalah {nukleus|vakuola|dinding sel|membran sel}. ~ Di dalamnya tersimpan materi genetik. ~ Nukleus atau inti sel berperan sebagai pusat kendali.
+Organel yang hanya dimiliki sel tumbuhan adalah {kloroplas|mitokondria|nukleus|ribosom}. ~ Organel ini berwarna hijau. ~ Kloroplas mengandung klorofil untuk fotosintesis.
+Organel tempat respirasi sel dan penghasil energi adalah {mitokondria|kloroplas|vakuola|nukleus}. ~ Sering dijuluki pembangkit listrik sel. ~ Mitokondria mengubah zat makanan menjadi energi.
+Bagian sel yang mengatur keluar masuknya zat adalah {membran sel|dinding sel|sitoplasma|vakuola}. ~ Bagian ini dimiliki sel hewan dan sel tumbuhan. ~ Membran sel bersifat selektif, hanya zat tertentu yang bisa lewat.
+Sel tumbuhan berbentuk lebih kaku karena memiliki {dinding sel|mitokondria|sentriol|ribosom}. ~ Bagian ini tidak ada pada sel hewan. ~ Dinding sel tersusun dari selulosa yang kuat.
+Cairan di dalam sel tempat organel berada disebut {sitoplasma|plasma darah|getah bening|vakuola}. ~ Mengisi ruang antara membran dan inti. ~ Sebagian besar reaksi kimia sel terjadi di sitoplasma.
+Vakuola pada sel tumbuhan umumnya berukuran {besar|sangat kecil|sama dengan ribosom|tidak ada}. ~ Bagian ini menyimpan air dan cadangan makanan. ~ Vakuola sel tumbuhan besar, vakuola sel hewan kecil atau tidak ada.
+Bagian mikroskop yang dekat dengan mata pengamat adalah lensa {okuler|objektif|cekung|kondensor}. ~ "Okuler" berhubungan dengan mata. ~ Lensa objektif berada dekat dengan benda yang diamati.
+Perbesaran total mikroskop dihitung dengan {mengalikan perbesaran okuler dan objektif|menjumlahkan perbesaran okuler dan objektif|membagi okuler dengan objektif|memakai objektif saja}. ~ Lensa kedua memperbesar bayangan yang sudah diperbesar. ~ Contoh: okuler 10× dan objektif 40× menghasilkan 400×.
+Mikroskop dengan okuler 10× dan objektif 40× memberi perbesaran total {400×|50×|30×|4×}. ~ Kedua perbesaran itu tidak dijumlahkan. ~ 10 × 40 = 400.
+Ilmuwan yang pertama kali memakai istilah "sel" adalah {Robert Hooke|Isaac Newton|Louis Pasteur|Charles Darwin}. ~ Ia mengamati irisan gabus. ~ Robert Hooke melihat ruang-ruang kecil pada gabus tahun 1665.
+Makhluk hidup yang tubuhnya hanya terdiri dari satu sel disebut {uniseluler|multiseluler|jaringan|koloni}. ~ "Uni" berarti satu. ~ Contohnya bakteri dan amoeba.
+Contoh makhluk hidup multiseluler adalah {kucing|amoeba|bakteri|paramecium}. ~ Tubuhnya tersusun dari sangat banyak sel. ~ Tiga pilihan lain hanya terdiri dari satu sel.
+Sel saraf berbentuk panjang dan bercabang supaya {bisa mengantarkan rangsang ke tempat jauh|bisa membawa oksigen|bisa menyimpan lemak|bisa berfotosintesis}. ~ Bentuk sel sesuai dengan tugasnya. ~ Cabang panjangnya menghubungkan satu bagian tubuh dengan bagian lain.
+Sel darah merah berbentuk cakram pipih supaya {mudah mengangkut oksigen|mudah berfotosintesis|bisa mengirim rangsang|bisa menghasilkan hormon}. ~ Permukaannya menjadi lebih luas. ~ Permukaan yang luas mempercepat pertukaran oksigen.
+Sel yang membelah lalu berubah bentuk sesuai tugasnya mengalami {spesialisasi|respirasi|fotosintesis|ekskresi}. ~ Hasilnya sel otot, sel saraf, dan sel darah. ~ Spesialisasi membuat sel punya bentuk dan fungsi khusus.
+@ Urutkan tingkat organisasi kehidupan dari yang terkecil. ~ Sel >> Jaringan >> Organ >> Sistem organ >> Organisme ~ Jantung adalah organ yang tersusun dari beberapa jaringan. ~ Sel, jaringan, organ, sistem organ, lalu organisme.
+@ Urutkan cara mengamati sel bawang merah dengan mikroskop. ~ Mengambil selaput tipis bawang merah >> Meletakkannya di kaca objek dan menetesi air >> Menutupnya dengan kaca penutup >> Mengamati dengan perbesaran lemah >> Mengamati dengan perbesaran kuat ~ Mulai dari perbesaran lemah supaya selnya mudah ditemukan. ~ Ambil selaput, tetesi air, tutup, perbesaran lemah, lalu perbesaran kuat.
+Baca catatan tentang sel hewan. || Sel hewan tidak memiliki {dinding sel|membran sel|nukleus|sitoplasma}. || Karena itu bentuk sel hewan lebih lentur. ~ Bagian mana yang membuat sel tumbuhan kaku? ~ Dinding sel hanya ada pada sel tumbuhan, jamur, dan bakteri.
+
+# ch-biologi-8-5
+Alat gerak pasif pada manusia adalah {tulang|otot|saraf|kulit}. ~ Bagian ini bergerak karena ditarik bagian lain. ~ Tulang digerakkan oleh otot, jadi tulang adalah alat gerak pasif.
+Alat gerak aktif pada manusia adalah {otot|tulang|sendi|tulang rawan}. ~ Bagian ini bisa berkontraksi. ~ Otot memendek dan menarik tulang.
+Hubungan antara dua tulang yang memungkinkan gerakan disebut {sendi|otot|tendon|sumsum}. ~ Siku dan lutut adalah contohnya. ~ Sendi menghubungkan tulang dan memungkinkan gerak.
+Sendi pada siku dan lutut termasuk sendi {engsel|peluru|putar|pelana}. ~ Geraknya satu arah seperti pintu. ~ Sendi engsel hanya bisa menekuk dan meluruskan.
+Sendi pada bahu dan pangkal paha termasuk sendi {peluru|engsel|geser|pelana}. ~ Lengan bisa berputar ke segala arah. ~ Sendi peluru bergerak bebas ke banyak arah.
+Jaringan yang menghubungkan otot dengan tulang disebut {tendon|ligamen|kartilago|sumsum}. ~ Ligamen menghubungkan tulang dengan tulang. ~ Tendon atau urat melekatkan otot pada tulang.
+Jaringan yang menghubungkan tulang dengan tulang disebut {ligamen|tendon|otot polos|kulit}. ~ Saat terkilir, bagian inilah yang sering cedera. ~ Ligamen menahan tulang supaya tidak lepas dari sendinya.
+Otot jantung bekerja {tanpa perintah sadar dan terus-menerus|dengan perintah sadar|hanya saat tidur|hanya saat berlari}. ~ Apakah kamu bisa menghentikan detak jantungmu dengan sengaja? ~ Otot jantung bekerja otomatis seumur hidup.
+Otot yang melekat pada tulang dan bekerja secara sadar adalah otot {lurik|polos|jantung|lambung}. ~ Di bawah mikroskop tampak bergaris-garis. ~ Otot lurik atau otot rangka digerakkan sesuai kehendak.
+Otot polos terdapat pada {dinding usus|lengan|jantung|betis}. ~ Otot ini bekerja tanpa kita sadari. ~ Otot polos menggerakkan organ dalam seperti usus dan pembuluh darah.
+Saat lengan ditekuk, otot bisep {berkontraksi|relaksasi|memanjang|tidak bekerja}. ~ Otot ini terasa keras dan menonjol. ~ Bisep berkontraksi dan trisep relaksasi saat lengan ditekuk.
+Bisep dan trisep bekerja berlawanan, jadi disebut otot {antagonis|sinergis|polos|jantung}. ~ Antagonis berarti berlawanan. ~ Satu otot berkontraksi saat pasangannya relaksasi.
+Tulang yang melindungi otak adalah {tengkorak|tulang rusuk|tulang belakang|tulang panggul}. ~ Letaknya di kepala. ~ Tulang rusuk melindungi jantung dan paru-paru.
+Mineral yang membuat tulang keras adalah {kalsium|natrium|besi|iodin}. ~ Banyak terdapat pada susu. ~ Kalsium dan fosfor membuat tulang keras dan kuat.
+Tulang belakang yang melengkung ke samping disebut {skoliosis|lordosis|kifosis|osteoporosis}. ~ Dari belakang, punggungnya tampak seperti huruf S. ~ Kifosis melengkung ke belakang, lordosis melengkung ke depan.
+Tulang keropos karena kehilangan kepadatan disebut {osteoporosis|skoliosis|artritis|rakitis}. ~ Sering dialami orang lanjut usia. ~ Osteoporosis membuat tulang mudah patah.
+Tubuh membentuk vitamin D dengan bantuan {sinar matahari|air putih|tidur siang|gula}. ~ Vitamin ini membantu penyerapan kalsium. ~ Sinar matahari pagi membantu kulit membentuk vitamin D.
+Sel darah dibentuk di {sumsum merah tulang|tulang rawan|otot lurik|kulit}. ~ Letaknya di dalam tulang. ~ Selain menopang tubuh, tulang juga menghasilkan sel darah.
+@ Urutkan proses menekuk lengan. ~ Otak mengirim perintah >> Saraf membawa perintah ke otot >> Bisep berkontraksi >> Tulang lengan bawah tertarik >> Lengan menekuk ~ Otot baru bergerak setelah menerima perintah. ~ Otak, saraf, otot, tulang, lalu gerakan.
+Baca catatan tentang postur tubuh. || Duduk membungkuk terlalu lama dapat menyebabkan {kifosis|patah tulang|anemia|asma}. || Karena itu, duduklah tegak saat belajar. ~ Punggungnya melengkung ke belakang. ~ Kifosis membuat punggung bagian atas tampak bungkuk.

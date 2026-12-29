@@ -73,7 +73,7 @@ Nama harus persis sama, huruf besar semua, dengan garis bawah. Simpan di tab **S
 4. Buka https://github.com/jamilalfathan200-droid/cari-kesalahannya/actions/workflows/functions.yml dan ulangi nomor 2–3.
 
 **Cek:**
-- Buka https://supabase.com/dashboard/project/_/editor. Di daftar kiri, tekan `chapters`: di bawah tabel tertulis 267 baris (records). Tekan `items`: 95 baris.
+- Buka https://supabase.com/dashboard/project/_/editor. Di daftar kiri, tekan `chapters`: di bawah tabel tertulis 309 baris (records). Tekan `items`: 95 baris.
 - Buka https://supabase.com/dashboard/project/_/functions. Ada 10 fungsi, antara lain `read-photo`, `next-hint`, `draft-items`, `notify-parent`.
 
 Setelah ini, setiap perubahan database atau fungsi yang di-push ke GitHub terpasang otomatis.
