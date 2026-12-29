@@ -4,7 +4,7 @@
 
 begin;
 
--- Start from empty content tables; seed.sql filled them.
+-- Start from empty content tables; the seed filled them.
 truncate public.subjects, public.chapters, public.mistake_types, public.items cascade;
 
 create function pg_temp.rejects(sql text, label text) returns void language plpgsql as $$

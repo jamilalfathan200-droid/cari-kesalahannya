@@ -3,7 +3,7 @@ import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
 
 // The app keeps the readable ids of src/data ("sub-fisika", "ch-fisika-11-2");
-// the database stores md5(readable id)::uuid (supabase/seed.sql). These two
+// the database stores md5(readable id)::uuid (supabase/bank/). These two
 // functions convert at the boundary, so no lookup request is needed.
 
 /** RFC 1321 MD5 of the UTF-8 bytes, as hex. */

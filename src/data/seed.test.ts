@@ -2,19 +2,12 @@ import { describe, expect, it } from 'vitest'
 import { check, checkFinal, mathEqual } from '@/lib/check'
 import { itemToDraft, validateItem } from '@/lib/schemas/item'
 import type { SubjectSlug } from '@/types/domain'
-import seedSql from '../../supabase/seed.sql?raw'
 import { chapters } from './chapters'
 import { bankItems } from './bank'
 import { problemsOf } from './bank/check'
 import { items } from './items'
 import { mistakeTypes } from './mistake-types'
-import {
-  allItems,
-  buildBankSql,
-  buildSeedSql,
-  earlyItems,
-  type SeedItem,
-} from './seed'
+import { allItems, buildBankSql, earlyItems, type SeedItem } from './seed'
 
 const all: SeedItem[] = [...items, ...earlyItems]
 const chapterById = new Map(chapters.map((c) => [c.id, c]))
@@ -151,10 +144,9 @@ describe('supabase/bank/*.sql', () => {
     expect([...onDisk.keys()].sort()).toEqual([...built.keys()].sort())
     for (const [name, sql] of built) expect(onDisk.get(name) === sql).toBe(true)
   })
-})
 
-describe('supabase/seed.sql', () => {
-  it('is up to date (run `npm run seed`)', () => {
-    expect(seedSql).toBe(buildSeedSql())
+  // Questions refer to chapters, and the CLI runs the files in name order.
+  it('runs subjects and chapters first', () => {
+    expect([...buildBankSql().keys()].sort()[0]).toMatch(/^00-subjects\./)
   })
 })

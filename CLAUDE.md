@@ -15,13 +15,13 @@ React + TypeScript + Vite, Tailwind + shadcn/ui (vendored in `src/components/ui/
 - `npm run e2e`: Playwright on the prototype build · `npm run e2e:live`: Playwright against the local Supabase stack with a fake Workers AI and Resend (run `npx supabase start -x edge-runtime` first; the specs start the functions themselves). Mobile viewport, traces off; details in TECH-PLAN §9.1
 - `npx supabase db start` / `npx supabase db reset --local`: local Postgres with the migrations (needs Docker) · `psql "postgresql://postgres:postgres@127.0.0.1:54322/postgres" -v ON_ERROR_STOP=1 -f supabase/tests/schema.sql`: schema checks
 - `npm run test:functions`: Deno type check + tests for `supabase/functions` · local functions: `npx supabase functions serve --env-file supabase/functions/.local/fn.env` (gitignored; for a fake AI set `CLOUDFLARE_BASE_URL`)
-- `npm run seed`: regenerate `supabase/seed.sql` and `supabase/bank/*.sql` (all questions) from `src/data` and `supabase/seed/items.json` (a test fails when they are stale) · `node scripts/bank.mjs [chapter] [first|all]`: check and print the question bank (TECH-PLAN "Question bank")
+- `npm run seed`: regenerate `supabase/bank/*.sql` (subjects, chapters, all questions) from `src/data` and `supabase/seed/items.json` (a test fails when they are stale) · `node scripts/bank.mjs [chapter] [first|all]`: check and print the question bank (TECH-PLAN "Question bank")
 - Remote migrations: the `Database` GitHub Actions workflow runs `supabase db push` (secrets `SUPABASE_ACCESS_TOKEN`, `SUPABASE_DB_PASSWORD`, `SUPABASE_PROJECT_REF`) · types: `npx supabase gen types typescript --local > src/types/database.ts`
 
 ## Layout
 - `docs/`: PRD.md (what), TECH-PLAN.md (how), TASKS.md (order), DESIGN.md (look), BAB.md (chapter list), LANGKAH-PEMILIK.md (owner's click-by-click steps, in order), OPERASIONAL.md (errors, AI usage, backups)
 - `src/routes/` pages · `src/components/player/` the shared ItemPlayer · `src/lib/check/` answer checker
-- `supabase/migrations/`, `supabase/seed.sql`, `supabase/functions/` (`_shared/` for AI, limits, auth, prompts)
+- `supabase/migrations/`, `supabase/bank/`, `supabase/functions/` (`_shared/` for AI, limits, auth, prompts)
 - `tests/e2e/`, `tests/fixtures/`
 
 ## Rules

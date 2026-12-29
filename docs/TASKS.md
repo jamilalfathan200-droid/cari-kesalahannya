@@ -826,6 +826,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
   2. Append 42 chapters (267 to 309) and the elective Matematika Tingkat Lanjut (12 of them, grades 11-12).
   3. Write at least 20 questions for each new chapter in `src/data/bank/`.
   4. Beranda, grades 11-12: link to Pengaturan for choosing electives.
+  5. Deliver subjects and chapters through a hashed file too (`supabase/bank/00-subjects.<hash>.sql`), because the CLI runs a seed path only once; `supabase/seed.sql` is gone.
 - Done when: `node scripts/bank.mjs` reports 0 problems and no chapter under 20; grade 10 does not see the new elective, grades 11-12 see it once chosen.
 - How to check (for the user): masuk sebagai kelas 12, tekan "Ubah mapel pilihan" di Beranda, centang Matematika Tingkat Lanjut, simpan. Kartunya muncul di Beranda dengan 5 bab. Matematika kelas 12 sekarang 6 bab.
 - Notes: no teacher has reviewed the new questions. Still outside the app: Sejarah, Pendidikan Pancasila, Agama, Antropologi, Koding dan KA, Bahasa Indonesia/Inggris Tingkat Lanjut.
