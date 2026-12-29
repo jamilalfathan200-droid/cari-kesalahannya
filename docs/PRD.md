@@ -91,7 +91,9 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | F-10 | Pengaman | Batas bulanan AI, tombol lapor kesalahan AI, foto terhapus otomatis setelah 7 hari, "Hapus semua dataku", halaman aturan pakai dan privasi, email orang tua | MVP |
 | F-20 | Bimbingan langkah demi langkah | Foto soal saja → AI memberi tugas per langkah, rumus bisa dibuka per langkah atau di awal, siswa mengerjakan sendiri sampai selesai | MVP |
 | F-19 | Efek suara, animasi & hiasan | Animasi pembuka dari logo, geser halaman yang halus, tombol yang bereaksi saat ditekan. Suara lembut di setiap tombol, dan suara khusus untuk jawaban benar/salah dan bab selesai; bisa dimatikan di Pengaturan. Hiasan coretan tangan yang tidak menutupi teks | MVP |
-| F-11 | Rangkuman & soal dari link YouTube atau foto halaman buku | - | v2 |
+| F-11 | Rangkum halaman buku | Foto satu halaman materi → AI menulis inti materi, rumus, dan kuis 3-5 soal dari halaman itu. Untuk sementara hanya admin (menunggu jawaban Cloudflare, T-34) | MVP |
+| F-22 | Tanya tutor AI | Siswa bertanya tentang satu bab; AI menjelaskan dan memberi langkah awal, bukan jawaban akhir. Untuk sementara hanya admin (menunggu jawaban Cloudflare, T-34) | MVP |
+| F-23 | Rangkuman & soal dari link YouTube | - | v2 |
 | F-12 | Ulangan Pintar | Soal bank yang pernah salah muncul lagi setelah 1, 3, 7, dan 14 hari, paling banyak 10 sekali duduk | MVP |
 | F-14 | Target harian & lencana "Detektif" | Target 5 soal per hari, hitungan hari beruntun, 8 lencana di Profil. Tanpa poin, level, atau papan peringkat | MVP |
 | F-15 | Simulasi Ujian | Pilih mapel, bab, dan 10/20/30 soal; ada batas waktu, nilai, bab yang masih lemah, dan pembahasan | MVP |
@@ -230,6 +232,19 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Kartu berasal dari rumus di rangkuman dan soal bank yang sudah disetujui. Siswa mencoba mengingat dulu, baru menekan "Lihat jawaban".
 - Kartu yang "Belum hafal" muncul lagi di akhir. Hasil kartu tidak disimpan.
 
+**F-11 Rangkum halaman buku**
+- Akun admin memotret satu halaman materi dan mendapat inti materi, rumus kalau ada, dan kuis. Hasilnya ditandai "Dibuat oleh AI" dan ada tombol lapor.
+- Foto yang bukan halaman materi, atau hanya berisi soal PR, ditolak dengan arahan ke Foto PR.
+- Kuis memberi dua kesempatan, baru menampilkan jawaban dan alasannya.
+- Foto dan hasilnya tidak disimpan.
+
+**F-22 Tanya tutor AI**
+- Dari halaman Rangkuman, akun admin bertanya tentang bab itu dan mendapat penjelasan beserta pertanyaan pancingan.
+- Balasan yang memuat jawaban akhir soal dibuang oleh server sebelum sampai ke layar, kecuali siswa sudah menulis jawaban itu sendiri.
+- Percakapan tidak disimpan. Kalau dilaporkan, pertanyaan dan jawaban AI yang dilaporkan ikut terkirim, dan siswa diberi tahu.
+
+Untuk F-11 dan F-22: akun siswa tidak melihat tombolnya, dan server menolak permintaan dari akun siswa sampai fitur ini dibuka.
+
 ## 7. Halaman/layar
 
 | Halaman | Isi utama |
@@ -238,6 +253,8 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | Data awal | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), email orang tua, centang izin |
 | Beranda | Sapaan, target hari ini dan Ulangan Pintar, kotak mapel berwarna, tombol "Foto PR-ku" dan "Simulasi Ujian", kartu "Kesalahan yang sering kamu lewatkan" |
 | Rangkuman | Tab "Rangkuman" dan "Kartu hafalan" untuk satu bab, tombol ke latihan bab itu |
+| Rangkum halaman buku | Pilih mapel, foto satu halaman, lalu inti materi, rumus, dan kuis |
+| Tanya tutor | Percakapan tentang satu bab, contoh pertanyaan, kolom tulis, tombol lapor |
 | Ulangan Pintar | Soal yang jatuh tempo hari ini, tampil seperti Latihan |
 | Simulasi Ujian | Pilihan mapel, bab, jumlah soal; lalu soal dengan sisa waktu; lalu hasil dan pembahasan |
 | Mapel | Daftar bab untuk kelas siswa, dengan progres dan tautan "Baca rangkuman". Untuk IPA/IPS SMP, bab diberi label disiplin |
@@ -265,11 +282,11 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - **Sesi foto**: jenis (periksa/bimbing), foto (dihapus setelah 7 hari), hasil bacaan, hasil AI (termasuk rencana langkah untuk bimbingan), tingkat petunjuk, langkah yang sudah dikerjakan.
 - **Set batu loncatan**: anak tangga dari AI dan posisi siswa sekarang.
 - **Pemakaian AI**: siapa, fungsi apa, kapan. Dipakai untuk batas bulanan.
-- **Laporan AI**: dari siapa, tentang apa, catatan.
+- **Laporan AI**: dari siapa, tentang apa, catatan, dan tulisan AI yang dilaporkan (hanya untuk F-11 dan F-22).
 
 ## 9. Di luar cakupan versi pertama
 
-- Rangkuman dan soal dari video atau foto halaman buku (v2).
+- Rangkuman dan soal dari video (v2).
 - Mode kelas guru (v2). Poin, level, dan papan peringkat umum tidak akan dibuat.
 - Pembayaran atau langganan.
 - Aplikasi Android/iOS dan mode offline.

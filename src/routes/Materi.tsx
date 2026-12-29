@@ -1,8 +1,13 @@
-import { MagnifyingGlassIcon, WarningIcon } from '@phosphor-icons/react'
+import {
+  ChatCircleTextIcon,
+  MagnifyingGlassIcon,
+  WarningIcon,
+} from '@phosphor-icons/react'
 import { useMemo } from 'react'
 import { Link, useParams } from 'react-router'
 import { DetailLayout } from '@/components/layout/DetailLayout'
 import { CardDeck } from '@/components/materi/CardDeck'
+import { Formulas, KeyPoints } from '@/components/materi/Notes'
 import { NextButton } from '@/components/patterns/NextButton'
 import {
   EmptyState,
@@ -17,6 +22,7 @@ import { loadSummary, type Summary } from '@/data/materi'
 import { subjects } from '@/data/subjects'
 import { cardsFor } from '@/lib/cards'
 import { useChapterItems, useQuery } from '@/lib/queries'
+import { useStudyAi } from '@/lib/session'
 import type { Chapter } from '@/types/domain'
 
 /** PRD F-21: read the core of a chapter, then test your memory with cards. */
@@ -90,7 +96,7 @@ function ChapterSummary({ chapter }: { chapter: Chapter }) {
           <TabsTrigger value="kartu">Kartu hafalan</TabsTrigger>
         </TabsList>
         <TabsContent value="rangkuman">
-          <Reading summary={text} />
+          <Reading summary={text} chapter={chapter} />
         </TabsContent>
         <TabsContent value="kartu" className="pt-2">
           {items.state === 'loading' ? (
@@ -106,41 +112,12 @@ function ChapterSummary({ chapter }: { chapter: Chapter }) {
   )
 }
 
-function Reading({ summary }: { summary: Summary }) {
+function Reading({ summary, chapter }: { summary: Summary; chapter: Chapter }) {
+  const mayAsk = useStudyAi()
   return (
     <div className="flex flex-col gap-7 pt-2 break-words">
-      <section aria-labelledby="inti">
-        <h2 id="inti" className="text-lg font-semibold">
-          Inti materi
-        </h2>
-        <ul className="marker:text-primary mt-2 flex list-disc flex-col gap-2 pl-5">
-          {summary.points.map((p) => (
-            <li key={p}>
-              <MathText text={p} />
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      {summary.formulas.length > 0 && (
-        <section aria-labelledby="rumus">
-          <h2 id="rumus" className="text-lg font-semibold">
-            Yang perlu diingat
-          </h2>
-          <dl className="mt-3 flex flex-col gap-2.5">
-            {summary.formulas.map((f) => (
-              <div key={f.name} className="bg-muted rounded-2xl px-4 py-3">
-                <dt className="text-muted-foreground text-sm">
-                  <MathText text={f.name} />
-                </dt>
-                <dd className="mt-1 overflow-x-auto py-0.5 text-lg font-semibold">
-                  <MathText text={f.text} />
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      )}
+      <KeyPoints points={summary.points} />
+      <Formulas formulas={summary.formulas} />
 
       <section aria-labelledby="contoh">
         <h2 id="contoh" className="text-lg font-semibold">
@@ -179,6 +156,15 @@ function Reading({ summary }: { summary: Summary }) {
           </p>
         </div>
       </section>
+
+      {mayAsk && (
+        <Button asChild variant="outline">
+          <Link to={`/tanya/${chapter.id}`}>
+            <ChatCircleTextIcon aria-hidden="true" />
+            Tanya tutor AI
+          </Link>
+        </Button>
+      )}
 
       <p className="text-muted-foreground text-sm">
         Rangkuman ini dibuat dengan bantuan AI dan belum diperiksa guru. Kalau

@@ -104,6 +104,13 @@ export function ReportButton({
               rows={3}
               className="border-input bg-card placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring mt-2 w-full rounded-[14px] border px-4 py-3 text-base outline-none focus-visible:ring-[3px]"
             />
+            {target?.excerpt && (
+              <p className="text-muted-foreground mt-1 text-sm">
+                {target.table === 'chapters'
+                  ? 'Pertanyaanmu dan jawaban AI ini ikut terkirim ke tim carikes.'
+                  : 'Rangkuman dan kuis ini ikut terkirim ke tim carikes.'}
+              </p>
+            )}
             {!sends && (
               <p className="text-muted-foreground mt-1 text-sm">
                 Prototipe: laporan belum benar-benar dikirim.

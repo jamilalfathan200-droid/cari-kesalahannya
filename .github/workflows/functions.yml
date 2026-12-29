@@ -12,6 +12,7 @@ on:
       - 'supabase/functions/**'
       - 'supabase/config.jsonc'
       - 'src/lib/check/**'
+      - 'src/lib/features.ts'
       - 'src/lib/schemas/item.ts'
       - 'src/types/domain.ts'
   workflow_dispatch:

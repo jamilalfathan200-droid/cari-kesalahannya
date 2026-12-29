@@ -539,6 +539,8 @@ const reportWhat: Record<string, string> = {
   items: 'Soal di bank soal',
   photo_sessions: 'Petunjuk AI di foto PR',
   stepping_stone_sets: 'Soal batu loncatan',
+  subjects: 'Rangkuman halaman buku',
+  chapters: 'Jawaban tutor AI',
 }
 
 /** What students flagged with "Laporkan" (ai_reports), newest first. */
@@ -568,9 +570,18 @@ export function useReports(): Loaded<AiReport[]> {
     return data.map((r): AiReport => ({
       id: r.id,
       what: reportWhat[r.ref_table] ?? r.ref_table,
-      subject_id: subjectOf.get(r.ref_id) ?? '',
+      subject_id:
+        r.ref_table === 'subjects'
+          ? readable(r.ref_id)
+          : r.ref_table === 'chapters'
+            ? (chapters.find((c) => c.id === readable(r.ref_id))?.subject_id ??
+              '')
+            : (subjectOf.get(r.ref_id) ?? ''),
       note: r.note,
-      fromPhoto: r.ref_table !== 'items',
+      fromPhoto: ['photo_sessions', 'stepping_stone_sets'].includes(
+        r.ref_table,
+      ),
+      excerpt: r.excerpt,
       created_at: r.created_at,
     }))
   })

@@ -1,4 +1,4 @@
-import { ChatCircleTextIcon } from '@phosphor-icons/react'
+import { CaretDownIcon, ChatCircleTextIcon } from '@phosphor-icons/react'
 import { SubjectIcon } from '@/components/patterns/SubjectIcon'
 import {
   EmptyState,
@@ -72,6 +72,20 @@ function Report({ report: r }: { report: AiReport }) {
             <p className="text-muted-foreground mt-2 text-sm">
               Tanpa catatan dari siswa.
             </p>
+          )}
+          {r.excerpt && (
+            <details className="group mt-1">
+              <summary className="focus-visible:ring-ring flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 rounded-md font-medium outline-none focus-visible:ring-[3px] [&::-webkit-details-marker]:hidden">
+                Lihat tulisan AI
+                <CaretDownIcon
+                  aria-hidden="true"
+                  className="text-muted-foreground size-5 shrink-0 transition-transform group-open:rotate-180"
+                />
+              </summary>
+              <p className="bg-muted rounded-[14px] px-4 py-3 text-sm break-words whitespace-pre-line">
+                {r.excerpt}
+              </p>
+            </details>
           )}
           {r.fromPhoto && (
             <p className="text-muted-foreground mt-2 text-sm">

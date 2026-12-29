@@ -1,4 +1,5 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
+import { mayUseStudyAi } from '../../../src/lib/features.ts'
 import { HttpError } from './cors.ts'
 
 // Service role: bypasses RLS, so every query in the functions filters by the caller's id.
@@ -61,4 +62,11 @@ export async function requireUser(
     throw new HttpError(403, 'no_profile', 'Lengkapi profilmu dulu, ya.')
   }
   return profile as Caller
+}
+
+/** The new study tools are not open to students yet (src/lib/features.ts). */
+export function requireStudyAi(user: Caller) {
+  if (!mayUseStudyAi(user.role)) {
+    throw new HttpError(403, 'not_open', 'Fitur ini belum dibuka.')
+  }
 }

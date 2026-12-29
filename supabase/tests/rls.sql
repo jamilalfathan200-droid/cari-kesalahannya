@@ -96,6 +96,8 @@ select pg_temp.expect((select current_step from public.stepping_stone_sets) = 1,
 select pg_temp.denied($$update public.stepping_stone_sets set steps = '[{}, {}, {}]' where id = '00000000-0000-0000-0000-0000000000f3'$$, 'student cannot rewrite the steps');
 select pg_temp.denied($$insert into public.ai_reports (user_id, ref_table, ref_id) values ('00000000-0000-0000-0000-0000000000b2', 'items', gen_random_uuid())$$, 'student cannot report as someone else');
 insert into public.ai_reports (user_id, ref_table, ref_id, note) values ('00000000-0000-0000-0000-0000000000a1', 'items', '00000000-0000-0000-0000-0000000000e1', 'salah');
+insert into public.ai_reports (user_id, ref_table, ref_id, excerpt) values ('00000000-0000-0000-0000-0000000000a1', 'chapters', '00000000-0000-0000-0000-0000000000c1', 'Tulisan AI');
+select pg_temp.expect((select count(excerpt) from public.ai_reports) = 0, 'student cannot read reported AI text back');
 select pg_temp.denied($$insert into public.ai_usage (function_name) values ('read-photo')$$, 'student cannot write ai_usage');
 select pg_temp.denied($$insert into public.profiles (id, nickname, level, grade, parent_email, consent_at, role)
   values ('00000000-0000-0000-0000-0000000000a1', 'X', 'SMP', 8, 'x@example.com', now(), 'admin')$$, 'nobody signs up as admin');
@@ -130,7 +132,7 @@ select pg_temp.denied($$select image_path from public.photo_sessions$$, 'student
 -- Admin.
 select pg_temp.as_user('00000000-0000-0000-0000-0000000000ad');
 select pg_temp.expect((select count(*) from public.items) = 2, 'admin reads drafts');
-select pg_temp.expect((select count(*) from public.ai_reports) = 2, 'admin reads reports');
+select pg_temp.expect((select count(*) from public.ai_reports) = 3, 'admin reads reports');
 select pg_temp.expect((select count(*) from public.attempts) = 0, 'admin does not read student attempts');
 select pg_temp.expect((select count(*) from storage.objects) = 0, 'admin cannot view photos');
 update public.items set status = 'approved', reviewed_by = auth.uid(), reviewed_at = now() where id = '00000000-0000-0000-0000-0000000000e2';

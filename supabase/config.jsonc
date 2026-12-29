@@ -514,5 +514,7 @@
     "cleanup-photos": { "verify_jwt": false },
     "stepping-stones": { "verify_jwt": false },
     "guide-step": { "verify_jwt": false },
+    "read-page": { "verify_jwt": false },
+    "ask-tutor": { "verify_jwt": false },
   },
 }

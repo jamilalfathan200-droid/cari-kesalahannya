@@ -49,7 +49,9 @@ test('Rangkuman, kartu hafalan, simulasi ujian, ulangan, lencana', async ({
 
   // Summary with formulas, then the cards
   await page.goto(BASE + '/mapel/matematika')
-  await page.getByRole('link', { name: /^Baca rangkuman: Persamaan Garis/ }).click()
+  await page
+    .getByRole('link', { name: /^Baca rangkuman: Persamaan Garis/ })
+    .click()
   await page.getByRole('heading', { name: 'Inti materi' }).waitFor()
   await expect(page.locator('.katex-error')).toHaveCount(0)
   await audit(page, 'Rangkuman')
@@ -62,7 +64,9 @@ test('Rangkuman, kartu hafalan, simulasi ujian, ulangan, lencana', async ({
   await audit(page, 'Kartu hafalan')
   await shot('kartu', false)
   const total = Number(
-    (await page.getByRole('heading', { name: /0 dari \d+ kartu/ }).innerText()).split(' ')[2],
+    (
+      await page.getByRole('heading', { name: /0 dari \d+ kartu/ }).innerText()
+    ).split(' ')[2],
   )
   // "Belum hafal" brings the card back, so one extra round in total.
   await page.getByRole('button', { name: 'Lihat jawaban' }).click()

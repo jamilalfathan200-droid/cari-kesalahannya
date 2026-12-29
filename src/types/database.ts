@@ -37,6 +37,7 @@ export type Database = {
       ai_reports: {
         Row: {
           created_at: string
+          excerpt: string | null
           id: string
           note: string | null
           ref_id: string
@@ -46,6 +47,7 @@ export type Database = {
         ComputedFields: never
         Insert: {
           created_at?: string
+          excerpt?: string | null
           id?: string
           note?: string | null
           ref_id: string
@@ -54,6 +56,7 @@ export type Database = {
         }
         Update: {
           created_at?: string
+          excerpt?: string | null
           id?: string
           note?: string | null
           ref_id?: string

@@ -1,4 +1,3 @@
-import { encodeBase64 } from '@std/encoding/base64'
 import { callAi, type Part } from '../_shared/ai.ts'
 import { requireUser, serviceClient, type Caller } from '../_shared/auth.ts'
 import { badRequest, handler, HttpError } from '../_shared/cors.ts'
@@ -8,6 +7,7 @@ import {
   checkAiAllowed,
   usageStore,
 } from '../_shared/limits.ts'
+import { jpegBytes, toPart } from '../_shared/photo.ts'
 import {
   readPhotoPrompt,
   readPhotoReply,
@@ -71,20 +71,6 @@ Deno.serve(
 )
 
 type Db = ReturnType<typeof serviceClient>
-
-const MAX_BYTES = 2 * 1024 * 1024 // as the homework-photos bucket
-
-async function jpegBytes(file: File) {
-  if (file.size > MAX_BYTES) throw badRequest()
-  const bytes = new Uint8Array(await file.arrayBuffer())
-  if (bytes[0] !== 0xff || bytes[1] !== 0xd8) throw badRequest()
-  return bytes
-}
-
-const toPart = (bytes: Uint8Array): Part => ({
-  type: 'image_url',
-  image_url: { url: `data:image/jpeg;base64,${encodeBase64(bytes)}` },
-})
 
 async function storePhoto(db: Db, path: string, bytes: Uint8Array) {
   const { error } = await db.storage

@@ -856,6 +856,32 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): buka satu mapel, tekan "Baca rangkuman" di bawah nama bab, lalu tab "Kartu hafalan".
 - Notes: a script compared both sides of every numeric equation in the examples (127, all equal). The wording still needs a teacher's eye.
 
+### T-66 Rangkum halaman buku
+- [x] status
+- Phase: 4 Integration · Depends on: T-65 · Feature: F-11
+- Goal: a photo of a textbook page becomes key points and a short quiz.
+- Do: `read-page` function; `/halaman`; `PhotoField` shared with Foto PR; report with the AI's text (`ai_reports.excerpt`); admin only through `STUDY_AI_OPEN`.
+- Done when: an admin gets a summary and a quiz, a student account is refused by the server, and nothing but the usage row is stored.
+- How to check (for the user): masuk dengan akun admin, buka Foto PR, tekan "Rangkum halaman buku", foto satu halaman materi.
+- Notes: checked with a stand-in AI only. How well the real model reads a book page still has to be tried on the live app.
+
+### T-67 Tanya tutor AI
+- [x] status
+- Phase: 4 Integration · Depends on: T-65 · Feature: F-22
+- Goal: ask about a chapter and get an explanation, not the answer.
+- Do: `ask-tutor` function with the answer check; `/tanya/:chapterId`; link on the summary page; admin only through `STUDY_AI_OPEN`.
+- Done when: a reply holding the answer never reaches the browser, a student account is refused by the server, and the talk is not stored.
+- How to check (for the user): masuk dengan akun admin, buka rangkuman satu bab, tekan "Tanya tutor AI", lalu minta jawaban satu soal.
+- Notes: checked with a stand-in AI only, as T-66.
+
+### T-68 Buka T-66 dan T-67 untuk siswa
+- [ ] status
+- Phase: 6 Deploy · Depends on: T-34 (Cloudflare's answer), T-66, T-67 · Feature: F-11, F-22 · **Owner: user** decides
+- Goal: students can use both tools.
+- Do: 1) add both uses to `/privasi` and let the owner approve the text; 2) tell parents, as `/privasi` promises; 3) set `STUDY_AI_OPEN` to true and update the two specs in `tests/e2e/*/study-ai.spec.ts`.
+- Done when: a student account sees both buttons and gets replies.
+- How to check (for the user): buka Foto PR dengan akun siswa; tombol "Rangkum halaman buku" terlihat.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

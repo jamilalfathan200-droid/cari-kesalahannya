@@ -232,7 +232,7 @@ RLS: select own; update own `current_step`, `completed` only (trigger guards oth
 RLS: none for students (service role only).
 
 ### ai_reports
-`id, user_id, ref_table text, ref_id uuid, note text (max 500), created_at`.
+`id, user_id, ref_table text, ref_id uuid, note text (max 500), excerpt text (max 2000), created_at`. `ref_table`: `items`, `photo_sessions`, `stepping_stone_sets`, and since T-66/T-67 `subjects` (book page) and `chapters` (tutor); only those two fill `excerpt`, because nothing else keeps what the AI wrote.
 RLS: insert own; admin select all.
 
 ### Storage
@@ -255,6 +255,8 @@ Bucket `homework-photos`, private. Path `{user_id}/{photo_session_id}.jpg`. Poli
 | `/mapel/:slug` | student | Chapters (`slug` may be `ipa` / `ips` for SMP groups) |
 | `/latihan/:chapterId` | student | Bank practice, easy to hard (difficulty asc, then created_at), unanswered first |
 | `/materi/:chapterId` | student | Chapter summary and flashcards |
+| `/halaman` | student (admin only for now) | Photo of a book page: key points, formulas, quiz (F-11) |
+| `/tanya/:chapterId` | student (admin only for now) | Tutor for one chapter (F-22) |
 | `/ulangan` | student | Bank items due for review today, max 10 |
 | `/ujian` | student | Mock exam: setup, run, result (one route; state in `sessionStorage`) |
 | `/latih/:mistakeTypeId` | student | 5 approved items of that mistake type for the student's level |
@@ -297,6 +299,8 @@ Limits (T-48): students have no daily, per-photo or per-session limits. `draft-i
 | `read-photo` (T-37/38) | Form data `photo` (JPEG, max 2 MB), `session_id` (new uuid), `subject_id`, `mode` (T-42); or the older `{ subject_id, image_path, mode? }`; or `{ session_id, reread: true }` | same | `mode` `'guide'` reads only the question. A re-read needs status `confirming` and the photo; counted in `revealed.rereads` and as `read-photo-retry` (monthly cap only); sends the previous reading as "may be wrong" and thinks longer (effort `careful`). The first read uses the fast model; gaps (`unreadable_parts`, no question, not schoolwork) get a second look by the stronger one, counted as `read-photo-retry` |
 | `guide-step` (T-38) | `{ session_id, action: 'prepare', question }` · `{ session_id, action: 'start', question, overview: boolean }` · `{ session_id, action: 'formula' \| 'overview' \| 'clue' \| 'show' }` · `{ session_id, action: 'split' \| 'coach' }` (T-50) · `{ session_id, action: 'prepare-split' }` (T-53) · `{ session_id, action: 'rest' }` (T-54) · `{ session_id, action: 'answer', answer }` | `{ ok, status, revealed }`; `prepare`: `{ ok }`; `coach`: `{ ok, coach }` | `prepare` (T-42) plans in advance while `confirming` and stores the plan with its question in `ai_result` (service-only); a slower plan for an older question never replaces a newer one. `start` reuses the plan when the question matches. `start` claims `confirming` → `tutoring` (double tap pays once) and calls the AI once (`guide-plan`). `answer`: local check (`fixIsCorrect`) first, then two different whole numbers are simply wrong (`surelyWrong`), else AI (`judge.ts`: fast model, an unsure "no" is judged again by the stronger one); the reply carries `status` and `revealed`, so the page needs no second request; 20 checks per session (`check_step_count`). `clue` (no AI call, stored in the plan) and `show` from the first wrong try; on the last step `show` needs the formula open and `tries >= 3` |
 | `check-work` | `{ session_id, confirmed_segments[], question, prepare? }` | The new state: `{ status, confirmed_segments, hint_level, needs_review, revealed }`; `prepare`: `{ ok }` | `prepare: true` (T-48) checks the reading while the student still compares it with the photo and keeps the reply in `ai_result` with a hash of the text (`for`); confirming the same text uses it at once. Claims the session (`confirming` → `tutoring`) so a double tap pays once. Stores the full AI result in `ai_result` (not readable by students: column grants); `revealed` holds only hint_1. Inserts the `attempts` row (`source='photo'`, `found_mistake = fix_correct = all_correct`) |
+| `read-page` (T-66) | Form data `photo` (JPEG, max 2 MB), `subject_id` | `{ title, points[], formulas[], quiz[] }` | Stores nothing but the `ai_usage` row. 422 `not_a_page`; 403 `not_open` for students while `STUDY_AI_OPEN` is false |
+| `ask-tutor` (T-67) | `{ chapter_id, talk: [{ from: 'student' \| 'tutor', text }] }` (last 7 lines used, the last one from the student) | `{ reply, ask }` | Stores nothing but the `ai_usage` row. The model also writes the exercise's `answer`; a reply that holds it is refused (`leaks`) and asked again once; `answer` never leaves the server. 403 `not_open` as above |
 | `next-hint` | `{ session_id }` | `{ hint_level, revealed }` | No AI call; reads stored `hint_2`/`hint_3` |
 | `check-step` | `{ session_id, answer }` | `{ is_correct, status, revealed }` | Local check first (`localVerdict`), AI only when it cannot decide. A wrong fix gets only "Belum tepat."; `final_answer` only when correct (then the attempt gets `fix_correct = true`). |
 | `stepping-stones` | `{ source: 'photo'\|'bank', session_id?, item_id?, attempt_id? }` | `{ set_id }` | Verifies math steps with mathjs, regenerates once if wrong, drops steps still wrong |
@@ -361,6 +365,9 @@ System:
 Siswa {jenjang} kelas {kelas} belum paham soal {mapel} ini: {soal}. Kesalahannya: {mistake_label} - {why_wrong}. Buat 2 sampai 4 soal yang jauh lebih mudah, seperti anak tangga menuju soal asli. Anak tangga pertama untuk orang awam: pakai contoh sehari-hari (uang jajan, makanan, perjalanan ke sekolah) dan hindari istilah sulit. Untuk siswa SMA, anak tangga boleh turun ke materi dasar SMP. Setiap anak tangga hanya melatih SATU ide dan sedikit lebih dekat ke soal asli. Anak tangga terakhir sangat mirip soal asli dengan angka atau kalimat berbeda. Pilih item_type yang cocok.
 ```
 Schema (T-29; the first draft had no `correct_segment`, which the fix step needs, so it now matches the draft-items shape): `{ steps: [{ idea, item_type, check_method, question, segments, wrong_index, correct_segment, wrong_options: [string, string], accepted_answers, correct_order, final_answer, mistake_type, hint, explanation }] }`, 2-4 steps, no `order_error`. `src/lib/steppingStones.ts` (shared with the function, unit-tested) turns each step into a `Stone` (`PlayableItem` + `idea`, `hint_2 = hint_1`) through `validateItem`, then for `math` steps asks mathjs: the final answer parses, solves a one-letter equation in the question when there is one (`solvesEquation`), the planted line really differs from the fix, and no wrong option equals the fix. Any dropped step triggers one regeneration (counted as `stepping-stones-retry`, monthly cap only); the better reply is kept; fewer than 2 good steps → 422 `no_steps` and the page sends the student back to the explanation.
+
+### read-page, ask-tutor (T-66, T-67)
+`readPagePrompt` and `askTutorPrompt` in `_shared/prompts.ts`; checks in `_shared/study.ts`. The tutor prompt sends personal trouble to a parent, school counselor or trusted adult.
 
 ### draft-items
 System:
@@ -434,6 +441,12 @@ cari-kesalahannya/
 - Exam (`src/lib/exam.ts`): items spread evenly over the chosen chapters, 90 s each, kept in `sessionStorage` as ids and answers, so a reload keeps the exam and the end time. Answered items are saved as normal `bank` attempts once per exam. Like all bank practice, answers are checked in the browser, so a determined student can read them in the network tab; the exam is a self-test, not a graded one.
 - Summaries: `src/data/materi/<subject>-<level>.txt`, one block per chapter; the format is described in `index.ts`. Each file is its own chunk, loaded when a student opens a summary. `materi.test.ts` checks that every chapter has one, that it is complete, and that all TeX renders. Written with AI, not reviewed by a teacher.
 - Flashcards (`src/lib/cards.ts`): the summary's formulas, then the approved items of the chapter with the corrected words left out. Calculations, items with a text, and spelling or grammar items are skipped. At most 20 cards, no saved state.
+
+### Book page and tutor (T-66, T-67)
+
+- Gate: `STUDY_AI_OPEN` in `src/lib/features.ts`, read by the pages (`useStudyAi`) and by the Edge Functions (`requireStudyAi`), so one line opens both. Before opening: Cloudflare's answer on users under 18 (T-34), the new uses described on `/privasi`, and notice to parents.
+- The quiz is made for one photo and lives in the page only, so its answers do reach the browser; it is a self-test, not homework.
+- The answer check catches the answer as the model wrote it, not the same answer in other words; the prompt forbids that. When the model leaves `answer` empty for an exercise, nothing is checked.
 
 ### Backup and settings check (T-33)
 

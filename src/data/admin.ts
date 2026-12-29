@@ -140,6 +140,8 @@ export type AiReport = {
   note: string | null
   /** Photo reports: the photo itself stays out of reach (TECH-PLAN §3 Storage). */
   fromPhoto: boolean
+  /** The reported AI text, when it is not stored anywhere else (T-66, T-67). */
+  excerpt?: string | null
   created_at: string
 }
 

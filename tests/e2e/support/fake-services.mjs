@@ -2,7 +2,8 @@
 // specs. The Edge Functions reach it through CLOUDFLARE_BASE_URL and
 // RESEND_BASE_URL (tests/e2e/functions.env). Replies are picked by the start of
 // the system prompt. Test controls: POST /mode {mode: 'school'|'cat'} for
-// read-photo, POST /stones {mode: 'good'|'onebad'|'bad'}, POST /email-fail
+// read-photo
+// and read-page, POST /stones {mode: 'good'|'onebad'|'bad'}, POST /email-fail
 // {fail}, POST /split {leaks}, GET /emails, GET /calls.
 import http from 'node:http'
 let mode = 'school'
@@ -178,6 +179,51 @@ http
             },
           ],
           final_answer: 'x = 2',
+        })
+      }
+      if (system.startsWith('Kamu merangkum satu halaman')) {
+        return reply(
+          res,
+          mode === 'school'
+            ? {
+                is_book_page: true,
+                title: 'HALAMAN-1: Fotosintesis',
+                points: ['INTI-1: tumbuhan membuat glukosa dari air dan CO2.'],
+                formulas: [{ name: 'Bahan', text: 'H2O + CO2' }],
+                quiz: [
+                  {
+                    question: 'KUIS-1: di mana fotosintesis terjadi?',
+                    correct: 'Kloroplas',
+                    wrong: ['Mitokondria', 'Inti sel'],
+                    explanation: 'ALASAN-K: klorofil ada di kloroplas.',
+                  },
+                  {
+                    question: 'KUIS-RUSAK: pilihannya kembar.',
+                    correct: 'Ya',
+                    wrong: ['ya', 'Tidak'],
+                    explanation: '',
+                  },
+                ],
+              }
+            : {
+                is_book_page: false,
+                title: '',
+                points: [],
+                formulas: [],
+                quiz: [],
+              },
+        )
+      }
+      if (system.startsWith('Kamu menemani siswa')) {
+        // The first reply gives the answer away: the server must ask again.
+        const slip = !calls.some((c) => c.tutored)
+        calls.at(-1).tutored = true
+        return reply(res, {
+          answer: 'x = 4',
+          reply: slip
+            ? 'BOCOR: hasilnya x = 4.'
+            : 'TUTOR-1: pindahkan 5 ke ruas kanan dulu.',
+          ask: 'Tandanya berubah jadi apa?',
         })
       }
       if (system.startsWith('Kamu tutor')) {

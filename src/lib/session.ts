@@ -1,3 +1,4 @@
+import { mayUseStudyAi } from './features'
 import { useSyncExternalStore } from 'react'
 import type { Tables } from '@/types/database'
 import type { Level, Profile } from '@/types/domain'
@@ -288,4 +289,9 @@ export async function deleteMyData() {
   if (error) throw error
   forgetLocalData()
   await db.auth.signOut({ scope: 'local' })
+}
+
+/** Whether this account may open "Rangkum halaman buku" and "Tanya tutor" (src/lib/features.ts). */
+export function useStudyAi(): boolean {
+  return mayUseStudyAi(useSession().admin ? 'admin' : 'student')
 }

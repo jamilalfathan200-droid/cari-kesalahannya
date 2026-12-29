@@ -323,11 +323,45 @@ export const nextHint = (id: string) =>
 export const checkStep = (id: string, answer: string) =>
   step(id, invoke('check-step', { session_id: id, answer }))
 
+// ---- Book page and tutor (T-66, T-67); nothing is stored ----
+
+export type BookPage = {
+  title: string
+  points: string[]
+  formulas: { name: string; text: string }[]
+  quiz: {
+    question: string
+    correct: string
+    wrong: string[]
+    explanation: string
+  }[]
+}
+
+/** Key points and a short quiz from a photo of a textbook page. */
+export function readPage(subjectSlug: string, photo: Blob) {
+  const form = new FormData()
+  form.set('subject_id', dbId(`sub-${subjectSlug}`))
+  form.set('photo', photo, 'halaman.jpg')
+  return invoke<BookPage>('read-page', form)
+}
+
+export type TalkLine = { from: 'student' | 'tutor'; text: string }
+
+/** The tutor's reply to the last line of the talk. */
+export const askTutor = (chapterId: string, talk: TalkLine[]) =>
+  invoke<{ reply: string; ask: string }>('ask-tutor', {
+    chapter_id: dbId(chapterId),
+    talk: talk.slice(-7),
+  })
+
 // ---- Reports and admin drafts ----
 
 export type ReportRef = {
-  table: 'items' | 'photo_sessions' | 'stepping_stone_sets'
+  table:
+    'items' | 'photo_sessions' | 'stepping_stone_sets' | 'subjects' | 'chapters'
   id: string
+  /** What the AI wrote, for features that do not store it. */
+  excerpt?: string
 }
 
 export async function reportAi(ref: ReportRef, note: string) {
@@ -337,6 +371,7 @@ export async function reportAi(ref: ReportRef, note: string) {
     ref_table: ref.table,
     ref_id: ref.id,
     note: note.trim() || null,
+    excerpt: ref.excerpt?.slice(0, 2000) ?? null,
   })
   if (error) throw error
   refresh('reports')
