@@ -1,0 +1,263 @@
+# ch-matematika-7-1
+- Bilangan bulat terdiri dari bilangan negatif, nol, dan bilangan positif. Pada garis bilangan, makin ke kanan makin besar.
+- Mengurangi bilangan sama dengan menambah lawannya. Lawan dari 3 adalah -3.
+- Perkalian atau pembagian dua bilangan bertanda sama hasilnya positif. Kalau tandanya berbeda, hasilnya negatif.
+- Urutan hitung: tanda kurung, pangkat, kali atau bagi dari kiri, lalu tambah atau kurang dari kiri.
+= Mengurangi bilangan negatif :: $a - (-b) = a + b$
+= Negatif kali negatif :: $(-a) \times (-b) = a \times b$
+= Negatif kali positif :: $(-a) \times b = -(a \times b)$
+? Hitung $-8 - (-3) \times 2$.
+> Kerjakan perkalian dulu: $(-3) \times 2 = -6$.
+> Soalnya menjadi $-8 - (-6) = -8 + 6$.
+> Hasilnya $-2$.
+! Tanda minus di depan kurung sering lupa diubah. $5 - (-2)$ hasilnya 7, bukan 3.
+# ch-matematika-7-2
+- Bilangan rasional bisa ditulis sebagai pecahan $\frac{a}{b}$ dengan a dan b bilangan bulat dan b bukan 0. Desimal berulang dan persen juga rasional.
+- Menjumlah atau mengurangi pecahan harus menyamakan penyebut dulu.
+- Mengalikan pecahan: pembilang kali pembilang, penyebut kali penyebut.
+- Membagi dengan pecahan sama dengan mengalikan dengan kebalikannya.
+= Penjumlahan pecahan :: $\frac{a}{b} + \frac{c}{d} = \frac{ad + bc}{bd}$
+= Perkalian pecahan :: $\frac{a}{b} \times \frac{c}{d} = \frac{ac}{bd}$
+= Pembagian pecahan :: $\frac{a}{b} : \frac{c}{d} = \frac{a}{b} \times \frac{d}{c}$
+? Hitung $\frac{1}{2} + \frac{1}{3}$.
+> KPK dari 2 dan 3 adalah 6.
+> Samakan penyebut: $\frac{3}{6} + \frac{2}{6}$.
+> Hasilnya $\frac{5}{6}$.
+! Penyebut tidak ikut dijumlahkan. $\frac{1}{2} + \frac{1}{3}$ bukan $\frac{2}{5}$.
+# ch-matematika-7-3
+- Rasio membandingkan dua besaran, misalnya 2 : 3. Satuannya harus sama sebelum dibandingkan.
+- Rasio boleh disederhanakan dengan membagi kedua angka dengan FPB-nya.
+- Perbandingan senilai: kalau satu besaran naik, yang lain ikut naik. Contohnya jumlah buku dan harga.
+- Perbandingan berbalik nilai: kalau satu naik, yang lain turun. Contohnya jumlah pekerja dan lama kerja.
+- Skala peta adalah jarak pada peta dibanding jarak sebenarnya.
+= Perbandingan senilai :: $\frac{a_1}{a_2} = \frac{b_1}{b_2}$
+= Perbandingan berbalik nilai :: $a_1 \times b_1 = a_2 \times b_2$
+= Jarak sebenarnya :: jarak pada peta × penyebut skala
+? Harga 3 buku Rp12.000. Berapa harga 5 buku?
+> Ini senilai: buku bertambah, harga bertambah.
+> Harga 1 buku $12.000 : 3 = 4.000$.
+> Harga 5 buku $5 \times 4.000 = 20.000$, yaitu Rp20.000.
+! Tentukan dulu jenisnya. Soal pekerja dan waktu berbalik nilai, jadi tidak boleh dihitung dengan cara senilai.
+# ch-matematika-7-4
+- Dalam $3x + 5$, x disebut variabel, 3 koefisien, dan 5 konstanta. Bagian yang dipisah tanda tambah atau kurang disebut suku.
+- Hanya suku sejenis yang boleh dijumlah atau dikurangi. Suku sejenis punya variabel dan pangkat yang sama.
+- Sifat distributif: bilangan di luar kurung dikalikan ke semua suku di dalam kurung.
+- Menghitung nilai bentuk aljabar berarti mengganti variabel dengan angka.
+= Distributif :: $a(b + c) = ab + ac$
+= Mengurangi kurung :: $a - (b + c) = a - b - c$
+? Sederhanakan $4x - (x - 6) + 2$.
+> Buka kurung, tandanya berubah: $4x - x + 6 + 2$.
+> Kumpulkan suku sejenis: $(4x - x) + (6 + 2)$.
+> Hasilnya $3x + 8$.
+! $3x + 5$ tidak bisa dijadikan $8x$, karena 3x dan 5 bukan suku sejenis.
+# ch-matematika-7-5
+- Dua bangun sebangun kalau sudut-sudut yang bersesuaian sama besar dan perbandingan sisi yang bersesuaian sama.
+- Bangun sebangun punya bentuk yang sama, tetapi ukurannya boleh berbeda.
+- Dua segitiga pasti sebangun kalau dua pasang sudutnya sama besar.
+- Kesebangunan dipakai untuk menghitung tinggi pohon atau gedung dari bayangannya.
+= Perbandingan sisi segitiga sebangun :: $\frac{AB}{PQ} = \frac{BC}{QR} = \frac{AC}{PR}$
+? Tongkat 2 m punya bayangan 3 m. Pada saat yang sama bayangan pohon 12 m. Berapa tinggi pohon?
+> Segitiganya sebangun: $\frac{2}{3} = \frac{t}{12}$.
+> $t = \frac{2 \times 12}{3}$.
+> Tinggi pohon $8$ m.
+! Pasangkan sisi yang bersesuaian. Tinggi dibanding tinggi, bayangan dibanding bayangan.
+# ch-matematika-7-6
+- Data kategori berupa nama atau kelompok, sedangkan data numerik berupa angka.
+- Diagram batang cocok untuk membandingkan jumlah, diagram garis untuk perubahan dari waktu ke waktu, dan diagram lingkaran untuk bagian dari keseluruhan.
+- Satu lingkaran penuh berarti 360° atau 100%.
+- Baca judul, sumbu, dan skala diagram sebelum menarik kesimpulan.
+= Sudut pada diagram lingkaran :: $\frac{\text{jumlah bagian}}{\text{jumlah semua}} \times 360°$
+= Persentase :: $\frac{\text{jumlah bagian}}{\text{jumlah semua}} \times 100\%$
+? Dari 40 siswa, 10 siswa berjalan kaki ke sekolah. Berapa besar sudutnya di diagram lingkaran?
+> Bagian yang berjalan kaki $\frac{10}{40}$.
+> Kalikan dengan 360°: $\frac{10}{40} \times 360° = 90°$.
+! Sumbu diagram batang yang tidak mulai dari 0 membuat perbedaan kecil terlihat besar.
+# ch-matematika-7-7
+- Untung terjadi kalau harga jual lebih besar dari harga beli. Kalau lebih kecil, rugi.
+- Persentase untung atau rugi dihitung dari harga beli.
+- Diskon dihitung dari harga awal, lalu dikurangkan.
+- Bruto = neto + tara. Neto adalah berat isi, tara berat kemasan.
+- Bunga tunggal dihitung dari modal awal saja.
+= Persentase untung :: $\frac{\text{untung}}{\text{harga beli}} \times 100\%$
+= Harga setelah diskon :: harga awal - (persen diskon × harga awal)
+= Bunga tunggal selama n bulan :: $\frac{n}{12} \times p\% \times \text{modal}$
+? Tas dibeli Rp80.000 dan dijual Rp100.000. Berapa persen untungnya?
+> Untung $100.000 - 80.000 = 20.000$.
+> Persentase $\frac{20.000}{80.000} \times 100\% = 25\%$.
+! Pembaginya harga beli, bukan harga jual.
+# ch-matematika-7-8
+- Dua sudut berpenyiku jumlahnya 90°, dua sudut berpelurus jumlahnya 180°.
+- Sudut yang bertolak belakang besarnya sama.
+- Kalau dua garis sejajar dipotong garis lain, sudut sehadap sama besar dan sudut berseberangan sama besar.
+- Pada dua garis sejajar, sudut dalam sepihak jumlahnya 180°.
+- Jumlah sudut dalam segitiga 180°.
+= Sudut berpenyiku :: $a + b = 90°$
+= Sudut berpelurus :: $a + b = 180°$
+? Dua sudut berpelurus. Yang satu 65°. Berapa sudut lainnya?
+> Jumlahnya 180°.
+> $180° - 65° = 115°$.
+! Berpenyiku 90° dan berpelurus 180° sering tertukar. Ingat: garis lurus itu 180°.
+# ch-matematika-8-1
+- $a^n$ berarti a dikalikan dirinya sendiri sebanyak n kali.
+- Kalau bilangan pokoknya sama, pangkat dijumlah saat dikali dan dikurangi saat dibagi.
+- Bilangan selain nol yang dipangkatkan 0 hasilnya 1.
+- Pangkat negatif berarti kebalikan, bukan bilangan negatif.
+- Notasi ilmiah ditulis $a \times 10^n$ dengan a mulai dari 1 sampai kurang dari 10.
+= Perkalian pangkat :: $a^m \times a^n = a^{m+n}$
+= Pembagian pangkat :: $a^m : a^n = a^{m-n}$
+= Pangkat dipangkatkan :: $(a^m)^n = a^{mn}$
+= Pangkat negatif :: $a^{-n} = \frac{1}{a^n}$
+? Hitung $2^3 \times 2^4 : 2^5$.
+> Jumlahkan pangkat saat dikali: $2^{3+4} = 2^7$.
+> Kurangi pangkat saat dibagi: $2^{7-5} = 2^2$.
+> Hasilnya $4$.
+! $2^3$ artinya $2 \times 2 \times 2 = 8$, bukan $2 \times 3 = 6$.
+# ch-matematika-8-2
+- Teorema Pythagoras berlaku hanya untuk segitiga siku-siku.
+- Sisi miring (hipotenusa) adalah sisi terpanjang dan terletak di depan sudut siku-siku.
+- Tripel Pythagoras yang sering muncul: 3, 4, 5; 5, 12, 13; 8, 15, 17; 7, 24, 25, dan kelipatannya.
+- Kalau $c^2 < a^2 + b^2$ dengan c sisi terpanjang, segitiganya lancip. Kalau $c^2 > a^2 + b^2$, segitiganya tumpul.
+= Teorema Pythagoras :: $c^2 = a^2 + b^2$
+= Mencari sisi siku-siku :: $a = \sqrt{c^2 - b^2}$
+= Jarak dua titik :: $\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$
+? Sisi miring 13 cm dan salah satu sisi siku-siku 5 cm. Berapa sisi lainnya?
+> $a = \sqrt{13^2 - 5^2} = \sqrt{169 - 25}$.
+> $a = \sqrt{144} = 12$ cm.
+! Kalau yang dicari sisi siku-siku, kuadratnya dikurangkan, bukan dijumlahkan.
+# ch-matematika-8-3
+- Persamaan linear satu variabel (PLSV) punya satu variabel berpangkat 1 dan tanda sama dengan.
+- Lakukan hal yang sama di kedua ruas supaya persamaan tetap seimbang.
+- Memindahkan suku ke ruas lain mengubah tandanya.
+- Pada pertidaksamaan, tanda dibalik kalau kedua ruas dikali atau dibagi bilangan negatif.
+= Bentuk umum PLSV :: $ax + b = c$
+= Penyelesaian PLSV :: $x = \frac{c - b}{a}$
+? Selesaikan $3x - 5 = 10$.
+> Tambahkan 5 di kedua ruas: $3x = 15$.
+> Bagi kedua ruas dengan 3: $x = 5$.
+> Periksa: $3 \times 5 - 5 = 10$. Cocok.
+! $-2x < 6$ menjadi $x > -3$. Tandanya wajib dibalik karena dibagi -2.
+# ch-matematika-8-4
+- Relasi menghubungkan anggota himpunan A dengan anggota himpunan B.
+- Fungsi adalah relasi yang memasangkan setiap anggota A dengan tepat satu anggota B.
+- Domain adalah daerah asal, kodomain daerah kawan, dan range daerah hasil.
+- Dua anggota A boleh punya pasangan yang sama. Itu tetap fungsi.
+= Bentuk fungsi linear :: $f(x) = ax + b$
+= Banyak fungsi dari A ke B :: $n(B)^{n(A)}$
+? Diketahui $f(x) = 2x - 3$. Tentukan $f(4)$.
+> Ganti x dengan 4: $f(4) = 2 \times 4 - 3$.
+> $f(4) = 8 - 3 = 5$.
+! Kalau satu anggota A punya dua pasangan, relasi itu bukan fungsi.
+# ch-matematika-8-5
+- Gradien (m) menunjukkan kemiringan garis. Garis naik ke kanan bergradien positif, garis turun negatif.
+- Garis mendatar bergradien 0. Garis tegak tidak punya gradien.
+- Dua garis sejajar punya gradien yang sama.
+- Dua garis tegak lurus kalau hasil kali gradiennya -1.
+= Persamaan garis :: $y = mx + c$
+= Gradien lewat dua titik :: $m = \frac{y_2 - y_1}{x_2 - x_1}$
+= Garis lewat satu titik :: $y - y_1 = m(x - x_1)$
+? Tentukan gradien garis yang melalui (1, 2) dan (3, 8).
+> $m = \frac{8 - 2}{3 - 1}$.
+> $m = \frac{6}{2} = 3$.
+! Selisih y di atas, selisih x di bawah, dan urutan titiknya harus sama.
+# ch-matematika-8-6
+- Mean adalah rata-rata, median nilai tengah setelah data diurutkan, dan modus nilai yang paling sering muncul.
+- Kalau banyak data genap, median adalah rata-rata dua nilai di tengah.
+- Jangkauan adalah nilai terbesar dikurangi nilai terkecil.
+- Kuartil membagi data terurut menjadi empat bagian. Kuartil kedua sama dengan median.
+= Mean :: $\frac{\text{jumlah semua data}}{\text{banyak data}}$
+= Jangkauan :: nilai terbesar - nilai terkecil
+= Jangkauan antarkuartil :: $Q_3 - Q_1$
+? Tentukan mean dan median dari 6, 8, 5, 9, 7.
+> Mean $\frac{6 + 8 + 5 + 9 + 7}{5} = \frac{35}{5} = 7$.
+> Urutkan: 5, 6, 7, 8, 9. Nilai tengahnya 7.
+! Data harus diurutkan dulu sebelum mencari median.
+# ch-matematika-8-7
+- Barisan aritmetika bertambah dengan beda yang tetap.
+- Barisan geometri dikalikan dengan rasio yang tetap.
+- Pola bilangan ganjil 1, 3, 5, ... rumusnya $2n - 1$. Pola bilangan genap 2, 4, 6, ... rumusnya $2n$.
+- Pola segitiga adalah 1, 3, 6, 10, dan seterusnya.
+= Suku ke-n aritmetika :: $U_n = a + (n - 1)b$
+= Suku ke-n geometri :: $U_n = a \times r^{n-1}$
+= Pola segitiga :: $U_n = \frac{n(n + 1)}{2}$
+? Tentukan suku ke-10 dari 4, 7, 10, 13, ...
+> Suku pertama $a = 4$ dan beda $b = 3$.
+> $U_{10} = 4 + (10 - 1) \times 3$.
+> $U_{10} = 4 + 27 = 31$.
+! Bedanya dikali $n - 1$, bukan n, karena suku pertama belum ditambah beda.
+# ch-matematika-8-8
+- Jari-jari (r) adalah jarak dari pusat ke lingkaran. Diameter (d) panjangnya dua kali jari-jari.
+- Sudut pusat besarnya dua kali sudut keliling yang menghadap busur yang sama.
+- Sudut keliling yang menghadap diameter besarnya 90°.
+- Garis singgung tegak lurus dengan jari-jari di titik singgungnya.
+= Keliling lingkaran :: $K = 2 \pi r = \pi d$
+= Luas lingkaran :: $L = \pi r^2$
+= Panjang busur :: $\frac{\alpha}{360°} \times 2 \pi r$
+= Luas juring :: $\frac{\alpha}{360°} \times \pi r^2$
+? Hitung luas lingkaran berjari-jari 7 cm dengan $\pi = \frac{22}{7}$.
+> $L = \frac{22}{7} \times 7^2 = \frac{22}{7} \times 49$.
+> $L = 154$ cm².
+! Periksa apakah soal memberi jari-jari atau diameter sebelum memakai rumus.
+# ch-matematika-9-1
+- Sistem persamaan linear dua variabel (SPLDV) terdiri dari dua persamaan dengan x dan y yang sama.
+- Penyelesaiannya adalah pasangan (x, y) yang memenuhi kedua persamaan.
+- Cara menyelesaikan: grafik, substitusi, eliminasi, atau gabungan.
+- Pada grafik, penyelesaiannya adalah titik potong kedua garis. Garis sejajar berarti tidak ada penyelesaian.
+= Bentuk umum SPLDV :: $ax + by = c$ dan $px + qy = r$
+? Selesaikan $x + y = 7$ dan $x - y = 3$.
+> Jumlahkan kedua persamaan: $2x = 10$, jadi $x = 5$.
+> Masukkan ke persamaan pertama: $5 + y = 7$, jadi $y = 2$.
+> Penyelesaiannya (5, 2).
+! Saat mengurangkan dua persamaan, tanda semua suku di persamaan kedua ikut berubah.
+# ch-matematika-9-2
+- Tabung, kerucut, dan bola disebut bangun ruang sisi lengkung.
+- Garis pelukis kerucut (s) dihitung dengan Pythagoras dari jari-jari dan tinggi.
+- Volume kerucut sepertiga volume tabung yang alas dan tingginya sama.
+- Volume limas sepertiga luas alas kali tinggi.
+= Volume tabung :: $V = \pi r^2 t$
+= Luas permukaan tabung :: $2 \pi r (r + t)$
+= Volume kerucut :: $V = \frac{1}{3} \pi r^2 t$
+= Volume bola :: $V = \frac{4}{3} \pi r^3$
+= Luas permukaan bola :: $4 \pi r^2$
+? Hitung volume tabung dengan jari-jari 7 cm dan tinggi 10 cm. Pakai $\pi = \frac{22}{7}$.
+> $V = \frac{22}{7} \times 7^2 \times 10$.
+> $V = 154 \times 10 = 1540$ cm³.
+! Volume memakai satuan kubik (cm³), luas permukaan memakai satuan persegi (cm²).
+# ch-matematika-9-3
+- Translasi menggeser, refleksi mencerminkan, rotasi memutar, dan dilatasi mengubah ukuran.
+- Translasi, refleksi, dan rotasi tidak mengubah bentuk dan ukuran. Dilatasi mengubah ukuran saja.
+- Rotasi berlawanan arah jarum jam bernilai positif.
+- Dilatasi dengan faktor lebih dari 1 memperbesar bangun.
+= Translasi oleh (a, b) :: $(x, y) \to (x + a, y + b)$
+= Refleksi terhadap sumbu X :: $(x, y) \to (x, -y)$
+= Refleksi terhadap sumbu Y :: $(x, y) \to (-x, y)$
+= Rotasi 90° berpusat di O :: $(x, y) \to (-y, x)$
+= Dilatasi faktor k berpusat di O :: $(x, y) \to (kx, ky)$
+? Titik A(3, -2) dicerminkan terhadap sumbu X, lalu digeser (1, 4). Di mana bayangannya?
+> Cermin sumbu X mengubah tanda y: (3, 2).
+> Geser: $(3 + 1, 2 + 4)$.
+> Bayangannya (4, 6).
+! Cermin terhadap sumbu X mengubah y, bukan x.
+# ch-matematika-9-4
+- Ruang sampel adalah semua hasil yang mungkin. Kejadian adalah bagian dari ruang sampel.
+- Nilai peluang mulai dari 0 (mustahil) sampai 1 (pasti).
+- Peluang empiris dihitung dari hasil percobaan, sedangkan peluang teoretis dari kemungkinan yang ada.
+- Sampel yang baik mewakili populasi dan dipilih secara acak.
+= Peluang teoretis :: $P(A) = \frac{n(A)}{n(S)}$
+= Peluang komplemen :: $P(A') = 1 - P(A)$
+= Frekuensi harapan :: $P(A) \times \text{banyak percobaan}$
+? Sebuah dadu dilempar sekali. Berapa peluang muncul angka lebih dari 4?
+> Angka yang lebih dari 4 adalah 5 dan 6, jadi $n(A) = 2$.
+> Semua hasil ada 6, jadi $P(A) = \frac{2}{6} = \frac{1}{3}$.
+! "Lebih dari 4" tidak termasuk 4. "Paling sedikit 4" termasuk 4.
+# ch-matematika-9-5
+- Dua bangun kongruen kalau bentuk dan ukurannya sama persis. Dua bangun sebangun kalau bentuknya sama, ukurannya boleh berbeda.
+- Dua segitiga kongruen kalau memenuhi salah satu syarat: sisi-sisi-sisi, sisi-sudut-sisi, atau sudut-sisi-sudut.
+- Semua bangun yang kongruen pasti sebangun, tetapi tidak sebaliknya.
+- Kalau perbandingan sisinya k, perbandingan luasnya $k^2$.
+= Perbandingan sisi sebangun :: $\frac{a_1}{a_2} = \frac{b_1}{b_2}$
+= Perbandingan luas bangun sebangun :: $k^2$
+= Perbandingan volume bangun ruang sebangun :: $k^3$
+? Dua persegi panjang sebangun. Yang kecil 4 cm × 6 cm, dan sisi pendek yang besar 10 cm. Berapa sisi panjangnya?
+> $\frac{4}{10} = \frac{6}{p}$.
+> $p = \frac{6 \times 10}{4} = 15$ cm.
+! Tiga pasang sudut yang sama hanya membuktikan sebangun, belum tentu kongruen.

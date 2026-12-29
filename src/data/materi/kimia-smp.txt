@@ -1,0 +1,55 @@
+# ch-kimia-7-1
+- Zat padat punya bentuk dan volume tetap. Zat cair volumenya tetap, bentuknya mengikuti wadah. Gas mengisi seluruh ruang.
+- Perubahan fisika tidak menghasilkan zat baru, contohnya es mencair. Perubahan kimia menghasilkan zat baru, contohnya kertas terbakar.
+- Tanda perubahan kimia: muncul gas, endapan, perubahan warna, atau perubahan suhu.
+- Melebur, menguap, dan menyublim menyerap kalor. Membeku, mengembun, dan mengkristal melepas kalor.
+- Massa jenis menentukan benda terapung atau tenggelam.
+= Massa jenis :: $\rho = \frac{m}{V}$
+? Batu bermassa 54 g dan volumenya 20 cm³. Berapa massa jenisnya?
+> $\rho = \frac{54}{20}$.
+> $\rho = 2,7$ g/cm³.
+! Garam larut dalam air adalah perubahan fisika, karena garamnya bisa didapat lagi dengan penguapan.
+# ch-kimia-8-1
+- Campuran bisa dipisahkan berdasarkan sifat zatnya, misalnya ukuran, titik didih, atau kelarutan.
+- Filtrasi (penyaringan) memisahkan padatan yang tidak larut dari cairan.
+- Distilasi (penyulingan) memisahkan cairan berdasarkan titik didih.
+- Kristalisasi mendapatkan zat padat dari larutannya, contohnya garam dari air laut.
+- Kromatografi memisahkan zat warna berdasarkan kecepatan rambatnya. Sublimasi dipakai untuk zat seperti kapur barus.
+? Bagaimana memisahkan pasir dan garam?
+> Tambahkan air dan aduk. Garam larut, pasir tidak.
+> Saring. Pasir tertinggal di kertas saring.
+> Uapkan air garamnya sampai garam mengkristal.
+! Penyaringan tidak bisa memisahkan garam yang sudah larut, karena partikelnya ikut lolos.
+# ch-kimia-8-2
+- Unsur adalah zat tunggal yang tidak bisa diuraikan lagi dengan reaksi kimia biasa, contohnya oksigen dan besi.
+- Senyawa terdiri dari dua unsur atau lebih yang bergabung secara kimia dengan perbandingan tetap, contohnya air (H₂O).
+- Campuran terdiri dari beberapa zat yang tidak bergabung secara kimia dan perbandingannya bebas.
+- Campuran homogen tampak merata, contohnya larutan gula. Campuran heterogen tidak merata, contohnya air dan pasir.
+- Atom adalah bagian terkecil unsur, molekul gabungan dua atom atau lebih.
+? Golongkan: emas murni, air, dan air sirop.
+> Emas murni terdiri dari satu jenis atom, jadi unsur.
+> Air (H₂O) terdiri dari hidrogen dan oksigen yang berikatan, jadi senyawa.
+> Air sirop berisi air, gula, dan pewarna, jadi campuran.
+! O₂ adalah molekul unsur, bukan senyawa, karena atomnya sejenis.
+# ch-kimia-8-3
+- Zat aditif ditambahkan ke makanan, misalnya pewarna, pemanis, pengawet, dan penyedap.
+- Contoh alami: kunyit untuk warna kuning, gula untuk pemanis, garam untuk pengawet. Contoh buatan: tartrazin, aspartam, MSG.
+- Rhodamin B, methanyl yellow, formalin, dan boraks dilarang untuk makanan.
+- Zat adiktif membuat ketagihan, contohnya nikotin dalam rokok dan kafein dalam kopi.
+- Narkotika dan psikotropika merusak saraf dan hanya boleh dipakai dengan resep dokter untuk pengobatan.
+? Kerupuk berwarna merah mencolok dan warnanya menempel di tangan. Apa yang perlu dicurigai?
+> Warna mencolok yang tidak merata dan membekas adalah ciri rhodamin B.
+> Rhodamin B adalah pewarna tekstil, jadi berbahaya kalau dimakan.
+! Tidak semua zat aditif buatan dilarang. Yang berizin aman kalau tidak melebihi batas.
+# ch-kimia-9-1
+- Dalam reaksi kimia, zat yang bereaksi disebut reaktan dan hasilnya disebut produk.
+- Persamaan reaksi harus setara: jumlah tiap jenis atom di kiri dan kanan sama.
+- Reaksi eksoterm melepas panas, reaksi endoterm menyerap panas.
+- Reaksi lebih cepat kalau suhu naik, konsentrasi bertambah, permukaan lebih luas, atau ada katalis.
+- Asam punya pH di bawah 7, basa di atas 7, dan netral 7. Asam dan basa bereaksi menjadi garam dan air.
+= Hukum kekekalan massa :: massa sebelum reaksi = massa sesudah reaksi
+? Setarakan reaksi H₂ + O₂ → H₂O.
+> Oksigen di kiri 2, di kanan 1. Beri koefisien 2 di depan H₂O.
+> Hidrogen di kanan menjadi 4. Beri koefisien 2 di depan H₂.
+> Hasilnya 2H₂ + O₂ → 2H₂O.
+! Saat menyetarakan, yang diubah koefisien di depan rumus, bukan angka kecil di dalam rumus.

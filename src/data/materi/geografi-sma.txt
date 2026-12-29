@@ -1,0 +1,148 @@
+# ch-geografi-10-1
+- Geografi mempelajari gejala di permukaan bumi serta hubungan manusia dengan lingkungannya dalam ruang.
+- Pendekatan geografi: keruangan, kelingkungan (ekologi), dan kompleks wilayah.
+- Prinsip geografi: persebaran, interelasi, deskripsi, dan korologi.
+- Konsep geografi antara lain lokasi, jarak, keterjangkauan, pola, dan nilai kegunaan.
+- Objek material adalah gejala geosfer: litosfer, atmosfer, hidrosfer, biosfer, dan antroposfer.
+? Harga tanah di dekat stasiun lebih mahal. Konsep apa yang berlaku?
+> Lokasi dekat stasiun mudah dijangkau, jadi konsep lokasi dan keterjangkauan.
+! Objek material adalah apa yang dipelajari, objek formal adalah sudut pandangnya.
+# ch-geografi-10-2
+- Peta adalah gambaran permukaan bumi pada bidang datar dengan skala dan proyeksi tertentu.
+- Skala besar (1 : 10.000) memperlihatkan daerah sempit secara rinci. Skala kecil (1 : 1.000.000) memperlihatkan daerah luas.
+- Penginderaan jauh mengambil data tanpa menyentuh objek, misalnya dengan satelit atau drone.
+- Citra ditafsirkan dari rona, bentuk, ukuran, tekstur, pola, bayangan, situs, dan asosiasi.
+- SIG mengolah data keruangan. Teknik overlay menumpuk beberapa peta, buffer membuat zona jarak.
+= Jarak sebenarnya :: jarak pada peta × penyebut skala
+= Interval kontur :: $\frac{1}{2.000} \times \text{penyebut skala}$ (dalam meter)
+? Peta topografi berskala 1 : 50.000. Berapa interval konturnya?
+> $\frac{1}{2.000} \times 50.000$.
+> Intervalnya 25 meter.
+! Angka pembagi yang besar berarti skalanya kecil, bukan besar.
+# ch-geografi-10-3
+- Penelitian dimulai dari merumuskan masalah, membuat hipotesis, mengumpulkan data, mengolah, lalu menyimpulkan.
+- Data primer diambil langsung (observasi, wawancara, angket), data sekunder dari sumber yang sudah ada (BPS, buku).
+- Sampel mewakili populasi. Teknik acak memberi peluang yang sama kepada semua anggota.
+- Data bisa disajikan dalam tabel, diagram, dan peta.
+- Kesimpulan harus menjawab rumusan masalah.
+? Kamu meneliti banjir di kampungmu dengan mewawancarai warga. Data jenis apa itu?
+> Data didapat langsung dari sumbernya.
+> Jadi termasuk data primer.
+! Data kualitatif berupa uraian, data kuantitatif berupa angka.
+# ch-geografi-10-4
+- Bumi terbentuk sekitar 4,6 miliar tahun lalu.
+- Teori lempeng tektonik menjelaskan benua bergerak karena lempengnya bergerak. Wegener mengusulkan apungan benua dari Pangaea.
+- Rotasi bumi menyebabkan siang dan malam, perbedaan waktu, dan pembelokan arah angin.
+- Revolusi dan kemiringan sumbu menyebabkan pergantian musim.
+- Bumi bisa dihuni karena punya air, atmosfer, dan jarak yang pas dari matahari.
+? Kota A di 105° BT dan kota B di 135° BT. Berapa selisih waktunya?
+> Selisih bujur $135 - 105 = 30$°.
+> Setiap 15° berselisih 1 jam: $\frac{30}{15} = 2$ jam. Kota B lebih dulu.
+! Daerah yang lebih ke timur waktunya lebih dulu, bukan lebih lambat.
+# ch-geografi-10-5
+- Litosfer adalah lapisan batuan bumi. Batuan terbagi menjadi beku, sedimen, dan metamorf.
+- Tenaga endogen: tektonisme, vulkanisme, dan gempa. Tenaga eksogen: pelapukan, erosi, dan sedimentasi.
+- Lipatan terjadi pada batuan lentur, patahan pada batuan keras.
+- Tanah terbentuk dari batuan induk, iklim, makhluk hidup, topografi, dan waktu.
+- Tanah vulkanis subur untuk pertanian.
+= Jarak episentrum (Laska) :: $\Delta = ((S - P) - 1) \times 1.000$ km, dengan S - P dalam menit
+? Gelombang P tercatat pukul 10.00 dan S pukul 10.03. Berapa jarak episentrumnya?
+> Selisihnya 3 menit.
+> $(3 - 1) \times 1.000 = 2.000$ km.
+! Marmer berasal dari batu gamping yang berubah, jadi termasuk batuan metamorf.
+# ch-geografi-10-6
+- Lapisan atmosfer dari bawah: troposfer, stratosfer, mesosfer, termosfer, eksosfer. Cuaca terjadi di troposfer, ozon berada di stratosfer.
+- Cuaca berlaku singkat di daerah sempit, iklim rata-rata cuaca dalam waktu lama di daerah luas.
+- Suhu turun sekitar 0,6°C setiap naik 100 m.
+- Angin bertiup dari tekanan tinggi ke tekanan rendah.
+- Hujan zenithal karena pemanasan, orografis karena pegunungan, dan frontal karena pertemuan massa udara.
+= Suhu di ketinggian h :: $T = T_0 - 0,6 \times \frac{h}{100}$
+? Suhu di pantai 27°C. Berapa suhu di ketinggian 1.500 m?
+> $0,6 \times \frac{1.500}{100} = 9$.
+> $27 - 9 = 18$°C.
+! El Nino membuat Indonesia lebih kering, La Nina membuat lebih basah.
+# ch-geografi-10-7
+- Hidrosfer mencakup semua air di bumi. Sebagian besar adalah air laut.
+- Siklus hidrologi: evaporasi, transpirasi, kondensasi, presipitasi, infiltrasi, dan aliran permukaan.
+- Daerah aliran sungai (DAS) menampung hujan dan mengalirkannya ke satu sungai utama.
+- Zona laut menurut kedalaman: litoral, neritik (sampai 200 m), batial, dan abisal.
+- ZEE Indonesia sejauh 200 mil laut dari garis pangkal.
+= Debit sungai :: $Q = A \times v$
+? Penampang sungai 20 m² dan kecepatan airnya 1,5 m/s. Berapa debitnya?
+> $Q = 20 \times 1,5$.
+> $Q = 30$ m³/s.
+! Air tanah dangkal berada di atas lapisan kedap air, air artesis terjepit di antara dua lapisan kedap air.
+# ch-geografi-11-1
+- Letak silang Indonesia di antara dua benua dan dua samudra membuatnya strategis untuk perdagangan.
+- Indonesia punya tiga jalur laut kepulauan (ALKI) yang dilalui kapal dunia.
+- Batas laut teritorial 12 mil, zona tambahan 24 mil, dan ZEE 200 mil laut.
+- Potensi alam mencakup tambang, hutan, laut, dan pariwisata.
+- Pengelolaannya harus berkelanjutan supaya masih ada untuk generasi berikutnya.
+? Kapal asing menangkap ikan 150 mil dari garis pangkal Indonesia tanpa izin. Apakah melanggar?
+> 150 mil masih di dalam ZEE (200 mil).
+> Indonesia berhak atas ikan di ZEE, jadi itu pelanggaran.
+! Di ZEE kapal asing boleh lewat, tetapi tidak boleh mengambil sumber daya tanpa izin.
+# ch-geografi-11-2
+- Persebaran flora dan fauna dipengaruhi iklim, tanah, bentuk muka bumi, dan manusia.
+- Bioma dunia antara lain hutan hujan tropis, sabana, gurun, taiga, dan tundra.
+- Flora Indonesia: Asiatis (meranti), peralihan, dan Australis (matoa, eukaliptus).
+- Fauna Indonesia dipisahkan garis Wallace dan garis Weber.
+- Konservasi dilakukan di cagar alam, suaka margasatwa, taman nasional, dan taman laut.
+? Mengapa hewan di Kalimantan dan Sulawesi berbeda?
+> Dahulu Kalimantan menyatu dengan Asia (Paparan Sunda), sedangkan Sulawesi terpisah laut dalam.
+> Garis Wallace memisahkan keduanya.
+! Sabana punya padang rumput dengan pohon jarang, stepa hampir tanpa pohon.
+# ch-geografi-11-3
+- Pertumbuhan penduduk dipengaruhi kelahiran, kematian, dan migrasi.
+- Angka ketergantungan membandingkan penduduk usia nonproduktif dengan usia produktif (15 sampai 64 tahun).
+- Bonus demografi terjadi saat penduduk usia produktif jauh lebih banyak.
+- Piramida penduduk muda berbentuk limas, stasioner berbentuk granat, dan tua berbentuk batu nisan.
+- Penduduk yang padat menambah tekanan pada air, lahan, dan udara.
+= Rasio ketergantungan :: $\frac{\text{usia 0-14} + \text{usia 65 ke atas}}{\text{usia 15-64}} \times 100$
+= Kepadatan penduduk :: $\frac{\text{jumlah penduduk}}{\text{luas wilayah}}$
+= Angka kelahiran kasar :: $\frac{\text{jumlah kelahiran}}{\text{jumlah penduduk}} \times 1.000$
+? Suatu daerah punya 300 anak, 100 lansia, dan 800 penduduk produktif. Berapa rasio ketergantungannya?
+> $\frac{300 + 100}{800} \times 100$.
+> Rasionya 50. Setiap 100 orang produktif menanggung 50 orang.
+! Pertumbuhan alami hanya kelahiran dikurangi kematian, tanpa migrasi.
+# ch-geografi-11-4
+- Bencana bisa karena alam, nonalam (wabah), atau sosial.
+- Mitigasi adalah usaha mengurangi risiko sebelum bencana. Adaptasi adalah menyesuaikan diri dengan perubahan.
+- Mitigasi struktural berupa bangunan (tanggul, rumah tahan gempa), nonstruktural berupa aturan, peta rawan, dan pelatihan.
+- Tahapan penanganan: pencegahan, kesiapsiagaan, tanggap darurat, dan pemulihan.
+- BMKG memberi peringatan dini gempa dan tsunami, PVMBG memantau gunung api, BNPB mengoordinasi penanganan.
+? Apa yang dilakukan kalau gempa kuat terasa di pantai?
+> Lindungi kepala, lalu keluar setelah guncangan berhenti.
+> Segera ke tempat tinggi tanpa menunggu sirene, karena tsunami bisa datang.
+! Bahaya dan risiko berbeda. Gempa adalah bahaya, risikonya bergantung pada kesiapan masyarakat.
+# ch-geografi-12-1
+- Wilayah formal punya ciri yang seragam (daerah pertanian). Wilayah fungsional terikat satu pusat (Jabodetabek).
+- Pusat pertumbuhan mendorong daerah di sekitarnya ikut berkembang.
+- Teori tempat sentral Christaller menjelaskan persebaran pusat pelayanan berbentuk segi enam.
+- Tata ruang mengatur penggunaan lahan supaya tertib, aman, dan berkelanjutan. RTRW adalah rencananya.
+- Pembangunan juga diukur dari kebahagiaan dan mutu hidup, bukan pendapatan saja.
+= Interaksi dua wilayah (gravitasi) :: $I = k \frac{P_1 P_2}{d^2}$
+? Penduduk kota A 20.000 dan B 30.000 orang, jaraknya 10 km. Hitung interaksinya dengan k = 1.
+> $I = \frac{20.000 \times 30.000}{10^2}$.
+> $I = 6.000.000$.
+! Interaksi mengecil dengan kuadrat jarak, bukan jarak biasa.
+# ch-geografi-12-2
+- Negara maju punya pendapatan tinggi, industri kuat, dan pendidikan baik. Negara berkembang masih meningkatkannya.
+- IPM (Indeks Pembangunan Manusia) dihitung dari umur harapan hidup, pendidikan, dan pengeluaran.
+- Revolusi industri 1.0 memakai mesin uap, 2.0 listrik, 3.0 komputer, dan 4.0 internet serta kecerdasan buatan.
+- Lokasi industri dipilih berdasarkan bahan baku, tenaga kerja, pasar, dan transportasi.
+- Teori Weber mencari lokasi dengan biaya angkut terkecil.
+? Pabrik semen biasanya didirikan dekat gunung kapur. Mengapa?
+> Bahan bakunya berat dan menyusut saat diolah.
+> Biaya angkut lebih murah kalau pabrik dekat bahan baku.
+! PDB tinggi tidak otomatis berarti semua penduduk sejahtera. Lihat juga pemerataannya.
+# ch-geografi-12-3
+- Kerja sama internasional terjadi karena perbedaan sumber daya dan kebutuhan bersama.
+- Contoh: ASEAN (kawasan), APEC (ekonomi Asia Pasifik), G20 (ekonomi besar), dan PBB (dunia).
+- Dampak positifnya pasar lebih luas dan alih teknologi. Dampak negatifnya persaingan dengan barang impor.
+- Ketahanan wilayah berarti kemampuan menjaga keutuhan dan kedaulatan negara.
+- Wilayah perbatasan perlu dibangun supaya penduduknya sejahtera dan negara aman.
+? Mengapa pulau kecil terluar penting bagi Indonesia?
+> Pulau terluar menjadi titik penarikan garis pangkal wilayah laut.
+> Kalau hilang, luas laut Indonesia bisa berkurang.
+! Kerja sama bilateral hanya antara dua negara, walaupun keduanya berada di satu kawasan.

@@ -831,6 +831,31 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): masuk sebagai kelas 12, tekan "Ubah mapel pilihan" di Beranda, centang Matematika Tingkat Lanjut, simpan. Kartunya muncul di Beranda dengan 5 bab. Matematika kelas 12 sekarang 6 bab.
 - Notes: no teacher has reviewed the new questions. Still outside the app: Sejarah, Pendidikan Pancasila, Agama, Antropologi, Koding dan KA, Bahasa Indonesia/Inggris Tingkat Lanjut.
 
+### T-63 Ulangan Pintar, target harian, dan lencana
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-22, T-49 · Feature: F-12, F-14
+- Goal: a student comes back every day and meets their old mistakes again before forgetting them (owner approved the plan on 2026-12-29).
+- Do: `review.ts` and `habits.ts` with tests; `/ulangan`; today card on Beranda; badges on Profil; load the full history in pages.
+- Done when: a bank question answered wrong yesterday is offered today; the target counts today's questions; badges come only from the student's own answers.
+- How to check (for the user): jawab satu soal dengan salah hari ini, lalu buka Beranda besok. Ada tombol "Ulang soal".
+
+### T-64 Simulasi Ujian
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-49 · Feature: F-15
+- Goal: practise for a test under time pressure and learn which chapters are weak.
+- Do: `exam.ts` with tests; `/ujian` with setup, run and result; swipe card on Beranda.
+- Done when: a reload keeps the answers and the clock; time up hands in; the result lists weak chapters with links; answers are saved once.
+- How to check (for the user): di Beranda geser kartu ke samping, pilih "Simulasi Ujian", pilih mapel, lalu "Mulai ujian".
+
+### T-65 Rangkuman Bab dan kartu hafalan
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-62 · Feature: F-21
+- Goal: read the core of a chapter before practising it.
+- Do: write 309 summaries in `src/data/materi/`; parser and tests; `/materi/:chapterId`; flashcards from formulas and approved questions; links from Mapel and the exam result.
+- Done when: every chapter has a summary, all formulas render, and the page says that AI wrote it and no teacher has checked it.
+- How to check (for the user): buka satu mapel, tekan "Baca rangkuman" di bawah nama bab, lalu tab "Kartu hafalan".
+- Notes: a script compared both sides of every numeric equation in the examples (127, all equal). The wording still needs a teacher's eye.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

@@ -254,6 +254,9 @@ Bucket `homework-photos`, private. Path `{user_id}/{photo_session_id}.jpg`. Poli
 | `/` | student | Beranda |
 | `/mapel/:slug` | student | Chapters (`slug` may be `ipa` / `ips` for SMP groups) |
 | `/latihan/:chapterId` | student | Bank practice, easy to hard (difficulty asc, then created_at), unanswered first |
+| `/materi/:chapterId` | student | Chapter summary and flashcards |
+| `/ulangan` | student | Bank items due for review today, max 10 |
+| `/ujian` | student | Mock exam: setup, run, result (one route; state in `sessionStorage`) |
 | `/latih/:mistakeTypeId` | student | 5 approved items of that mistake type for the student's level |
 | `/foto` | student | New photo session |
 | `/foto/:sessionId` | student | Confirm transcription + tutoring |
@@ -423,6 +426,14 @@ cari-kesalahannya/
 ├── vercel.json
 └── .env.example
 ```
+
+### Study tools (T-63, T-64, T-65)
+
+- No new tables. Reviews (`src/lib/review.ts`), the daily target, streaks and badges (`src/lib/habits.ts`) are computed from `attempts` on the phone, in the phone's own time zone. `useHistory` therefore loads every attempt, 1,000 rows at a time.
+- Review plan: per bank item, the first wrong answer starts at 1 day; a right answer on or after its due day moves to 3, 7, 14 days and then out; a wrong answer goes back to 1 day. Withdrawn items (no readable prompt) are skipped.
+- Exam (`src/lib/exam.ts`): items spread evenly over the chosen chapters, 90 s each, kept in `sessionStorage` as ids and answers, so a reload keeps the exam and the end time. Answered items are saved as normal `bank` attempts once per exam. Like all bank practice, answers are checked in the browser, so a determined student can read them in the network tab; the exam is a self-test, not a graded one.
+- Summaries: `src/data/materi/<subject>-<level>.txt`, one block per chapter; the format is described in `index.ts`. Each file is its own chunk, loaded when a student opens a summary. `materi.test.ts` checks that every chapter has one, that it is complete, and that all TeX renders. Written with AI, not reviewed by a teacher.
+- Flashcards (`src/lib/cards.ts`): the summary's formulas, then the approved items of the chapter with the corrected words left out. Calculations, items with a text, and spelling or grammar items are skipped. At most 20 cards, no saved state.
 
 ### Backup and settings check (T-33)
 

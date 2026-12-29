@@ -40,7 +40,7 @@ type ItemPlayerProps = {
 }
 
 /** The question is the last line. Lines above it are a text to read, after an optional "Baca ... ini." */
-function Prompt({ text }: { text: string }) {
+export function Prompt({ text }: { text: string }) {
   const lines = text.split('\n').filter((l) => l.trim())
   const question = lines.pop()
   const intro = lines.length > 1 && lines.shift()

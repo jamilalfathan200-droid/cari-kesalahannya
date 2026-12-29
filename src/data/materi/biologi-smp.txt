@@ -1,0 +1,113 @@
+# ch-biologi-7-1
+- Ciri makhluk hidup: bernapas, bergerak, makan, tumbuh, berkembang biak, peka terhadap rangsang, dan mengeluarkan zat sisa.
+- Klasifikasi mengelompokkan makhluk hidup berdasarkan persamaan ciri supaya mudah dipelajari.
+- Urutan takson dari terbesar: kingdom, filum (atau divisi), kelas, ordo, famili, genus, spesies.
+- Nama ilmiah terdiri dari dua kata. Kata pertama (genus) berhuruf awal besar, kata kedua (spesies) huruf kecil, dan dicetak miring.
+- Lima kerajaan: Monera, Protista, Fungi, Plantae, Animalia.
+? Tulis nama ilmiah padi dengan benar.
+> Genusnya Oryza, diawali huruf besar.
+> Kata kedua sativa, huruf kecil semua.
+> Jadi Oryza sativa, dicetak miring atau digarisbawahi terpisah.
+! Paus dan lumba-lumba bukan ikan. Keduanya mamalia karena menyusui dan bernapas dengan paru-paru.
+# ch-biologi-7-2
+- Ekosistem adalah hubungan timbal balik antara makhluk hidup (biotik) dan lingkungannya (abiotik).
+- Urutan satuan: individu, populasi, komunitas, ekosistem, biosfer.
+- Produsen membuat makanan sendiri, konsumen memakan makhluk lain, dan dekomposer menguraikan sisa makhluk hidup.
+- Simbiosis mutualisme menguntungkan keduanya, komensalisme menguntungkan satu pihak tanpa merugikan yang lain, parasitisme merugikan salah satu.
+- Pelestarian di habitat asli disebut in situ, di luar habitat asli ex situ.
+? Rantai makanan: padi, tikus, ular, elang. Apa yang terjadi kalau ular habis diburu?
+> Pemakan tikus berkurang, jadi tikus bertambah banyak.
+> Padi habis dimakan tikus.
+> Elang kekurangan makanan.
+! Panah pada rantai makanan menunjuk ke pemakannya: padi → tikus artinya padi dimakan tikus.
+# ch-biologi-8-1
+- Makanan dicerna di mulut, lambung, dan usus halus. Penyerapan sari makanan terjadi di usus halus, penyerapan air terutama di usus besar.
+- Enzim amilase memecah karbohidrat, pepsin memecah protein, dan lipase memecah lemak.
+- Darah terdiri dari plasma, sel darah merah (membawa oksigen), sel darah putih (melawan kuman), dan keping darah (membekukan darah).
+- Arteri membawa darah keluar dari jantung, vena membawa darah kembali ke jantung.
+- Peredaran darah kecil: jantung, paru-paru, jantung. Peredaran darah besar: jantung, seluruh tubuh, jantung.
+? Mengapa nasi terasa manis kalau dikunyah lama?
+> Air liur mengandung enzim amilase (ptialin).
+> Amilase mengubah amilum menjadi maltosa, yaitu gula yang manis.
+! Tidak semua arteri membawa darah kaya oksigen. Arteri paru-paru membawa darah kaya karbon dioksida.
+# ch-biologi-8-2
+- Udara masuk lewat hidung, faring, laring, trakea, bronkus, bronkiolus, lalu alveolus. Pertukaran gas terjadi di alveolus.
+- Saat menarik napas, diafragma mendatar dan rongga dada membesar.
+- Alat ekskresi: ginjal (urine), kulit (keringat), paru-paru (CO₂ dan uap air), dan hati (empedu).
+- Urine terbentuk lewat filtrasi di glomerulus, reabsorpsi di tubulus, dan augmentasi.
+- Merokok merusak paru-paru dan menyebabkan bronkitis, emfisema, serta kanker.
+? Urine seseorang mengandung protein. Bagian mana yang mungkin terganggu?
+> Protein seharusnya tertahan saat penyaringan.
+> Penyaringan terjadi di glomerulus, jadi glomerulusnya mungkin rusak.
+! Feses bukan hasil ekskresi. Pengeluaran sisa pencernaan disebut defekasi.
+# ch-biologi-8-3
+- Tanah terbentuk dari pelapukan batuan dan sisa makhluk hidup.
+- Lapisan tanah atas kaya humus dan paling subur.
+- Cacing, jamur, dan bakteri menguraikan bahan organik dan menggemburkan tanah.
+- Tanah berpasir cepat meloloskan air, tanah liat menahan air, dan tanah lempung cocok untuk tanaman.
+- Erosi bisa dikurangi dengan terasering, penghijauan, dan tidak menebang hutan sembarangan.
+? Mengapa petani di lereng gunung membuat sawah bertingkat?
+> Air hujan mengalir cepat di lereng dan mengikis tanah.
+> Terasering memperlambat aliran air, jadi erosi berkurang.
+! Pupuk kimia berlebihan membuat tanah rusak. Seimbangkan dengan pupuk organik.
+# ch-biologi-8-4
+- Sel adalah unit terkecil penyusun makhluk hidup.
+- Bagian sel: membran (mengatur keluar masuk zat), sitoplasma, inti (mengatur kegiatan sel), dan mitokondria (menghasilkan energi).
+- Sel tumbuhan punya dinding sel, kloroplas, dan vakuola besar. Sel hewan tidak punya dinding sel dan kloroplas.
+- Urutan organisasi: sel, jaringan, organ, sistem organ, organisme.
+- Sel dilihat dengan mikroskop.
+= Perbesaran mikroskop :: perbesaran lensa okuler × perbesaran lensa objektif
+? Lensa okuler 10 kali dan lensa objektif 40 kali. Berapa perbesarannya?
+> $10 \times 40 = 400$ kali.
+! Sel tumbuhan juga punya mitokondria, bukan hanya kloroplas.
+# ch-biologi-8-5
+- Rangka menopang tubuh, melindungi organ, dan tempat melekatnya otot. Tulang disebut alat gerak pasif, otot alat gerak aktif.
+- Sendi peluru bergerak ke segala arah (bahu), sendi engsel satu arah (siku), sendi pelana (ibu jari), dan sendi putar (leher).
+- Otot lurik bekerja secara sadar, otot polos dan otot jantung tidak disadari.
+- Otot bisep dan trisep bekerja berlawanan (antagonis).
+- Kelainan tulang belakang: skoliosis (ke samping), kifosis (bungkuk), dan lordosis (ke depan).
+? Apa yang terjadi pada bisep dan trisep saat lengan ditekuk?
+> Bisep berkontraksi (memendek).
+> Trisep berelaksasi (memanjang).
+! Otot jantung bentuknya bergaris seperti otot lurik, tetapi bekerjanya tidak disadari.
+# ch-biologi-9-1
+- Pertumbuhan adalah bertambahnya ukuran dan tidak bisa kembali. Pertumbuhan bisa diukur.
+- Perkembangan adalah proses menuju dewasa, misalnya tumbuhan berbunga.
+- Pada tumbuhan, pertumbuhan primer memanjangkan batang dan akar, pertumbuhan sekunder membesarkan batang.
+- Metamorfosis sempurna: telur, larva, pupa, dewasa (kupu-kupu). Metamorfosis tidak sempurna: telur, nimfa, dewasa (belalang).
+- Masa pubertas ditandai perubahan tubuh karena hormon.
+? Mengapa kecambah di tempat gelap lebih tinggi, tetapi pucat dan lemah?
+> Hormon auksin rusak kalau terkena cahaya.
+> Di tempat gelap auksin bekerja penuh, sehingga batang memanjang cepat (etiolasi).
+! Tinggi badan bertambah termasuk pertumbuhan. Suara yang berubah termasuk perkembangan.
+# ch-biologi-9-2
+- Sistem saraf terdiri dari saraf pusat (otak dan sumsum tulang belakang) dan saraf tepi.
+- Otak besar mengatur berpikir, otak kecil mengatur keseimbangan, dan batang otak mengatur napas serta detak jantung.
+- Gerak refleks tidak diolah otak lebih dulu, tetapi lewat sumsum tulang belakang.
+- Pembuahan terjadi di tuba falopi, janin berkembang di rahim.
+- Homeostasis menjaga keadaan tubuh tetap stabil, misalnya insulin menurunkan gula darah.
+? Urutkan jalannya gerak refleks saat tangan menyentuh benda panas.
+> Rangsang diterima reseptor di kulit.
+> Saraf sensorik membawanya ke sumsum tulang belakang, lalu ke saraf penghubung.
+> Saraf motorik memerintah otot untuk menarik tangan.
+! Hormon bekerja lebih lambat dari saraf, tetapi pengaruhnya lebih lama.
+# ch-biologi-9-3
+- Gen menentukan sifat dan terletak di kromosom.
+- Sifat dominan menutupi sifat resesif. Genotipe adalah susunan gen (Mm), fenotipe sifat yang tampak (merah).
+- Persilangan Mm × Mm menghasilkan perbandingan fenotipe 3 : 1 kalau dominan penuh.
+- Bioteknologi konvensional memakai mikroorganisme langsung, contohnya tempe dan tapai. Bioteknologi modern mengubah gen, contohnya insulin dari bakteri.
+? Bunga merah (Mm) disilangkan dengan putih (mm). Berapa persen anaknya merah?
+> Hasilnya Mm, Mm, mm, mm.
+> Yang merah 2 dari 4, yaitu 50%.
+! Mm dan MM terlihat sama, tetapi genotipenya berbeda.
+# ch-biologi-9-4
+- Pencemaran bisa terjadi di air, udara, dan tanah.
+- Penyebabnya antara lain limbah rumah tangga, limbah pabrik, asap kendaraan, dan pestisida berlebihan.
+- Eutrofikasi adalah ledakan pertumbuhan alga karena terlalu banyak pupuk atau detergen di air.
+- Gas rumah kaca menyebabkan pemanasan global.
+- Cara mengatasi: mengurangi, memakai ulang, dan mendaur ulang sampah (3R), menanam pohon, serta mengolah limbah.
+? Mengapa ikan mati saat danau penuh eceng gondok?
+> Tumbuhan menutup permukaan, sehingga cahaya dan oksigen berkurang.
+> Tumbuhan mati diuraikan bakteri yang menghabiskan oksigen.
+> Ikan kekurangan oksigen.
+! Hujan asam disebabkan gas SO₂ dan NO₂, bukan CO₂ saja.

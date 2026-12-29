@@ -162,7 +162,11 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
       els.map((e) => (e.innerText.match(/Bab (\d+)/) || [])[1]),
     )
   expectEq('IPA book order', subs.join(','), '1,2,3,4,5,6,7,8,9,10,11,12')
-  expectEq('IPA playable links', await page.locator('main li a').count(), 1)
+  expectEq(
+    'IPA playable links',
+    await page.locator('main li a[href^="/latihan/"]').count(),
+    1,
+  )
   await page.screenshot({ path: `${OUT}/t05-mapel-ipa.png` })
   await page.goto(BASE + '/mapel/informatika')
   await audit(page, '/mapel/informatika (empty)')
@@ -173,7 +177,7 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
   )
   expectEq(
     'informatika no playable chapter',
-    await page.locator('main li a').count(),
+    await page.locator('main li a[href^="/latihan/"]').count(),
     0,
   )
   await page.screenshot({ path: `${OUT}/t05-mapel-informatika.png` })

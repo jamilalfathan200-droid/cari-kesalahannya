@@ -72,7 +72,11 @@ test('Soal langkah, kalimat, kode dan pilihan ganda; cek jawaban setara', async 
   // Beranda -> Matematika -> first chapter
   await page.goto(BASE + '/')
   await page.getByRole('link', { name: /Matematika/ }).click()
-  await page.getByRole('link', { name: /Linear Satu Variabel/ }).click()
+  await page
+    .getByRole('link', {
+      name: /^Persamaan dan Pertidaksamaan Linear Satu Variabel/,
+    })
+    .click()
   await page.getByText('Tentukan nilai x dari 2x + 5 = 13.').waitFor()
   expectEq(
     'Latihan chunk loaded on demand',

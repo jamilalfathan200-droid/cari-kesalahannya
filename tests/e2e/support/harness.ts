@@ -80,7 +80,7 @@ export function harness() {
         .filter(
           (el) =>
             !(
-              el.innerText.trim() ||
+              el.textContent?.trim() ||
               el.getAttribute('aria-label') ||
               (el.id && document.querySelector(`label[for="${el.id}"]`))
             ),

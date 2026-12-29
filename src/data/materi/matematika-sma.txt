@@ -1,0 +1,246 @@
+# ch-matematika-10-1
+- Sifat pangkat berlaku kalau bilangan pokoknya sama: dikali berarti pangkat dijumlah, dibagi berarti pangkat dikurangi.
+- Pangkat pecahan adalah bentuk akar: $a^{\frac{m}{n}} = \sqrt[n]{a^m}$.
+- Logaritma adalah kebalikan pangkat. $\log_a b = c$ berarti $a^c = b$, dengan a > 0, a ≠ 1, dan b > 0.
+- Di Indonesia $\log_a b$ sering ditulis $^a\log b$.
+= Logaritma perkalian :: $\log_a (xy) = \log_a x + \log_a y$
+= Logaritma pembagian :: $\log_a \frac{x}{y} = \log_a x - \log_a y$
+= Logaritma pangkat :: $\log_a x^n = n \log_a x$
+= Mengganti basis :: $\log_a b = \frac{\log_c b}{\log_c a}$
+? Hitung $\log_2 8 + \log_2 4$.
+> $2^3 = 8$, jadi $\log_2 8 = 3$.
+> $2^2 = 4$, jadi $\log_2 4 = 2$.
+> Jumlahnya $5$.
+! $\log(x + y)$ tidak sama dengan $\log x + \log y$. Yang boleh dipecah hanya perkalian.
+# ch-matematika-10-2
+- Barisan aritmetika punya beda (b) yang tetap. Barisan geometri punya rasio (r) yang tetap.
+- Deret adalah jumlah suku-suku barisan.
+- Deret geometri tak hingga punya jumlah hanya kalau $-1 < r < 1$.
+- Suku ke-n bisa dicari dari jumlah: $U_n = S_n - S_{n-1}$.
+= Suku ke-n aritmetika :: $U_n = a + (n - 1)b$
+= Jumlah n suku aritmetika :: $S_n = \frac{n}{2}(2a + (n - 1)b)$
+= Suku ke-n geometri :: $U_n = ar^{n-1}$
+= Jumlah n suku geometri :: $S_n = \frac{a(r^n - 1)}{r - 1}$
+= Jumlah geometri tak hingga :: $S_\infty = \frac{a}{1 - r}$
+? Hitung jumlah 10 suku pertama dari 3, 5, 7, ...
+> $a = 3$, $b = 2$, $n = 10$.
+> $S_{10} = \frac{10}{2}(2 \times 3 + 9 \times 2)$.
+> $S_{10} = 5 \times 24 = 120$.
+! Bedakan suku ke-10 (satu bilangan) dan jumlah 10 suku pertama.
+# ch-matematika-10-3
+- Vektor punya besar dan arah, sedangkan skalar hanya punya besar.
+- Vektor dijumlahkan per komponen.
+- Dikali skalar negatif membuat arah vektor berbalik.
+- Vektor posisi titik A dihitung dari titik O ke A.
+= Panjang vektor (x, y) :: $\sqrt{x^2 + y^2}$
+= Vektor dari A ke B :: $\vec{AB} = \vec{b} - \vec{a}$
+= Penjumlahan vektor :: $(x_1, y_1) + (x_2, y_2) = (x_1 + x_2, y_1 + y_2)$
+= Vektor satuan :: $\frac{\vec{a}}{|\vec{a}|}$
+? Titik A(1, 2) dan B(4, 6). Hitung panjang vektor AB.
+> $\vec{AB} = (4 - 1, 6 - 2) = (3, 4)$.
+> Panjangnya $\sqrt{3^2 + 4^2} = \sqrt{25} = 5$.
+! Vektor AB adalah B dikurangi A, bukan sebaliknya.
+# ch-matematika-10-4
+- Perbandingan trigonometri berlaku pada segitiga siku-siku dan bergantung pada sudut yang dipilih.
+- Sisi depan ada di seberang sudut, sisi samping menempel pada sudut, dan sisi miring ada di depan sudut siku-siku.
+- Nilai yang perlu dihafal: $\sin 30° = \frac{1}{2}$, $\sin 45° = \frac{\sqrt{2}}{2}$, $\sin 60° = \frac{\sqrt{3}}{2}$.
+- $\cos 30° = \sin 60°$ dan $\cos 60° = \sin 30°$, karena sudutnya berpenyiku.
+= Sinus :: $\sin \alpha = \frac{\text{depan}}{\text{miring}}$
+= Cosinus :: $\cos \alpha = \frac{\text{samping}}{\text{miring}}$
+= Tangen :: $\tan \alpha = \frac{\text{depan}}{\text{samping}}$
+= Identitas dasar :: $\sin^2 \alpha + \cos^2 \alpha = 1$
+? Tangga 10 m bersandar di dinding dan membentuk sudut 30° dengan lantai. Berapa tinggi ujung atasnya?
+> Tinggi adalah sisi depan sudut 30°, tangga sisi miringnya.
+> $\sin 30° = \frac{t}{10}$, jadi $t = 10 \times \frac{1}{2} = 5$ m.
+! Tentukan sisi depan dan samping dari sudut yang ditanya. Kalau sudutnya diganti, keduanya bertukar.
+# ch-matematika-10-5
+- Sistem persamaan linear tiga variabel (SPLTV) diselesaikan dengan menghilangkan satu variabel dulu sampai menjadi dua variabel.
+- Daerah penyelesaian pertidaksamaan linear dicari dengan menggambar garis, lalu menguji satu titik, misalnya (0, 0).
+- Garis penuh dipakai untuk ≤ dan ≥, garis putus-putus untuk < dan >.
+- Penyelesaian sistem pertidaksamaan adalah daerah yang memenuhi semua syarat.
+= Bentuk SPLTV :: $ax + by + cz = d$
+= Bentuk pertidaksamaan linear :: $ax + by \leq c$
+? Selesaikan $x + y + z = 6$, $y + z = 5$, dan $z = 3$.
+> Dari $y + z = 5$ dan $z = 3$ didapat $y = 2$.
+> $x + 2 + 3 = 6$, jadi $x = 1$.
+> Penyelesaiannya (1, 2, 3).
+! Titik (0, 0) tidak bisa dipakai menguji kalau garisnya melalui (0, 0).
+# ch-matematika-10-6
+- Grafik fungsi kuadrat berbentuk parabola. Kalau a > 0 terbuka ke atas, kalau a < 0 terbuka ke bawah.
+- Titik potong sumbu Y adalah (0, c). Titik potong sumbu X dicari dari $f(x) = 0$.
+- Diskriminan menentukan banyak titik potong sumbu X: D > 0 dua, D = 0 satu, D < 0 tidak ada.
+- Nilai maksimum atau minimum terjadi di titik puncak.
+= Bentuk umum :: $f(x) = ax^2 + bx + c$
+= Sumbu simetri :: $x = -\frac{b}{2a}$
+= Nilai puncak :: $y = -\frac{D}{4a}$
+= Diskriminan :: $D = b^2 - 4ac$
+? Tentukan titik puncak $f(x) = x^2 - 4x + 3$.
+> Sumbu simetri $x = -\frac{-4}{2 \times 1} = 2$.
+> $f(2) = 4 - 8 + 3 = -1$.
+> Titik puncaknya (2, -1).
+! Pada rumus sumbu simetri ada tanda minus di depan b. Kalau b negatif, hasilnya positif.
+# ch-matematika-10-7
+- Ukuran pemusatan: mean, median, dan modus. Ukuran penyebaran: jangkauan, simpangan baku, dan varians.
+- Pencilan (nilai yang sangat jauh) sangat memengaruhi mean, tetapi hampir tidak memengaruhi median.
+- Simpangan baku kecil berarti data berkumpul di dekat rata-rata.
+- Histogram dipakai untuk data berkelompok dan batangnya saling menempel.
+= Mean data berkelompok :: $\bar{x} = \frac{\sum f_i x_i}{\sum f_i}$
+= Varians :: $\sigma^2 = \frac{\sum (x_i - \bar{x})^2}{n}$
+= Simpangan baku :: $\sigma = \sqrt{\sigma^2}$
+= Jangkauan antarkuartil :: $Q_3 - Q_1$
+? Hitung varians dari 2, 4, 6.
+> Mean $\frac{2 + 4 + 6}{3} = 4$.
+> Kuadrat selisihnya $4 + 0 + 4 = 8$.
+> Varians $\frac{8}{3}$, sekitar 2,67.
+! Simpangan baku adalah akar dari varians. Jangan berhenti di varians kalau yang ditanya simpangan baku.
+# ch-matematika-10-8
+- Dua kejadian saling lepas kalau tidak bisa terjadi bersamaan.
+- Dua kejadian saling bebas kalau yang satu tidak memengaruhi yang lain.
+- Kata "atau" memakai penjumlahan, kata "dan" pada kejadian bebas memakai perkalian.
+- Diagram pohon atau tabel membantu mendaftar ruang sampel.
+= Peluang gabungan :: $P(A \cup B) = P(A) + P(B) - P(A \cap B)$
+= Kejadian saling lepas :: $P(A \cup B) = P(A) + P(B)$
+= Kejadian saling bebas :: $P(A \cap B) = P(A) \times P(B)$
+? Dua koin dilempar. Berapa peluang keduanya angka?
+> Kedua koin saling bebas, masing-masing $\frac{1}{2}$.
+> $\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$.
+! Kalau dua kejadian bisa terjadi bersamaan, irisannya harus dikurangkan supaya tidak terhitung dua kali.
+# ch-matematika-10-9
+- Persamaan kuadrat bisa diselesaikan dengan memfaktorkan, melengkapkan kuadrat, atau rumus abc.
+- Diskriminan menunjukkan jenis akar: D > 0 dua akar berbeda, D = 0 akar kembar, D < 0 tidak punya akar real.
+- Jumlah dan hasil kali akar bisa dicari tanpa menghitung akarnya.
+= Rumus abc :: $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$
+= Jumlah akar :: $x_1 + x_2 = -\frac{b}{a}$
+= Hasil kali akar :: $x_1 x_2 = \frac{c}{a}$
+= Diskriminan :: $D = b^2 - 4ac$
+? Selesaikan $x^2 - 5x + 6 = 0$.
+> Cari dua bilangan yang jumlahnya -5 dan hasil kalinya 6: -2 dan -3.
+> $(x - 2)(x - 3) = 0$.
+> $x = 2$ atau $x = 3$.
+! Dari $(x - 2) = 0$ didapat $x = 2$, bukan $x = -2$.
+# ch-matematika-10-10
+- Fungsi eksponen berbentuk $f(x) = a \cdot b^x$ dengan b > 0 dan b ≠ 1.
+- Kalau b > 1 grafiknya naik (pertumbuhan). Kalau 0 < b < 1 grafiknya turun (peluruhan).
+- Grafik $f(x) = b^x$ selalu melalui (0, 1) dan tidak pernah memotong sumbu X.
+- Bunga majemuk dan pertumbuhan bakteri adalah contoh fungsi eksponen.
+= Pertumbuhan :: $P_n = P_0 (1 + i)^n$
+= Peluruhan :: $P_n = P_0 (1 - i)^n$
+= Persamaan eksponen :: $a^m = a^n$ berarti $m = n$
+? Bakteri 100 ekor menjadi dua kali lipat setiap jam. Berapa jumlahnya setelah 5 jam?
+> $f(5) = 100 \times 2^5$.
+> $f(5) = 100 \times 32 = 3200$ ekor.
+! $100 \times 2^5$ bukan $200^5$. Pangkat dihitung dulu, baru dikalikan.
+# ch-matematika-11-1
+- Pada $(f \circ g)(x)$, fungsi g dikerjakan dulu, baru f.
+- Komposisi fungsi umumnya tidak komutatif: $f \circ g$ biasanya berbeda dari $g \circ f$.
+- Fungsi punya invers kalau bijektif (satu-satu dan pada).
+- Cara mencari invers: tulis $y = f(x)$, nyatakan x dalam y, lalu tukar hurufnya.
+= Komposisi :: $(f \circ g)(x) = f(g(x))$
+= Invers komposisi :: $(f \circ g)^{-1} = g^{-1} \circ f^{-1}$
+= Invers fungsi linear :: $f(x) = ax + b \Rightarrow f^{-1}(x) = \frac{x - b}{a}$
+? Diketahui $f(x) = 2x + 1$ dan $g(x) = x^2$. Tentukan $(f \circ g)(3)$.
+> $g(3) = 3^2 = 9$.
+> $f(9) = 2 \times 9 + 1 = 19$.
+! $f^{-1}(x)$ adalah fungsi invers, bukan $\frac{1}{f(x)}$.
+# ch-matematika-11-2
+- Sudut pusat dua kali sudut keliling yang menghadap busur yang sama.
+- Sudut keliling yang menghadap diameter besarnya 90°.
+- Pada segi empat tali busur, sudut yang berhadapan jumlahnya 180°.
+- Garis singgung tegak lurus jari-jari di titik singgung.
+= Sudut pusat dan keliling :: sudut pusat = 2 × sudut keliling
+= Garis singgung persekutuan luar :: $\sqrt{d^2 - (R - r)^2}$
+= Garis singgung persekutuan dalam :: $\sqrt{d^2 - (R + r)^2}$
+? Dua lingkaran berjari-jari 7 cm dan 2 cm, jarak pusatnya 13 cm. Hitung garis singgung persekutuan luarnya.
+> $\sqrt{13^2 - (7 - 2)^2}$.
+> $\sqrt{169 - 25} = \sqrt{144} = 12$ cm.
+! Garis singgung luar memakai selisih jari-jari, garis singgung dalam memakai jumlahnya.
+# ch-matematika-11-3
+- Diagram pencar memperlihatkan hubungan dua variabel.
+- Korelasi positif: y cenderung naik saat x naik. Korelasi negatif: y cenderung turun.
+- Koefisien korelasi r bernilai dari -1 sampai 1. Makin dekat ke 1 atau -1, makin kuat hubungannya.
+- Garis regresi dipakai untuk memperkirakan nilai y dari nilai x.
+- Koefisien determinasi menunjukkan berapa persen perubahan y dijelaskan oleh x.
+= Garis regresi :: $\hat{y} = a + bx$
+= Titik yang selalu dilalui garis regresi :: $(\bar{x}, \bar{y})$
+= Koefisien determinasi :: $r^2$
+? Garis regresi nilai (y) terhadap jam belajar (x) adalah $\hat{y} = 50 + 5x$. Perkirakan nilai siswa yang belajar 6 jam.
+> Ganti x dengan 6: $\hat{y} = 50 + 5 \times 6$.
+> Perkiraannya $80$.
+! Korelasi tidak berarti sebab-akibat. Dua hal bisa naik bersamaan karena penyebab lain.
+# ch-matematika-12-1
+- Barisan aritmetika ditambah bilangan tetap, barisan geometri dikali bilangan tetap.
+- Sisipan k bilangan di antara dua suku aritmetika mengubah beda menjadi $\frac{b}{k + 1}$.
+- Deret geometri tak hingga konvergen kalau $|r| < 1$.
+- Soal pantulan bola dan tabungan bulanan biasanya memakai deret.
+= Jumlah n suku aritmetika :: $S_n = \frac{n}{2}(a + U_n)$
+= Jumlah n suku geometri :: $S_n = \frac{a(1 - r^n)}{1 - r}$
+= Jumlah geometri tak hingga :: $S_\infty = \frac{a}{1 - r}$
+? Hitung jumlah tak hingga dari $8 + 4 + 2 + 1 + ...$
+> $a = 8$ dan $r = \frac{4}{8} = \frac{1}{2}$.
+> $S_\infty = \frac{8}{1 - \frac{1}{2}} = 16$.
+! Rumus jumlah tak hingga tidak berlaku kalau r lebih dari 1 atau kurang dari -1.
+# ch-matematika-12-2
+- Bunga tunggal dihitung dari modal awal. Bunga majemuk dihitung dari modal ditambah bunga sebelumnya.
+- Suku bunga dan lama waktu harus memakai periode yang sama, misalnya sama-sama bulan.
+- Anuitas adalah pembayaran tetap tiap periode yang terdiri dari angsuran dan bunga.
+- Pada anuitas, bagian bunga makin kecil dan bagian angsuran makin besar.
+= Bunga tunggal :: $M_n = M_0 (1 + ni)$
+= Bunga majemuk :: $M_n = M_0 (1 + i)^n$
+= Anuitas :: $A = \frac{M \cdot i}{1 - (1 + i)^{-n}}$
+? Modal Rp1.000.000 dengan bunga majemuk 10% per tahun. Berapa jumlahnya setelah 2 tahun?
+> $M_2 = 1.000.000 \times (1,1)^2$.
+> $M_2 = 1.000.000 \times 1,21 = 1.210.000$, yaitu Rp1.210.000.
+! 10% harus ditulis 0,1 di dalam rumus, bukan 10.
+# ch-matematika-12-3
+- Aturan perkalian dipakai kalau pilihan dilakukan berurutan. Aturan penjumlahan dipakai kalau memilih salah satu.
+- Permutasi memperhatikan urutan, misalnya memilih ketua dan wakil.
+- Kombinasi tidak memperhatikan urutan, misalnya memilih anggota tim.
+- $0! = 1$ dan $n! = n \times (n - 1) \times ... \times 1$.
+= Permutasi :: $P(n, r) = \frac{n!}{(n - r)!}$
+= Kombinasi :: $C(n, r) = \frac{n!}{r!(n - r)!}$
+= Permutasi melingkar :: $(n - 1)!$
+= Permutasi unsur sama :: $\frac{n!}{p! \, q!}$
+? Dari 5 siswa dipilih 2 orang untuk piket. Ada berapa cara?
+> Urutan tidak penting, jadi pakai kombinasi.
+> $C(5, 2) = \frac{5 \times 4}{2 \times 1} = 10$ cara.
+! Tanyakan dulu: kalau urutannya ditukar, apakah hasilnya berbeda? Kalau ya, pakai permutasi.
+# ch-matematika-12-4
+- Peluang bersyarat adalah peluang A kalau B sudah terjadi.
+- Dua kejadian saling bebas kalau $P(A|B) = P(A)$.
+- Pengambilan tanpa pengembalian mengubah jumlah yang tersisa.
+- Kombinasi sering dipakai untuk menghitung n(A) dan n(S).
+= Peluang bersyarat :: $P(A|B) = \frac{P(A \cap B)}{P(B)}$
+= Peluang irisan :: $P(A \cap B) = P(A) \times P(B|A)$
+= Peluang komplemen :: $P(A') = 1 - P(A)$
+? Kotak berisi 3 bola merah dan 2 biru. Dua bola diambil satu per satu tanpa pengembalian. Berapa peluang keduanya merah?
+> Bola pertama merah $\frac{3}{5}$.
+> Bola kedua merah $\frac{2}{4}$, karena sisa 2 merah dari 4 bola.
+> $\frac{3}{5} \times \frac{2}{4} = \frac{6}{20} = \frac{3}{10}$.
+! Tanpa pengembalian, penyebut pada pengambilan kedua berkurang satu.
+# ch-matematika-12-5
+- Menambah bilangan di luar fungsi menggeser grafik ke atas atau ke bawah.
+- Mengganti x dengan $x - a$ menggeser grafik ke kanan sejauh a.
+- $-f(x)$ mencerminkan terhadap sumbu X, $f(-x)$ mencerminkan terhadap sumbu Y.
+- $kf(x)$ dengan k > 1 meregangkan grafik secara tegak.
+= Geser ke atas sejauh b :: $y = f(x) + b$
+= Geser ke kanan sejauh a :: $y = f(x - a)$
+= Cermin terhadap sumbu X :: $y = -f(x)$
+= Cermin terhadap sumbu Y :: $y = f(-x)$
+? Grafik $y = x^2$ digeser 3 ke kanan dan 2 ke atas. Tulis persamaannya.
+> Geser ke kanan 3: $y = (x - 3)^2$.
+> Geser ke atas 2: $y = (x - 3)^2 + 2$.
+! $f(x - 3)$ bergeser ke kanan, bukan ke kiri, walaupun tandanya minus.
+# ch-matematika-12-6
+- Busur adalah bagian keliling, juring adalah bagian luas yang dibatasi dua jari-jari.
+- Tembereng adalah daerah antara tali busur dan busur.
+- Radian adalah satuan sudut: $180° = \pi$ radian.
+- Kalau sudut dalam radian, rumus busur dan juring menjadi lebih pendek.
+= Panjang busur (derajat) :: $\frac{\alpha}{360°} \times 2 \pi r$
+= Luas juring (derajat) :: $\frac{\alpha}{360°} \times \pi r^2$
+= Panjang busur (radian) :: $s = r \theta$
+= Luas juring (radian) :: $L = \frac{1}{2} r^2 \theta$
+= Luas tembereng :: luas juring - luas segitiga
+? Hitung luas juring 90° pada lingkaran berjari-jari 14 cm dengan $\pi = \frac{22}{7}$.
+> $L = \frac{90}{360} \times \frac{22}{7} \times 14^2$.
+> $L = \frac{1}{4} \times 616 = 154$ cm².
+! Rumus $s = r\theta$ hanya berlaku kalau sudutnya dalam radian.

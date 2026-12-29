@@ -1,0 +1,51 @@
+# ch-geografi-7-1
+- Lokasi absolut memakai garis lintang dan bujur. Lokasi relatif dilihat dari daerah di sekitarnya.
+- Komponen peta: judul, skala, arah mata angin, legenda, dan sumber.
+- Interaksi antarruang terjadi karena wilayah saling melengkapi, misalnya desa memasok sayur ke kota.
+- Manusia belajar nilai dan kebiasaan masyarakat lewat sosialisasi, mulai dari keluarga.
+- Interaksi sosial butuh kontak dan komunikasi.
+= Jarak sebenarnya :: jarak pada peta × penyebut skala
+? Skala peta 1 : 100.000 dan jarak dua kota di peta 4 cm. Berapa jarak sebenarnya?
+> $4 \times 100.000 = 400.000$ cm.
+> 400.000 cm = 4 km.
+! 1 km = 100.000 cm. Jangan salah menghitung jumlah nol.
+# ch-geografi-7-2
+- Bentuk muka bumi beragam: gunung, dataran tinggi, dataran rendah, pantai, dan laut.
+- Tenaga endogen berasal dari dalam bumi (tektonik, vulkanik), tenaga eksogen dari luar (angin, air, pelapukan).
+- Keadaan alam memengaruhi pekerjaan, rumah, dan makanan penduduk.
+- Keragaman suku, bahasa, dan adat di Indonesia dipengaruhi oleh letak dan bentuk kepulauannya.
+- Keragaman flora dan fauna perlu dijaga bersama.
+? Mengapa penduduk dataran tinggi banyak menanam sayur dan teh?
+> Udaranya sejuk dan tanahnya sering subur karena abu gunung api.
+> Sayur dan teh tumbuh baik di suhu rendah.
+! Pelapukan menghancurkan batuan di tempatnya, erosi memindahkan hasilnya.
+# ch-geografi-8-1
+- Indonesia terletak di antara 6° LU sampai 11° LS dan 95° BT sampai 141° BT.
+- Letak geografisnya di antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik.
+- Akibat letak lintang, Indonesia beriklim tropis. Angin muson membawa musim hujan dan kemarau.
+- Sumber daya alam ada yang bisa diperbarui (hutan, ikan) dan yang tidak (minyak, batu bara).
+- Pelestarian dilakukan dengan hemat, tebang pilih, dan rehabilitasi lahan.
+? Angin muson barat bertiup dari Asia ke Australia. Mengapa membawa hujan ke Indonesia?
+> Angin melewati Samudra Pasifik dan Laut Cina Selatan yang luas.
+> Udara membawa banyak uap air, lalu turun sebagai hujan sekitar Oktober sampai April.
+! Pembagian waktu (WIB, WITA, WIT) karena letak bujur, sedangkan iklim karena letak lintang.
+# ch-geografi-9-1
+- Bumi terdiri dari benua dan samudra. Benua terbesar Asia, samudra terluas Pasifik.
+- Iklim dibagi menurut lintang: tropis, subtropis, sedang, dan dingin.
+- Manusia mengubah lingkungannya, dan perubahan alam juga memengaruhi manusia.
+- Perubahan sosial budaya terjadi karena penemuan baru, hubungan dengan budaya lain, dan perubahan penduduk.
+- Globalisasi memudahkan pertukaran barang dan informasi, tetapi bisa menggeser budaya lokal.
+? Beri contoh dampak positif dan negatif globalisasi bagi remaja.
+> Positif: mudah belajar dari sumber di seluruh dunia.
+> Negatif: gaya hidup konsumtif dan kurang mengenal budaya sendiri.
+! Benua Australia berbeda dari negara Australia. Benuanya juga mencakup pulau di sekitarnya, seperti Papua.
+# ch-geografi-9-2
+- Negara bekerja sama karena punya kebutuhan, sumber daya, dan masalah yang berbeda.
+- Bilateral antara dua negara, regional satu kawasan (ASEAN), dan multilateral banyak negara (PBB).
+- ASEAN didirikan 8 Agustus 1967 di Bangkok oleh Indonesia, Malaysia, Filipina, Singapura, dan Thailand.
+- PBB didirikan 24 Oktober 1945 untuk menjaga perdamaian dunia.
+- Politik luar negeri Indonesia bebas aktif.
+? ASEAN termasuk kerja sama jenis apa, dan mengapa?
+> Anggotanya berada di satu kawasan, yaitu Asia Tenggara.
+> Jadi ASEAN adalah kerja sama regional.
+! Bebas aktif bukan berarti netral dan diam. Indonesia ikut aktif menjaga perdamaian.

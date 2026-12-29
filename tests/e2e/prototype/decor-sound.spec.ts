@@ -96,7 +96,7 @@ test('Hiasan coretan dan efek suara', async ({ browser }) => {
   await p.getByRole('button', { name: 'Kembali' }).click()
   await lastIs('back button', 'back')
   await p.getByRole('link', { name: /IPA/ }).click()
-  await p.getByRole('link', { name: /Struktur dan Fungsi Tubuh/ }).click()
+  await p.getByRole('link', { name: /^Struktur dan Fungsi Tubuh/ }).click()
   await p.getByText('Susun jalur makanan').waitFor()
   await p.getByRole('button', { name: 'Periksa urutan' }).click()
   await p.waitForTimeout(300)

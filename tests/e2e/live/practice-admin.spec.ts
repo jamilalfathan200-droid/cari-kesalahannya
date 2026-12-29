@@ -67,7 +67,7 @@ test('Bab dari database, latihan tersimpan, buku kesalahan, Latih ini, admin', a
   await page.getByRole('link', { name: /Matematika/ }).click()
   await page.waitForURL('**/mapel/matematika')
   await page
-    .getByText(/0 dari \d+ soal/)
+    .getByText(/0 dari 2\d soal/)
     .first()
     .waitFor()
   expectEq(
@@ -75,7 +75,11 @@ test('Bab dari database, latihan tersimpan, buku kesalahan, Latih ini, admin', a
     ((await page.innerText('main')).match(/0 dari 2\d soal/g) || []).length,
     8,
   )
-  await page.getByRole('link', { name: /Linear Satu Variabel/ }).click()
+  await page
+    .getByRole('link', {
+      name: /^Persamaan dan Pertidaksamaan Linear Satu Variabel/,
+    })
+    .click()
   await page.getByText(/^Soal 1 dari 2\d$/).waitFor()
   await audit(page, 'practice with the bank')
   sql(
@@ -100,7 +104,11 @@ test('Bab dari database, latihan tersimpan, buku kesalahan, Latih ini, admin', a
   await page.route('**/rest/v1/attempts*', (r) =>
     r.request().method() === 'POST' ? r.abort() : r.continue(),
   )
-  await page.getByRole('link', { name: /Linear Satu Variabel/ }).click()
+  await page
+    .getByRole('link', {
+      name: /^Persamaan dan Pertidaksamaan Linear Satu Variabel/,
+    })
+    .click()
   await page.getByText('Tentukan nilai x dari 2x + 5 = 13.').waitFor()
   await seg(page, 2).click()
   await page.getByText('Petunjuk 1').waitFor()

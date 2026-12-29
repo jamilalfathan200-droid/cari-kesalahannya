@@ -83,6 +83,24 @@ const router = createBrowserRouter([
                   })),
               },
               {
+                path: 'materi/:chapterId',
+                lazy: page(() => import('@/routes/Materi')),
+              },
+              {
+                path: 'ulangan',
+                lazy: () =>
+                  import('@/routes/Ulangan').then((m) => ({
+                    Component: m.default,
+                  })),
+              },
+              {
+                path: 'ujian',
+                lazy: () =>
+                  import('@/routes/Ujian').then((m) => ({
+                    Component: m.default,
+                  })),
+              },
+              {
                 path: 'latih/:mistakeTypeId',
                 lazy: () =>
                   import('@/routes/LatihJenis').then((m) => ({

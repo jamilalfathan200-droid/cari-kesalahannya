@@ -7,12 +7,13 @@ type SwipeCard = {
   title: string
   text: string
   icon: Icon
-  tone: 'primary' | 'marker' | 'pen'
+  tone: 'primary' | 'ink' | 'marker' | 'pen'
 }
 
 // The big glyph always moves away from the text color, so text over it stays readable.
 const tones = {
   primary: { card: 'bg-primary text-primary-foreground', glyph: 'text-ink/25' },
+  ink: { card: 'bg-ink text-ink-foreground', glyph: 'text-primary' },
   marker: { card: 'bg-marker text-marker-foreground', glyph: 'text-card/60' },
   pen: { card: 'bg-pen text-pen-foreground', glyph: 'text-card/30' },
 }

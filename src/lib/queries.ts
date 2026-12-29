@@ -208,6 +208,8 @@ export function useApprovedCounts(): Loaded<Map<string, number>> {
   return live ? query : { state: 'ready', data: sampleCounts }
 }
 
+const PAGE = 1000
+
 /** The student's attempts, newest first, with the bank question for each. */
 export function useHistory(): Loaded<HistoryAttempt[]> {
   const profile = useProfile()
@@ -217,13 +219,20 @@ export function useHistory(): Loaded<HistoryAttempt[]> {
   )
   const query = useQuery(live ? `history:${profile.id}` : null, async () => {
     const db = await supabase()
-    const data = await rows(
-      db
-        .from('attempts')
-        .select('*, items(prompt), photo_sessions(revealed)')
-        .order('created_at', { ascending: false }),
-    )
-    return data.map(toAttempt)
+    const all: HistoryAttempt[] = []
+    // The API gives at most 1000 rows at a time; streaks and badges need them all.
+    for (;;) {
+      const page = await rows(
+        db
+          .from('attempts')
+          .select('*, items(prompt), photo_sessions(revealed)')
+          .order('created_at', { ascending: false })
+          .order('id')
+          .range(all.length, all.length + PAGE - 1),
+      )
+      all.push(...page.map(toAttempt))
+      if (page.length < PAGE) return all
+    }
   })
   return live ? query : sample
 }
@@ -297,6 +306,49 @@ export function useMistakeItems(
   return live ? query : sample
 }
 
+/** The given items that are still approved, in the given order. */
+export function useItems(ids: string[]): Loaded<Item[]> {
+  const inOrder = (list: Item[]) =>
+    ids.flatMap((id) => list.find((i) => i.id === id) ?? [])
+  const sample = useSample(() => inOrder(sampleItems), [])
+  const query = useQuery(
+    live && ids.length > 0 ? `items:ids:${ids.join()}` : null,
+    async () => {
+      const db = await supabase()
+      const data = await rows(
+        db.from('items').select('*').in('id', ids).eq('status', 'approved'),
+      )
+      return inOrder(data.map(toItem))
+    },
+  )
+  return live ? query : sample
+}
+
+/** Every approved question of the chapters, only what an exam needs to choose from. */
+export async function examPool(
+  chapterIds: string[],
+): Promise<{ id: string; chapter_id: string }[]> {
+  if (!live)
+    return sampleItems.filter(
+      (i) => i.status === 'approved' && chapterIds.includes(i.chapter_id),
+    )
+  const db = await supabase()
+  const all: { id: string; chapter_id: string }[] = []
+  for (;;) {
+    const page = await rows(
+      db
+        .from('items')
+        .select('id, chapter_id')
+        .in('chapter_id', chapterIds.map(dbId))
+        .eq('status', 'approved')
+        .order('id')
+        .range(all.length, all.length + PAGE - 1),
+    )
+    all.push(...page.map((r) => ({ ...r, chapter_id: readable(r.chapter_id) })))
+    if (page.length < PAGE) return all
+  }
+}
+
 export type AttemptInput = Pick<
   Attempt,
   | 'item_id'
@@ -309,20 +361,22 @@ export type AttemptInput = Pick<
   | 'final_correct'
 > & { stepping_stone_set_id?: string }
 
-/** Saves one finished bank item (T-21) or stepping stone (T-29). The prototype keeps nothing. */
-export async function saveAttempt(a: AttemptInput) {
-  if (!live) return
+/** Saves finished bank items (T-21) or stepping stones (T-29), all or none. The prototype keeps nothing. */
+export async function saveAttempts(list: AttemptInput[]) {
+  if (!live || list.length === 0) return
   const userId = currentUserId()
   if (!userId) throw new Error('Not signed in')
   const db = await supabase()
-  const { error } = await db.from('attempts').insert({
-    ...a,
-    user_id: userId,
-    source: a.stepping_stone_set_id ? 'stepping_stone' : 'bank',
-    subject_id: dbId(a.subject_id),
-    chapter_id: a.chapter_id && dbId(a.chapter_id),
-    mistake_type_id: a.mistake_type_id && dbId(a.mistake_type_id),
-  })
+  const { error } = await db.from('attempts').insert(
+    list.map((a) => ({
+      ...a,
+      user_id: userId,
+      source: a.stepping_stone_set_id ? 'stepping_stone' : 'bank',
+      subject_id: dbId(a.subject_id),
+      chapter_id: a.chapter_id && dbId(a.chapter_id),
+      mistake_type_id: a.mistake_type_id && dbId(a.mistake_type_id),
+    })),
+  )
   if (error) throw error
   refresh(`history:${userId}`)
 }

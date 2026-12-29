@@ -1,0 +1,193 @@
+# ch-ekonomi-10-1
+- Ilmu ekonomi mempelajari cara manusia memenuhi kebutuhan yang tidak terbatas dengan sumber daya yang terbatas.
+- Kelangkaan membuat orang harus memilih.
+- Biaya peluang adalah nilai pilihan terbaik yang dilepaskan.
+- Prinsip ekonomi: mendapat hasil sebesar mungkin dengan pengorbanan tertentu.
+- Ekonomi mikro membahas rumah tangga dan perusahaan, ekonomi makro membahas negara secara keseluruhan.
+= Biaya peluang :: nilai pilihan terbaik yang tidak diambil
+? Rani bisa bekerja di toko (Rp2 juta) atau kursus (Rp1,5 juta), tetapi memilih usaha sendiri. Berapa biaya peluangnya?
+> Pilihan terbaik yang dilepas adalah bekerja di toko.
+> Biaya peluangnya Rp2 juta.
+! Biaya peluang bukan jumlah semua pilihan yang dilepas, hanya yang terbaik.
+# ch-ekonomi-10-2
+- Tiga masalah pokok ekonomi modern: barang apa (what), bagaimana (how), dan untuk siapa (for whom) diproduksi.
+- Sistem tradisional mengikuti kebiasaan, sistem komando diatur pemerintah, sistem pasar diserahkan ke pasar, sistem campuran menggabungkan keduanya.
+- Sistem ekonomi Indonesia adalah ekonomi Pancasila, berdasar Pasal 33 UUD 1945.
+- Kurva kemungkinan produksi menunjukkan gabungan dua barang yang bisa dibuat dengan semua sumber daya.
+? Pabrik memilih memakai mesin daripada banyak pekerja. Masalah pokok mana yang dijawab?
+> Yang dipilih adalah cara membuat barang.
+> Jadi itu masalah "bagaimana" (how).
+! Sistem campuran tetap punya peran pemerintah, jadi bukan pasar bebas penuh.
+# ch-ekonomi-10-3
+- Pelaku ekonomi: rumah tangga konsumen, rumah tangga produsen, pemerintah, dan masyarakat luar negeri.
+- Rumah tangga menyediakan faktor produksi dan menerima sewa, upah, bunga, serta laba.
+- Faktor produksi: alam, tenaga kerja, modal, dan kewirausahaan.
+- Guna marginal cenderung berkurang kalau suatu barang terus ditambah konsumsinya (Hukum Gossen I).
+- Pemerintah berperan sebagai pengatur, konsumen, dan produsen.
+= Produk rata-rata :: $AP = \frac{TP}{L}$
+= Produk marginal :: $MP = \frac{\Delta TP}{\Delta L}$
+? Dengan 4 pekerja hasilnya 40 kursi, dengan 5 pekerja 48 kursi. Berapa produk marginal pekerja kelima?
+> $MP = \frac{48 - 40}{5 - 4}$.
+> Produk marginalnya 8 kursi.
+! Produk marginal yang turun tidak berarti produksi totalnya turun. Totalnya hanya naik lebih lambat.
+# ch-ekonomi-10-4
+- Hukum permintaan: harga naik, jumlah diminta turun. Hukum penawaran: harga naik, jumlah ditawarkan naik.
+- Keseimbangan pasar terjadi saat $Q_d = Q_s$.
+- Perubahan harga menggerakkan titik di sepanjang kurva. Faktor lain, seperti pendapatan, menggeser kurvanya.
+- Permintaan elastis kalau E > 1, inelastis kalau E < 1.
+- Pasar persaingan sempurna punya banyak penjual, monopoli satu penjual, oligopoli beberapa penjual.
+= Keseimbangan :: $Q_d = Q_s$
+= Elastisitas :: $E = \frac{\Delta Q}{\Delta P} \times \frac{P}{Q}$
+? Diketahui $Q_d = 100 - 2P$ dan $Q_s = 3P$. Berapa harga dan jumlah keseimbangannya?
+> $100 - 2P = 3P$, jadi $5P = 100$ dan $P = 20$.
+> $Q = 3 \times 20 = 60$.
+! Kebutuhan pokok seperti beras cenderung inelastis. Harga naik pun orang tetap membeli.
+# ch-ekonomi-10-5
+- OJK mengatur dan mengawasi lembaga jasa keuangan.
+- Bank umum melayani tabungan, kredit, dan pembayaran. BPR tidak melayani giro.
+- Lembaga nonbank: asuransi, pegadaian, dana pensiun, dan pembiayaan.
+- Pasar modal memperjualbelikan saham (bukti kepemilikan) dan obligasi (surat utang).
+- LPS menjamin simpanan nasabah bank sampai batas tertentu (Rp2 miliar per nasabah per bank).
+? Sebuah tawaran investasi menjanjikan untung 10% tiap minggu tanpa risiko. Apa yang perlu dicurigai?
+> Keuntungan tinggi yang pasti dan tanpa risiko tidak masuk akal.
+> Periksa izinnya di OJK sebelum menaruh uang.
+! Saham memberi dividen, obligasi memberi bunga (kupon).
+# ch-ekonomi-10-6
+- Bank Indonesia adalah bank sentral. Tujuannya menjaga stabilitas nilai rupiah.
+- BI adalah satu-satunya lembaga yang berhak mengeluarkan dan mengedarkan uang rupiah.
+- Alat pembayaran tunai: uang kertas dan logam. Nontunai: kartu, transfer, dan uang elektronik.
+- QRIS adalah standar kode QR untuk pembayaran di Indonesia.
+- Uang asli dikenali dengan 3D: dilihat, diraba, diterawang.
+? Siapa yang mengawasi bank umum: BI atau OJK?
+> Pengawasan bank satu per satu dilakukan OJK.
+> BI mengatur kebijakan moneter dan sistem pembayaran.
+! Uang elektronik nilainya sudah disetor dulu, sedangkan kartu kredit adalah pinjaman.
+# ch-ekonomi-11-1
+- BUMN dimiliki negara, BUMS dimiliki swasta, BUMD dimiliki daerah, dan koperasi dimiliki anggotanya.
+- Bentuk badan usaha swasta: perseorangan, firma, CV, dan PT.
+- PT terpisah dari pemiliknya. Pemegang saham hanya menanggung kerugian sebesar sahamnya.
+- Dalam CV, sekutu aktif mengelola usaha, sekutu pasif hanya menanam modal.
+- Koperasi membagi sisa hasil usaha (SHU) menurut jasa anggota. Setiap anggota punya satu suara.
+? Modal Budi di sebuah PT Rp10 juta, lalu PT itu bangkrut dengan utang besar. Berapa kerugian Budi paling banyak?
+> Tanggung jawab pemegang saham terbatas pada sahamnya.
+> Kerugian Budi paling banyak Rp10 juta.
+! Dalam firma, harta pribadi sekutu bisa ikut dipakai membayar utang.
+# ch-ekonomi-11-2
+- PDB menghitung semua barang dan jasa yang dihasilkan di dalam negeri, termasuk oleh orang asing.
+- PNB menghitung hasil warga negara, di dalam maupun luar negeri.
+- Tiga cara menghitung pendapatan nasional: produksi, pendapatan, dan pengeluaran.
+- Pendapatan per kapita adalah pendapatan nasional dibagi jumlah penduduk.
+- Rasio Gini mengukur kesenjangan. Nilai 0 berarti merata, 1 berarti sangat timpang.
+= Pendekatan pengeluaran :: $Y = C + I + G + (X - M)$
+= Pendekatan pendapatan :: $Y = r + w + i + p$
+= PNB :: PDB + pendapatan neto dari luar negeri
+= Pendapatan per kapita :: $\frac{\text{pendapatan nasional}}{\text{jumlah penduduk}}$
+? C = 500, I = 200, G = 150, X = 100, M = 50 (triliun). Berapa pendapatan nasionalnya?
+> $Y = 500 + 200 + 150 + (100 - 50)$.
+> $Y = 900$ triliun.
+! Impor dikurangkan karena barangnya tidak dibuat di dalam negeri.
+# ch-ekonomi-11-3
+- Tenaga kerja adalah penduduk usia 15 tahun ke atas yang bisa bekerja.
+- Angkatan kerja terdiri dari yang bekerja dan yang mencari kerja. Pelajar dan ibu rumah tangga termasuk bukan angkatan kerja.
+- Pengangguran friksional karena berpindah kerja, struktural karena keterampilan tidak cocok, siklikal karena ekonomi lesu, dan musiman karena pergantian musim.
+- Upah minimum melindungi pekerja.
+- Pelatihan kerja mengurangi pengangguran struktural.
+= Tingkat pengangguran :: $\frac{\text{penganggur}}{\text{angkatan kerja}} \times 100\%$
+= Tingkat partisipasi angkatan kerja :: $\frac{\text{angkatan kerja}}{\text{penduduk usia kerja}} \times 100\%$
+? Ada 95 orang bekerja dan 5 orang mencari kerja. Berapa tingkat penganggurannya?
+> Angkatan kerja $95 + 5 = 100$.
+> $\frac{5}{100} \times 100\% = 5\%$.
+! Pembaginya angkatan kerja, bukan jumlah penduduk.
+# ch-ekonomi-11-4
+- Uang punya fungsi asli (alat tukar, satuan hitung) dan fungsi turunan (penyimpan nilai, alat bayar utang).
+- Inflasi adalah kenaikan harga secara umum dan terus-menerus. Deflasi kebalikannya.
+- Penyebab inflasi: permintaan berlebih (demand pull) dan kenaikan biaya produksi (cost push).
+- Inflasi ringan di bawah 10% per tahun, sedang 10 sampai 30%, berat 30 sampai 100%, dan hiperinflasi di atas 100%.
+- Penerima gaji tetap dan penabung dirugikan inflasi, peminjam cenderung diuntungkan.
+= Teori kuantitas Fisher :: $M V = P T$
+= Indeks harga sederhana :: $\frac{\sum P_n}{\sum P_0} \times 100$
+= Laju inflasi :: $\frac{IHK_n - IHK_{n-1}}{IHK_{n-1}} \times 100\%$
+? IHK tahun lalu 120, tahun ini 126. Berapa inflasinya?
+> $\frac{126 - 120}{120} \times 100\%$.
+> Inflasinya 5%.
+! Naiknya harga satu barang saja belum disebut inflasi.
+# ch-ekonomi-11-5
+- Kebijakan moneter dijalankan Bank Indonesia dengan mengatur jumlah uang beredar.
+- Alatnya: operasi pasar terbuka, suku bunga acuan, giro wajib minimum, dan imbauan.
+- Kebijakan fiskal dijalankan pemerintah lewat pajak dan belanja negara.
+- Untuk menekan inflasi: suku bunga dinaikkan, pajak dinaikkan, atau belanja dikurangi (kontraktif).
+- Saat ekonomi lesu, dilakukan sebaliknya (ekspansif).
+? Inflasi terlalu tinggi. Apa yang dilakukan BI dan pemerintah?
+> BI menaikkan suku bunga supaya orang menabung dan mengurangi pinjaman.
+> Pemerintah mengurangi belanja atau menaikkan pajak.
+! BI menjual surat berharga untuk mengurangi uang beredar, membeli untuk menambahnya.
+# ch-ekonomi-11-6
+- Pajak adalah iuran wajib kepada negara, bersifat memaksa, dan tanpa imbalan langsung.
+- Fungsi pajak: anggaran, mengatur, pemerataan, dan stabilisasi.
+- Pajak langsung ditanggung sendiri (PPh), pajak tidak langsung bisa dialihkan ke pembeli (PPN).
+- PPh memakai tarif progresif: makin besar penghasilan, makin tinggi persentasenya.
+- PTKP adalah penghasilan yang tidak kena pajak. Untuk orang yang belum menikah Rp54 juta setahun.
+= Penghasilan kena pajak :: penghasilan neto - PTKP
+= Tarif lapis pertama PPh orang pribadi :: 5% untuk PKP sampai Rp60 juta
+? Penghasilan neto Dodi Rp84 juta setahun dan ia belum menikah. Berapa PPh setahunnya?
+> PKP $84 - 54 = 30$ juta.
+> PPh $5\% \times 30 = 1,5$ juta, yaitu Rp1.500.000.
+! Tarif 5% dikenakan pada PKP, bukan pada seluruh penghasilan.
+# ch-ekonomi-12-1
+- Pertumbuhan ekonomi adalah kenaikan produksi (PDB riil). Pembangunan ekonomi juga mencakup perbaikan mutu hidup.
+- Faktor pertumbuhan: sumber daya alam, manusia, modal, dan teknologi.
+- Teori Rostow punya lima tahap, dari masyarakat tradisional sampai konsumsi tinggi.
+- Indikator pembangunan: pendapatan per kapita, IPM, dan pemerataan.
+- PDB riil memakai harga tahun dasar, sehingga tidak terpengaruh inflasi.
+= Laju pertumbuhan ekonomi :: $\frac{PDB_t - PDB_{t-1}}{PDB_{t-1}} \times 100\%$
+? PDB riil tahun lalu 2.000 triliun, tahun ini 2.100 triliun. Berapa pertumbuhannya?
+> $\frac{2.100 - 2.000}{2.000} \times 100\%$.
+> Pertumbuhannya 5%.
+! Pakai PDB riil, bukan PDB nominal, supaya kenaikan harga tidak dihitung sebagai pertumbuhan.
+# ch-ekonomi-12-2
+- Keunggulan mutlak: membuat barang dengan biaya lebih murah. Keunggulan komparatif: biaya peluangnya lebih kecil.
+- Kebijakan perdagangan: tarif (pajak impor), kuota (batas jumlah), subsidi, dan larangan.
+- Kurs adalah harga mata uang asing dalam mata uang sendiri.
+- Kalau rupiah melemah, barang ekspor Indonesia lebih murah bagi pembeli asing dan barang impor lebih mahal.
+- Neraca pembayaran mencatat semua transaksi dengan luar negeri.
+= Kurs jual :: dipakai saat kita membeli mata uang asing dari bank
+= Kurs beli :: dipakai saat kita menukar mata uang asing ke rupiah
+? Kurs beli Rp16.000 dan kurs jual Rp16.200. Kamu menukar 100 dolar ke rupiah. Berapa yang diterima?
+> Bank membeli dolarmu, jadi pakai kurs beli.
+> $100 \times 16.000 = 1.600.000$, yaitu Rp1.600.000.
+! Nama kurs dilihat dari sisi bank. Bank menjual berarti kita membeli.
+# ch-ekonomi-12-3
+- APBN adalah rencana pendapatan dan belanja negara selama satu tahun. APBD untuk daerah.
+- Pendapatan negara: pajak, penerimaan negara bukan pajak (PNBP), dan hibah.
+- Belanja negara terdiri dari belanja pemerintah pusat dan transfer ke daerah.
+- Defisit terjadi kalau belanja lebih besar dari pendapatan, dan ditutup dengan pembiayaan.
+- Fungsi APBN: alokasi, distribusi, dan stabilisasi.
+= Surplus atau defisit :: pendapatan - belanja
+? Pendapatan negara 2.800 triliun, belanja 3.300 triliun. Bagaimana keadaannya?
+> $2.800 - 3.300 = -500$.
+> Defisit 500 triliun yang harus ditutup dengan pembiayaan.
+! APBN disusun pemerintah dan disetujui DPR. APBD disetujui DPRD.
+# ch-ekonomi-12-4
+- Setiap transaksi memengaruhi paling sedikit dua akun, dan persamaan akuntansi harus tetap seimbang.
+- Harta dan beban bertambah di debit. Utang, modal, dan pendapatan bertambah di kredit.
+- Siklus akuntansi: bukti transaksi, jurnal, buku besar, neraca saldo, jurnal penyesuaian, laporan keuangan, lalu jurnal penutup.
+- Bukti transaksi contohnya kuitansi, faktur, dan nota.
+= Persamaan dasar akuntansi :: Harta = Utang + Modal
+= Persamaan yang diperluas :: Harta = Utang + Modal + Pendapatan - Beban
+? Perusahaan membeli peralatan Rp5 juta secara kredit. Bagaimana pengaruhnya?
+> Peralatan (harta) bertambah Rp5 juta di debit.
+> Utang usaha bertambah Rp5 juta di kredit.
+> Persamaan tetap seimbang.
+! Debit bukan berarti bertambah untuk semua akun. Utang justru berkurang di debit.
+# ch-ekonomi-12-5
+- Laporan laba rugi memuat pendapatan dan beban selama satu periode.
+- Laporan perubahan modal memuat perubahan modal pemilik.
+- Neraca memuat harta, utang, dan modal pada satu tanggal.
+- Laporan arus kas memuat uang masuk dan keluar dari kegiatan operasi, investasi, dan pendanaan.
+- Urutan membuatnya: laba rugi, perubahan modal, lalu neraca.
+= Laba bersih :: pendapatan - beban
+= Modal akhir :: modal awal + laba bersih - prive
+? Modal awal Rp20 juta, laba bersih Rp5 juta, prive Rp2 juta. Berapa modal akhirnya?
+> $20 + 5 - 2 = 23$.
+> Modal akhirnya Rp23 juta.
+! Prive (pengambilan pribadi) mengurangi modal, tetapi bukan beban.

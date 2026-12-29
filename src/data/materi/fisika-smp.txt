@@ -1,0 +1,131 @@
+# ch-fisika-7-1
+- Metode ilmiah dimulai dari mengamati, bertanya, membuat hipotesis, melakukan percobaan, menganalisis data, lalu menarik kesimpulan.
+- Hipotesis adalah dugaan sementara yang bisa diuji.
+- Variabel bebas sengaja diubah, variabel terikat diamati hasilnya, dan variabel kontrol dibuat tetap.
+- Tujuh besaran pokok SI: panjang (meter), massa (kilogram), waktu (sekon), suhu (kelvin), kuat arus (ampere), jumlah zat (mol), dan intensitas cahaya (kandela).
+- Di laboratorium, pakai alat pelindung dan kenali simbol bahaya bahan kimia.
+= Mengubah km ke m :: dikali 1.000
+= Mengubah gram ke kg :: dibagi 1.000
+? Tanaman diberi pupuk 0, 5, dan 10 gram, lalu diukur tingginya. Mana variabel bebas dan terikatnya?
+> Yang sengaja diubah adalah jumlah pupuk, jadi itu variabel bebas.
+> Yang diukur adalah tinggi tanaman, jadi itu variabel terikat.
+> Jenis tanaman dan jumlah air dibuat sama, jadi itu variabel kontrol.
+! Kilogram adalah satuan massa. Berat adalah gaya dan satuannya newton.
+# ch-fisika-7-2
+- Suhu menunjukkan panas atau dinginnya benda. Kalor adalah energi panas yang berpindah dari suhu tinggi ke suhu rendah.
+- Kalor berpindah dengan konduksi (lewat zat padat), konveksi (ikut aliran zat cair atau gas), dan radiasi (tanpa zat perantara).
+- Kebanyakan benda memuai saat dipanaskan dan menyusut saat didinginkan.
+- Saat zat berubah wujud, suhunya tetap walaupun terus diberi kalor.
+= Kalor untuk menaikkan suhu :: $Q = m c \Delta T$
+= Celsius ke Kelvin :: $T_K = T_C + 273$
+= Celsius ke Fahrenheit :: $T_F = \frac{9}{5} T_C + 32$
+= Pemuaian panjang :: $\Delta L = L_0 \alpha \Delta T$
+? Berapa kalor untuk memanaskan 2 kg air dari 20°C ke 30°C? Kalor jenis air 4.200 J/kg°C.
+> $\Delta T = 30 - 20 = 10$°C.
+> $Q = 2 \times 4.200 \times 10 = 84.000$ J.
+! Suhu dan kalor berbeda. Suhu diukur dalam derajat, kalor dalam joule.
+# ch-fisika-7-3
+- Jarak adalah panjang seluruh lintasan. Perpindahan adalah jarak lurus dari awal ke akhir beserta arahnya.
+- Kelajuan dihitung dari jarak, kecepatan dari perpindahan.
+- Hukum I Newton: benda tetap diam atau bergerak lurus beraturan kalau gaya totalnya nol.
+- Hukum II Newton: percepatan sebanding dengan gaya dan berbanding terbalik dengan massa.
+- Hukum III Newton: setiap aksi punya reaksi yang sama besar dan berlawanan arah pada benda lain.
+= Kelajuan :: $v = \frac{s}{t}$
+= Percepatan :: $a = \frac{v_2 - v_1}{t}$
+= Hukum II Newton :: $F = m a$
+= Berat :: $w = m g$
+? Benda 4 kg didorong gaya 20 N di lantai licin. Berapa percepatannya?
+> $a = \frac{F}{m} = \frac{20}{4}$.
+> $a = 5$ m/s².
+! Gaya aksi dan reaksi bekerja pada dua benda berbeda, jadi tidak saling menghilangkan.
+# ch-fisika-7-4
+- Bumi berotasi sekitar 24 jam, sehingga ada siang dan malam. Bumi berevolusi sekitar 365,25 hari.
+- Pergantian musim terjadi karena sumbu bumi miring sekitar 23,5° saat bumi mengelilingi matahari.
+- Planet dalam tata surya: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus.
+- Gerhana matahari terjadi saat bulan berada di antara matahari dan bumi. Gerhana bulan terjadi saat bumi berada di antara matahari dan bulan.
+- Bulan tampak bercahaya karena memantulkan cahaya matahari.
+? Mengapa di Papua matahari terbit lebih dulu daripada di Jawa?
+> Bumi berotasi dari barat ke timur.
+> Papua terletak lebih ke timur, jadi lebih dulu menghadap matahari.
+> Selisih waktunya 2 jam (WIT dan WIB).
+! Musim bukan disebabkan jarak bumi ke matahari, tetapi kemiringan sumbu bumi.
+# ch-fisika-8-1
+- Usaha terjadi kalau gaya membuat benda berpindah searah gaya. Mendorong tembok yang diam berarti usahanya nol.
+- Energi tidak bisa diciptakan atau dimusnahkan, hanya berubah bentuk.
+- Energi mekanik adalah jumlah energi potensial dan energi kinetik.
+- Pesawat sederhana memudahkan kerja: tuas, katrol, bidang miring, dan roda berporos.
+= Usaha :: $W = F s$
+= Daya :: $P = \frac{W}{t}$
+= Energi kinetik :: $E_k = \frac{1}{2} m v^2$
+= Energi potensial :: $E_p = m g h$
+= Tuas :: $w \times l_b = F \times l_k$
+? Beban 600 N diangkat dengan tuas. Lengan beban 0,5 m dan lengan kuasa 1,5 m. Berapa gaya kuasanya?
+> $600 \times 0,5 = F \times 1,5$.
+> $F = \frac{300}{1,5} = 200$ N.
+! Pesawat sederhana mengurangi gaya, bukan usaha. Jaraknya menjadi lebih panjang.
+# ch-fisika-8-2
+- Tekanan adalah gaya dibagi luas bidang tekan. Makin kecil luasnya, makin besar tekanannya.
+- Tekanan zat cair makin besar kalau makin dalam.
+- Hukum Pascal: tekanan pada zat cair tertutup diteruskan sama besar ke segala arah. Contohnya dongkrak hidrolik.
+- Hukum Archimedes: benda di dalam zat cair mendapat gaya ke atas sebesar berat zat cair yang dipindahkan.
+- Benda terapung kalau massa jenisnya lebih kecil dari zat cair.
+= Tekanan :: $P = \frac{F}{A}$
+= Tekanan zat cair :: $P = \rho g h$
+= Hukum Pascal :: $\frac{F_1}{A_1} = \frac{F_2}{A_2}$
+= Gaya apung :: $F_A = \rho g V$
+? Dongkrak punya penampang 10 cm² dan 200 cm². Gaya 50 N diberikan di penampang kecil. Berapa beban yang terangkat?
+> $\frac{50}{10} = \frac{F_2}{200}$.
+> $F_2 = 5 \times 200 = 1000$ N.
+! Tekanan zat cair bergantung pada kedalaman dari permukaan, bukan tinggi dari dasar.
+# ch-fisika-8-3
+- Gelombang memindahkan energi, bukan zat perantaranya.
+- Gelombang transversal bergetar tegak lurus arah rambat, gelombang longitudinal bergetar searah arah rambat. Bunyi adalah gelombang longitudinal.
+- Bunyi butuh zat perantara, sedangkan cahaya bisa merambat di ruang hampa.
+- Pada pemantulan cahaya, sudut datang sama dengan sudut pantul.
+- Cahaya membias (berbelok) saat masuk ke zat yang kerapatannya berbeda.
+= Cepat rambat gelombang :: $v = \lambda f$
+= Periode :: $T = \frac{1}{f}$
+= Jarak dari gema :: $s = \frac{v t}{2}$
+= Cermin dan lensa :: $\frac{1}{f} = \frac{1}{s_o} + \frac{1}{s_i}$
+? Gema dari tebing terdengar 2 sekon setelah teriak. Cepat rambat bunyi 340 m/s. Berapa jarak tebing?
+> $s = \frac{340 \times 2}{2}$.
+> Jaraknya $340$ m.
+! Pada gema, bunyi menempuh jarak bolak-balik, jadi hasilnya dibagi 2.
+# ch-fisika-8-4
+- Lapisan bumi dari luar ke dalam: kerak, mantel, inti luar (cair), dan inti dalam (padat).
+- Lempeng tektonik bergerak karena arus konveksi di mantel.
+- Lempeng bisa saling bertumbukan (konvergen), saling menjauh (divergen), atau bergeser (transform).
+- Gempa bumi banyak terjadi di batas lempeng. Titik di permukaan tepat di atas pusat gempa disebut episentrum.
+- Indonesia berada di pertemuan Lempeng Eurasia, Indo-Australia, dan Pasifik.
+? Mengapa Indonesia punya banyak gunung api dan gempa?
+> Indonesia berada di pertemuan tiga lempeng besar.
+> Lempeng samudra menunjam ke bawah lempeng benua dan sebagian batuannya meleleh menjadi magma.
+> Gesekan lempeng melepaskan energi sebagai gempa.
+! Hiposentrum adalah pusat gempa di dalam bumi, episentrum ada di permukaan.
+# ch-fisika-9-1
+- Tekanan zat padat bergantung pada gaya dan luas bidang tekan.
+- Tekanan hidrostatis bergantung pada massa jenis zat cair dan kedalaman.
+- Benda terapung, melayang, atau tenggelam ditentukan oleh perbandingan massa jenisnya dengan zat cair.
+- Tekanan udara makin kecil di tempat yang makin tinggi.
+= Tekanan :: $P = \frac{F}{A}$
+= Tekanan hidrostatis :: $P = \rho g h$
+= Gaya apung :: $F_A = \rho g V$
+? Berapa tekanan air pada kedalaman 5 m? Massa jenis air 1.000 kg/m³ dan g = 10 m/s².
+> $P = 1.000 \times 10 \times 5$.
+> $P = 50.000$ Pa.
+! Bentuk wadah tidak memengaruhi tekanan hidrostatis. Yang berpengaruh kedalamannya.
+# ch-fisika-9-2
+- Muatan sejenis tolak-menolak, muatan berbeda jenis tarik-menarik.
+- Pada rangkaian seri, arusnya sama di semua hambatan. Pada rangkaian paralel, tegangannya sama.
+- Kutub magnet yang sama tolak-menolak, yang berbeda tarik-menarik.
+- Arus listrik menimbulkan medan magnet. Perubahan medan magnet menimbulkan arus listrik (induksi).
+- Energi alternatif contohnya matahari, angin, air, panas bumi, dan biogas.
+= Hukum Ohm :: $V = I R$
+= Hambatan seri :: $R = R_1 + R_2$
+= Hambatan paralel :: $\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}$
+= Daya listrik :: $P = V I$
+= Energi listrik :: $W = P t$
+? Lampu 40 watt menyala 5 jam sehari. Berapa kWh dalam 30 hari?
+> Energi per hari $40 \times 5 = 200$ Wh.
+> 30 hari: $200 \times 30 = 6.000$ Wh, yaitu 6 kWh.
+! Hambatan pengganti paralel selalu lebih kecil dari hambatan yang terkecil.

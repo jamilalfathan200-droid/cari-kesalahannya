@@ -100,7 +100,7 @@ test('Soal urutan: geser dengan sentuh dan keyboard', async ({ browser }) => {
   // Biologi via IPA tile
   await page.goto(BASE + '/')
   await page.getByRole('link', { name: /IPA/ }).click()
-  await page.getByRole('link', { name: /Struktur dan Fungsi Tubuh/ }).click()
+  await page.getByRole('link', { name: /^Struktur dan Fungsi Tubuh/ }).click()
   await page.getByText('Susun jalur makanan').waitFor()
   await expectText(page, 'Tekan lama lalu seret')
   expectEq('start order', await orderNow(page), [

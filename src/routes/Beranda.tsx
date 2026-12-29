@@ -2,6 +2,7 @@ import {
   CameraIcon,
   ChartBarIcon,
   EnvelopeSimpleIcon,
+  ExamIcon,
   GearSixIcon,
   NotebookIcon,
 } from '@phosphor-icons/react'
@@ -11,6 +12,7 @@ import { CoretanUnderline } from '@/components/patterns/Coretan'
 import { HeaderCard } from '@/components/patterns/HeaderCard'
 import { Reveal } from '@/components/patterns/Reveal'
 import { SwipeCards } from '@/components/patterns/SwipeCards'
+import { TodayCard } from '@/components/patterns/TodayCard'
 import { SubjectTile } from '@/components/patterns/SubjectTile'
 import { LoadFailed, LoadingState } from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
@@ -65,6 +67,13 @@ export default function Beranda() {
               tone: 'primary',
             },
             {
+              to: '/ujian',
+              title: 'Simulasi Ujian',
+              text: 'Pilih bab, kerjakan dengan batas waktu, lalu lihat nilaimu.',
+              icon: ExamIcon,
+              tone: 'ink',
+            },
+            {
               to: '/buku-kesalahan',
               title: 'Ulangi yang salah',
               text: 'Soal yang pernah keliru tersimpan di Buku Kesalahan.',
@@ -81,6 +90,8 @@ export default function Beranda() {
           ]}
         />
       </section>
+
+      {history.state === 'ready' && <TodayCard attempts={history.data} />}
 
       <section aria-labelledby="mapel" className="mt-6">
         <h2 id="mapel" className="text-xl leading-snug font-bold">

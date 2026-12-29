@@ -1,0 +1,298 @@
+# ch-fisika-10-1
+- Besaran pokok berdiri sendiri, besaran turunan disusun dari besaran pokok. Kecepatan (m/s) adalah besaran turunan.
+- Pengukuran selalu punya ketidakpastian. Untuk pengukuran tunggal, nilainya setengah skala terkecil.
+- Jangka sorong teliti sampai 0,1 mm (ada yang 0,05 mm), mikrometer sekrup sampai 0,01 mm.
+- Angka penting adalah angka yang didapat dari pengukuran, termasuk satu angka taksiran.
+- Notasi ilmiah ditulis $a \times 10^n$ dengan $1 \leq a < 10$.
+= Hasil pengukuran tunggal :: $x = x_0 \pm \Delta x$
+= Ketidakpastian relatif :: $\frac{\Delta x}{x_0} \times 100\%$
+? Jangka sorong menunjukkan skala utama 2,3 cm dan skala nonius 6. Berapa hasilnya?
+> Skala nonius $6 \times 0,01$ cm $= 0,06$ cm.
+> $2,3 + 0,06 = 2,36$ cm.
+! Nol di depan angka bukan angka penting. 0,0025 hanya punya dua angka penting.
+# ch-fisika-10-2
+- Energi terbarukan tidak habis dipakai karena terus tersedia di alam, misalnya matahari, angin, air, dan panas bumi.
+- Energi tak terbarukan, seperti minyak, batu bara, dan gas, butuh jutaan tahun untuk terbentuk.
+- PLTA mengubah energi potensial air menjadi energi kinetik turbin, lalu menjadi energi listrik.
+- Sel surya mengubah cahaya langsung menjadi listrik.
+- Tidak semua energi berubah menjadi bentuk yang berguna. Sebagian menjadi panas.
+= Efisiensi :: $\eta = \frac{E_{keluar}}{E_{masuk}} \times 100\%$
+= Energi potensial air :: $E = m g h$
+= Daya air terjun :: $P = \eta \rho Q g h$
+? Turbin menerima energi 500 J dan menghasilkan 400 J listrik. Berapa efisiensinya?
+> $\eta = \frac{400}{500} \times 100\%$.
+> Efisiensinya 80%.
+! Efisiensi alat tidak pernah lebih dari 100%, karena energi tidak bisa diciptakan.
+# ch-fisika-10-3
+- Efek rumah kaca alami menjaga bumi tetap hangat. Masalahnya muncul saat gas rumah kaca bertambah terlalu banyak.
+- Gas rumah kaca utama: karbon dioksida (CO₂), metana (CH₄), dinitrogen oksida (N₂O), dan uap air.
+- Penyebab utama pemanasan global adalah pembakaran bahan bakar fosil dan penebangan hutan.
+- Dampaknya: es kutub mencair, permukaan laut naik, dan cuaca ekstrem.
+- Solusinya: energi terbarukan, hemat energi, reboisasi, dan transportasi umum.
+? Bagaimana gas rumah kaca membuat bumi makin panas?
+> Cahaya matahari menghangatkan permukaan bumi.
+> Bumi memancarkan kembali panas sebagai sinar inframerah.
+> Gas rumah kaca menyerap panas itu dan memancarkan sebagian kembali ke bumi.
+! Lubang ozon dan pemanasan global adalah dua masalah berbeda. Ozon menahan sinar ultraviolet.
+# ch-fisika-10-4
+- Gerak parabola adalah gabungan gerak lurus beraturan (mendatar) dan gerak lurus berubah beraturan (tegak).
+- Di titik tertinggi, kecepatan tegaknya nol, tetapi kecepatan mendatarnya tetap ada.
+- Pada gerak melingkar beraturan, kelajuannya tetap, tetapi arahnya terus berubah.
+- Percepatan sentripetal selalu menuju pusat lingkaran.
+= Kecepatan mendatar parabola :: $v_x = v_0 \cos \alpha$
+= Kecepatan tegak parabola :: $v_y = v_0 \sin \alpha - g t$
+= Tinggi maksimum :: $h = \frac{v_0^2 \sin^2 \alpha}{2g}$
+= Jarak terjauh :: $R = \frac{v_0^2 \sin 2\alpha}{g}$
+= Percepatan sentripetal :: $a_s = \frac{v^2}{r} = \omega^2 r$
+? Bola ditendang 20 m/s dengan sudut 30°. Berapa lama sampai titik tertinggi? g = 10 m/s².
+> $v_{0y} = 20 \times \sin 30° = 10$ m/s.
+> $t = \frac{10}{10} = 1$ s.
+! Di titik tertinggi percepatannya tetap g ke bawah, bukan nol.
+# ch-fisika-11-1
+- Vektor punya besar dan arah, contohnya gaya, kecepatan, dan perpindahan. Skalar hanya punya besar, contohnya massa dan waktu.
+- Vektor bisa diuraikan menjadi komponen x dan y.
+- Resultan terbesar terjadi kalau dua vektor searah, terkecil kalau berlawanan arah.
+- Menjumlahkan vektor secara gambar: metode segitiga, jajar genjang, atau poligon.
+= Komponen x :: $F_x = F \cos \theta$
+= Komponen y :: $F_y = F \sin \theta$
+= Resultan dari komponen :: $R = \sqrt{R_x^2 + R_y^2}$
+= Resultan dua vektor bersudut :: $R = \sqrt{A^2 + B^2 + 2AB \cos \theta}$
+? Gaya 6 N ke timur dan 8 N ke utara bekerja pada satu benda. Berapa resultannya?
+> Keduanya tegak lurus: $R = \sqrt{6^2 + 8^2}$.
+> $R = \sqrt{100} = 10$ N.
+! Vektor tidak boleh langsung dijumlahkan angkanya kalau arahnya berbeda.
+# ch-fisika-11-2
+- GLB punya kecepatan tetap. GLBB punya percepatan tetap.
+- Luas di bawah grafik v-t menunjukkan perpindahan, dan kemiringannya menunjukkan percepatan.
+- Gerak jatuh bebas adalah GLBB dengan kecepatan awal nol dan percepatan g.
+- Kecepatan adalah turunan posisi, percepatan adalah turunan kecepatan.
+= GLB :: $s = v t$
+= Kecepatan GLBB :: $v = v_0 + a t$
+= Jarak GLBB :: $s = v_0 t + \frac{1}{2} a t^2$
+= GLBB tanpa waktu :: $v^2 = v_0^2 + 2 a s$
+? Mobil dari diam dipercepat 2 m/s² selama 5 s. Berapa jaraknya?
+> $v_0 = 0$, jadi $s = \frac{1}{2} \times 2 \times 5^2$.
+> $s = 25$ m.
+! Perlambatan berarti nilai a berlawanan tanda dengan kecepatan.
+# ch-fisika-11-3
+- Gaya normal tegak lurus bidang sentuh. Nilainya tidak selalu sama dengan berat.
+- Gaya gesek statis mencegah benda bergerak, gaya gesek kinetis bekerja saat benda sudah bergerak.
+- Gambar dulu semua gaya pada benda (diagram benda bebas) sebelum menghitung.
+- Pada bidang miring, berat diuraikan menjadi sejajar bidang dan tegak lurus bidang.
+= Hukum II Newton :: $\sum F = m a$
+= Gesek statis maksimum :: $f_s = \mu_s N$
+= Gesek kinetis :: $f_k = \mu_k N$
+= Berat sejajar bidang miring :: $w \sin \theta$
+= Gaya sentripetal :: $F_s = \frac{m v^2}{r}$
+? Balok 5 kg ditarik 30 N di lantai dengan $\mu_k = 0,2$. Berapa percepatannya? g = 10 m/s².
+> $N = 5 \times 10 = 50$ N dan $f_k = 0,2 \times 50 = 10$ N.
+> $a = \frac{30 - 10}{5} = 4$ m/s².
+! Gaya sentripetal bukan gaya tambahan. Gaya itu berasal dari tali, gesekan, atau gravitasi.
+# ch-fisika-11-4
+- Fluida adalah zat yang bisa mengalir, yaitu zat cair dan gas.
+- Tekanan total di dalam zat cair adalah tekanan udara luar ditambah tekanan hidrostatis.
+- Debit fluida ideal sama di setiap penampang. Pipa sempit membuat aliran lebih cepat.
+- Asas Bernoulli: di tempat aliran lebih cepat, tekanannya lebih kecil. Contohnya gaya angkat sayap pesawat.
+= Tekanan hidrostatis :: $P = \rho g h$
+= Debit :: $Q = \frac{V}{t} = A v$
+= Persamaan kontinuitas :: $A_1 v_1 = A_2 v_2$
+= Persamaan Bernoulli :: $P + \frac{1}{2} \rho v^2 + \rho g h = \text{tetap}$
+= Laju air dari lubang tangki :: $v = \sqrt{2 g h}$
+? Air mengalir 2 m/s di pipa 10 cm², lalu masuk ke pipa 4 cm². Berapa kecepatannya?
+> $10 \times 2 = 4 \times v_2$.
+> $v_2 = 5$ m/s.
+! Pada soal lubang tangki, h diukur dari permukaan air ke lubang, bukan dari tanah.
+# ch-fisika-11-5
+- Gelombang mekanik butuh medium, gelombang elektromagnetik tidak.
+- Tinggi rendah bunyi ditentukan frekuensi, kuat lemahnya ditentukan amplitudo.
+- Efek Doppler: bunyi terdengar lebih tinggi saat sumber mendekat dan lebih rendah saat menjauh.
+- Interferensi, difraksi, dan polarisasi adalah sifat gelombang cahaya. Bunyi tidak bisa dipolarisasi.
+= Cepat rambat :: $v = \lambda f$
+= Efek Doppler :: $f_p = \frac{v \pm v_p}{v \pm v_s} f_s$
+= Taraf intensitas :: $TI = 10 \log \frac{I}{I_0}$
+= Celah ganda, garis terang :: $d \sin \theta = n \lambda$
+= Nada dasar dawai :: $f_0 = \frac{v}{2L}$
+? Gelombang berfrekuensi 50 Hz punya panjang gelombang 4 m. Berapa cepat rambatnya?
+> $v = 4 \times 50$.
+> $v = 200$ m/s.
+! Pada rumus Doppler, $v_p$ positif kalau pendengar mendekat, sedangkan $v_s$ negatif kalau sumber mendekat.
+# ch-fisika-11-6
+- Kalor jenis adalah kalor untuk menaikkan suhu 1 kg zat sebesar 1°C.
+- Asas Black: kalor yang dilepas sama dengan kalor yang diterima.
+- Saat melebur atau menguap, kalor dipakai untuk mengubah wujud, bukan menaikkan suhu.
+- Laju konduksi bertambah kalau penampang lebih luas dan bendanya lebih tipis.
+= Kalor menaikkan suhu :: $Q = m c \Delta T$
+= Kalor lebur :: $Q = m L$
+= Asas Black :: $Q_{lepas} = Q_{terima}$
+= Laju konduksi :: $\frac{Q}{t} = \frac{k A \Delta T}{L}$
+? 100 g air 80°C dicampur 100 g air 20°C. Berapa suhu akhirnya?
+> $100 \times (80 - T) = 100 \times (T - 20)$.
+> $80 - T = T - 20$, jadi $2T = 100$.
+> $T = 50$°C.
+! Kalau es ikut dicampur, hitung dulu kalor untuk melebur sebelum suhunya naik.
+# ch-fisika-11-7
+- Hukum I Termodinamika: kalor yang masuk dipakai untuk menambah energi dalam dan melakukan usaha.
+- Isotermal: suhu tetap. Isobarik: tekanan tetap. Isokhorik: volume tetap. Adiabatik: tidak ada kalor masuk atau keluar.
+- Pada proses isokhorik, usahanya nol.
+- Hukum II Termodinamika: tidak ada mesin yang mengubah semua kalor menjadi usaha.
+= Persamaan gas ideal :: $P V = n R T$
+= Hukum I Termodinamika :: $Q = \Delta U + W$
+= Usaha isobarik :: $W = P \Delta V$
+= Efisiensi mesin Carnot :: $\eta = \left(1 - \frac{T_2}{T_1}\right) \times 100\%$
+? Mesin Carnot bekerja antara 600 K dan 300 K. Berapa efisiensinya?
+> $\eta = 1 - \frac{300}{600}$.
+> $\eta = 0,5$, yaitu 50%.
+! Suhu di rumus gas dan Carnot wajib dalam kelvin.
+# ch-fisika-11-8
+- Usaha total sama dengan perubahan energi kinetik.
+- Energi mekanik tetap kalau hanya gaya gravitasi atau pegas yang bekerja.
+- Impuls adalah perubahan momentum.
+- Momentum total tetap kalau tidak ada gaya luar. Ini berlaku untuk semua tumbukan.
+- Tumbukan lenting sempurna juga menjaga energi kinetik. Pada tumbukan tidak lenting sama sekali, kedua benda bergerak bersama.
+= Usaha dan energi :: $W = \Delta E_k$
+= Energi mekanik :: $m g h + \frac{1}{2} m v^2 = \text{tetap}$
+= Momentum :: $p = m v$
+= Impuls :: $I = F \Delta t = \Delta p$
+= Kekekalan momentum :: $m_1 v_1 + m_2 v_2 = m_1 v_1' + m_2 v_2'$
+? Benda 2 kg bergerak 6 m/s menabrak benda 4 kg yang diam, lalu keduanya menempel. Berapa kecepatannya?
+> $2 \times 6 + 4 \times 0 = (2 + 4) v$.
+> $v = \frac{12}{6} = 2$ m/s.
+! Momentum adalah vektor. Kecepatan ke arah berlawanan harus diberi tanda negatif.
+# ch-fisika-11-9
+- Momen gaya (torsi) membuat benda berputar. Besarnya bergantung pada gaya dan lengannya.
+- Momen inersia adalah ukuran sulitnya benda diputar. Makin jauh massanya dari poros, makin besar.
+- Benda tegar setimbang kalau jumlah gaya nol dan jumlah momen gaya nol.
+- Pilih poros di titik yang gayanya tidak diketahui supaya perhitungan lebih mudah.
+= Momen gaya :: $\tau = F r \sin \theta$
+= Hukum II Newton rotasi :: $\tau = I \alpha$
+= Momentum sudut :: $L = I \omega$
+= Syarat setimbang :: $\sum F = 0$ dan $\sum \tau = 0$
+? Anak 300 N duduk 2 m dari poros jungkat-jungkit. Di mana anak 400 N harus duduk agar setimbang?
+> $300 \times 2 = 400 \times r$.
+> $r = 1,5$ m dari poros.
+! Lengan gaya adalah jarak tegak lurus dari poros ke garis kerja gaya.
+# ch-fisika-12-1
+- Muatan sejenis tolak-menolak, muatan tidak sejenis tarik-menarik.
+- Gaya Coulomb mengecil dengan kuadrat jarak. Jarak dua kali membuat gaya menjadi seperempatnya.
+- Medan listrik keluar dari muatan positif dan masuk ke muatan negatif.
+- Kapasitor menyimpan muatan dan energi listrik.
+= Hukum Coulomb :: $F = k \frac{q_1 q_2}{r^2}$
+= Kuat medan listrik :: $E = \frac{F}{q} = k \frac{Q}{r^2}$
+= Potensial listrik :: $V = k \frac{Q}{r}$
+= Kapasitas kapasitor :: $C = \frac{Q}{V}$
+= Energi kapasitor :: $W = \frac{1}{2} C V^2$
+? Dua muatan tolak-menolak dengan gaya 36 N. Jaraknya dijadikan 3 kali. Berapa gayanya sekarang?
+> Gaya berbanding terbalik dengan $r^2$, jadi dibagi $3^2 = 9$.
+> $F = \frac{36}{9} = 4$ N.
+! Potensial adalah skalar, medan listrik adalah vektor. Cara menjumlahkannya berbeda.
+# ch-fisika-12-2
+- Arus listrik adalah banyaknya muatan yang mengalir tiap sekon.
+- Hambatan kawat bertambah kalau kawat lebih panjang dan berkurang kalau penampangnya lebih besar.
+- Hukum I Kirchhoff: jumlah arus masuk titik cabang sama dengan jumlah arus keluar.
+- Hukum II Kirchhoff: jumlah tegangan dalam satu rangkaian tertutup adalah nol.
+= Hukum Ohm :: $V = I R$
+= Hambatan kawat :: $R = \rho \frac{L}{A}$
+= Arus dengan hambatan dalam :: $I = \frac{E}{R + r}$
+= Daya listrik :: $P = V I = I^2 R = \frac{V^2}{R}$
+? Baterai 12 V dengan hambatan dalam 1 ohm dihubungkan ke lampu 5 ohm. Berapa arusnya?
+> $I = \frac{12}{5 + 1}$.
+> $I = 2$ A.
+! Amperemeter dipasang seri, voltmeter dipasang paralel.
+# ch-fisika-12-3
+- Arus listrik menghasilkan medan magnet di sekitarnya. Arahnya memakai kaidah tangan kanan.
+- Gaya Lorentz bekerja pada kawat berarus atau muatan bergerak di dalam medan magnet.
+- Induksi elektromagnetik terjadi kalau fluks magnet berubah.
+- Hukum Lenz: arus induksi melawan perubahan fluks yang menyebabkannya.
+= Medan kawat lurus panjang :: $B = \frac{\mu_0 I}{2 \pi a}$
+= Gaya Lorentz pada kawat :: $F = B I L \sin \theta$
+= Gaya Lorentz pada muatan :: $F = B q v \sin \theta$
+= Hukum Faraday :: $\varepsilon = -N \frac{\Delta \Phi}{\Delta t}$
+? Kawat 0,5 m dialiri arus 4 A tegak lurus medan 0,2 T. Berapa gayanya?
+> $F = 0,2 \times 4 \times 0,5 \times \sin 90°$.
+> $F = 0,4$ N.
+! Fluks yang besar tetapi tetap tidak menimbulkan arus induksi. Yang penting perubahannya.
+# ch-fisika-12-4
+- Tegangan dan arus bolak-balik (AC) berubah arah secara berkala.
+- Alat ukur AC menunjukkan nilai efektif, bukan nilai maksimum.
+- Pada induktor, tegangan mendahului arus 90°. Pada kapasitor, arus mendahului tegangan 90°.
+- Resonansi terjadi saat $X_L = X_C$. Saat itu impedansi paling kecil.
+= Tegangan efektif :: $V_{ef} = \frac{V_{maks}}{\sqrt{2}}$
+= Reaktansi induktif :: $X_L = \omega L$
+= Reaktansi kapasitif :: $X_C = \frac{1}{\omega C}$
+= Impedansi RLC seri :: $Z = \sqrt{R^2 + (X_L - X_C)^2}$
+= Transformator ideal :: $\frac{V_p}{V_s} = \frac{N_p}{N_s}$
+? Rangkaian seri punya R = 30 ohm, $X_L = 60$ ohm, dan $X_C = 20$ ohm. Berapa impedansinya?
+> $Z = \sqrt{30^2 + (60 - 20)^2}$.
+> $Z = \sqrt{900 + 1600} = 50$ ohm.
+! R, $X_L$, dan $X_C$ tidak boleh langsung dijumlahkan karena fasenya berbeda.
+# ch-fisika-12-5
+- Gelombang elektromagnetik merambat tanpa medium dengan cepat rambat $3 \times 10^8$ m/s di ruang hampa.
+- Medan listrik dan medan magnetnya saling tegak lurus dan tegak lurus arah rambat.
+- Urutan dari frekuensi rendah: gelombang radio, mikro, inframerah, cahaya tampak, ultraviolet, sinar X, sinar gamma.
+- Makin besar frekuensinya, makin pendek panjang gelombangnya dan makin besar energinya.
+= Cepat rambat :: $c = \lambda f$
+? Radio FM memancar pada 100 MHz. Berapa panjang gelombangnya?
+> $f = 100 \times 10^6 = 10^8$ Hz.
+> $\lambda = \frac{3 \times 10^8}{10^8} = 3$ m.
+! Bunyi bukan gelombang elektromagnetik. Bunyi butuh medium.
+# ch-fisika-12-6
+- Fisika klasik gagal menjelaskan benda yang sangat cepat dan sangat kecil. Dari sana lahir relativitas dan mekanika kuantum.
+- Planck mengusulkan energi radiasi dipancarkan dalam paket-paket yang disebut kuanta.
+- Cahaya punya sifat gelombang dan partikel (dualisme). Partikel cahaya disebut foton.
+- De Broglie menyatakan partikel yang bergerak juga punya sifat gelombang.
+= Energi foton :: $E = h f = \frac{h c}{\lambda}$
+= Panjang gelombang de Broglie :: $\lambda = \frac{h}{m v}$
+? Foton A punya frekuensi dua kali foton B. Bandingkan energinya.
+> Energi sebanding dengan frekuensi: $E = h f$.
+> Energi foton A dua kali energi foton B.
+! Panjang gelombang yang lebih besar berarti energi foton lebih kecil, bukan lebih besar.
+# ch-fisika-12-7
+- Hukum fisika sama di semua kerangka acuan inersia.
+- Cepat rambat cahaya di ruang hampa sama bagi semua pengamat.
+- Jam yang bergerak cepat terlihat berjalan lebih lambat (dilatasi waktu).
+- Benda yang bergerak cepat terlihat lebih pendek searah geraknya (kontraksi panjang).
+= Faktor Lorentz :: $\gamma = \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}}$
+= Dilatasi waktu :: $\Delta t = \gamma \Delta t_0$
+= Kontraksi panjang :: $L = \frac{L_0}{\gamma}$
+= Energi diam :: $E_0 = m c^2$
+? Pesawat bergerak dengan 0,6c. Panjang diamnya 100 m. Berapa panjangnya menurut pengamat di bumi?
+> $\sqrt{1 - 0,6^2} = \sqrt{0,64} = 0,8$.
+> $L = 100 \times 0,8 = 80$ m.
+! Yang memendek hanya panjang searah gerak. Tinggi dan lebarnya tetap.
+# ch-fisika-12-8
+- Efek fotolistrik adalah lepasnya elektron dari logam karena disinari cahaya.
+- Elektron lepas hanya kalau frekuensi cahaya melebihi frekuensi ambang logam.
+- Menambah intensitas menambah jumlah elektron, bukan energi tiap elektron.
+- Benda hitam menyerap semua radiasi. Makin panas, puncak panjang gelombangnya makin pendek.
+= Efek fotolistrik :: $E_k = h f - W_0$
+= Hukum pergeseran Wien :: $\lambda_{maks} T = 2,9 \times 10^{-3}$ m·K
+= Hukum Stefan-Boltzmann :: $P = e \sigma A T^4$
+? Foton berenergi 5 eV mengenai logam dengan fungsi kerja 3 eV. Berapa energi kinetik maksimum elektronnya?
+> $E_k = 5 - 3$.
+> $E_k = 2$ eV.
+! Cahaya yang sangat terang tetap tidak melepaskan elektron kalau frekuensinya di bawah frekuensi ambang.
+# ch-fisika-12-9
+- Inti atom terdiri dari proton dan neutron. Nomor massa adalah jumlah keduanya.
+- Isotop punya jumlah proton sama, tetapi jumlah neutron berbeda.
+- Peluruhan alfa mengurangi nomor massa 4 dan nomor atom 2. Peluruhan beta minus menambah nomor atom 1.
+- Sinar gamma paling kuat menembus, sinar alfa paling lemah.
+- Fisi adalah pembelahan inti berat, fusi penggabungan inti ringan.
+= Sisa zat radioaktif :: $N = N_0 \left(\frac{1}{2}\right)^{\frac{t}{T}}$
+= Energi ikat inti :: $E = \Delta m \times 931$ MeV (Δm dalam sma)
+= Jumlah neutron :: $N = A - Z$
+? Zat radioaktif 80 g punya waktu paruh 5 hari. Berapa sisanya setelah 15 hari?
+> Banyak waktu paruh $\frac{15}{5} = 3$.
+> $80 \times \left(\frac{1}{2}\right)^3 = 10$ g.
+! Setelah dua kali waktu paruh zat tidak habis, tetapi tersisa seperempat.
+# ch-fisika-12-10
+- Sinyal analog berubah terus-menerus, sinyal digital hanya punya nilai tertentu, biasanya 0 dan 1.
+- Sistem bilangan biner memakai angka 0 dan 1.
+- Gerbang logika dasar: AND, OR, dan NOT. NAND adalah AND yang dibalik.
+- Sensor mengubah besaran fisika, misalnya suhu, menjadi sinyal listrik. ADC mengubah sinyal analog menjadi digital.
+= Gerbang AND :: keluaran 1 hanya kalau semua masukan 1
+= Gerbang OR :: keluaran 1 kalau ada paling sedikit satu masukan 1
+= Banyak nilai n bit :: $2^n$
+? Ubah bilangan biner 1011 ke desimal.
+> $1 \times 8 + 0 \times 4 + 1 \times 2 + 1 \times 1$.
+> Hasilnya $11$.
+! Dalam biner, 1 + 1 = 10, yaitu dua dalam desimal.

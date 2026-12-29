@@ -8,28 +8,35 @@ import { DetailLayout } from '@/components/layout/DetailLayout'
 import { NextButton } from '@/components/patterns/NextButton'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import { Dots } from '@/components/ui/dots'
 import { Progress } from '@/components/ui/progress'
+import { chapters } from '@/data/chapters'
 import { mistakeTypes } from '@/data/mistake-types'
+import { subjects } from '@/data/subjects'
 import { difficultyLabels, itemTypeLabels } from '@/lib/labels'
-import { saveAttempt, type AttemptInput } from '@/lib/queries'
 import { live } from '@/lib/supabase'
 import { CoretanCheer } from '@/components/patterns/Coretan'
 import { Sound } from '@/components/patterns/Sound'
 import type { Item, Subject } from '@/types/domain'
 import { ItemPlayer } from './ItemPlayer'
 import type { PlayResult } from './machine'
+import { UnsavedNote } from './UnsavedNote'
+import { useSaveAttempts } from './useSaveAttempts'
 
 type PracticeProps = {
   title: string
   back: string
   /** Forward button on the end screen, e.g. "Pilih bab lain". */
   backLabel: string
-  /** "bab" or "latihan": used in "Selesai bab ini", "Ulangi latihan ini". */
+  /** "bab", "latihan" or "ulangan": used in "Selesai bab ini", "Ulangi latihan ini". */
   name: string
   list: Item[]
-  subject: Subject
 }
+
+/** A run can mix subjects (Ulangan Pintar), so each question brings its own. */
+const subjectOf = (item: Item) =>
+  subjects.find(
+    (s) => s.id === chapters.find((c) => c.id === item.chapter_id)?.subject_id,
+  )!
 
 function stairsFor(item: Item, subject: Subject, back: string) {
   const kembali = `kembali=${encodeURIComponent(back)}`
@@ -45,7 +52,6 @@ export function Practice({
   backLabel,
   name,
   list: initialList,
-  subject,
 }: PracticeProps) {
   const { pathname } = useLocation()
   // Frozen at the start: saving refreshes the history, which must not reorder a run.
@@ -59,35 +65,19 @@ export function Practice({
     ),
   )
   const [results, setResults] = useState<PlayResult[]>([])
-  // Results that failed to save, kept in memory for "Coba simpan lagi" (T-21).
-  const [unsaved, setUnsaved] = useState<AttemptInput[]>([])
-  const [retrying, setRetrying] = useState(false)
-
-  async function save(attempts: AttemptInput[]) {
-    const failed: AttemptInput[] = []
-    for (const a of attempts) await saveAttempt(a).catch(() => failed.push(a))
-    return failed
-  }
+  const saving = useSaveAttempts()
 
   function finish(item: Item, r: PlayResult) {
     setResults((rs) => [...rs, r])
-    const attempt: AttemptInput = {
-      ...r,
-      item_id: item.id,
-      subject_id: subject.id,
-      chapter_id: item.chapter_id,
-      mistake_type_id: item.mistake_type_id,
-    }
-    void save([attempt]).then((failed) => {
-      if (failed.length > 0) setUnsaved((u) => [...u, ...failed])
-    })
-  }
-
-  async function retryUnsaved() {
-    setRetrying(true)
-    const failed = await save(unsaved)
-    setUnsaved(failed)
-    setRetrying(false)
+    saving.save([
+      {
+        ...r,
+        item_id: item.id,
+        subject_id: subjectOf(item).id,
+        chapter_id: item.chapter_id,
+        mistake_type_id: item.mistake_type_id,
+      },
+    ])
   }
 
   if (index >= list.length) {
@@ -131,26 +121,7 @@ export function Practice({
               Prototipe: hasil ini belum disimpan ke riwayatmu.
             </p>
           )}
-          {unsaved.length > 0 && (
-            <div
-              role="alert"
-              className="bg-destructive-soft mt-5 w-full rounded-[14px] p-4 text-left"
-            >
-              <p className="font-medium">
-                {unsaved.length} hasil belum tersimpan ke riwayatmu.
-              </p>
-              <p className="text-muted-foreground mt-1 text-sm">
-                Periksa internetmu, lalu coba lagi.
-              </p>
-              <Button
-                className="mt-3 w-full"
-                onClick={() => void retryUnsaved()}
-                disabled={retrying}
-              >
-                {retrying ? <Dots>Menyimpan</Dots> : 'Coba simpan lagi'}
-              </Button>
-            </div>
-          )}
+          <UnsavedNote saving={saving} />
           <Button
             variant="outline"
             className="mt-4 w-full"
@@ -169,6 +140,7 @@ export function Practice({
   }
 
   const item = list[index]
+  const subject = subjectOf(item)
   const mistake = mistakeTypes.find((m) => m.id === item.mistake_type_id)
   return (
     <DetailLayout title={title} back={back} reserveFooter>

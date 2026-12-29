@@ -1,0 +1,206 @@
+# ch-informatika-10-1
+- Informatika mempelajari komputasi, yaitu mengolah informasi dengan langkah yang jelas.
+- Satu algoritma bisa ditulis dalam banyak bahasa pemrograman.
+- Komputasi awan berarti memakai komputer lain lewat internet.
+- Profesi di bidang ini: programmer, desainer UI/UX, analis data, dan administrator sistem.
+- Kerja tim, komunikasi, dan berpikir kritis sama pentingnya dengan kemampuan teknis.
+? Kamu menyimpan tugas di Google Drive. Teknologi apa yang dipakai?
+> Berkasnya disimpan di komputer server milik penyedia.
+> Aksesnya lewat internet, jadi itu komputasi awan.
+! Algoritma bukan kode program. Algoritma bisa ditulis dengan kalimat biasa.
+# ch-informatika-10-2
+- Pencarian sekuensial memeriksa satu per satu. Pencarian biner membagi dua data yang sudah terurut.
+- Bubble sort menukar data bersebelahan, selection sort memilih yang terkecil, dan insertion sort menyisipkan ke tempatnya.
+- Tumpukan (stack) memakai aturan LIFO, antrean (queue) memakai FIFO.
+- Algoritma dinilai dari kebenaran dan kecepatannya.
+= Langkah terbanyak pencarian biner :: sekitar $\log_2 n$
+? Cari angka 7 di 1, 3, 5, 7, 9 dengan pencarian biner.
+> Tengahnya 5. Karena 7 > 5, cari di kanan: 7, 9.
+> Ambil 7. Ketemu setelah 2 langkah.
+! Pencarian biner salah hasilnya kalau datanya belum diurutkan.
+# ch-informatika-10-3
+- Isi yang ditautkan (linked) ikut berubah dengan sumbernya, yang disematkan (embedded) tidak.
+- HTML menyusun struktur halaman web, CSS mengatur tampilannya.
+- Tag dasar: h1 untuk judul, p paragraf, a tautan, dan img gambar.
+- Mail merge membuat banyak dokumen dari satu data.
+- Laporan yang baik memadukan teks, tabel, dan grafik dari sumber yang sama.
+? Data grafik di laporan sering berubah. Lebih baik ditautkan atau disematkan?
+> Grafik harus mengikuti data terbaru.
+> Pilih ditautkan (linked).
+! Tag HTML harus ditutup, misalnya p dibuka lalu ditutup dengan /p.
+# ch-informatika-10-4
+- Sistem operasi mengatur proses, memori, berkas, dan perangkat.
+- Sistem bilangan: biner (2), oktal (8), desimal (10), dan heksadesimal (16).
+- Satu angka heksadesimal sama dengan 4 bit, satu angka oktal 3 bit.
+- Data masuk lewat alat input, diproses CPU, disimpan di memori, lalu keluar lewat alat output.
+= Heksadesimal ke desimal :: $1F_{16} = 1 \times 16 + 15 = 31$
+= Biner ke heksadesimal :: kelompokkan 4 bit dari kanan
+? Ubah biner 11010110 ke heksadesimal.
+> Kelompokkan: 1101 dan 0110.
+> 1101 = 13 = D, dan 0110 = 6.
+> Hasilnya D6.
+! Kelompokkan bit dari kanan. Kalau kurang, tambahkan 0 di depan.
+# ch-informatika-10-5
+- Model OSI punya 7 lapisan: fisik, data link, network, transport, session, presentation, application.
+- TCP memastikan data lengkap dan berurutan. UDP lebih cepat, tetapi tidak memeriksa.
+- DHCP memberi alamat IP otomatis, DNS menerjemahkan nama situs.
+- Alamat MAC melekat pada kartu jaringan, alamat IP bisa berubah.
+- Pengamanan data: enkripsi, kata sandi kuat, dan verifikasi dua langkah.
+? Panggilan video lebih cocok memakai TCP atau UDP?
+> Panggilan video butuh cepat, sedikit data hilang masih bisa diterima.
+> UDP lebih cocok.
+! DNS dan DHCP sering tertukar. DNS untuk nama, DHCP untuk pembagian alamat IP.
+# ch-informatika-10-6
+- Data terstruktur tersusun dalam tabel. Data tidak terstruktur contohnya foto dan ulasan.
+- API adalah cara resmi mengambil data dari suatu layanan. Web scraping mengambil dari halaman web.
+- Periksa izin dan aturan situs sebelum mengambil datanya.
+- Data nominal hanya nama kelompok, data ordinal punya urutan.
+- Tahap analisis: kumpulkan, bersihkan, olah, tampilkan, lalu simpulkan.
+? Ukuran baju S, M, L termasuk data apa?
+> Ada urutannya, dari kecil ke besar.
+> Selisihnya tidak bisa dihitung, jadi data ordinal.
+! Kode pos berupa angka, tetapi termasuk data nominal karena tidak untuk dihitung.
+# ch-informatika-10-7
+- List menyimpan banyak nilai. Indeksnya mulai dari 0, dan indeks -1 berarti elemen terakhir.
+- Fungsi dibuat dengan def dan mengembalikan nilai dengan return.
+- len() menghitung banyak elemen, append() menambah di belakang.
+- if, elif, dan else dipakai untuk percabangan.
+- Uji program dengan beberapa masukan, termasuk yang ekstrem.
+= Elemen terakhir list :: data[-1] atau data[len(data) - 1]
+? Diketahui data = [4, 7, 9]. Apa hasil data[1] dan len(data)?
+> Indeks mulai dari 0, jadi data[1] adalah 7.
+> len(data) adalah 3.
+! data[3] pada list berisi 3 elemen menghasilkan error, karena indeks terakhirnya 2.
+# ch-informatika-10-8
+- UU Hak Cipta melindungi karya, termasuk program komputer.
+- CC BY: boleh dipakai asal menyebut pembuat. CC BY-NC: tidak untuk komersial.
+- Keamanan data punya tiga tujuan: rahasia, utuh, dan tersedia.
+- Bias AI terjadi kalau data latihnya tidak seimbang.
+- Sampah elektronik mengandung bahan beracun, jadi jangan dibuang sembarangan.
+? Bolehkah lagu berlisensi CC BY-NC dipakai di iklan jualanmu?
+> NC berarti tidak untuk tujuan komersial.
+> Iklan jualan bersifat komersial, jadi tidak boleh tanpa izin.
+! Mencantumkan sumber tidak otomatis memberi izin memakai karya berhak cipta.
+# ch-informatika-10-9
+- SDLC: perencanaan, analisis, desain, implementasi, pengujian, dan pemeliharaan.
+- Kebutuhan fungsional menjelaskan apa yang bisa dilakukan aplikasi.
+- Kebutuhan nonfungsional menjelaskan mutunya, misalnya cepat dan aman.
+- Model waterfall berurutan, agile berulang dalam tahap pendek.
+- Dokumentasi membantu orang lain melanjutkan proyek.
+? "Pengguna bisa mencari buku berdasarkan judul." Kebutuhan jenis apa?
+> Kalimat itu menyebut hal yang dilakukan aplikasi.
+> Jadi kebutuhan fungsional.
+! Pengujian bukan tahap terakhir. Setelah peluncuran masih ada pemeliharaan.
+# ch-informatika-11-1
+- Informatika menekankan ilmu komputasi, teknologi informasi menekankan penerapannya.
+- Alan Turing dikenal sebagai bapak ilmu komputer, Ada Lovelace programmer pertama, dan Tim Berners-Lee penemu World Wide Web.
+- Cabangnya antara lain rekayasa perangkat lunak, keamanan siber, ilmu data, dan kecerdasan buatan.
+- Machine learning membuat komputer belajar dari data.
+? Aplikasi yang mengenali wajah dari ribuan foto memakai bidang apa?
+> Aplikasi belajar pola dari banyak contoh.
+> Itu machine learning, bagian dari kecerdasan buatan.
+! World Wide Web bukan internet. Web adalah salah satu layanan di atas internet.
+# ch-informatika-11-2
+- Brute force mencoba semua kemungkinan. Greedy memilih yang terbaik saat ini.
+- Divide and conquer membagi masalah lalu menggabungkan hasilnya, contohnya merge sort.
+- Dynamic programming menyimpan hasil submasalah supaya tidak dihitung ulang.
+- Big O menunjukkan pertumbuhan waktu: O(1), O(log n), O(n), O(n log n), O(n²).
+- Rekursi adalah fungsi yang memanggil dirinya sendiri dan harus punya syarat berhenti.
+? Uang kembalian 700 dengan koin 500, 200, 100. Pakai greedy.
+> Ambil koin terbesar yang muat: 500, sisa 200.
+> Ambil 200, sisa 0. Total 2 koin.
+! Greedy tidak selalu memberi hasil terbaik. Dengan koin 4, 3, 1, uang 6 lebih baik 3 + 3 daripada 4 + 1 + 1.
+# ch-informatika-11-3
+- Berpikir kritis berarti memeriksa bukti sebelum percaya.
+- Bias konfirmasi membuat kita hanya mencari yang mendukung pendapat sendiri.
+- Ad hominem menyerang orangnya, bukan pendapatnya. Generalisasi terburu-buru menyimpulkan dari sedikit contoh.
+- Misinformasi salah tanpa niat jahat, disinformasi sengaja menipu.
+- UU PDP melindungi data pribadi, misalnya NIK dan data kesehatan.
+? "Jangan percaya dia soal banjir, nilainya saja jelek." Sesat pikir apa?
+> Yang diserang orangnya, bukan alasannya.
+> Itu ad hominem.
+! Orang pintar pun bisa termakan hoaks. Tetap periksa sumbernya.
+# ch-informatika-11-4
+- Topologi: bus (satu kabel utama), ring (melingkar), star (terpusat di switch), dan mesh (saling terhubung).
+- IPv4 terdiri dari 32 bit, IPv6 128 bit.
+- Subnet mask menentukan bagian jaringan dan bagian host.
+- Model TCP/IP mengatur pengiriman data di internet.
+- Keamanan jaringan memakai firewall, enkripsi, dan VPN.
+= Banyak host dalam subnet :: $2^h - 2$ (h = jumlah bit host)
+? Berapa host yang bisa dipakai pada subnet mask 255.255.255.0?
+> Bit host $32 - 24 = 8$.
+> $2^8 - 2 = 254$ host.
+! Dikurangi 2 karena alamat jaringan dan alamat broadcast tidak bisa dipakai perangkat.
+# ch-informatika-11-5
+- Kotlin adalah bahasa yang disarankan untuk aplikasi Android.
+- Library AI, seperti TensorFlow Lite, menjalankan model di ponsel.
+- Data latih untuk mengajari model, data uji untuk menilainya.
+- Overfitting terjadi saat model hafal data latih, tetapi buruk pada data baru.
+- Izin kamera dan lokasi harus diminta dengan alasan yang jelas.
+= Akurasi :: $\frac{\text{prediksi benar}}{\text{semua prediksi}} \times 100\%$
+? Model menebak 50 gambar dan benar 45. Berapa akurasinya?
+> $\frac{45}{50} \times 100\%$.
+> Akurasinya 90%.
+! Jangan menguji model dengan data latihnya sendiri, karena hasilnya terlihat terlalu bagus.
+# ch-informatika-11-6
+- pandas mengolah tabel (DataFrame), matplotlib membuat grafik.
+- Data kosong dan ganda dibersihkan dulu.
+- Mean mudah terpengaruh nilai ekstrem, median lebih tahan.
+- Simpangan baku menunjukkan seberapa menyebar datanya.
+- Hasil analisis harus menjawab pertanyaan awal dan ditulis dengan jujur.
+? Uang saku 5 siswa: 10, 10, 12, 13, 100 (ribu). Lebih tepat memakai mean atau median?
+> Mean $\frac{145}{5} = 29$, padahal kebanyakan sekitar 12.
+> Median 12 lebih mewakili karena ada nilai ekstrem 100.
+! Jangan membuang data ekstrem begitu saja. Periksa dulu apakah salah ketik atau memang benar.
+# ch-informatika-12-1
+- Machine learning belajar dari data tanpa diprogram langkah demi langkah.
+- Blockchain mencatat transaksi dalam blok yang saling terhubung.
+- Augmented reality menambah benda digital ke dunia nyata, virtual reality membawa pengguna ke dunia digital.
+- Edge computing memproses data dekat dengan sumbernya.
+- Teknologi terus berubah, jadi belajar sepanjang hidup diperlukan.
+? Aplikasi yang menampilkan sofa di kamarmu lewat kamera memakai AR atau VR?
+> Kamarnya nyata, sofanya digital.
+> Itu augmented reality (AR).
+! Kecerdasan buatan tidak "mengerti" seperti manusia. AI mengenali pola dari data.
+# ch-informatika-12-2
+- Arsitektur von Neumann menyimpan program dan data di memori yang sama.
+- Register adalah memori tercepat di dalam CPU. ROM isinya tetap.
+- CPU cocok untuk tugas umum, GPU untuk perhitungan paralel.
+- Memori virtual memakai sebagian SSD saat RAM penuh, tetapi lebih lambat.
+- Aljabar Boolean dipakai untuk menyederhanakan rangkaian logika.
+= Hukum De Morgan 1 :: NOT (A AND B) = (NOT A) OR (NOT B)
+= Hukum De Morgan 2 :: NOT (A OR B) = (NOT A) AND (NOT B)
+? A = 1 dan B = 0. Hitung NOT (A OR B).
+> 1 OR 0 = 1.
+> NOT 1 = 0.
+! Saat memakai De Morgan, AND berubah menjadi OR dan sebaliknya.
+# ch-informatika-12-3
+- Pada pemrograman berorientasi objek, class adalah cetakan dan objek hasilnya.
+- Atribut adalah data milik objek, metode adalah fungsinya.
+- Pewarisan membuat class baru memakai isi class lama.
+- Graf terdiri dari simpul dan sisi. BFS mengunjungi tetangga dulu, DFS masuk sedalam mungkin.
+- BFS memakai antrean, DFS memakai tumpukan.
+? Class Hewan punya metode makan(). Class Kucing mewarisi Hewan. Bisakah objek Kucing makan()?
+> Kucing mewarisi semua metode Hewan.
+> Jadi bisa.
+! Class bukan objek. Dari satu class bisa dibuat banyak objek.
+# ch-informatika-12-4
+- Model TCP/IP punya 4 lapisan: network access, internet, transport, dan application.
+- Router memilih jalur memakai tabel perutean.
+- Enkripsi simetris memakai satu kunci, asimetris memakai kunci publik dan kunci privat.
+- Tanda tangan digital membuktikan pengirim dan keutuhan pesan.
+- IPv6 dibuat karena alamat IPv4 hampir habis.
+? Ani ingin mengirim pesan rahasia ke Budi dengan enkripsi asimetris. Kunci siapa yang dipakai?
+> Pesan dikunci dengan kunci publik Budi.
+> Hanya kunci privat Budi yang bisa membukanya.
+! Kunci privat tidak boleh dibagikan kepada siapa pun.
+# ch-informatika-12-5
+- Ekonomi gig bertumpu pada pekerja lepas lewat aplikasi.
+- Hak paten melindungi penemuan, hak merek melindungi nama dan logo, dan hak cipta melindungi karya.
+- Aset kripto harganya naik turun tajam, jadi berisiko.
+- Pengawasan dengan pengenal wajah menimbulkan masalah privasi.
+- Hak untuk dilupakan adalah hak meminta data pribadi dihapus.
+? Kamu menciptakan alat penyaring air baru. Perlindungan apa yang cocok?
+> Alat itu adalah penemuan teknologi.
+> Yang cocok hak paten.
+! Rupiah adalah satu-satunya alat pembayaran yang sah di Indonesia. Kripto bukan alat pembayaran.

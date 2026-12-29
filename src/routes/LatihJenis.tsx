@@ -77,7 +77,6 @@ export default function LatihJenis() {
       backLabel="Kembali ke Beranda"
       name="latihan"
       list={list}
-      subject={subject}
     />
   )
 }

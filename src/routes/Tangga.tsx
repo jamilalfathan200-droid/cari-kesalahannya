@@ -24,7 +24,7 @@ import {
   useStairs,
   type ReportRef,
 } from '@/lib/ai'
-import { saveAttempt } from '@/lib/queries'
+import { saveAttempts } from '@/lib/queries'
 import { live } from '@/lib/supabase'
 import { cn } from '@/lib/utils'
 import type { PlayableItem, SubjectSlug } from '@/types/domain'
@@ -211,14 +211,16 @@ function LiveStairs({ id, back }: { id: string; back: string }) {
       start={stairs.completed ? 0 : Math.min(stairs.current_step, last - 1)}
       report={{ table: 'stepping_stone_sets', id: stairs.id }}
       onResult={(i, r) =>
-        saveAttempt({
-          ...r,
-          item_id: null,
-          subject_id: subject.id,
-          chapter_id: null,
-          mistake_type_id: stairs.steps[i].mistake_type_id,
-          stepping_stone_set_id: stairs.id,
-        }).catch(() => {})
+        saveAttempts([
+          {
+            ...r,
+            item_id: null,
+            subject_id: subject.id,
+            chapter_id: null,
+            mistake_type_id: stairs.steps[i].mistake_type_id,
+            stepping_stone_set_id: stairs.id,
+          },
+        ]).catch(() => {})
       }
       onMove={(i) =>
         void saveStairsProgress(stairs.id, Math.min(i, last - 1), i >= last)

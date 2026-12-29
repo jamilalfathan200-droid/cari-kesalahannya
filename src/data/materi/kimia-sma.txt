@@ -1,0 +1,193 @@
+# ch-kimia-10-1
+- Kimia hijau berusaha mencegah limbah sejak awal, bukan membersihkannya setelah terjadi.
+- Ada 12 prinsip kimia hijau, misalnya ekonomi atom, bahan yang lebih aman, energi hemat, dan bahan baku terbarukan.
+- Katalis dipakai supaya reaksi lebih hemat energi dan bahan.
+- Kimia hijau mendukung Tujuan Pembangunan Berkelanjutan (SDGs) 2030, contohnya air bersih dan energi bersih.
+- Produk sebaiknya mudah terurai setelah dipakai.
+= Ekonomi atom :: $\frac{\text{massa produk yang diinginkan}}{\text{massa semua reaktan}} \times 100\%$
+? Mengapa plastik dari pati singkong lebih sesuai dengan kimia hijau?
+> Bahan bakunya terbarukan, bukan minyak bumi.
+> Plastiknya lebih mudah terurai di alam.
+! Bahan alami tidak otomatis aman. Tetap periksa sifat dan jumlahnya.
+# ch-kimia-10-2
+- Hukum Lavoisier: massa zat sebelum dan sesudah reaksi sama.
+- Hukum Proust: perbandingan massa unsur dalam satu senyawa selalu tetap.
+- Hukum Dalton: kalau dua unsur membentuk lebih dari satu senyawa, perbandingan massanya bilangan bulat sederhana.
+- Hukum Gay-Lussac: pada suhu dan tekanan sama, perbandingan volume gas adalah bilangan bulat sederhana.
+- Hipotesis Avogadro: gas bervolume sama pada suhu dan tekanan sama punya jumlah molekul yang sama.
+= Hukum Lavoisier :: massa reaktan = massa produk
+? 4 g hidrogen bereaksi dengan 32 g oksigen sampai habis. Berapa massa air yang terbentuk?
+> Massa sebelum reaksi $4 + 32 = 36$ g.
+> Massa air 36 g.
+! Massa seolah berkurang saat kayu dibakar karena gasnya lepas ke udara. Di wadah tertutup massanya tetap.
+# ch-kimia-10-3
+- Atom terdiri dari proton (+) dan neutron (netral) di inti, serta elektron (-) di sekitarnya.
+- Nomor atom adalah jumlah proton. Nomor massa adalah jumlah proton dan neutron.
+- Isotop punya nomor atom sama, tetapi nomor massa berbeda.
+- Urutan model atom: Dalton, Thomson, Rutherford, Bohr, lalu mekanika kuantum.
+- Nanomaterial berukuran 1 sampai 100 nanometer. Luas permukaannya besar, sehingga sifatnya berbeda.
+= Jumlah neutron :: nomor massa - nomor atom
+= Elektron maksimum kulit ke-n :: $2n^2$
+? Atom natrium punya nomor atom 11 dan nomor massa 23. Berapa proton, elektron, dan neutronnya?
+> Proton 11, dan elektron 11 karena atomnya netral.
+> Neutron $23 - 11 = 12$.
+! Ion bermuatan positif berarti kehilangan elektron, bukan mendapat proton.
+# ch-kimia-10-4
+- Satu mol berisi $6,02 \times 10^{23}$ partikel.
+- Massa molar (Mr dalam g/mol) dihitung dari jumlah Ar semua atom penyusunnya.
+- Pada keadaan standar (0°C, 1 atm), 1 mol gas bervolume 22,4 liter.
+- Perbandingan koefisien reaksi sama dengan perbandingan mol.
+= Mol dari massa :: $n = \frac{\text{massa}}{M_r}$
+= Mol dari volume gas STP :: $n = \frac{V}{22,4}$
+= Mol dari jumlah partikel :: $n = \frac{N}{6,02 \times 10^{23}}$
+= Molaritas :: $M = \frac{n}{V}$
+? Berapa mol 36 g air? (Ar H = 1, O = 16)
+> $M_r = 2 \times 1 + 16 = 18$.
+> $n = \frac{36}{18} = 2$ mol.
+! Volume 22,4 liter per mol hanya untuk gas pada keadaan standar.
+# ch-kimia-11-1
+- Konfigurasi elektron mengisi subkulit dari energi terendah: 1s, 2s, 2p, 3s, 3p, 4s, 3d, dan seterusnya (Aufbau).
+- Aturan Hund: elektron mengisi orbital satu per satu dulu. Larangan Pauli: satu orbital paling banyak dua elektron dengan spin berlawanan.
+- Golongan utama ditentukan elektron valensi, periode ditentukan jumlah kulit.
+- Dari kiri ke kanan dalam satu periode, jari-jari atom mengecil, sedangkan energi ionisasi dan keelektronegatifan cenderung membesar.
+- Dari atas ke bawah dalam satu golongan, jari-jari atom membesar.
+= Elektron maksimum subkulit :: s = 2, p = 6, d = 10, f = 14
+? Tentukan golongan dan periode Cl (nomor atom 17).
+> Konfigurasinya 2, 8, 7.
+> Elektron valensi 7, jadi golongan VIIA.
+> Tiga kulit, jadi periode 3.
+! Saat atom transisi menjadi ion, elektron 4s dilepas lebih dulu daripada 3d.
+# ch-kimia-11-2
+- Atom berikatan untuk mencapai susunan elektron yang stabil, umumnya 8 elektron valensi (oktet).
+- Ikatan ion terjadi karena serah terima elektron, biasanya antara logam dan nonlogam.
+- Ikatan kovalen terjadi karena pemakaian bersama pasangan elektron antarnonlogam.
+- Molekul polar punya sebaran muatan tidak merata, contohnya H₂O. CO₂ nonpolar karena bentuknya lurus dan simetris.
+- Ikatan hidrogen terjadi antara H yang terikat F, O, atau N dengan F, O, atau N molekul lain. Karena itu titik didih air tinggi.
+? Jenis ikatan apa pada NaCl dan H₂O?
+> Na logam dan Cl nonlogam, jadi NaCl berikatan ion.
+> H dan O sama-sama nonlogam, jadi H₂O berikatan kovalen.
+! Ikatan hidrogen adalah gaya antarmolekul, bukan ikatan di dalam satu molekul air.
+# ch-kimia-11-3
+- Perbandingan koefisien menunjukkan perbandingan mol, bukan perbandingan massa.
+- Pereaksi pembatas adalah zat yang habis lebih dulu. Zat ini menentukan jumlah produk.
+- Rumus empiris adalah perbandingan atom paling sederhana, rumus molekul jumlah sebenarnya.
+- Persen hasil membandingkan hasil nyata dengan hasil perhitungan.
+= Mol zat yang dicari :: $\frac{\text{koefisien dicari}}{\text{koefisien diketahui}} \times \text{mol diketahui}$
+= Persen hasil :: $\frac{\text{hasil nyata}}{\text{hasil teoretis}} \times 100\%$
+= Kadar unsur :: $\frac{\text{jumlah atom} \times A_r}{M_r} \times 100\%$
+? Pada 2H₂ + O₂ → 2H₂O, tersedia 4 mol H₂ dan 3 mol O₂. Mana pereaksi pembatasnya?
+> Bagi mol dengan koefisien: H₂ $\frac{4}{2} = 2$, O₂ $\frac{3}{1} = 3$.
+> Yang lebih kecil H₂, jadi H₂ pereaksi pembatas.
+! Pereaksi pembatas bukan yang molnya paling sedikit, tetapi yang hasil bagi mol dengan koefisiennya paling kecil.
+# ch-kimia-11-4
+- Hidrokarbon hanya terdiri dari karbon dan hidrogen.
+- Alkana hanya punya ikatan tunggal, alkena punya satu ikatan rangkap dua, alkuna satu ikatan rangkap tiga.
+- Nama diambil dari rantai karbon terpanjang. Penomoran dimulai dari ujung yang memberi nomor terkecil.
+- Isomer punya rumus molekul sama, tetapi strukturnya berbeda.
+- Pembakaran sempurna menghasilkan CO₂ dan H₂O. Pembakaran tidak sempurna menghasilkan CO yang beracun.
+= Rumus umum alkana :: $C_nH_{2n+2}$
+= Rumus umum alkena :: $C_nH_{2n}$
+= Rumus umum alkuna :: $C_nH_{2n-2}$
+? Tentukan rumus dan nama alkana dengan 4 atom karbon.
+> $H = 2 \times 4 + 2 = 10$.
+> Rumusnya C₄H₁₀, namanya butana.
+! Pada alkena, rantai utama harus memuat ikatan rangkapnya, walaupun ada rantai yang lebih panjang.
+# ch-kimia-11-5
+- Reaksi eksoterm melepas kalor, jadi ΔH negatif. Reaksi endoterm menyerap kalor, jadi ΔH positif.
+- Hukum Hess: ΔH hanya bergantung pada keadaan awal dan akhir, bukan jalannya reaksi.
+- Kalau reaksi dibalik, tanda ΔH ikut dibalik. Kalau reaksi dikali 2, ΔH juga dikali 2.
+- Memutus ikatan butuh energi, membentuk ikatan melepas energi.
+= Kalor reaksi dari kalorimeter :: $q = m c \Delta T$
+= ΔH dari entalpi pembentukan :: $\sum \Delta H_f \text{ produk} - \sum \Delta H_f \text{ reaktan}$
+= ΔH dari energi ikatan :: $\sum E \text{ ikatan putus} - \sum E \text{ ikatan terbentuk}$
+? Energi ikatan yang diputus 900 kJ dan yang terbentuk 1.100 kJ. Berapa ΔH?
+> $\Delta H = 900 - 1.100$.
+> $\Delta H = -200$ kJ, jadi reaksinya eksoterm.
+! Pada energi ikatan urutannya reaktan dikurangi produk, kebalikan dari entalpi pembentukan.
+# ch-kimia-11-6
+- Laju reaksi adalah berkurangnya reaktan atau bertambahnya produk tiap satuan waktu.
+- Teori tumbukan: reaksi terjadi kalau partikel bertumbukan dengan energi cukup dan arah yang tepat.
+- Laju bertambah kalau konsentrasi, suhu, atau luas permukaan bertambah.
+- Katalis menurunkan energi aktivasi dan tidak habis dalam reaksi.
+- Orde reaksi hanya bisa ditentukan dari percobaan.
+= Persamaan laju :: $v = k [A]^m [B]^n$
+= Laju saat suhu naik :: $v_2 = v_1 \times 2^{\frac{\Delta T}{10}}$ (kalau laju dua kali tiap 10°C)
+? Konsentrasi A dijadikan 2 kali dan laju menjadi 4 kali. Berapa orde A?
+> $2^m = 4$.
+> $m = 2$, jadi orde A adalah 2.
+! Orde reaksi tidak selalu sama dengan koefisien reaksi.
+# ch-kimia-11-7
+- Kesetimbangan dinamis terjadi saat laju reaksi maju sama dengan laju reaksi balik. Reaksinya tetap berjalan.
+- Asas Le Chatelier: kalau sistem diganggu, kesetimbangan bergeser untuk mengurangi gangguan itu.
+- Menambah reaktan menggeser ke arah produk. Menaikkan suhu menggeser ke arah endoterm.
+- Memperbesar tekanan menggeser ke arah jumlah mol gas yang lebih kecil.
+- Katalis tidak menggeser kesetimbangan, hanya membuatnya lebih cepat tercapai.
+= Tetapan kesetimbangan :: $K_c = \frac{[C]^c [D]^d}{[A]^a [B]^b}$
+= Hubungan Kp dan Kc :: $K_p = K_c (RT)^{\Delta n}$
+? Pada N₂ + 3H₂ ⇌ 2NH₃, apa akibatnya kalau tekanan dinaikkan?
+> Mol gas kiri $1 + 3 = 4$, mol gas kanan 2.
+> Kesetimbangan bergeser ke kanan, sehingga NH₃ bertambah.
+! Zat padat murni dan cairan murni tidak ditulis dalam rumus $K_c$.
+# ch-kimia-12-1
+- Asam melepaskan H⁺ dan basa melepaskan OH⁻ di dalam air (Arrhenius). Menurut Brønsted-Lowry, asam memberi proton dan basa menerima proton.
+- Asam kuat terion sempurna, contohnya HCl. Asam lemah terion sebagian, contohnya CH₃COOH.
+- Larutan penyangga mempertahankan pH walaupun ditambah sedikit asam atau basa.
+- Koloid berukuran 1 sampai 100 nm, contohnya susu dan kabut. Cirinya efek Tyndall dan gerak Brown.
+= pH :: $pH = -\log [H^+]$
+= Hubungan pH dan pOH :: $pH + pOH = 14$
+= Asam kuat :: $[H^+] = a \times M$
+= Asam lemah :: $[H^+] = \sqrt{K_a \times M}$
+= Penyangga asam :: $[H^+] = K_a \times \frac{n_{asam}}{n_{basa\ konjugat}}$
+? Berapa pH larutan HCl 0,01 M?
+> HCl asam kuat bervalensi 1, jadi $[H^+] = 0,01 = 10^{-2}$.
+> $pH = -\log 10^{-2} = 2$.
+! pH turun 1 berarti keasaman naik 10 kali, bukan naik sedikit.
+# ch-kimia-12-2
+- Oksidasi adalah pelepasan elektron, bilangan oksidasinya naik. Reduksi adalah penerimaan elektron, bilangan oksidasinya turun.
+- Sel volta mengubah energi kimia menjadi listrik. Sel elektrolisis memakai listrik untuk menjalankan reaksi.
+- Oksidasi selalu terjadi di anode, reduksi selalu di katode.
+- Pada sel volta anode bermuatan negatif, pada elektrolisis anode bermuatan positif.
+- Korosi besi bisa dicegah dengan cat, pelapisan, atau perlindungan katodik.
+= Potensial sel :: $E°_{sel} = E°_{katode} - E°_{anode}$
+= Hukum Faraday I :: $m = \frac{e \times I \times t}{96.500}$
+? $E°$ Cu = +0,34 V dan $E°$ Zn = -0,76 V. Berapa potensial selnya?
+> Cu lebih besar, jadi Cu katode dan Zn anode.
+> $E° = 0,34 - (-0,76) = 1,10$ V.
+! Ingat "anode oksidasi, katode reduksi". Ini berlaku di kedua jenis sel.
+# ch-kimia-12-3
+- Gugus fungsi menentukan sifat senyawa karbon.
+- Gugus -OH dimiliki alkohol, -O- eter, -CHO aldehida, -CO- keton, -COOH asam karboksilat, dan -COO- ester.
+- Alkohol primer teroksidasi menjadi aldehida, lalu asam karboksilat. Alkohol sekunder menjadi keton.
+- Esterifikasi: asam karboksilat + alkohol menghasilkan ester + air. Ester banyak yang berbau harum.
+- Aldehida bereaksi positif dengan pereaksi Tollens dan Fehling, keton tidak.
+= Alkohol dan eter :: $C_nH_{2n+2}O$
+= Aldehida dan keton :: $C_nH_{2n}O$
+= Asam karboksilat dan ester :: $C_nH_{2n}O_2$
+? Apa hasil reaksi asam etanoat dengan etanol?
+> Ini reaksi esterifikasi.
+> Hasilnya etil etanoat dan air.
+! Alkohol dan eter berisomer fungsi. Rumus molekulnya sama, tetapi gugus dan sifatnya berbeda.
+# ch-kimia-12-4
+- Makromolekul (polimer) tersusun dari banyak monomer.
+- Karbohidrat: monosakarida (glukosa), disakarida (sukrosa), dan polisakarida (amilum, selulosa).
+- Protein tersusun dari asam amino yang dihubungkan ikatan peptida.
+- Lemak adalah ester gliserol dan asam lemak. Lemak tak jenuh punya ikatan rangkap.
+- Polimerisasi adisi membuka ikatan rangkap, polimerisasi kondensasi melepas molekul kecil seperti air.
+? Makanan ditetesi iodin dan menjadi biru kehitaman. Apa kandungannya?
+> Iodin menguji amilum (pati).
+> Warna biru kehitaman berarti makanan mengandung amilum.
+! Uji biuret (ungu) untuk protein, uji Benedict (merah bata) untuk gula pereduksi. Jangan tertukar.
+# ch-kimia-12-5
+- Sifat koligatif bergantung pada jumlah partikel zat terlarut, bukan jenisnya.
+- Ada empat: penurunan tekanan uap, kenaikan titik didih, penurunan titik beku, dan tekanan osmosis.
+- Larutan elektrolit punya partikel lebih banyak karena terion, jadi dikalikan faktor van 't Hoff (i).
+- Elektrolit kuat menyalakan lampu terang, elektrolit lemah redup, dan nonelektrolit tidak menghantarkan listrik.
+= Kenaikan titik didih :: $\Delta T_b = m \times K_b \times i$
+= Penurunan titik beku :: $\Delta T_f = m \times K_f \times i$
+= Tekanan osmosis :: $\pi = M R T i$
+= Faktor van 't Hoff :: $i = 1 + (n - 1)\alpha$
+? Hitung titik beku larutan NaCl 0,5 m. $K_f$ air 1,86°C/m dan NaCl terion sempurna.
+> NaCl menjadi 2 ion, jadi $i = 2$.
+> $\Delta T_f = 0,5 \times 1,86 \times 2 = 1,86$°C.
+> Titik bekunya $0 - 1,86 = -1,86$°C.
+! ΔT adalah perubahan suhu, bukan suhunya. Titik beku larutan didapat setelah dikurangkan dari 0°C.

@@ -1,4 +1,3 @@
-import { CheckIcon } from '@phosphor-icons/react'
 import { useId, useRef, useState, type FormEvent } from 'react'
 import { FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
@@ -11,6 +10,7 @@ import type { PlayableItem } from '@/types/domain'
 import { ResultNote } from './Feedback'
 import type { Checked } from './machine'
 import { MathText } from './MathText'
+import { OptionCards } from './OptionCards'
 import { shuffle } from './shuffle'
 
 type AnswerFormProps = {
@@ -101,7 +101,7 @@ function OptionList({
   onSubmit: (answer: string) => void
 }) {
   const name = useId()
-  const [picked, setPicked] = useState<string | null>(null)
+  const [picked, setPicked] = useState<number | null>(null)
   const [empty, setEmpty] = useState(false)
   const first = useRef<HTMLInputElement>(null)
 
@@ -112,60 +112,23 @@ function OptionList({
       first.current?.focus()
       return
     }
-    onSubmit(picked)
+    onSubmit(options[picked])
   }
 
   return (
     <form noValidate onSubmit={submit}>
       <fieldset aria-describedby={empty ? `${name}-error` : undefined}>
         <legend className="sr-only">Pilih bagian yang benar</legend>
-        <div className="flex flex-col gap-2.5">
-          {options.map((o, i) => {
-            const checked = picked === o
-            return (
-              <label
-                key={o}
-                className={cn(
-                  'has-focus-visible:ring-ring has-focus-visible:ring-offset-background flex min-h-14 items-start gap-3 rounded-[20px] border p-4 transition-colors has-focus-visible:ring-[3px] has-focus-visible:ring-offset-2',
-                  checked
-                    ? 'border-primary bg-primary/10'
-                    : 'border-input bg-card hover:bg-accent',
-                )}
-              >
-                <input
-                  ref={i === 0 ? first : undefined}
-                  type="radio"
-                  name={name}
-                  className="sr-only"
-                  checked={checked}
-                  onChange={() => {
-                    setPicked(o)
-                    setEmpty(false)
-                  }}
-                />
-                <span
-                  aria-hidden="true"
-                  className={cn(
-                    'mt-0.5 grid size-5 shrink-0 place-items-center rounded-full border-2',
-                    checked
-                      ? 'border-primary bg-primary text-primary-foreground'
-                      : 'border-input',
-                  )}
-                >
-                  {checked && <CheckIcon weight="bold" className="size-3" />}
-                </span>
-                <span
-                  className={cn(
-                    'min-w-0 flex-1 break-words',
-                    mono && 'font-mono whitespace-pre-wrap',
-                  )}
-                >
-                  {mono ? o : <MathText text={o} />}
-                </span>
-              </label>
-            )
-          })}
-        </div>
+        <OptionCards
+          options={options}
+          mono={mono}
+          picked={picked}
+          firstRef={first}
+          onPick={(i) => {
+            setPicked(i)
+            setEmpty(false)
+          }}
+        />
       </fieldset>
       {empty && (
         <FieldError id={`${name}-error`}>Pilih salah satu dulu.</FieldError>

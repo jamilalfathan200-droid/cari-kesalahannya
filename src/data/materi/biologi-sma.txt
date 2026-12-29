@@ -1,0 +1,239 @@
+# ch-biologi-10-1
+- Keanekaragaman hayati punya tiga tingkat: gen (warna bunga mawar), spesies (kelapa dan aren), dan ekosistem (hutan dan padang rumput).
+- Fauna Indonesia terbagi tiga: Asiatis di barat, peralihan di tengah, dan Australis di timur.
+- Garis Wallace memisahkan Asiatis dan peralihan. Garis Weber memisahkan peralihan dan Australis.
+- Spesies endemik hanya ada di satu wilayah, contohnya komodo di NTT.
+- Pelestarian in situ di habitat asli (taman nasional), ex situ di luar habitat (kebun binatang).
+? Anoa hidup di Sulawesi. Termasuk tipe fauna apa?
+> Sulawesi terletak di antara garis Wallace dan garis Weber.
+> Jadi anoa termasuk fauna peralihan dan endemik.
+! Perbedaan antara kucing persia dan kucing kampung adalah tingkat gen, karena keduanya satu spesies.
+# ch-biologi-10-2
+- Virus terdiri dari asam nukleat (DNA atau RNA) dan selubung protein (kapsid). Virus tidak punya sel.
+- Virus hanya bisa memperbanyak diri di dalam sel hidup.
+- Siklus litik berakhir dengan pecahnya sel inang. Pada siklus lisogenik, DNA virus menyatu dulu dengan DNA inang.
+- Penyakit karena virus: influenza, campak, DBD, HIV/AIDS, dan COVID-19.
+- Vaksin melatih tubuh membentuk antibodi sebelum sakit.
+? Mengapa antibiotik tidak menyembuhkan flu?
+> Antibiotik bekerja merusak bagian sel bakteri.
+> Flu disebabkan virus yang tidak punya sel.
+> Jadi antibiotik tidak berpengaruh.
+! TBC dan tifus disebabkan bakteri, bukan virus.
+# ch-biologi-10-3
+- Bioteknologi memanfaatkan makhluk hidup untuk menghasilkan barang atau jasa.
+- Bioteknologi konvensional: fermentasi tempe, tapai, yoghurt, dan roti.
+- Bioteknologi modern: rekayasa genetika, kultur jaringan, dan kloning.
+- Kultur jaringan menghasilkan banyak tanaman yang sifatnya sama dengan induk.
+- Setiap teknologi perlu mempertimbangkan manfaat, risiko, dan etika.
+? Mikroorganisme apa yang dipakai membuat tempe dan yoghurt?
+> Tempe memakai jamur Rhizopus.
+> Yoghurt memakai bakteri asam laktat, misalnya Lactobacillus bulgaricus.
+! Kultur jaringan tidak mengubah gen tanaman. Yang mengubah gen adalah rekayasa genetika.
+# ch-biologi-10-4
+- Ekosistem terdiri dari komponen biotik dan abiotik yang saling memengaruhi.
+- Energi mengalir satu arah dari matahari ke produsen lalu konsumen. Materi berputar dalam daur biogeokimia.
+- Hanya sekitar 10% energi berpindah ke tingkat trofik berikutnya.
+- Daur nitrogen dibantu bakteri: fiksasi, nitrifikasi, dan denitrifikasi.
+- Suksesi primer dimulai dari lahan tanpa kehidupan, suksesi sekunder dari lahan yang rusak sebagian.
+= Energi ke tingkat berikutnya :: sekitar $10\%$ dari tingkat sebelumnya
+? Produsen menyimpan energi 10.000 kkal. Berapa yang sampai ke konsumen II?
+> Konsumen I: $10\% \times 10.000 = 1.000$ kkal.
+> Konsumen II: $10\% \times 1.000 = 100$ kkal.
+! Energi tidak didaur ulang. Yang didaur adalah materi, seperti karbon dan nitrogen.
+# ch-biologi-10-5
+- Perubahan lingkungan bisa karena alam (letusan gunung) atau manusia (penebangan hutan).
+- Zat pencemar disebut polutan. Limbah diukur antara lain dengan BOD, yaitu oksigen yang dibutuhkan bakteri untuk mengurai limbah.
+- Biomagnifikasi: kadar racun makin tinggi di tingkat trofik yang makin tinggi.
+- Limbah B3 berbahaya dan beracun, jadi harus diolah khusus.
+- Pelestarian dilakukan dengan 3R, reboisasi, dan energi terbarukan.
+? BOD sungai A 2 mg/L dan sungai B 30 mg/L. Mana yang lebih tercemar?
+> BOD tinggi berarti banyak limbah organik yang harus diurai.
+> Jadi sungai B lebih tercemar.
+! Oksigen terlarut (DO) dan BOD berlawanan arah. Air bersih punya DO tinggi dan BOD rendah.
+# ch-biologi-10-6
+- Bakteri bersifat prokariotik (tanpa membran inti), jamur bersifat eukariotik.
+- Bakteri Gram positif berdinding peptidoglikan tebal (ungu), Gram negatif berdinding tipis (merah).
+- Jamur tidak punya klorofil dan dinding selnya dari kitin.
+- Kelompok jamur antara lain Zygomycota, Ascomycota, dan Basidiomycota.
+- Bakteri berguna misalnya Rhizobium (mengikat nitrogen). Yang merugikan misalnya Mycobacterium tuberculosis.
+? Mengapa jamur tidak dimasukkan ke kelompok tumbuhan?
+> Jamur tidak berklorofil, jadi tidak berfotosintesis.
+> Dinding selnya kitin, bukan selulosa.
+! Tidak semua bakteri merugikan. Banyak bakteri membantu pencernaan dan pembuatan makanan.
+# ch-biologi-11-1
+- Sel prokariotik tidak punya membran inti, sel eukariotik punya.
+- Organel penting: ribosom (sintesis protein), mitokondria (respirasi), retikulum endoplasma (transpor), badan Golgi (sekresi), dan lisosom (pencernaan).
+- Kloroplas hanya ada di sel tumbuhan dan alga.
+- Membran sel tersusun dari dua lapis fosfolipid dan protein, sifatnya semipermeabel.
+- Sentriol terdapat di sel hewan, dinding sel di sel tumbuhan.
+? Mengapa sel otot punya banyak mitokondria?
+> Otot butuh banyak energi untuk bergerak.
+> Mitokondria menghasilkan energi (ATP).
+! Ribosom ada di sel prokariotik dan eukariotik. Yang tidak ada di prokariotik adalah organel bermembran.
+# ch-biologi-11-2
+- Jaringan adalah kumpulan sel dengan bentuk dan fungsi yang sama.
+- Jaringan tumbuhan: meristem, epidermis, parenkim, penyokong, dan pengangkut.
+- Xilem mengangkut air dari akar ke daun, floem mengangkut hasil fotosintesis ke seluruh tubuh.
+- Jaringan hewan: epitel, ikat, otot, dan saraf.
+- Kolenkim menyokong bagian yang masih tumbuh, sklerenkim bagian yang sudah berhenti tumbuh.
+? Batang pohon dikupas kulitnya melingkar (dicangkok). Mengapa bagian atasnya membengkak?
+> Kulit yang dikupas mengandung floem.
+> Hasil fotosintesis dari daun tertahan di atas kupasan.
+! Darah termasuk jaringan ikat, bukan cairan biasa.
+# ch-biologi-11-3
+- Jantung punya empat ruang: serambi kanan dan kiri, bilik kanan dan kiri. Bilik kiri paling tebal karena memompa ke seluruh tubuh.
+- Katup mencegah darah mengalir balik.
+- Golongan darah ABO ditentukan aglutinogen pada sel darah merah. Golongan O tidak punya aglutinogen A dan B.
+- Pembekuan darah: trombokinase mengubah protrombin menjadi trombin, lalu trombin mengubah fibrinogen menjadi benang fibrin.
+- Tekanan darah normal orang dewasa sekitar 120/80 mmHg.
+? Urutkan peredaran darah kecil.
+> Bilik kanan memompa darah ke arteri paru-paru.
+> Di paru-paru CO₂ dilepas dan O₂ diambil.
+> Darah kembali lewat vena paru-paru ke serambi kiri.
+! Vena paru-paru membawa darah kaya oksigen, berbeda dari vena lainnya.
+# ch-biologi-11-4
+- Pencernaan mekanik memecah makanan dengan gigi dan gerakan lambung. Pencernaan kimiawi memakai enzim.
+- Lambung menghasilkan HCl (membunuh kuman dan mengaktifkan pepsinogen) dan pepsin (memecah protein).
+- Empedu dari hati mengemulsikan lemak. Empedu bukan enzim.
+- Pankreas menghasilkan amilase, tripsinogen, dan lipase.
+- Usus halus terdiri dari duodenum, jejunum, dan ileum. Vili memperluas penyerapan.
+? Mengapa pengidap gangguan hati sulit mencerna lemak?
+> Hati menghasilkan empedu.
+> Tanpa cukup empedu, lemak tidak terpecah menjadi butiran kecil, sehingga lipase sulit bekerja.
+! Protein mulai dicerna di lambung, bukan di mulut. Yang mulai dicerna di mulut adalah karbohidrat.
+# ch-biologi-11-5
+- Pertahanan pertama: kulit, lendir, dan asam lambung. Sifatnya umum terhadap semua kuman.
+- Sel darah putih fagosit menelan kuman, dan peradangan membantu melawan infeksi.
+- Limfosit B menghasilkan antibodi, limfosit T menyerang sel yang terinfeksi.
+- Kekebalan aktif dibuat tubuh sendiri (sembuh dari sakit atau vaksin), kekebalan pasif didapat dari luar (ASI atau serum).
+- HIV menyerang sel T pembantu, sehingga kekebalan tubuh turun.
+? Apa beda vaksin dan serum?
+> Vaksin berisi kuman yang dilemahkan atau bagiannya, tubuh membuat antibodi sendiri.
+> Serum berisi antibodi jadi, langsung bekerja tetapi tidak tahan lama.
+! Alergi adalah reaksi kekebalan yang berlebihan, bukan tanda kekebalan lemah.
+# ch-biologi-11-6
+- Neuron terdiri dari dendrit (menerima rangsang), badan sel, dan akson (meneruskan rangsang).
+- Impuls berpindah antar neuron lewat sinapsis dengan bantuan neurotransmiter.
+- Saraf simpatik umumnya memacu kerja tubuh, saraf parasimpatik menenangkan.
+- Hormon dihasilkan kelenjar endokrin dan dibawa darah. Hipofisis disebut kelenjar utama.
+- Insulin menurunkan gula darah, glukagon menaikkannya.
+? Urutkan jalannya gerak sadar.
+> Reseptor, saraf sensorik, otak.
+> Otak mengolah, lalu saraf motorik, efektor (otot).
+! Penderita diabetes tipe 1 kekurangan insulin, bukan kelebihan insulin.
+# ch-biologi-11-7
+- Spermatogenesis terjadi di tubulus seminiferus (testis), oogenesis di ovarium.
+- Satu sel induk sperma menghasilkan 4 sperma. Satu sel induk telur menghasilkan 1 sel telur dan badan polar.
+- Siklus menstruasi: menstruasi, folikuler (FSH), ovulasi (LH), dan luteal (progesteron).
+- Pembuahan terjadi di tuba falopi, lalu embrio menempel di endometrium rahim.
+- Plasenta menyalurkan makanan dan oksigen dari ibu ke janin.
+? Siklus seorang perempuan teratur 28 hari. Kapan perkiraan ovulasinya?
+> Ovulasi terjadi kira-kira 14 hari sebelum menstruasi berikutnya.
+> $28 - 14 = 14$, jadi sekitar hari ke-14.
+! Darah ibu dan janin tidak bercampur. Zat berpindah lewat plasenta.
+# ch-biologi-11-8
+- Pertumbuhan bersifat kuantitatif (bisa diukur), perkembangan bersifat kualitatif.
+- Hormon tumbuhan: auksin (memanjangkan batang), giberelin (memacu pertumbuhan), sitokinin (membelah sel), etilen (mematangkan buah), dan asam absisat (menggugurkan daun).
+- Faktor luar yang berpengaruh: cahaya, air, suhu, dan nutrisi.
+- Embrio hewan melalui tahap morula, blastula, gastrula, lalu organogenesis.
+- Manusia tumbuh dari bayi, anak, remaja, dewasa, sampai lansia.
+? Mengapa buah mentah cepat matang kalau diperam bersama buah matang?
+> Buah matang mengeluarkan gas etilen.
+> Etilen mempercepat pematangan buah di sekitarnya.
+! Cahaya diperlukan untuk fotosintesis, tetapi menghambat pemanjangan batang.
+# ch-biologi-11-9
+- Difusi adalah perpindahan zat dari konsentrasi tinggi ke rendah tanpa energi.
+- Osmosis adalah perpindahan air melalui membran semipermeabel dari larutan encer (hipotonis) ke pekat (hipertonis).
+- Transpor aktif melawan perbedaan konsentrasi dan memerlukan ATP, contohnya pompa natrium-kalium.
+- Endositosis memasukkan zat besar ke sel, eksositosis mengeluarkannya.
+- Sel tumbuhan di larutan pekat mengalami plasmolisis, sel hewan mengerut (krenasi).
+? Sel darah merah dimasukkan ke air murni. Apa yang terjadi?
+> Air murni hipotonis terhadap isi sel.
+> Air masuk ke sel, sel membengkak dan bisa pecah (hemolisis).
+! Pada osmosis yang berpindah adalah air, bukan zat terlarutnya.
+# ch-biologi-11-10
+- Pertukaran O₂ dan CO₂ terjadi di alveolus secara difusi.
+- Hemoglobin mengikat O₂ menjadi oksihemoglobin. Sebagian besar CO₂ diangkut sebagai ion bikarbonat (HCO₃⁻).
+- Pernapasan dada memakai otot antartulang rusuk, pernapasan perut memakai diafragma.
+- Volume tidal sekitar 500 mL, yaitu udara sekali bernapas biasa.
+- Gangguan: asma, pneumonia, TBC, dan emfisema.
+= Kapasitas vital :: volume tidal + cadangan inspirasi + cadangan ekspirasi
+= Kapasitas total paru-paru :: kapasitas vital + volume residu
+? Volume tidal 500 mL, cadangan inspirasi 1.500 mL, cadangan ekspirasi 1.500 mL. Berapa kapasitas vitalnya?
+> $500 + 1.500 + 1.500$.
+> $3.500$ mL.
+! Karbon monoksida lebih kuat terikat pada hemoglobin daripada oksigen, karena itu berbahaya.
+# ch-biologi-11-11
+- Ginjal menyaring darah di nefron, yang terdiri dari glomerulus, kapsula Bowman, dan tubulus.
+- Filtrasi menghasilkan urine primer, reabsorpsi menghasilkan urine sekunder, augmentasi menghasilkan urine sebenarnya.
+- Hormon antidiuretik (ADH) menambah penyerapan air. Kalau kurang minum, ADH naik dan urine pekat.
+- Hati mengubah amonia menjadi urea.
+- Kulit mengeluarkan keringat dan membantu menurunkan suhu tubuh.
+? Mengapa kita lebih sering buang air kecil saat cuaca dingin?
+> Keringat yang keluar sedikit.
+> Kelebihan air dibuang lewat urine.
+! Glukosa di urine menunjukkan gula darah terlalu tinggi, sehingga tidak semuanya bisa diserap kembali.
+# ch-biologi-11-12
+- Rangka aksial meliputi tengkorak, tulang belakang, dan rusuk. Rangka apendikular meliputi anggota gerak.
+- Tulang rawan lentur, tulang sejati keras karena mengandung kalsium.
+- Kontraksi otot terjadi saat filamen aktin dan miosin saling bergeser. Prosesnya memerlukan ATP dan ion kalsium.
+- Otot antagonis bekerja berlawanan, otot sinergis bekerja searah.
+- Osteoporosis adalah tulang keropos, artritis peradangan sendi.
+? Mengapa otot pegal setelah lari cepat?
+> Oksigen tidak cukup untuk respirasi aerob.
+> Otot melakukan respirasi anaerob yang cepat, dan ini membuat otot cepat lelah.
+! Saat berkontraksi, aktin dan miosin tidak memendek. Keduanya hanya bergeser.
+# ch-biologi-12-1
+- Enzim adalah biokatalisator, kebanyakan protein. Enzim menurunkan energi aktivasi dan bekerja khusus untuk substrat tertentu.
+- Enzim dipengaruhi suhu, pH, dan konsentrasi. Suhu terlalu tinggi merusak bentuknya (denaturasi).
+- Katabolisme memecah zat dan menghasilkan energi, anabolisme menyusun zat dan memerlukan energi.
+- Respirasi aerob: glikolisis (sitosol), dekarboksilasi oksidatif, siklus Krebs, dan transpor elektron (mitokondria).
+- Fotosintesis: reaksi terang di tilakoid menghasilkan ATP, NADPH, dan O₂. Reaksi gelap (siklus Calvin) di stroma menghasilkan gula.
+= Respirasi aerob :: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energi
+= Fotosintesis :: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (dengan cahaya)
+? Dari mana asal O₂ yang dihasilkan fotosintesis?
+> Pada reaksi terang, air dipecah oleh cahaya (fotolisis).
+> Jadi O₂ berasal dari air, bukan dari CO₂.
+! Suhu rendah hanya membuat enzim tidak aktif, tidak merusaknya.
+# ch-biologi-12-2
+- DNA berisi urutan basa A, T, G, dan C. A berpasangan dengan T, G dengan C. Pada RNA, T diganti U.
+- Sintesis protein: transkripsi (DNA ke mRNA) di inti, lalu translasi di ribosom. Tiga basa mRNA (kodon) mengode satu asam amino.
+- Hukum I Mendel: pemisahan alel. Hukum II Mendel: pengelompokan bebas.
+- Persilangan dihibrid AaBb × AaBb menghasilkan perbandingan 9 : 3 : 3 : 1.
+- Sifat terpaut kromosom X, seperti buta warna dan hemofilia, lebih sering muncul pada laki-laki.
+? Urutan DNA cetakan TAC GGA. Tulis mRNA-nya.
+> Pasangkan: T-A, A-U, C-G, G-C.
+> Hasilnya AUG CCU.
+! Pada mRNA tidak ada basa T. Pasangan A adalah U.
+# ch-biologi-12-3
+- Evolusi adalah perubahan sifat makhluk hidup secara bertahap dari generasi ke generasi.
+- Darwin: individu yang paling sesuai dengan lingkungannya lebih banyak bertahan dan berkembang biak (seleksi alam).
+- Lamarck berpendapat sifat yang didapat selama hidup diwariskan. Pendapat ini tidak terbukti.
+- Petunjuk evolusi: fosil, homologi organ, dan perbandingan DNA.
+- Organ homolog asalnya sama walau fungsinya berbeda (tangan manusia dan sirip paus). Organ analog fungsinya sama, asalnya berbeda (sayap burung dan sayap kupu-kupu).
+= Hukum Hardy-Weinberg :: $p^2 + 2pq + q^2 = 1$ dan $p + q = 1$
+? Dalam populasi, 9% penduduk bergenotipe aa. Berapa frekuensi alel a dan A?
+> $q^2 = 0,09$, jadi $q = 0,3$.
+> $p = 1 - 0,3 = 0,7$.
+! Yang berevolusi adalah populasi, bukan satu individu.
+# ch-biologi-12-4
+- Rekayasa genetika menyisipkan gen dari satu makhluk ke makhluk lain. Hasilnya disebut organisme transgenik.
+- Enzim restriksi memotong DNA, enzim ligase menyambungnya, dan plasmid menjadi pembawanya (vektor).
+- PCR memperbanyak DNA, elektroforesis memisahkannya berdasarkan ukuran.
+- Contoh hasilnya: insulin dari bakteri, jagung Bt, dan vaksin.
+- Penerapannya perlu memperhatikan keamanan pangan, lingkungan, dan etika.
+? Urutkan pembuatan insulin dengan bakteri.
+> Gen insulin manusia dipotong dengan enzim restriksi.
+> Gen disambungkan ke plasmid dengan ligase.
+> Plasmid dimasukkan ke bakteri, lalu bakteri diperbanyak dan menghasilkan insulin.
+! Kloning menghasilkan makhluk yang gennya sama, sedangkan transgenik mengubah gennya.
+# ch-biologi-12-5
+- Mitosis menghasilkan 2 sel anak yang sama dengan induk (2n). Tujuannya pertumbuhan dan perbaikan.
+- Meiosis menghasilkan 4 sel dengan kromosom separuh (n). Tujuannya membentuk sel kelamin.
+- Urutan tahap mitosis: profase, metafase, anafase, telofase.
+- Pada metafase kromosom berjajar di tengah. Pada anafase kromatid ditarik ke kutub yang berlawanan.
+- Pindah silang terjadi pada profase I meiosis dan menambah variasi.
+? Sel tubuh hewan punya 20 kromosom. Berapa kromosom sel hasil mitosis dan meiosisnya?
+> Mitosis tetap 20.
+> Meiosis separuhnya, yaitu 10.
+! DNA digandakan pada interfase (fase S), bukan pada profase.

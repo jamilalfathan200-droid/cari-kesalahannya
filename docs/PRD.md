@@ -92,10 +92,11 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | F-20 | Bimbingan langkah demi langkah | Foto soal saja → AI memberi tugas per langkah, rumus bisa dibuka per langkah atau di awal, siswa mengerjakan sendiri sampai selesai | MVP |
 | F-19 | Efek suara, animasi & hiasan | Animasi pembuka dari logo, geser halaman yang halus, tombol yang bereaksi saat ditekan. Suara lembut di setiap tombol, dan suara khusus untuk jawaban benar/salah dan bab selesai; bisa dimatikan di Pengaturan. Hiasan coretan tangan yang tidak menutupi teks | MVP |
 | F-11 | Rangkuman & soal dari link YouTube atau foto halaman buku | - | v2 |
-| F-12 | Latihan kelemahan otomatis & ulangan berkala (1, 3, 7, 14 hari) | - | v2 |
+| F-12 | Ulangan Pintar | Soal bank yang pernah salah muncul lagi setelah 1, 3, 7, dan 14 hari, paling banyak 10 sekali duduk | MVP |
+| F-14 | Target harian & lencana "Detektif" | Target 5 soal per hari, hitungan hari beruntun, 8 lencana di Profil. Tanpa poin, level, atau papan peringkat | MVP |
+| F-15 | Simulasi Ujian | Pilih mapel, bab, dan 10/20/30 soal; ada batas waktu, nilai, bab yang masih lemah, dan pembahasan | MVP |
+| F-21 | Rangkuman Bab & kartu hafalan | Inti materi, rumus, satu contoh soal, dan kesalahan yang sering terjadi untuk setiap bab, lalu kartu untuk menguji ingatan | MVP |
 | F-13 | Mode kelas untuk guru & kuis kelas | - | v2 |
-| F-14 | Gamifikasi: poin, level, lencana "Detektif", runtunan harian (tanpa papan peringkat umum) | - | v2 |
-| F-15 | Paket persiapan ujian | - | v2 |
 | F-16 | Upload file video sendiri | - | Nanti |
 | F-17 | Mode offline & aplikasi Android | - | Nanti |
 | F-18 | Jenjang SD & SMK, Sejarah (urutan & sebab-akibat) | - | Nanti |
@@ -208,20 +209,44 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - "Efek suara" di Pengaturan mematikan semua suara di HP itu. Bawaan: menyala.
 - Hiasan coretan (garis bawah, lingkaran, centang) tidak pernah menutupi teks dan tidak bergerak.
 
+**F-12 Ulangan Pintar**
+- Soal bank yang dijawab salah muncul lagi besoknya. Kalau benar, jaraknya menjadi 3, 7, lalu 14 hari. Setelah benar di jarak 14 hari, soal itu selesai. Kalau salah lagi, mulai dari 1 hari.
+- Beranda menulis berapa soal yang perlu diulang hari ini. Kalau tidak ada, tertulis kapan ulangan berikutnya.
+- Satu kali ulangan paling banyak 10 soal. Soal yang sudah ditarik admin tidak ikut.
+
+**F-14 Target harian & lencana**
+- Beranda menampilkan jumlah soal hari ini dari target 5, dan jumlah hari beruntun.
+- Hari beruntun tidak putus selama siswa belajar kemarin atau hari ini.
+- Lencana yang belum didapat menampilkan kemajuannya ("11 dari 25"). Tidak ada perbandingan dengan siswa lain.
+
+**F-15 Simulasi Ujian**
+- Siswa bisa menambah bab dari kelas sebelumnya di jenjang yang sama. Waktunya 1,5 menit per soal.
+- Tidak ada petunjuk. Jawaban bisa diubah sampai dikumpulkan. Saat waktu habis, jawaban terkumpul sendiri.
+- Memuat ulang halaman tidak menghapus jawaban dan tidak menambah waktu.
+- Hasil: nilai 0 sampai 100, bab yang perlu dilatih (di bawah 70% benar), dan pembahasan semua soal. Soal yang dijawab masuk riwayat; yang kosong tidak.
+
+**F-21 Rangkuman Bab & kartu hafalan**
+- Semua 309 bab punya rangkuman, dan setiap rangkuman menulis bahwa isinya dibuat dengan bantuan AI dan belum diperiksa guru.
+- Kartu berasal dari rumus di rangkuman dan soal bank yang sudah disetujui. Siswa mencoba mengingat dulu, baru menekan "Lihat jawaban".
+- Kartu yang "Belum hafal" muncul lagi di akhir. Hasil kartu tidak disimpan.
+
 ## 7. Halaman/layar
 
 | Halaman | Isi utama |
 | --- | --- |
 | Masuk | Logo dan nama "carikes" dengan nama lengkap "Cari Kesalahannya" di bawahnya, tombol Google, kolom email untuk link masuk, link Privasi, tulisan "Dibuat oleh alfadev" di bagian bawah |
 | Data awal | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), email orang tua, centang izin |
-| Beranda | Sapaan, kotak mapel berwarna, tombol "Foto PR-ku", kartu "Kesalahan yang sering kamu lewatkan" |
-| Mapel | Daftar bab untuk kelas siswa, dengan progres. Untuk IPA/IPS SMP, bab diberi label disiplin |
+| Beranda | Sapaan, target hari ini dan Ulangan Pintar, kotak mapel berwarna, tombol "Foto PR-ku" dan "Simulasi Ujian", kartu "Kesalahan yang sering kamu lewatkan" |
+| Rangkuman | Tab "Rangkuman" dan "Kartu hafalan" untuk satu bab, tombol ke latihan bab itu |
+| Ulangan Pintar | Soal yang jatuh tempo hari ini, tampil seperti Latihan |
+| Simulasi Ujian | Pilihan mapel, bab, jumlah soal; lalu soal dengan sisa waktu; lalu hasil dan pembahasan |
+| Mapel | Daftar bab untuk kelas siswa, dengan progres dan tautan "Baca rangkuman". Untuk IPA/IPS SMP, bab diberi label disiplin |
 | Latihan | Satu soal per layar, petunjuk, perbaikan, jawaban akhir, ringkasan |
 | Latih ini | Latihan 5 soal untuk satu jenis kesalahan |
 | Foto PR | Pilih mapel, pilih "Periksa jawabanku" atau "Bimbing aku mengerjakan", kamera/unggah, papan soal (benar / ketik sendiri / baca ulang), alur petunjuk atau tugas per langkah, tombol lapor |
 | Tangga (batu loncatan) | Bar anak tangga, soal per anak tangga, kembali ke soal awal |
 | Buku kesalahan | Daftar soal yang salah beserta saringan |
-| Profil | Nama, jenjang, kelas, total dan akurasi per mapel, link Pengaturan |
+| Profil | Nama, jenjang, kelas, total dan akurasi per mapel, Lencana Detektif, link Pengaturan |
 | Pengaturan | Ubah nama/kelas/mapel pilihan, keluar, "Hapus semua dataku" |
 | Privasi | Data yang disimpan, alasannya, lamanya, hak orang tua (UU PDP) |
 | Hapus data (dari email orang tua) | Konfirmasi lalu hapus |
@@ -245,8 +270,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 ## 9. Di luar cakupan versi pertama
 
 - Rangkuman dan soal dari video atau foto halaman buku (v2).
-- Mode kelas guru, poin, level, lencana, papan peringkat (v2). Papan peringkat umum tidak akan dibuat.
-- Ulangan berkala otomatis (v2).
+- Mode kelas guru (v2). Poin, level, dan papan peringkat umum tidak akan dibuat.
 - Pembayaran atau langganan.
 - Aplikasi Android/iOS dan mode offline.
 - SD, SMK, Sejarah, Seni, PJOK, Agama, PPKn.

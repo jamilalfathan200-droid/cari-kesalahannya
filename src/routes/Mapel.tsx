@@ -1,4 +1,8 @@
-import { HourglassMediumIcon, MagnifyingGlassIcon } from '@phosphor-icons/react'
+import {
+  BookOpenTextIcon,
+  HourglassMediumIcon,
+  MagnifyingGlassIcon,
+} from '@phosphor-icons/react'
 import { Link, useParams } from 'react-router'
 import { PageHeader } from '@/components/layout/PageHeader'
 import { Reveal } from '@/components/patterns/Reveal'
@@ -17,12 +21,26 @@ import { useApprovedCounts, useHistory } from '@/lib/queries'
 import { useProfile } from '@/lib/session'
 import { doneItemsInChapter } from '@/lib/stats'
 import { visibleSubjectTiles } from '@/lib/visibility'
+import type { Chapter } from '@/types/domain'
 
 const toBeranda = (
   <Button asChild variant="outline">
     <Link to="/">Kembali ke Beranda</Link>
   </Button>
 )
+
+function SummaryLink({ chapter }: { chapter: Chapter }) {
+  return (
+    <Link
+      to={`/materi/${chapter.id}`}
+      aria-label={`Baca rangkuman: ${chapter.title}`}
+      className="text-primary focus-visible:ring-ring ml-4 inline-flex min-h-11 items-center gap-2 rounded-md font-medium outline-none focus-visible:ring-[3px]"
+    >
+      <BookOpenTextIcon aria-hidden="true" className="size-5" />
+      Baca rangkuman
+    </Link>
+  )
+}
 
 export default function Mapel() {
   const { slug } = useParams()
@@ -101,6 +119,7 @@ export default function Mapel() {
                       Soal sedang disiapkan
                     </p>
                   </ListCard>
+                  <SummaryLink chapter={chapter} />
                 </Reveal>
               )
             }
@@ -126,6 +145,7 @@ export default function Mapel() {
                     {done} dari {approvedCount} soal
                   </p>
                 </ListCard>
+                <SummaryLink chapter={chapter} />
               </Reveal>
             )
           })}

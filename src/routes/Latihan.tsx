@@ -82,7 +82,6 @@ export default function Latihan() {
       backLabel="Pilih bab lain"
       name="bab"
       list={list}
-      subject={subject}
     />
   )
 }

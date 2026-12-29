@@ -1,0 +1,157 @@
+# ch-matematika-lanjut-11-1
+- Bilangan kompleks ditulis $z = a + bi$ dengan $i^2 = -1$. a disebut bagian real, b bagian imajiner.
+- Penjumlahan dilakukan per bagian: real dengan real, imajiner dengan imajiner.
+- Konjugat dari $a + bi$ adalah $a - bi$. Konjugat dipakai untuk membagi.
+- Pangkat i berulang setiap 4: $i, -1, -i, 1$.
+= Modulus :: $|z| = \sqrt{a^2 + b^2}$
+= Perkalian dengan konjugat :: $z \bar{z} = a^2 + b^2$
+= Bentuk polar :: $z = r(\cos \theta + i \sin \theta)$
+= Teorema De Moivre :: $z^n = r^n(\cos n\theta + i \sin n\theta)$
+? Hitung $(2 + 3i)(1 - i)$.
+> Kalikan semua suku: $2 - 2i + 3i - 3i^2$.
+> Ganti $i^2 = -1$: $2 + i + 3$.
+> Hasilnya $5 + i$.
+! $-3i^2$ menjadi $+3$, bukan $-3$.
+# ch-matematika-lanjut-11-2
+- Derajat polinomial adalah pangkat tertingginya.
+- Pembagian polinomial bisa dengan cara bersusun atau metode Horner.
+- Teorema sisa: sisa pembagian $P(x)$ oleh $x - a$ adalah $P(a)$.
+- Teorema faktor: $x - a$ adalah faktor kalau $P(a) = 0$.
+= Algoritma pembagian :: $P(x) = Q(x) \cdot H(x) + S(x)$
+= Teorema sisa :: sisa pembagian oleh $x - a$ adalah $P(a)$
+= Jumlah akar pangkat tiga :: $x_1 + x_2 + x_3 = -\frac{b}{a}$
+= Hasil kali akar pangkat tiga :: $x_1 x_2 x_3 = -\frac{d}{a}$
+? Tentukan sisa pembagian $x^3 - 2x + 5$ oleh $x - 2$.
+> Hitung $P(2) = 2^3 - 2 \times 2 + 5$.
+> $P(2) = 8 - 4 + 5 = 9$.
+> Sisanya 9.
+! Untuk pembagi $x + 2$, yang dihitung adalah $P(-2)$.
+# ch-matematika-lanjut-11-3
+- Matriks berordo m × n punya m baris dan n kolom.
+- Penjumlahan hanya bisa kalau ordonya sama.
+- Perkalian AB bisa kalau banyak kolom A sama dengan banyak baris B. Umumnya AB ≠ BA.
+- Matriks punya invers kalau determinannya bukan 0.
+= Determinan 2 × 2 :: $\det \begin{pmatrix} a & b \\ c & d \end{pmatrix} = ad - bc$
+= Invers 2 × 2 :: $\frac{1}{ad - bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$
+= Penyelesaian AX = B :: $X = A^{-1} B$
+? Hitung determinan $\begin{pmatrix} 3 & 2 \\ 1 & 4 \end{pmatrix}$.
+> $ad - bc = 3 \times 4 - 2 \times 1$.
+> Determinannya $12 - 2 = 10$.
+! Perkalian matriks adalah baris kali kolom, bukan mengalikan angka yang posisinya sama.
+# ch-matematika-lanjut-11-4
+- Setiap transformasi linear punya matriks. Bayangan titik dicari dengan mengalikan matriks dan vektor kolom titiknya.
+- Translasi tidak memakai perkalian matriks 2 × 2, tetapi penjumlahan vektor.
+- Komposisi: transformasi yang dikerjakan lebih dulu ditulis di sebelah kanan.
+- Luas bayangan adalah nilai mutlak determinan dikali luas semula.
+= Rotasi sebesar θ :: $\begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}$
+= Refleksi terhadap y = x :: $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$
+= Dilatasi faktor k :: $\begin{pmatrix} k & 0 \\ 0 & k \end{pmatrix}$
+= Luas bayangan :: $|\det M| \times \text{luas semula}$
+? Titik (2, 5) dicerminkan terhadap garis y = x. Tentukan bayangannya.
+> $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 2 \\ 5 \end{pmatrix} = \begin{pmatrix} 5 \\ 2 \end{pmatrix}$.
+> Bayangannya (5, 2).
+! Untuk "A lalu B", matriksnya $BA$, bukan $AB$.
+# ch-matematika-lanjut-11-5
+- Fungsi rasional punya asimtot tegak saat penyebutnya nol dan pembilangnya bukan nol.
+- Fungsi akar $\sqrt{f(x)}$ terdefinisi kalau $f(x) \geq 0$.
+- Fungsi logaritma adalah invers fungsi eksponen dan terdefinisi kalau numerusnya positif.
+- Fungsi nilai mutlak $|x|$ selalu bernilai 0 atau positif.
+- Memodelkan berarti memilih fungsi yang cocok dengan pola data.
+= Asimtot fungsi (ax + b)/(cx + d) :: tegak $x = -\frac{d}{c}$, datar $y = \frac{a}{c}$
+= Nilai mutlak :: $|x| = x$ kalau $x \geq 0$, dan $-x$ kalau $x < 0$
+= Fungsi logaritma :: $f(x) = \log_a x$ dengan $x > 0$
+? Tentukan asimtot $f(x) = \frac{2x + 1}{x - 3}$.
+> Penyebut nol saat $x = 3$, jadi asimtot tegaknya $x = 3$.
+> Asimtot datar $y = \frac{2}{1} = 2$.
+! $|x| = 5$ punya dua jawaban, yaitu 5 dan -5.
+# ch-matematika-lanjut-11-6
+- Aturan sinus dipakai kalau diketahui dua sudut dan satu sisi, atau dua sisi dan sudut di depan salah satunya.
+- Aturan cosinus dipakai kalau diketahui dua sisi dan sudut yang diapit, atau ketiga sisinya.
+- Membuktikan identitas: ubah satu ruas sampai sama dengan ruas lain.
+- Sudut ganda adalah kasus khusus dari jumlah dua sudut yang sama.
+= Aturan sinus :: $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$
+= Aturan cosinus :: $a^2 = b^2 + c^2 - 2bc \cos A$
+= Luas segitiga :: $\frac{1}{2} ab \sin C$
+= Sinus jumlah sudut :: $\sin(A + B) = \sin A \cos B + \cos A \sin B$
+= Sinus sudut ganda :: $\sin 2A = 2 \sin A \cos A$
+? Segitiga punya sisi b = 5, c = 8, dan sudut A = 60°. Hitung sisi a.
+> $a^2 = 5^2 + 8^2 - 2 \times 5 \times 8 \times \cos 60°$.
+> $a^2 = 25 + 64 - 40 = 49$.
+> $a = 7$.
+! $\sin(A + B)$ tidak sama dengan $\sin A + \sin B$.
+# ch-matematika-lanjut-11-7
+- Hasil kali titik dua vektor adalah bilangan, bukan vektor.
+- Dua vektor tegak lurus kalau hasil kali titiknya 0.
+- Proyeksi vektor a pada b adalah bayangan a di sepanjang b.
+- Tiga titik segaris kalau vektor-vektornya saling berkelipatan.
+= Hasil kali titik :: $\vec{a} \cdot \vec{b} = x_1 x_2 + y_1 y_2$
+= Sudut dua vektor :: $\cos \theta = \frac{\vec{a} \cdot \vec{b}}{|\vec{a}| |\vec{b}|}$
+= Proyeksi skalar a pada b :: $\frac{\vec{a} \cdot \vec{b}}{|\vec{b}|}$
+? Apakah (2, 3) dan (6, -4) tegak lurus?
+> $2 \times 6 + 3 \times (-4) = 12 - 12$.
+> Hasilnya 0, jadi keduanya tegak lurus.
+! Hasil kali titik menghasilkan skalar. Jangan menulis jawabannya sebagai pasangan angka.
+# ch-matematika-lanjut-12-1
+- Lingkaran, parabola, elips, dan hiperbola adalah irisan kerucut.
+- Persamaan lingkaran bisa diubah ke bentuk pusat dengan melengkapkan kuadrat.
+- Kedudukan garis dan lingkaran dilihat dari diskriminan: D > 0 memotong, D = 0 menyinggung, D < 0 terpisah.
+- Elips punya dua fokus. Jumlah jarak titik di elips ke kedua fokus selalu tetap.
+= Lingkaran berpusat (a, b) :: $(x - a)^2 + (y - b)^2 = r^2$
+= Pusat dari $x^2 + y^2 + Ax + By + C = 0$ :: $(-\frac{A}{2}, -\frac{B}{2})$
+= Parabola puncak O terbuka ke kanan :: $y^2 = 4px$ dengan fokus $(p, 0)$
+= Elips berpusat O :: $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$
+? Tentukan pusat dan jari-jari $x^2 + y^2 - 6x + 4y - 12 = 0$.
+> Pusatnya $(3, -2)$.
+> $r = \sqrt{3^2 + (-2)^2 + 12} = \sqrt{25} = 5$.
+! Dari $(x - 3)^2$ didapat pusat x = 3, bukan -3.
+# ch-matematika-lanjut-12-2
+- Limit adalah nilai yang didekati fungsi saat x mendekati suatu bilangan.
+- Kalau substitusi langsung menghasilkan $\frac{0}{0}$, faktorkan atau kalikan dengan sekawan.
+- Limit ada kalau limit kiri sama dengan limit kanan.
+- Limit tak hingga fungsi rasional ditentukan oleh pangkat tertinggi.
+= Limit sinus :: $\lim_{x \to 0} \frac{\sin x}{x} = 1$
+= Limit tangen :: $\lim_{x \to 0} \frac{\tan x}{x} = 1$
+= Limit tak hingga pangkat sama :: $\frac{\text{koefisien tertinggi atas}}{\text{koefisien tertinggi bawah}}$
+? Hitung $\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$.
+> Substitusi memberi $\frac{0}{0}$, jadi faktorkan: $\frac{(x - 2)(x + 2)}{x - 2}$.
+> Sisa $x + 2$, jadi limitnya $2 + 2 = 4$.
+! $\frac{0}{0}$ bukan berarti limitnya 0 atau tidak ada. Bentuk itu harus diolah dulu.
+# ch-matematika-lanjut-12-3
+- Turunan menunjukkan laju perubahan sesaat, yaitu gradien garis singgung.
+- Fungsi naik kalau $f'(x) > 0$ dan turun kalau $f'(x) < 0$.
+- Titik stasioner terjadi saat $f'(x) = 0$. Titik ini bisa maksimum, minimum, atau titik belok.
+- Turunan jarak adalah kecepatan, turunan kecepatan adalah percepatan.
+= Turunan pangkat :: $(ax^n)' = nax^{n-1}$
+= Aturan perkalian :: $(uv)' = u'v + uv'$
+= Aturan pembagian :: $\left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}$
+= Aturan rantai :: $(f(g(x)))' = f'(g(x)) \cdot g'(x)$
+= Turunan sinus dan cosinus :: $(\sin x)' = \cos x$ dan $(\cos x)' = -\sin x$
+? Turunkan $f(x) = 3x^2 - 5x + 2$, lalu hitung $f'(1)$.
+> $f'(x) = 6x - 5$.
+> $f'(1) = 6 - 5 = 1$.
+! Turunan perkalian bukan $u' \times v'$.
+# ch-matematika-lanjut-12-4
+- Integral adalah kebalikan turunan.
+- Integral tak tentu selalu diberi konstanta C.
+- Integral tentu menghitung luas daerah bertanda di antara kurva dan sumbu X.
+- Kalau daerahnya di bawah sumbu X, integralnya negatif, jadi luasnya diambil nilai positifnya.
+= Integral pangkat :: $\int ax^n \, dx = \frac{a}{n + 1} x^{n+1} + C$ untuk $n \neq -1$
+= Integral tentu :: $\int_a^b f(x) \, dx = F(b) - F(a)$
+= Luas di antara dua kurva :: $\int_a^b (y_{atas} - y_{bawah}) \, dx$
+? Hitung $\int_0^2 3x^2 \, dx$.
+> Integral dari $3x^2$ adalah $x^3$.
+> $2^3 - 0^3 = 8$.
+! Jangan lupa menulis $+ C$ pada integral tak tentu.
+# ch-matematika-lanjut-12-5
+- Variabel acak memberi angka pada setiap hasil percobaan.
+- Jumlah semua peluang dalam distribusi selalu 1.
+- Distribusi binomial dipakai kalau percobaan diulang n kali, saling bebas, dan hanya punya dua hasil.
+- Distribusi normal berbentuk lonceng dan simetris terhadap rata-ratanya.
+= Peluang binomial :: $P(X = x) = C(n, x) \, p^x (1 - p)^{n-x}$
+= Rata-rata binomial :: $\mu = np$
+= Varians binomial :: $\sigma^2 = np(1 - p)$
+= Nilai z :: $z = \frac{x - \mu}{\sigma}$
+? Koin dilempar 3 kali. Berapa peluang muncul tepat 2 angka?
+> $C(3, 2) \times (\frac{1}{2})^2 \times (\frac{1}{2})^1$.
+> $3 \times \frac{1}{8} = \frac{3}{8}$.
+! Jangan lupa mengalikan dengan $C(n, x)$, karena urutan munculnya bisa berbeda-beda.

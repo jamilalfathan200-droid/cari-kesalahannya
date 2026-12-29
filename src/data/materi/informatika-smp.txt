@@ -1,0 +1,273 @@
+# ch-informatika-7-1
+- Informatika mempelajari cara mengolah data dengan komputer untuk memecahkan masalah.
+- Data adalah fakta mentah, informasi adalah data yang sudah diolah sehingga bermakna.
+- Keterampilan generik yang dilatih: kolaborasi, komunikasi, berpikir kritis, dan berpikir kreatif.
+- Bekerja dalam tim perlu pembagian tugas yang jelas.
+- Hasil kerja ditulis dalam laporan supaya prosesnya bisa dipelajari orang lain.
+? Angka 38, 40, 39 adalah suhu tiga hari. Bagaimana mengubahnya menjadi informasi?
+> Beri arti: itu suhu badan pasien.
+> Hitung rata-rata $\frac{38 + 40 + 39}{3} = 39$.
+> Informasinya: rata-rata suhu pasien 39°C, jadi ia demam.
+! Pandai memakai aplikasi belum sama dengan menguasai informatika.
+# ch-informatika-7-2
+- Berpikir komputasional punya empat bagian: dekomposisi, pengenalan pola, abstraksi, dan algoritma.
+- Dekomposisi memecah masalah besar menjadi kecil.
+- Abstraksi mengambil hal yang penting saja.
+- Algoritma adalah urutan langkah yang jelas dan berakhir.
+- Biner memakai angka 0 dan 1.
+? Lanjutkan pola 5, 8, 11, 14, ...
+> Selisihnya selalu 3.
+> $14 + 3 = 17$.
+! Periksa pola pada semua angka, jangan hanya dua angka pertama.
+# ch-informatika-7-3
+- Peramban (browser) membuka halaman web, mesin pencari menemukan informasi dengan kata kunci.
+- Folder mengelompokkan berkas. Beri nama yang jelas supaya mudah dicari.
+- Email punya alamat penerima, subjek, isi, dan lampiran.
+- Cc mengirim salinan yang terlihat semua penerima, Bcc salinan yang tersembunyi.
+- Pengolah kata untuk dokumen, lembar kerja untuk angka, presentasi untuk tampilan.
+? Kamu ingin mencari kalimat yang persis sama di Google. Apa yang ditulis?
+> Apit kalimatnya dengan tanda petik, misalnya "sejarah batik pekalongan".
+> Hasilnya hanya halaman yang memuat kalimat itu.
+! Hasil pencarian teratas belum tentu paling benar. Periksa siapa penulisnya.
+# ch-informatika-7-4
+- Perangkat keras bisa disentuh, perangkat lunak berupa program.
+- Alat masukan: keyboard, tetikus, dan mikrofon. Alat keluaran: monitor, printer, dan pengeras suara.
+- CPU memproses instruksi. RAM menyimpan sementara, SSD dan hard disk menyimpan tetap.
+- Sistem operasi mengatur perangkat keras dan aplikasi, contohnya Windows, Android, dan Linux.
+? Mengapa tugas yang belum disimpan hilang saat listrik mati?
+> Tugas itu masih berada di RAM.
+> Isi RAM hilang saat daya mati.
+! Layar sentuh adalah alat masukan dan keluaran sekaligus.
+# ch-informatika-7-5
+- Jaringan komputer menghubungkan perangkat supaya bisa berbagi data.
+- LAN mencakup satu gedung, MAN satu kota, dan WAN antarkota atau antarnegara.
+- Internet adalah jaringan terbesar di dunia. ISP menyediakan koneksinya.
+- Router menghubungkan jaringan rumah ke internet, Wi-Fi menghubungkan tanpa kabel.
+- Pakai kata sandi yang kuat dan jangan membagikannya.
+? Mana kata sandi yang lebih kuat: "budi2012" atau "Kopi!Hujan7Senja"?
+> Yang kedua lebih panjang dan memuat huruf besar, angka, serta simbol.
+> Yang pertama memuat nama dan tahun, jadi mudah ditebak.
+! Wi-Fi bukan internet. Wi-Fi bisa tersambung walaupun internetnya mati.
+# ch-informatika-7-6
+- Lembar kerja terdiri dari baris (angka) dan kolom (huruf). Pertemuannya disebut sel, misalnya C5.
+- Rumus selalu diawali tanda sama dengan.
+- SUM menjumlah, AVERAGE menghitung rata-rata, MAX nilai terbesar, MIN nilai terkecil, dan COUNT banyak data angka.
+- Data bisa diurutkan (sort) dan disaring (filter).
+- Diagram memudahkan membaca data.
+= Menjumlah sel A1 sampai A5 :: =SUM(A1:A5)
+= Rata-rata sel A1 sampai A5 :: =AVERAGE(A1:A5)
+? Nilai 70, 80, 90 ada di B2 sampai B4. Apa hasil =AVERAGE(B2:B4)?
+> $\frac{70 + 80 + 90}{3}$.
+> Hasilnya 80.
+! Tanda titik dua berarti "sampai". B2:B4 mencakup tiga sel.
+# ch-informatika-7-7
+- Scratch memakai balok perintah yang disusun dari atas ke bawah.
+- Sprite adalah tokohnya, stage tempat tampilnya, dan script susunan perintahnya.
+- Perulangan memakai repeat (beberapa kali) atau forever (terus-menerus).
+- Percabangan memakai if ... then.
+- Variabel menyimpan nilai yang bisa berubah, misalnya skor.
+? Sprite menjalankan "repeat 4: move 100 steps, turn 90 degrees". Bangun apa yang terbentuk?
+> Sprite bergerak 4 kali dengan panjang sama.
+> Setiap kali berbelok 90°, jadi terbentuk persegi.
+! Urutan balok menentukan hasil. Kalau ditukar, hasilnya bisa berbeda.
+# ch-informatika-7-8
+- Teknologi memudahkan komunikasi dan belajar, tetapi bisa menimbulkan kecanduan dan penipuan.
+- Hoaks adalah berita bohong yang sengaja disebarkan. Phishing adalah penipuan untuk mencuri data.
+- Jejak digital sulit dihapus, jadi pikirkan sebelum mengunggah.
+- Data pribadi seperti alamat, nomor HP, dan kata sandi harus dijaga.
+- Perundungan siber harus dilaporkan ke orang dewasa yang dipercaya.
+? Kamu menerima kabar "sekolah libur seminggu" dari grup. Apa yang dilakukan sebelum membagikannya?
+> Cek sumber resmi, misalnya situs atau wali kelas.
+> Kalau tidak terbukti, jangan dibagikan.
+! Pesan dari teman pun bisa salah atau dikirim dari akun yang dibajak.
+# ch-informatika-7-9
+- Praktik lintas bidang memakai informatika untuk menyelesaikan masalah di mata pelajaran atau kehidupan nyata.
+- Langkahnya: menemukan masalah, merancang, membuat, menguji, lalu memperbaiki.
+- Purwarupa adalah contoh awal untuk dicoba.
+- Anggota tim punya peran, misalnya perancang, pembuat, dan penguji.
+- Pengujian dengan pengguna membantu menemukan kekurangan.
+? Kantin sering antre panjang. Apa langkah pertama proyeknya?
+> Amati dan tanyakan penyebab antreannya.
+> Setelah masalahnya jelas, baru rancang solusi, misalnya formulir pesanan.
+! Jangan langsung membuat aplikasi sebelum tahu masalah yang sebenarnya.
+# ch-informatika-8-1
+- Informatika terdiri dari elemen BK, TIK, SK, JKI, AD, AP, DSI, dan PLB.
+- BK berpikir komputasional, SK sistem komputer, JKI jaringan komputer dan internet, AD analisis data, AP algoritma dan pemrograman.
+- Kegiatan tanpa komputer disebut unplugged, misalnya bermain kartu langkah.
+- Berpikir kritis berarti menilai informasi dengan bukti.
+? Kamu mengumpulkan data tinggi badan lalu membuat grafiknya. Elemen mana yang dipakai?
+> Kegiatannya mengumpulkan dan mengolah data.
+> Itu elemen Analisis Data (AD).
+! Belajar informatika tidak selalu harus di depan komputer.
+# ch-informatika-8-2
+- Fungsi mengubah satu masukan menjadi satu keluaran dengan aturan tetap.
+- Biner memakai basis 2, desimal basis 10, dan heksadesimal basis 16 (0 sampai 9 dan A sampai F).
+- Nilai tempat biner dari kanan: 1, 2, 4, 8, 16, dan seterusnya.
+- Himpunan data bisa disusun dalam struktur supaya mudah dicari.
+= Biner ke desimal :: jumlahkan nilai tempat yang angkanya 1
+= Desimal ke biner :: bagi 2 berulang, baca sisanya dari bawah
+? Ubah 13 ke biner.
+> 13 : 2 = 6 sisa 1, 6 : 2 = 3 sisa 0, 3 : 2 = 1 sisa 1, 1 : 2 = 0 sisa 1.
+> Baca dari bawah: 1101.
+! Sisa pembagian dibaca dari bawah ke atas, bukan dari atas.
+# ch-informatika-8-3
+- Integrasi antaraplikasi berarti memakai isi satu aplikasi di aplikasi lain.
+- Tempel biasa menyalin isi, tempel dengan tautan (link) ikut berubah kalau sumbernya berubah.
+- Mail merge membuat banyak surat dengan nama berbeda dari satu daftar data.
+- Gaya judul (heading) dipakai untuk membuat daftar isi otomatis.
+- Header ada di atas halaman, footer di bawah.
+? Kamu perlu membuat 100 undangan dengan nama berbeda. Cara tercepatnya?
+> Tulis daftar nama di lembar kerja.
+> Buat satu surat, lalu pakai mail merge untuk mengisi namanya.
+! Kalau berkas sumber dipindah atau dihapus, isi yang ditautkan tidak bisa diperbarui.
+# ch-informatika-8-4
+- CPU terdiri dari ALU (menghitung dan membandingkan) dan CU (mengatur instruksi).
+- Siklus kerja CPU: ambil (fetch), terjemahkan (decode), jalankan (execute).
+- Gerbang AND menghasilkan 1 kalau semua masukan 1. OR menghasilkan 1 kalau ada masukan 1. NOT membalik nilainya.
+- Semua data di komputer disimpan sebagai bit 0 dan 1. 8 bit sama dengan 1 byte.
+? Hitung (1 AND 0) OR 1.
+> 1 AND 0 = 0.
+> 0 OR 1 = 1.
+! Kerjakan yang di dalam kurung dulu, sama seperti matematika.
+# ch-informatika-8-5
+- Setiap perangkat di jaringan punya alamat IP. IPv4 terdiri dari 4 angka, masing-masing 0 sampai 255.
+- DNS mengubah nama situs menjadi alamat IP.
+- Switch menghubungkan perangkat dalam satu jaringan, router menghubungkan antarjaringan.
+- Data dikirim dalam potongan kecil yang disebut paket.
+- HTTPS mengamankan data antara browser dan situs.
+? Apakah 192.168.1.300 alamat IP yang benar?
+> Setiap bagian paling besar 255.
+> 300 lebih dari 255, jadi salah.
+! Gembok HTTPS berarti sambungannya aman, bukan berarti pemilik situsnya pasti jujur.
+# ch-informatika-8-6
+- IF memilih hasil berdasarkan syarat.
+- COUNTIF menghitung data yang memenuhi syarat, SUMIF menjumlahkannya.
+- VLOOKUP mencari data secara tegak, HLOOKUP secara mendatar.
+- Tanda dolar ($) mengunci alamat sel supaya tidak berubah saat rumus disalin.
+- Pivot table meringkas data yang banyak.
+= Memilih lulus atau tidak :: =IF(B2>=75;"Lulus";"Remedial")
+= Menghitung nilai di atas 80 :: =COUNTIF(B2:B31;">80")
+? B2 berisi 70. Apa hasil =IF(B2>=75;"Lulus";"Remedial")?
+> Syaratnya 70 ≥ 75, hasilnya salah.
+> Yang tampil bagian ketiga: Remedial.
+! Pemisah rumus bisa titik koma atau koma, tergantung pengaturan bahasa komputermu.
+# ch-informatika-8-7
+- Tiga struktur dasar program: berurutan, percabangan, dan perulangan.
+- Variabel menyimpan data dengan nama.
+- Fungsi adalah kumpulan langkah yang diberi nama dan bisa dipakai berulang.
+- Diagram alir: oval untuk mulai dan selesai, persegi panjang proses, belah ketupat keputusan, jajar genjang masukan atau keluaran.
+- Bug adalah kesalahan program, debugging proses mencarinya.
+? Nilai awal x = 2. Perintah "x = x × 2" diulang 3 kali. Berapa x sekarang?
+> Setelah pertama 4, kedua 8.
+> Setelah ketiga 16.
+! Pada program, x = x + 1 berarti nilai x ditambah 1, bukan persamaan matematika.
+# ch-informatika-8-8
+- Hak cipta melindungi karya, termasuk gambar, lagu, tulisan, dan program.
+- Creative Commons mengizinkan pemakaian karya dengan syarat tertentu.
+- Open source berarti kode sumbernya terbuka untuk dilihat dan diubah.
+- Program bajakan melanggar hukum dan bisa berisi virus.
+- Otomatisasi menghilangkan sebagian pekerjaan dan memunculkan pekerjaan baru.
+? Kamu memakai foto orang lain untuk tugas. Apa yang perlu dilakukan?
+> Periksa izinnya, misalnya lisensi Creative Commons.
+> Tulis nama pembuat dan sumbernya.
+! Gambar yang muncul di Google tidak otomatis bebas dipakai.
+# ch-informatika-8-9
+- Internet of Things (IoT) adalah benda yang terhubung ke internet, misalnya lampu pintar.
+- Sensor membaca keadaan, mikrokontroler seperti Arduino mengolahnya, dan aktuator bergerak atau menyala.
+- Proyek dibuat bertahap: rancang, purwarupa, uji, perbaiki.
+- Catat hasil uji supaya perbaikannya jelas.
+? Rancang penyiram tanaman otomatis. Apa masukan, proses, dan keluarannya?
+> Masukan: sensor kelembapan tanah.
+> Proses: kalau tanah kering, nyalakan pompa.
+> Keluaran: pompa menyiram air.
+! Sensor hanya membaca. Yang mengambil keputusan adalah programnya.
+# ch-informatika-9-1
+- Kelas 9 memakai berpikir komputasional untuk masalah nyata di sekitar siswa.
+- Berpikir kreatif berarti mencari ide baru, berpikir kritis menilai ide dengan bukti.
+- Portofolio mengumpulkan bukti hasil belajar.
+- Refleksi mencatat hal yang berhasil dan yang perlu diperbaiki.
+? Apa isi refleksi yang baik setelah proyek?
+> Tulis yang berhasil, misalnya aplikasi mudah dipakai.
+> Tulis yang perlu diperbaiki dan caranya, misalnya tombol diperbesar.
+! Refleksi bukan daftar kegiatan saja, tetapi apa yang kamu pelajari darinya.
+# ch-informatika-9-2
+- Penalaran deduktif dari aturan umum ke contoh khusus. Penalaran induktif dari contoh ke kesimpulan umum.
+- "Jika p maka q" hanya salah kalau p benar dan q salah.
+- Penjumlahan biner: 1 + 1 = 10, jadi tulis 0 dan simpan 1.
+- Masalah besar bisa diselesaikan dengan strategi, misalnya bekerja mundur dari hasil.
+? Hitung biner 101 + 11.
+> $1 + 1 = 10$, tulis 0 simpan 1.
+> $0 + 1 + 1 = 10$, tulis 0 simpan 1.
+> $1 + 1 = 10$, jadi hasilnya 1000.
+! Dari "jika hujan maka jalan basah", jalan basah belum tentu karena hujan.
+# ch-informatika-9-3
+- Integrasi konten menggabungkan teks, tabel, grafik, dan gambar dari beberapa aplikasi.
+- Peta pikiran bercabang dari satu ide utama. Peta konsep menghubungkan konsep dengan garis berlabel.
+- Formulir daring mengumpulkan jawaban langsung ke lembar kerja.
+- JPG cocok untuk foto, PNG untuk gambar berlatar transparan.
+- Dokumen daring bisa dikerjakan bersama dan perubahannya tercatat.
+? Kelompokmu mengerjakan satu laporan dari rumah masing-masing. Alat apa yang cocok?
+> Pakai dokumen daring yang bisa diubah bersama.
+> Beri izin "edit" hanya kepada anggota kelompok.
+! Tautan yang bisa dibuka "siapa saja" juga bisa dibuka orang asing.
+# ch-informatika-9-4
+- Kernel adalah inti sistem operasi yang mengatur perangkat keras.
+- Urutan memori dari yang tercepat: register, cache, RAM, SSD, hard disk.
+- 1 GB = 1.024 MB, dan 1 MB = 1.024 KB.
+- XOR menghasilkan 1 kalau kedua masukan berbeda. NAND adalah AND yang dibalik.
+= Ukuran waktu unduh :: ukuran berkas (bit) : kecepatan (bit per detik)
+? Berkas 100 MB diunduh dengan kecepatan 40 Mbps. Berapa lama kira-kira?
+> $100 \times 8 = 800$ megabit.
+> $\frac{800}{40} = 20$ detik.
+! MB (megabyte) berbeda dari Mb (megabit). 1 byte = 8 bit.
+# ch-informatika-9-5
+- Enkripsi mengubah data menjadi kode rahasia, dekripsi mengembalikannya.
+- Malware adalah program jahat: virus, spyware, dan ransomware.
+- Firewall menyaring lalu lintas jaringan.
+- Protokol adalah aturan bertukar data. HTTP untuk web, SMTP untuk mengirim email.
+- Verifikasi dua langkah menambah pengaman selain kata sandi.
+? Sandi Caesar geser 3: A menjadi D. Apa sandi dari "BUKU"?
+> B jadi E, U jadi X, K jadi N, U jadi X.
+> Hasilnya EXNX.
+! Antivirus tidak berguna kalau kamu sendiri memasang aplikasi dari sumber tidak jelas.
+# ch-informatika-9-6
+- Basis data menyimpan data dalam tabel. Baris disebut rekaman, kolom disebut field.
+- Kunci utama membedakan setiap baris, misalnya NIS.
+- Data primer diambil sendiri, data sekunder dari sumber lain.
+- Diagram pencar memperlihatkan hubungan dua hal, diagram garis perubahan dari waktu ke waktu.
+- Data harus dibersihkan dari yang ganda dan kosong sebelum diolah.
+? Mengapa nama siswa tidak cocok menjadi kunci utama?
+> Dua siswa bisa punya nama yang sama.
+> NIS selalu berbeda, jadi lebih tepat.
+! Data yang banyak belum tentu benar. Periksa cara pengambilannya.
+# ch-informatika-9-7
+- Python menandai blok kode dengan indentasi (spasi di awal baris).
+- for mengulang sebanyak jumlah tertentu, while mengulang selama syaratnya benar.
+- Tipe data: int (bilangan bulat), float (desimal), str (teks), dan bool (True atau False).
+- input() selalu menghasilkan teks. Ubah dengan int() sebelum dihitung.
+- range(5) berisi 0, 1, 2, 3, 4.
+? Apa hasil program: for i in range(3): print(i * 2)
+> i bernilai 0, 1, 2.
+> Yang dicetak 0, 2, 4.
+! Tanda = mengisi nilai, sedangkan == membandingkan dua nilai.
+# ch-informatika-9-8
+- AI generatif membuat teks, gambar, atau suara. Hasilnya bisa salah, jadi harus diperiksa.
+- Deepfake adalah video atau suara palsu yang meniru seseorang.
+- Algoritma media sosial menampilkan hal yang mirip dengan kesukaan kita.
+- Ruang gema membuat kita hanya melihat pendapat yang sama.
+- Peretas etis mencari celah keamanan dengan izin pemiliknya.
+? Kamu memakai AI untuk tugas. Bagaimana cara yang jujur?
+> Pakai AI untuk mencari ide atau penjelasan, lalu tulis dengan kata sendiri.
+> Periksa faktanya dan sebutkan kalau kamu memakai AI.
+! Banyak disukai bukan berarti benar.
+# ch-informatika-9-9
+- Cara kerja agile membagi proyek dalam tahap singkat dan terus memperbaikinya.
+- Uji kegunaan meminta calon pengguna mencoba produk.
+- Matriks manfaat dan usaha membantu memilih ide.
+- Data terbuka pemerintah bisa dipakai untuk proyek.
+- Pameran karya memberi masukan dari orang lain.
+= Tingkat keberhasilan :: $\frac{\text{pengguna yang berhasil}}{\text{semua pengguna}} \times 100\%$
+? Dari 20 penguji, 15 orang bisa memakai aplikasimu. Berapa tingkat keberhasilannya?
+> $\frac{15}{20} \times 100\%$.
+> Hasilnya 75%.
+! Saat menguji, amati pengguna. Jangan langsung memberi tahu caranya.

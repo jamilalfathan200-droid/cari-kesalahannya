@@ -7,6 +7,7 @@ import {
 } from '@phosphor-icons/react'
 import { Link, useNavigate } from 'react-router'
 import { PageHeader } from '@/components/layout/PageHeader'
+import { BadgeList } from '@/components/patterns/BadgeList'
 import { ChoiceGroup } from '@/components/patterns/form'
 import { SubjectIcon } from '@/components/patterns/SubjectIcon'
 import {
@@ -38,6 +39,8 @@ const pages: [string, string][] = [
   ['/mapel/matematika', 'Mapel: Matematika'],
   [`/latihan/${items[0].chapter_id}`, 'Latihan satu bab'],
   [`/latih/${items[0].mistake_type_id}`, 'Latih satu jenis kesalahan'],
+  ['/ulangan', 'Ulangan Pintar'],
+  ['/ujian', 'Simulasi Ujian'],
   ['/foto', 'Foto PR'],
   ['/foto/contoh', 'Sesi foto'],
   ['/tangga/contoh', 'Batu loncatan'],
@@ -133,6 +136,20 @@ function SubjectStats() {
   )
 }
 
+/** Silent while loading or failed: "Hasil per mapel" above already says so. */
+function Badges() {
+  const history = useHistory()
+  if (history.state !== 'ready') return null
+  return (
+    <section aria-labelledby="lencana" className="mt-6">
+      <h2 id="lencana" className="text-lg font-semibold">
+        Lencana Detektif
+      </h2>
+      <BadgeList attempts={history.data} />
+    </section>
+  )
+}
+
 export default function Profil() {
   const { view } = usePrototype()
   const { admin } = useSession()
@@ -169,6 +186,7 @@ export default function Profil() {
         </h2>
         <SubjectStats />
       </section>
+      <Badges />
 
       {live && admin && (
         <Button asChild variant="outline" className="mt-6 w-full">
