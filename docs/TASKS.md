@@ -799,6 +799,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): cari `site:carikes.my.id` di Google. Biasanya baru muncul setelah beberapa hari sampai beberapa minggu.
 - Notes: (1)-(3) done on 2026-12-25; Google accepted the indexing request. Tick this once `site:carikes.my.id` shows the app. Keep the Google tag in `index.html`: Google checks it again.
 
+### T-60 Soal bahasa selalu punya teksnya
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-49 · Feature: F-03
+- Goal: a Bahasa Indonesia or Bahasa Inggris question about a text always shows that text.
+- Do: (1) read every language question and write the missing story, poem, news item, dialogue or ad; (2) show the text in its own box above the question; (3) let `check.ts` refuse a question that mentions a text without one.
+- Done when: no language question refers to a text the student cannot see.
+- How to check (for the user): buka Latihan, pilih Bahasa Indonesia, lalu kerjakan soal di bab puisi atau cerpen. Bacaannya tampil di kotak abu-abu di atas pertanyaan.
+- Notes: 72 questions rewritten on 2026-12-29 (57 Indonesian, 15 English), same ids. Situations in other subjects use the same box.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

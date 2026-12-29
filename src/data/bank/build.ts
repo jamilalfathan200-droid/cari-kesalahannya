@@ -10,7 +10,8 @@ import { chapters } from '../chapters'
 // Fields are split by " ~ ". {right|planted|other|other} marks the planted
 // mistake: the student sees "planted", then picks "right" among right/other/other.
 //   sentence {..} ~ hint ~ explanation                    a student's statement, or three notes
-//   prompt ~ sentence {..} ~ hint ~ explanation           the same after a text or a case
+//   prompt ~ sentence {..} ~ hint ~ explanation           the same after a text or a case;
+//                                                         " // " starts a new line: "Baca puisi ini. // line // line"
 //   [prompt ~] a || b {..} || c ~ hint ~ explanation      find the wrong sentence
 //   $ prompt ~ line||line {..} ~ hint ~ explanation       find the wrong line of code
 //   @ prompt ~ a >> b >> c ~ hint ~ explanation           put in order (written in the right order)
@@ -227,7 +228,7 @@ function factItem(
     ...common,
     ...choiceOf(all),
     item_type: 'multiple_choice',
-    prompt: `${f.prompt ? `${f.prompt} ` : ''}Seorang siswa menulis: “${all[1]}” ${slug === 'bahasa-inggris' ? 'Kalimat' : 'Pernyataan'} mana yang benar?`,
+    prompt: `${f.prompt ? `${f.prompt.replaceAll(' // ', '\n')}\n` : ''}Seorang siswa menulis: “${all[1]}” ${slug === 'bahasa-inggris' ? 'Kalimat' : 'Pernyataan'} mana yang benar?`,
     segments: [all[1]],
     hint_1:
       planted.length > 1 && planted.length <= 60

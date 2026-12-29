@@ -39,6 +39,30 @@ type ItemPlayerProps = {
   onNext: () => void
 }
 
+/** The question is the last line. Lines above it are a text to read, after an optional "Baca ... ini." */
+function Prompt({ text }: { text: string }) {
+  const lines = text.split('\n').filter((l) => l.trim())
+  const question = lines.pop()
+  const intro = lines.length > 1 && lines.shift()
+  return (
+    <>
+      {intro && <p className="font-semibold">{intro}</p>}
+      {lines.length > 0 && (
+        <div className="bg-muted mt-2 mb-4 flex flex-col gap-1 rounded-[20px] p-4 leading-relaxed">
+          {lines.map((l, i) => (
+            <p key={i}>
+              <MathText text={l} />
+            </p>
+          ))}
+        </div>
+      )}
+      <p className="text-lg font-semibold">
+        <MathText text={question ?? ''} />
+      </p>
+    </>
+  )
+}
+
 /** One item from "find the mistake" to the summary. Shared by Latihan, "Latih ini" and Tangga (TECH-PLAN 2.4). */
 export function ItemPlayer({
   item,
@@ -140,9 +164,7 @@ export function ItemPlayer({
   return (
     <div className="flex flex-col gap-6">
       <section aria-labelledby={`${id}-find`}>
-        <p className="text-lg font-semibold">
-          <MathText text={item.prompt} />
-        </p>
+        <Prompt text={item.prompt} />
         <h2
           id={`${id}-find`}
           className="text-muted-foreground mt-1 mb-3 text-base font-normal"

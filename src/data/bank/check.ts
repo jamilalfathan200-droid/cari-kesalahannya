@@ -17,6 +17,10 @@ const text = (i: BankItem) => [
 // Case stays: "Bb" and "BB" are different answers.
 const plain = (s: string) => s.replace(/\s+/g, ' ').trim()
 
+// "Tema puisi itu", "The text is a": only makes sense with the text on screen.
+const NEEDS_TEXT =
+  /\b(teks|cerita|cerpen|puisi|pantun|larik|berita|artikel|paragraf|kutipan|kalimat|percakapan|dialog|drama|anekdot|surat|laporan|poster|buku|opini|kisah|resep) (itu|ini|tersebut|berikut|di atas)\b|\b(judul|dalam) (bab|cerita,)|\b(the|this) (text|story|passage|poem|dialogue|poster|news|sentence) (is|was|shows|wants|tells|makes|uses|means)\b|\bin the (text|story|passage|poem)\b/i
+
 /** Every problem of one bank item, empty when it is ready for students. */
 export function problemsOf(i: BankItem): string[] {
   const out: string[] = []
@@ -34,6 +38,14 @@ export function problemsOf(i: BankItem): string[] {
     out.push('dollar sign')
   if (new Set(i.segments).size !== i.segments.length)
     out.push('repeated segment')
+  // A line above the question holds the text; a passage is its own text.
+  if (
+    /bahasa/.test(chapter.subject_id) &&
+    (i.item_type === 'multiple_choice' || i.prompt.includes('menulis tiga')) &&
+    !i.prompt.includes('\n') &&
+    i.segments.some((s) => NEEDS_TEXT.test(s.replace(/"[^"]*"/g, '')))
+  )
+    out.push('asks about a text that is not shown')
   if (i.item_type === 'order_error') return out
 
   const slug = chapter.subject_id.slice(4) as never

@@ -52,7 +52,7 @@ A news item text answers what, who, when, where, why, and {how|whose|whom|whethe
 The number of patients {increased|increase|increasing|is increase} yesterday. ~ "Yesterday" masa lampau. ~ Past tense: increased.
 [tense] Scientists {have developed|has developed|have develop|having developed} vaccines to prevent the disease. ~ "Scientists" jamak. ~ Present perfect jamak: have + V3.
 The opposite of "increase" is {decrease|grow|rise|improve}. ~ Turun. ~ Decrease berarti berkurang.
-A headline says "Hospitals Full as Cases Rise." ~ This news is about {the increase in patients|a new music festival|a school holiday|a football match}. ~ "Cases rise" berarti kasus naik. ~ Rumah sakit penuh karena pasien bertambah.
+Baca judul berita ini. // Hospitals Full as Cases Rise ~ This news is about {the increase in patients|a new music festival|a school holiday|a football match}. ~ "Cases rise" berarti kasus naik. ~ Rumah sakit penuh karena pasien bertambah.
 Someone shares a scary message about a cure without a source. ~ The best thing to do is {check it on an official website|share it to all groups|try the cure|believe it}. ~ Informasi harus diperiksa. ~ Sumber resmi memastikan kebenaran.
 The virus spread quickly in 2020. || Schools {started|start|starts|starting} online learning. || Teachers made videos for students. ~ Tahun 2020 masa lampau. ~ Past tense: started.
 Nurses worked very hard. || They {were|was|is|be} heroes for many families. || People clapped for them at night. ~ "They" masa lampau. ~ They were.
@@ -74,7 +74,7 @@ Drink {enough|too few|much little|a few} water every day. ~ Cukup. ~ Enough bera
 {Wearing|Wear|Wears|Wore} a mask can protect others. ~ Subjek kalimat memakai gerund. ~ Gerund sebagai subjek: Wearing a mask.
 We must keep a distance {from|to|in|with of} others when we are sick. ~ Jarak dari orang lain. ~ Distance from berarti jarak dari.
 Your friend has a fever and wants to go to a party. ~ The best advice is "{You should rest at home.|Go and have fun!|Don't tell anyone.|Eat ice cream all day.}" ~ Saran supaya ia sembuh. ~ Istirahat membantu tubuh pulih.
-A poster shows a person washing hands. ~ The poster wants people to {keep their hands clean|waste water|buy soap only|stop eating}. ~ Mencuci tangan membuat bersih. ~ Pesannya menjaga kebersihan tangan.
+Baca poster ini. // WASH YOUR HANDS! // Germs are everywhere. Use soap for 20 seconds. ~ The poster wants people to {keep their hands clean|waste water|buy soap only|stop eating}. ~ Mencuci tangan membuat bersih. ~ Pesannya menjaga kebersihan tangan.
 Good habits start at home. || My mother {reminds|remind|reminding|are remind} us to wash our hands. || We also clean the house every day. ~ "My mother" tunggal. ~ Subjek tunggal: reminds.
 We can stay healthy together. || First, {share your food|not share your food|shares your food|sharing your food} with people who need it. || Second, don't share drinks from one bottle. ~ Kalimat perintah dengan kata kerja dasar. ~ Imperative: share.
 During the pandemic, people learned new skills. || Some of them {baked|bake|bakes|baking} bread at home. || Others learned to play music. ~ Kalimat lain memakai past tense. ~ Past tense: baked.
@@ -158,7 +158,7 @@ As a {result|resulting|because|reason of}, the sea level rises. ~ Akibatnya. ~ A
 Landslides are common on {steep hills without trees|flat roads|the beach|the moon}. ~ Apa yang menahan tanah? ~ Akar pohon menahan tanah.
 [sv_agreement] Mangrove trees {protect|protects|protecting|is protect} the coast from waves. ~ "Trees" jamak. ~ Subjek jamak: protect.
 The word "therefore" shows {a result|a time|a place|a comparison}. ~ Kesimpulan atau akibat. ~ Therefore menunjukkan akibat.
-A text explains how smog forms in big cities. ~ The best title is "{How Does Smog Happen?|My Holiday in the City|How to Cook Noodles|A Famous Scientist}" ~ Menjelaskan proses. ~ Judul itu sesuai isi teks.
+Baca teks ini. // Smoke from cars and factories rises into the air. Sunlight changes the smoke into dirty, brown air. When there is no wind, this dirty air stays above the city. It is called smog. ~ The best title for the text is "{How Does Smog Happen?|My Holiday in the City|How to Cook Noodles|A Famous Scientist}" ~ Teks itu menjelaskan proses. ~ Judul itu sesuai isi teks.
 "Trees absorb carbon dioxide." ~ This sentence means trees {take in carbon dioxide|produce smoke|hate carbon dioxide|burn}. ~ Absorb berarti menyerap. ~ Pohon menyerap karbon dioksida.
 Plastic breaks into tiny pieces. || These pieces {are eaten|is eaten|are eat|eaten are} by fish. || Then people eat the fish. ~ "Pieces" jamak dan pasif. ~ Are + V3: are eaten.
 The river smells bad now. || Last month, a factory {dumped|dumps|dump|dumping} waste into it. || The fish died. ~ "Last month" masa lampau. ~ Past tense: dumped.
@@ -201,7 +201,7 @@ The word "legacy" means {something left for future generations|a type of tree|a 
 Farwiza Farhan is known for {protecting|protect|protects|protected} the Leuser forest. ~ Setelah "for" dipakai gerund. ~ For + -ing.
 A good environmental leader is {patient and brave|lazy and rude|greedy|careless}. ~ Sifat yang dibutuhkan pejuang alam. ~ Perjuangan itu butuh kesabaran dan keberanian.
 [sv_agreement] Her story {shows|show|showing|are show} that one person can make a change. ~ "Her story" tunggal. ~ Subjek tunggal: shows.
-A text says, "At first, nobody believed her. Ten years later, the forest was green again." ~ The text shows that she was {persistent|lazy|afraid|dishonest}. ~ Ia tidak menyerah. ~ Persistent berarti gigih.
+Baca teks ini. // At first, nobody believed her. People laughed when she planted small trees on the dry hill. She kept planting every week. Ten years later, the hill was a green forest. ~ The text shows that she was {persistent|lazy|afraid|dishonest}. ~ Ia tidak menyerah. ~ Persistent berarti gigih.
 He grew up near the sea. || As a boy, he {collected|collects|collect|collecting} plastic on the beach. || Later, he started a recycling project. ~ Kisah masa kecil. ~ Past tense: collected.
 She wrote five books about birds. || Her books {are used|is used|are use|used are} in many schools today. || She still teaches children. ~ "Her books" jamak, pasif, sekarang. ~ Are + V3: are used.
 In 2010, he won an international prize. || The news {made|make|maked|makes} his village proud. || The children wrote him letters. ~ Bentuk lampau dari "make". ~ Make - made.
@@ -231,7 +231,7 @@ Interest is the extra money a bank {pays you for your savings|asks you to hide|g
 @ Susun kata-kata ini menjadi kalimat: "Aku ingin menabung lebih banyak uang." ~ I >> want >> to >> save >> more money ~ Want + to + kata kerja dasar. ~ I want to save more money.
 # ch-bahasa-inggris-12-1
 The social function of a narrative text is to {entertain the reader|report research data|give instructions|sell something}. ~ Cerita. ~ Narrative menghibur pembaca.
-[tense] In the year 2150, people in the story {lived|live|living|lives} under the sea. ~ Cerita tetap memakai past tense. ~ Narrative memakai simple past: lived.
+[tense] Baca awal cerita ini. // It was the year 2150. The land was too hot, so people built cities at the bottom of the ocean. ~ People in the story {lived|live|living|lives} under the sea. ~ Cerita tetap memakai past tense. ~ Narrative memakai simple past: lived.
 [tense] The robot {said|say|sayed|says}, "I will help you." ~ Bentuk lampau dari "say". ~ Say - said.
 [tense] The girl was afraid because the city {had lost|has lost|have lost|had lose} its power. ~ Listrik padam sebelum ia merasa takut. ~ Had + V3 untuk kejadian yang lebih dulu.
 "She felt lonely" describes the character's {feeling|place|age|job}. ~ Kesepian adalah perasaan. ~ Lonely menunjukkan perasaan.
@@ -241,8 +241,8 @@ Direct speech uses {quotation marks|brackets|question marks only|numbers}. ~ Tan
 "I am tired," said Leo. The indirect speech is "Leo said that he {was|is|were|be} tired." ~ Present berubah menjadi past. ~ Is menjadi was dalam indirect speech.
 The hero {overcame|overcome|overcomed|overcomes} all the problems at the end of the story last night. ~ Bentuk lampau dari "overcome". ~ Overcome - overcame.
 {Suddenly|Therefore|In conclusion|According to}, the lights went out. ~ Kejadian tiba-tiba. ~ Suddenly berarti tiba-tiba.
-The theme of a story about friendship between humans and robots is {friendship|cooking|sports|weather}. ~ Gagasan utama. ~ Tema: friendship.
-A story shows a robot who learns to feel sadness. ~ The story asks the question "{Can a machine have feelings?|How do we cook rice?|Where is the market?|What time is it?}" ~ Pertanyaan tentang robot. ~ Cerita membahas perasaan mesin.
+Baca cerita ini. // Bolt was only a robot, but he waited for Mia every day after school. When Mia was sick, Bolt read stories to her. "You are my best friend," said Mia. ~ The theme of the story is {friendship|cooking|sports|weather}. ~ Apa hubungan Mia dan Bolt? ~ Mia dan Bolt saling peduli, jadi temanya friendship.
+Baca kutipan cerita ini. // The robot saw a broken toy in the rain. Something felt heavy in its metal chest. "Is this what people call sadness?" it asked. ~ The story makes us ask, "{Can a machine have feelings?|How do we cook rice?|Where is the market?|What time is it?}" ~ Apa yang dialami robot itu? ~ Cerita membahas perasaan mesin.
 Mia lived in a city full of machines. || One evening, she {heard|hear|heared|hears} a tiny voice from an old robot. || The robot asked for help. ~ Bentuk lampau dari "hear". ~ Hear - heard.
 The robot was very old. || It {could not|can not to|could not to|coulds not} walk anymore. || Mia fixed its leg. ~ Setelah "could not" kata kerja dasar. ~ Could not + kata kerja dasar.
 After a long journey, they reached the tower. || Mia {pressed|press|presses|pressing} the red button. || All the lights came back on. ~ Kata kerja lain memakai past tense. ~ Past tense: pressed.
@@ -285,7 +285,7 @@ Modal verbs like "must" and "should" are used to give {suggestions and obligatio
 Before you post a photo of friends, you should {ask for their permission|crop their faces for fun|sell it|print it}. ~ Minta izin. ~ Ask for permission berarti minta izin.
 Hate comments may {remain|remains|remaining|remained} online for years. ~ Setelah "may". ~ May + kata kerja dasar.
 Someone sends you many angry messages. ~ The best response is {to stay calm and block the person if needed|to send worse messages|to post their address|to cry all day}. ~ Jangan membalas dengan kemarahan. ~ Tenang dan memblokir melindungi diri.
-A text says "Schools should teach netiquette." ~ This is a {recommendation|complication|orientation|setting}. ~ Kata "should" berisi saran. ~ Recommendation menyatakan ajakan.
+Baca kutipan ini. // Rude comments can hurt students. Therefore, schools should teach netiquette. ~ The last sentence is a {recommendation|complication|orientation|setting}. ~ Kata "should" berisi saran. ~ Recommendation menyatakan ajakan.
 Words can hurt. || Once you post them, they {are|is|am|be} hard to delete. || So choose them wisely. ~ "They" jamak. ~ They are.
 Netiquette rules are simple. || Always {use|uses|using|used} polite words. || Never spread private information. ~ Kalimat perintah dengan always. ~ Always + kata kerja dasar.
 Last week, a student insulted his classmate online. || The school {called|calls|call|calling} his parents. || He apologized the next day. ~ "Last week" masa lampau. ~ Past tense: called.
@@ -305,8 +305,8 @@ The word "whereas" is used to show {contrast|time|cause|place}. ~ Mempertentangk
 The carbon footprint of a train trip is {smaller|small|smallest|more small} than that of a plane trip. ~ Membandingkan dua hal. ~ Smaller than.
 Using public transport is {a good way|good a way|way a good|goodly way} to reduce carbon. ~ Urutan kata sifat dan benda. ~ A + adjective + noun.
 Emissions {have increased|has increased|have increase|having increased} since the 1900s. ~ "Emissions" jamak dan "since". ~ Have + V3.
-A text discusses wearing second-hand clothes. ~ A supporting argument is "{It reduces waste and saves money.|Clothes are colourful.|I have a shirt.|Shops close at nine.}" ~ Alasan yang mendukung. ~ Baju bekas mengurangi limbah.
-A text discusses banning plastic bags. ~ An argument against it is "{Some small shops cannot afford other bags.|Plastic kills turtles.|The sea is dirty.|Plastic is bad.}" ~ Alasan yang menentang. ~ Biaya bagi toko kecil adalah alasan kontra.
+Baca teks ini. // Many young people now wear second-hand clothes. Supporters say this is good for the Earth. Others say the clothes may not be clean. ~ An argument that supports second-hand clothes is "{It reduces waste and saves money.|Clothes are colourful.|I have a shirt.|Shops close at nine.}" ~ Alasan yang mendukung. ~ Baju bekas mengurangi limbah.
+Baca teks ini. // Some cities want to ban plastic bags. Supporters say plastic bags kill sea animals. Others say the ban is hard for small shops. ~ An argument against the ban is "{Some small shops cannot afford other bags.|Plastic kills turtles.|The sea is dirty.|Plastic is bad.}" ~ Alasan yang menentang larangan. ~ Biaya bagi toko kecil adalah alasan kontra.
 Food waste produces gas in landfills. || We {should not|not should|should not to|shoulds not} throw away good food. || We can share it with others. ~ Setelah "should not" kata kerja dasar. ~ Should not + throw.
 Last year, our school measured its carbon footprint. || We {found|find|finded|founded} that air conditioners used the most energy. || Now we use fans. ~ Bentuk lampau dari "find". ~ Find - found.
 Some experts support a carbon tax. || They {say|says|saying|is say} it will change people's behavior. || Others worry about prices. ~ "They" jamak. ~ They say.
