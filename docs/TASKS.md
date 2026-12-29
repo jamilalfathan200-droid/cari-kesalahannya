@@ -808,6 +808,15 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): buka Latihan, pilih Bahasa Indonesia, lalu kerjakan soal di bab puisi atau cerpen. Bacaannya tampil di kotak abu-abu di atas pertanyaan.
 - Notes: 72 questions rewritten on 2026-12-29 (57 Indonesian, 15 English), same ids. Situations in other subjects use the same box.
 
+### T-61 Soal bacaan di setiap bab bahasa
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-60 · Feature: F-03
+- Goal: Every language chapter opens with questions about a text on screen (owner's report with a screenshot: a "tiga catatan" question showed no text).
+- Do: replace 390 loose statements (6 in each of the 65 chapters) with questions about 130 new texts; drop the "tiga catatan" form in both languages; give the questions with a text the lowest difficulty.
+- Done when: each language chapter has at least 6 easy questions with a text; no language question uses "tiga catatan".
+- How to check (for the user): buka Bahasa Indonesia kelas 11, bab pertama. Soal pertama menampilkan bacaan di kotak.
+- Notes: the texts are new and written for the app; a teacher has not reviewed them.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

@@ -154,6 +154,8 @@ const passagePrompt: Partial<Record<SubjectSlug, string>> = {
   'bahasa-inggris': 'Baca teks ini. Ada satu kalimat yang salah.',
 }
 
+const isLanguage = (slug: SubjectSlug) => slug.startsWith('bahasa-')
+
 function choiceOf(all: string[]) {
   const [right, , a, b] = all
   return {
@@ -203,9 +205,15 @@ function factItem(
 
   const { all, planted } = versions(f.body, f.id)
   const h = hash(f.id)
-  // Every other plain statement becomes three notes, one of them wrong.
+  // Every other plain statement becomes three notes, one of them wrong. Not in
+  // the languages: loose notes look like a question whose text is missing.
   const others = notes.filter((s) => s !== all[0])
-  if (f.prompt === null && i % 2 === 1 && others.length >= 6) {
+  if (
+    f.prompt === null &&
+    i % 2 === 1 &&
+    others.length >= 6 &&
+    !isLanguage(slug)
+  ) {
     const wrong = h % 3
     const segments = [
       others[h % others.length],
@@ -213,12 +221,11 @@ function factItem(
     ]
     segments.splice(wrong, 0, all[1])
     const name = NAMES[h % NAMES.length]
-    const noun = slug === 'bahasa-inggris' ? 'kalimat' : 'catatan'
     return {
       ...common,
       ...choiceOf(all),
       item_type: 'sentence_error',
-      prompt: `${name} menulis tiga ${noun} di bab “${chapterById.get(f.chapterId)!.title}”. Satu ${noun} salah.`,
+      prompt: `${name} menulis tiga catatan di bab “${chapterById.get(f.chapterId)!.title}”. Satu catatan salah.`,
       segments,
       wrong_index: wrong,
       hint_1: `Coba cek lagi kalimat ke-${wrong + 1}.`,
@@ -246,10 +253,15 @@ export function buildFacts(text: string): BankItem[] {
     const notes = list
       .filter((f) => f.kind === 'fact' && f.prompt === null)
       .map((f) => versions(f.body, f.id).all[0])
+    // A practice starts with the easy items: in the languages, those with a text.
+    const hasText = (f: Fact) => f.kind === 'fact' && f.prompt !== null
+    const ranked = isLanguage(slugOf(chapterId))
+      ? [...list.filter(hasText), ...list.filter((f) => !hasText(f))]
+      : list
     return list.map((f, i) => ({
       id: f.id,
       chapter_id: chapterId,
-      difficulty: difficultyAt(i, list.length),
+      difficulty: difficultyAt(ranked.indexOf(f), list.length),
       ...factItem(f, i, notes),
     }))
   })

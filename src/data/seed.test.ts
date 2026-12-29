@@ -114,6 +114,17 @@ describe('question bank (T-49)', () => {
     expect(broken).toEqual([])
   })
 
+  it('starts every language chapter with questions that show a text', () => {
+    const missing = chapters.filter((c) => {
+      if (!c.subject_id.includes('bahasa')) return false
+      const easy = bankItems.filter(
+        (i) => i.chapter_id === c.id && i.difficulty === 1,
+      )
+      return easy.filter((i) => i.prompt.includes('\n')).length < 6
+    })
+    expect(missing.map((c) => c.id)).toEqual([])
+  })
+
   it('never asks the same question twice', () => {
     const seen = new Map<string, string>()
     const twice: string[] = []

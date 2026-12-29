@@ -41,7 +41,7 @@ export function problemsOf(i: BankItem): string[] {
   // A line above the question holds the text; a passage is its own text.
   if (
     /bahasa/.test(chapter.subject_id) &&
-    (i.item_type === 'multiple_choice' || i.prompt.includes('menulis tiga')) &&
+    i.item_type === 'multiple_choice' &&
     !i.prompt.includes('\n') &&
     i.segments.some((s) => NEEDS_TEXT.test(s.replace(/"[^"]*"/g, '')))
   )

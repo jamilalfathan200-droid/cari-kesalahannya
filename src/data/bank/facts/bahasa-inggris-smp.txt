@@ -1,16 +1,16 @@
 # ch-bahasa-inggris-7-1
 [sv_agreement] My name {is|are|am|be} Rina and I am twelve years old. ~ "My name" itu satu hal. Pakai "to be" yang mana? ~ "My name" tunggal, jadi memakai "is".
-[sv_agreement] I {am|is|are|be} a student at a junior high school. ~ Subjeknya "I". ~ "I" selalu berpasangan dengan "am".
+Baca percakapan ini. // Ben: "Hi! Are you new here?" // Lala: "Yes, I am Lala. I am from Padang." // Ben: "I am Ben. I play chess. And you?" // Lala: "I play badminton." ~ Lala plays {badminton|chess|football|the piano}. ~ Bedakan hobi Ben dan hobi Lala. ~ Ben bermain catur, Lala bermain bulu tangkis.
 [sv_agreement] She {likes|like|liking|liked to} reading comics every evening. ~ Subjek "she" membuat kata kerja berakhiran apa? ~ He, she, it memakai kata kerja + s pada simple present.
-[sv_agreement] They {play|plays|playing|is play} football after school. ~ "They" berarti lebih dari satu orang. ~ Subjek jamak memakai kata kerja tanpa s.
+Baca percakapan ini. // Ben: "Hi! Are you new here?" // Lala: "Yes, I am Lala. I am from Padang." // Ben: "I am Ben. I play chess. And you?" // Lala: "I play badminton." ~ Lala is a {new student|teacher|doctor|chess player}. ~ Apa jawaban untuk "Are you new here?" ~ Lala menjawab "Yes", jadi ia murid baru.
 [sv_agreement] He {has|have|having|haves} short curly hair. ~ Bentuk "have" untuk "he" adalah ... ~ He, she, it memakai "has".
-My father's sister is my {aunt|uncle|niece|cousin}. ~ Saudara perempuan ayah. ~ Aunt berarti bibi, uncle berarti paman.
+Baca teks ini. // Hi, I am Dewi. I am thirteen years old and I live in Malang. I have two brothers, Adi and Tio. I love drawing, but I do not like swimming. ~ Dewi lives in {Malang|Medan|Jakarta|Bali}. ~ Cari kata setelah "I live in". ~ Dewi menulis "I live in Malang".
 My mother's father is my {grandfather|grandmother|uncle|nephew}. ~ Ayah dari ibu. ~ Grandfather berarti kakek.
-I am from Bandung, so I am {Indonesian|Indonesia|Indonesians|an Indonesia}. ~ Kata yang menyatakan kebangsaan. ~ Indonesia nama negara, Indonesian kebangsaan.
+Baca teks ini. // Hi, I am Dewi. I am thirteen years old and I live in Malang. I have two brothers, Adi and Tio. I love drawing, but I do not like swimming. ~ Dewi has two {brothers|sisters|cats|cousins}. ~ Adi dan Tio itu siapa? ~ Dewi menulis "I have two brothers".
 Nice to {meet|meeting|met|meets} you, Dimas. ~ Setelah "to" dipakai kata kerja bentuk dasar. ~ "Nice to meet you" diucapkan saat pertama kali bertemu.
-My hobby is {swimming|swim|swims|swam} in the river. ~ Hobi dinyatakan dengan bentuk -ing. ~ Setelah "my hobby is" dipakai kata kerja + ing.
+Baca teks ini. // Hi, I am Dewi. I am thirteen years old and I live in Malang. I have two brothers, Adi and Tio. I love drawing, but I do not like swimming. ~ Dewi does not like {swimming|drawing|reading|singing}. ~ Cari bagian setelah "but". ~ Setelah "but", Dewi menulis tidak suka berenang.
 [sv_agreement] My brothers {are|is|am|was} very tall. ~ Ada huruf s pada "brothers". ~ "My brothers" jamak, jadi memakai "are".
-I {do not|does not|am not|not} like spicy food. ~ Kalimat negatif dengan subjek "I". ~ "I" memakai "do not" atau "don't".
+Baca percakapan ini. // Ben: "Hi! Are you new here?" // Lala: "Yes, I am Lala. I am from Padang." // Ben: "I am Ben. I play chess. And you?" // Lala: "I play badminton." ~ Lala is from {Padang|Bandung|Solo|Manado}. ~ Cari "I am from". ~ Lala berkata "I am from Padang".
 Rina meets a new friend in the morning. ~ She says, "{Good morning|Good night|Good evening|Good bye}, I am Rina." ~ Salam di pagi hari. ~ Good night diucapkan saat akan tidur atau berpisah pada malam hari.
 A friend asks, "How are you?" ~ The best answer is "{I am fine, thank you.|I am twelve.|I am Rina.|I am from Medan.}" ~ Pertanyaan itu menanyakan kabar. ~ "How are you" dijawab dengan kabar.
 Someone asks about your age. ~ The question is "{How old are you?|How are you?|Who are you?|Where are you?}" ~ Kata tanya untuk umur. ~ "How old" menanyakan umur.
@@ -23,17 +23,17 @@ I have one sister. || She is ten years old. || We {both like|both likes|both lik
 [sv_agreement] Mother {cooks|cook|cooking|is cook} fried rice every morning. ~ "Mother" itu satu orang. ~ Subjek tunggal pada simple present memakai kata kerja + s.
 [sv_agreement] We {eat|eats|eating|are eat} dinner at seven o'clock. ~ "We" jamak. ~ Subjek "we" memakai kata kerja tanpa s.
 There {is|are|be|am} a banana on the table. ~ Ada satu pisang. ~ "There is" untuk satu benda, "there are" untuk banyak benda.
-There {are|is|am|be} five eggs in the fridge. ~ Telurnya lima. ~ Benda jamak memakai "there are".
+Baca resep ini. // Banana Milkshake // You need: 2 bananas, 1 glass of milk, 1 spoon of honey. // 1. Cut the bananas. // 2. Put everything in a blender. // 3. Blend for one minute. ~ You need two {bananas|spoons|blenders|eggs} for this recipe. ~ Baca daftar bahannya. ~ Resep itu menulis "2 bananas".
 I need {some|a|an|one} rice for lunch. ~ Beras tidak bisa dihitung satu per satu. ~ "Some" dipakai untuk benda yang tidak bisa dihitung.
-She buys {an|a|two|some of} apple at the market. ~ Apple diawali bunyi vokal. ~ "An" dipakai sebelum bunyi vokal.
+Baca resep ini. // Banana Milkshake // You need: 2 bananas, 1 glass of milk, 1 spoon of honey. // 1. Cut the bananas. // 2. Put everything in a blender. // 3. Blend for one minute. ~ The first step is to {cut the bananas|drink the milk|blend for one minute|wash the glass}. ~ Baca langkah nomor 1. ~ Langkah pertama adalah memotong pisang.
 He wants {a|an|many|some of} glass of water. ~ "Glass" diawali bunyi konsonan. ~ "A" dipakai sebelum bunyi konsonan.
-The taste of chili is {spicy|sweet|salty|sour}. ~ Rasa cabai. ~ Spicy berarti pedas.
+Baca resep ini. // Banana Milkshake // You need: 2 bananas, 1 glass of milk, 1 spoon of honey. // 1. Cut the bananas. // 2. Put everything in a blender. // 3. Blend for one minute. ~ You blend everything for {one minute|one hour|ten minutes|two days}. ~ Baca langkah nomor 3. ~ Langkah 3 menulis "Blend for one minute".
 The taste of a lemon is {sour|sweet|salty|spicy}. ~ Lemon membuat wajah mengerut. ~ Sour berarti asam.
-Boil the noodles {for|since|at|on} three minutes. ~ Menunjukkan lamanya waktu. ~ "For" dipakai untuk durasi.
+Baca teks ini. // My favorite food is soto. My grandmother makes it every Sunday. The soup is yellow and hot. I add lime, but my sister adds a lot of chili. ~ Grandmother makes soto every {Sunday|Monday|day|month}. ~ Baca kalimat kedua. ~ Teks itu menulis "every Sunday".
 {Add|Adds|Adding|Added} two spoons of sugar into the cup. ~ Kalimat perintah dalam resep. ~ Kalimat perintah memakai kata kerja bentuk dasar.
-We use a {knife|spoon|plate|cup} to cut vegetables. ~ Alat yang tajam. ~ Knife berarti pisau.
+Baca teks ini. // My favorite food is soto. My grandmother makes it every Sunday. The soup is yellow and hot. I add lime, but my sister adds a lot of chili. ~ The color of the soup is {yellow|red|green|white}. ~ Baca kalimat ketiga. ~ Kuahnya berwarna kuning (yellow).
 How {much|many|old|long} sugar do we need? ~ Gula tidak bisa dihitung satu per satu. ~ "How much" untuk benda yang tidak bisa dihitung.
-How {many|much|old|far} eggs do we need? ~ Telur bisa dihitung. ~ "How many" untuk benda yang bisa dihitung.
+Baca teks ini. // My favorite food is soto. My grandmother makes it every Sunday. The soup is yellow and hot. I add lime, but my sister adds a lot of chili. ~ The writer's sister likes {spicy|sweet|cold|sour} food. ~ Apa yang ditambahkan kakaknya? ~ Ia menambah banyak cabai, jadi suka pedas.
 You are at a restaurant and want to order. ~ You say, "{I would like|I want to be|I like to am|I would liking} a bowl of soup, please." ~ Permintaan yang sopan. ~ "I would like" lebih sopan daripada "I want".
 Soto is my favorite food. || It {has|have|is|are} chicken, eggs, and noodles. || I eat it with rice. ~ "It" memakai "has" atau "have"? ~ "It" tunggal, jadi memakai "has".
 First, wash the vegetables. || Then, {cut them|cut it|cuts them|cutting them} into small pieces. || Finally, put them in the soup. ~ "Vegetables" jamak. Kata ganti objeknya apa? ~ "Them" menggantikan benda jamak.
@@ -42,17 +42,17 @@ My mother makes the best cake. || {It tastes|It taste|They tastes|It tasting} sw
 @ Susun kata-kata ini menjadi kalimat: "Ayahku tidak minum kopi." ~ My father >> does not >> drink >> coffee ~ Kalimat negatif: subjek + does not + kata kerja. ~ Setelah "does not", kata kerja kembali ke bentuk dasar.
 # ch-bahasa-inggris-7-3
 We cook meals in the {kitchen|bedroom|bathroom|garage}. ~ Ruangan dengan kompor. ~ Kitchen berarti dapur.
-We sleep in the {bedroom|kitchen|dining room|living room}. ~ Ada tempat tidur di sana. ~ Bedroom berarti kamar tidur.
+Baca teks ini. // Our house is small but clean. There are two bedrooms and one bathroom. The kitchen is next to the living room. My cat sleeps under the dining table. ~ The house has two {bedrooms|bathrooms|kitchens|gardens}. ~ Cari kata setelah "There are". ~ Ada dua kamar tidur dan satu kamar mandi.
 We take a bath in the {bathroom|kitchen|garden|garage}. ~ Ada air di ruangan ini. ~ Bathroom berarti kamar mandi.
-The family watches TV in the {living room|bathroom|kitchen|garage}. ~ Tempat berkumpul keluarga. ~ Living room berarti ruang keluarga.
+Baca teks ini. // Our house is small but clean. There are two bedrooms and one bathroom. The kitchen is next to the living room. My cat sleeps under the dining table. ~ The cat sleeps {under|on|behind|next to} the dining table. ~ Baca kalimat terakhir. ~ Kucing itu tidur di bawah (under) meja makan.
 The cat is {under|on|above|in} the chair, on the floor. ~ Kucingnya di bawah kursi. ~ Under berarti di bawah.
-The picture is {on|in|under|between} the wall. ~ Gambar menempel di dinding. ~ "On" dipakai untuk benda yang menempel pada permukaan.
+Baca teks ini. // Our house is small but clean. There are two bedrooms and one bathroom. The kitchen is next to the living room. My cat sleeps under the dining table. ~ The kitchen is next to the {living room|bathroom|bedroom|garage}. ~ Baca kalimat ketiga. ~ Dapur ada di sebelah ruang tamu.
 The books are {in|on|under|between} the box. ~ Bukunya di dalam kotak. ~ "In" berarti di dalam.
-The lamp is {next to|in|into|under} the bed. ~ Lampunya di samping tempat tidur. ~ "Next to" berarti di samping.
+Baca percakapan ini. // Mom: "Andi, please water the plants." // Andi: "I am washing the dishes, Mom." // Mom: "Then Rini can water the plants." // Rini: "Okay, Mom!" ~ Andi is {washing the dishes|watering the plants|cooking rice|sleeping}. ~ Baca jawaban Andi. ~ Andi berkata "I am washing the dishes".
 The sofa is {between|under|in|on} the table and the window. ~ Ada dua benda yang mengapit. ~ "Between" berarti di antara dua benda.
-[sv_agreement] There {are|is|am|be} two windows in my room. ~ Jendelanya dua. ~ Benda jamak memakai "there are".
+Baca percakapan ini. // Mom: "Andi, please water the plants." // Andi: "I am washing the dishes, Mom." // Mom: "Then Rini can water the plants." // Rini: "Okay, Mom!" ~ They are probably {at home|at the market|on a bus|at the beach}. ~ Di mana kita mencuci piring dan menyiram tanaman? ~ Kegiatan itu biasanya dilakukan di rumah.
 [sv_agreement] There {is|are|am|be} a big garden behind the house. ~ "A big garden" berarti satu. ~ Benda tunggal memakai "there is".
-My house is {bigger|big|biggest|more big} than his house. ~ Membandingkan dua rumah. ~ Perbandingan memakai -er + than: bigger than.
+Baca percakapan ini. // Mom: "Andi, please water the plants." // Andi: "I am washing the dishes, Mom." // Mom: "Then Rini can water the plants." // Rini: "Okay, Mom!" ~ The person who will water the plants is {Rini|Andi|Mom|Dad}. ~ Siapa yang menjawab "Okay, Mom!"? ~ Ibu meminta Rini, dan Rini setuju.
 [sv_agreement] My sister {sweeps|sweep|sweeping|are sweep} the floor every day. ~ "My sister" satu orang. ~ Subjek tunggal memakai kata kerja + s.
 You want to know where the key is. ~ You ask, "{Where is|What is|Who is|When is} the key?" ~ Menanyakan tempat. ~ "Where" menanyakan tempat.
 You need help to clean the kitchen. ~ You say, "{Can you help me, please?|You help me must.|Can you helps me?|Help you me?}" ~ Permintaan sopan dengan "can". ~ Setelah "can", kata kerja bentuk dasar.
@@ -63,17 +63,17 @@ Every Sunday we clean the house. || I wash the dishes. || My brother {mops|mop|m
 @ Urutkan perjalanan masuk ke rumah. ~ Open the gate. >> Walk to the front door. >> Knock on the door. >> Take off your shoes. >> Go into the living room. ~ Pagar dibuka paling dulu. ~ Gate, door, knock, shoes, living room.
 # ch-bahasa-inggris-7-4
 [sv_agreement] The class {starts|start|starting|are start} at seven o'clock. ~ "The class" tunggal. ~ Subjek tunggal memakai kata kerja + s.
-We have English {on|in|at|for} Monday. ~ Preposisi untuk hari. ~ "On" dipakai untuk hari.
+Baca jadwal ini. // Monday: Math, English // Tuesday: Science, Art // Wednesday: English, Sports // School starts at 7 a.m. ~ The students have Art on {Tuesday|Monday|Wednesday|Friday}. ~ Cari kata "Art". ~ Art ada di hari Tuesday.
 The bell rings {at|on|in|for} half past six. ~ Preposisi untuk jam. ~ "At" dipakai untuk jam.
-Our school year starts {in|on|at|by} July. ~ Preposisi untuk bulan. ~ "In" dipakai untuk bulan.
+Baca jadwal ini. // Monday: Math, English // Tuesday: Science, Art // Wednesday: English, Sports // School starts at 7 a.m. ~ The students study English on Monday and {Wednesday|Tuesday|Thursday|Sunday}. ~ Cari kata "English" dua kali. ~ English ada di hari Monday dan Wednesday.
 I {brush|brushes|brushing|am brush} my teeth before school. ~ Subjek "I". ~ "I" memakai kata kerja tanpa s.
-Dina {does|do|is|have} her homework in the evening. ~ Subjek tunggal dari "do". ~ Bentuk tunggal dari "do" adalah "does".
+Baca jadwal ini. // Monday: Math, English // Tuesday: Science, Art // Wednesday: English, Sports // School starts at 7 a.m. ~ School starts at {seven|eight|nine|six} in the morning. ~ Baca baris terakhir. ~ Jadwal itu menulis "7 a.m.".
 The opposite of "early" is {late|soon|fast|first}. ~ Kebalikan awal. ~ Late berarti terlambat.
-We play basketball in the {schoolyard|library|canteen|laboratory}. ~ Tempat terbuka. ~ Schoolyard berarti halaman sekolah.
+Baca teks ini. // Dina joins the school band. She practices the guitar every Friday afternoon. Her friend Yoga plays the drums. Next month, they will play at the school festival. ~ Dina plays the {guitar|drums|piano|violin}. ~ Bedakan Dina dan Yoga. ~ Dina berlatih gitar, Yoga bermain drum.
 We borrow books from the {library|canteen|gym|parking lot}. ~ Banyak rak buku. ~ Library berarti perpustakaan.
-Budi {goes|go|going|gone} to school by bicycle. ~ "Budi" satu orang. ~ He goes, bukan he go.
+Baca teks ini. // Dina joins the school band. She practices the guitar every Friday afternoon. Her friend Yoga plays the drums. Next month, they will play at the school festival. ~ Dina practices every {Friday|Monday|morning|month}. ~ Baca kalimat kedua. ~ Teks itu menulis "every Friday afternoon".
 How often do you study? I study {every day|yesterday|last week|tomorrow}. ~ "How often" menanyakan seberapa sering. ~ "Every day" menunjukkan kebiasaan.
-We {always|yesterday|tomorrow|now ago} have a flag ceremony on Monday. ~ Kata yang menunjukkan kebiasaan rutin. ~ "Always" berarti selalu.
+Baca teks ini. // Dina joins the school band. She practices the guitar every Friday afternoon. Her friend Yoga plays the drums. Next month, they will play at the school festival. ~ The band will play at the {school festival|city park|market|wedding}. ~ Baca kalimat terakhir. ~ Mereka akan tampil di festival sekolah.
 Someone asks, "What time is it?" The clock shows 07:15. ~ The answer is "{It is a quarter past seven.|It is seven o'clock.|It is a quarter to seven.|It is half past seven.}" ~ 15 menit setelah pukul tujuh. ~ A quarter past berarti lewat 15 menit.
 Someone asks, "What time is it?" The clock shows 09:30. ~ The answer is "{It is half past nine.|It is half past ten.|It is nine o'clock.|It is a quarter past nine.}" ~ Setengah jam setelah pukul sembilan. ~ "Half past nine" berarti pukul 09.30.
 On Monday, we have a flag ceremony. || After that, we {study|studies|studying|is study} math and science. || We go home at two. ~ Subjek "we". ~ "We study", tanpa s.
@@ -84,17 +84,17 @@ Lunch time is at twelve. || We eat {in|at of|on|for} the canteen. || Then we pla
 @ Susun kata-kata ini menjadi pertanyaan: "Pukul berapa kelas dimulai?" ~ What time >> does >> the class >> start? ~ Pertanyaan: kata tanya + does + subjek + kata kerja. ~ Setelah "does", kata kerja tanpa s: start.
 # ch-bahasa-inggris-7-5
 The library is {on|in|at|under} the second floor. ~ Preposisi untuk lantai. ~ "On the second floor" berarti di lantai dua.
-The school has {two|a two|second|twos} laboratories. ~ Jumlahnya dua. ~ Angka langsung ditulis sebelum benda jamak.
+Baca teks ini. // This is my school. The library is on the second floor, above the canteen. The science lab is next to the library. We play basketball behind the main building. ~ The library is {above|below|behind|far from} the canteen. ~ Baca kalimat kedua. ~ Perpustakaan ada di atas (above) kantin.
 The plural of "library" is {libraries|librarys|librarie|libraryes}. ~ Huruf y didahului konsonan. ~ Kata berakhiran konsonan + y menjadi -ies.
-The plural of "bus" is {buses|buss|busies|bus's}. ~ Kata berakhiran s. ~ Kata berakhiran s ditambah -es.
+Baca teks ini. // This is my school. The library is on the second floor, above the canteen. The science lab is next to the library. We play basketball behind the main building. ~ The science lab is next to the {library|canteen|gate|field}. ~ Baca kalimat ketiga. ~ Lab ada di sebelah perpustakaan.
 The principal's office is {near|far|between|under} the teachers' room, just a few steps away. ~ Hanya beberapa langkah. ~ "Near" berarti dekat.
-[sv_agreement] The students {wear|wears|wearing|is wear} white shirts. ~ "Students" jamak. ~ Subjek jamak memakai kata kerja tanpa s.
+Baca percakapan ini. // Visitor: "Excuse me, where is the teachers' room?" // Student: "Go straight, then turn left. It is across from the hall." // Visitor: "Thank you!" // Student: "You are welcome." ~ The teachers' room is across from the {hall|canteen|library|field}. ~ Cari "across from". ~ Ruang guru ada di seberang aula.
 [sv_agreement] Our school {has|have|having|are have} a big field. ~ "Our school" tunggal. ~ Subjek tunggal memakai "has".
-Go {straight|strait|straightly|street} and turn left at the canteen. ~ Lurus. ~ "Go straight" berarti jalan lurus.
+Baca teks ini. // This is my school. The library is on the second floor, above the canteen. The science lab is next to the library. We play basketball behind the main building. ~ Students play basketball {behind the main building|in the library|on the second floor|in the canteen}. ~ Baca kalimat terakhir. ~ Lapangannya ada di belakang gedung utama.
 The opposite of "left" is {right|wrong|front|down}. ~ Kiri dan ... ~ Lawan dari left adalah right.
-Please {be quiet|be quite|quiet be|is quiet} in the library. ~ "Quite" berarti cukup, bukan diam. ~ "Be quiet" berarti diam.
+Baca percakapan ini. // Visitor: "Excuse me, where is the teachers' room?" // Student: "Go straight, then turn left. It is across from the hall." // Visitor: "Thank you!" // Student: "You are welcome." ~ The visitor is looking for the {teachers' room|hall|toilet|parking lot}. ~ Baca pertanyaan tamu. ~ Tamu bertanya letak ruang guru.
 You {must not|not must|must not to|are not must} eat in the laboratory. ~ Larangan yang kuat. ~ "Must not" berarti dilarang.
-You {can|cans|can to|are can} borrow two books. ~ Setelah "can" tidak ada "to". ~ "Can" + kata kerja dasar.
+Baca percakapan ini. // Visitor: "Excuse me, where is the teachers' room?" // Student: "Go straight, then turn left. It is across from the hall." // Visitor: "Thank you!" // Student: "You are welcome." ~ The visitor should go straight and turn {left|right|back|around twice}. ~ Baca jawaban siswa. ~ Siswa berkata "turn left".
 A new student asks, "Where is the toilet?" ~ The best answer is "{It is next to the library.|It is a toilet.|It is at seven.|It is mine.}" ~ Jawab dengan tempat. ~ "Where" dijawab dengan lokasi.
 There is a sign with a crossed-out phone. ~ It means "{Do not use your phone.|Use your phone.|Buy a phone.|Call me.}" ~ Tanda silang berarti larangan. ~ "Do not use your phone" berarti dilarang memakai ponsel.
 My school is in a small town. || {It has|It have|It is|They has} twelve classrooms. || All the teachers are friendly. ~ "It" menggantikan "my school". ~ "It has" untuk satu sekolah.
@@ -105,17 +105,17 @@ Our school garden is beautiful. || The flowers {smell|smells|smelling|is smell} 
 @ Susun kata-kata ini menjadi kalimat: "Kita tidak boleh berlari di koridor." ~ We >> must not >> run >> in >> the corridor ~ Subjek dulu, lalu larangan. ~ We must not + kata kerja dasar + tempat.
 # ch-bahasa-inggris-8-1
 [tense] Last year, we {celebrated|celebrate|celebrates|celebrating} Independence Day at school. ~ "Last year" menunjukkan masa lampau. ~ Past tense: celebrated.
-[tense] Yesterday, the students {raised|raise|raises|rising} the flag. ~ "Yesterday" menunjukkan masa lampau. ~ Kata kerja lampau dari raise adalah raised.
+Baca teks ini. // Last August, our village held an egg-and-spoon race. Rudi ran too fast and dropped his egg. Mrs. Lina, who is sixty, walked slowly and won. She got a new umbrella. ~ The prize was {an umbrella|an egg|a spoon|a bicycle}. ~ Baca kalimat terakhir. ~ Hadiahnya payung baru.
 [tense] We {won|win|winned|wins} the tug-of-war last Sunday. ~ Bentuk lampau dari "win". ~ Win tidak beraturan: won.
-[tense] My brother {ran|run|runned|runs} very fast in the sack race yesterday. ~ Bentuk lampau dari "run". ~ Run - ran, bukan runned.
+Baca pengumuman ini. // INDEPENDENCE DAY GAMES // Saturday, 16 August, 8 a.m. // Place: school field // Games: sack race, tug of war // Sign up before Thursday! ~ The games will be held at the {school field|village hall|beach|library}. ~ Baca baris "Place". ~ Tempatnya di lapangan sekolah.
 [tense] They {ate|eat|eated|eaten} kerupuk in the competition last week. ~ Bentuk lampau dari "eat". ~ Eat - ate - eaten.
-[tense] We {were|was|are|be} very happy that day. ~ "We" di masa lampau. ~ We, they, you memakai "were".
+Baca pengumuman ini. // INDEPENDENCE DAY GAMES // Saturday, 16 August, 8 a.m. // Place: school field // Games: sack race, tug of war // Sign up before Thursday! ~ Students must sign up before {Thursday|Saturday|Monday|16 September}. ~ Baca baris terakhir. ~ Pendaftaran sebelum hari Kamis.
 [tense] She {was|were|is|been} the winner of the race last year. ~ "She" di masa lampau. ~ I, he, she, it memakai "was".
-[tense] Did you {join|joined|joins|joining} the parade? ~ Setelah "did", kata kerja bentuk apa? ~ Setelah "did" dipakai bentuk dasar.
+Baca pengumuman ini. // INDEPENDENCE DAY GAMES // Saturday, 16 August, 8 a.m. // Place: school field // Games: sack race, tug of war // Sign up before Thursday! ~ One of the games is {tug of war|chess|swimming|karaoke}. ~ Baca baris "Games". ~ Permainannya sack race dan tug of war.
 [tense] I did not {see|saw|seen|seeing} the fireworks last night. ~ Setelah "did not", bentuk dasar. ~ Did not + see, bukan saw.
-Indonesia proclaimed its independence {on|in|at|for} August 17th, 1945. ~ Ada tanggal lengkap. ~ "On" dipakai untuk tanggal.
+Baca teks ini. // Last August, our village held an egg-and-spoon race. Rudi ran too fast and dropped his egg. Mrs. Lina, who is sixty, walked slowly and won. She got a new umbrella. ~ The winner of the race was {Mrs. Lina|Rudi|the writer|the village head}. ~ Siapa yang berjalan pelan? ~ Mrs. Lina berjalan pelan dan menang.
 Independence Day is {in|on|at|by} August. ~ Hanya nama bulan. ~ "In" dipakai untuk bulan.
-A person who watches a competition is a {spectator|participant|winner|judge}. ~ Hanya menonton. ~ Spectator berarti penonton.
+Baca teks ini. // Last August, our village held an egg-and-spoon race. Rudi ran too fast and dropped his egg. Mrs. Lina, who is sixty, walked slowly and won. She got a new umbrella. ~ Rudi dropped his egg because he {ran too fast|was sleepy|was too old|lost his spoon}. ~ Baca kalimat kedua. ~ Rudi berlari terlalu cepat.
 The {participants|spectators|judges|sellers} lined up and started the race. ~ Orang yang ikut lomba. ~ Participants berarti peserta.
 Last August, our village held many games. || I {joined|join|joins|joining} the marble race. || I got second prize. ~ Peristiwa sudah terjadi. ~ Kata kerja lampau: joined.
 We decorated the street with small flags. || Everyone {helped|help|helps|helping} us. || The street looked beautiful. ~ Kata kerja lain sudah bentuk lampau. ~ Dalam satu cerita lampau, semua kata kerja memakai bentuk lampau.
@@ -125,19 +125,19 @@ Someone wins the race. ~ You say, "{Congratulations!|I am sorry.|Get well soon.|
 @ Urutkan cerita perayaan kemerdekaan. ~ First, we attended the flag ceremony. >> After that, we watched the parade. >> Then, we joined the games. >> In the evening, we enjoyed a concert. ~ Upacara dilakukan pada pagi hari. ~ First, after that, then, in the evening.
 @ Susun kata-kata ini menjadi kalimat: "Kami tidak memenangkan lomba kemarin." ~ We >> did not >> win >> the race >> yesterday ~ Kalimat negatif lampau: did not + bentuk dasar. ~ Setelah "did not", kata kerja "win", bukan "won".
 # ch-bahasa-inggris-8-2
-Kindness means {being nice to others|being angry|being lazy|being late}. ~ Kata sifatnya "kind". ~ Kindness berarti kebaikan hati.
+Baca cerita ini. // Nina sat alone at lunch. She was new and very quiet. Tono moved his chair next to her and shared his fried rice. "Do you like football?" he asked. Nina smiled for the first time. ~ Tono is a {kind|rude|lazy|selfish} boy. ~ Apa yang dilakukannya untuk Nina? ~ Ia menemani dan berbagi dengan Nina.
 [tense] Yesterday Rani {helped|help|helps|helping} an old man cross the street. ~ "Yesterday" masa lampau. ~ Kata kerja lampau: helped.
 [tense] He {gave|give|gived|gives} his umbrella to a friend last Monday. ~ Bentuk lampau dari "give". ~ Give - gave.
 [tense] She {said|say|sayed|says} sorry to her sister last night. ~ Bentuk lampau dari "say". ~ Say - said, tidak beraturan.
-A person who always tells the truth is {honest|lazy|rude|noisy}. ~ Tidak berbohong. ~ Honest berarti jujur.
-A person who gives things to others is {generous|selfish|shy|jealous}. ~ Suka berbagi. ~ Generous berarti murah hati.
-The opposite of "kind" is {cruel|friendly|gentle|helpful}. ~ Kebalikan baik hati. ~ Cruel berarti kejam.
-The opposite of "polite" is {rude|kind|patient|calm}. ~ Kebalikan sopan. ~ Rude berarti kasar.
+Baca percakapan ini. // Eka: "Oh no, I forgot my pencil case." // Hadi: "You can use my pen." // Eka: "Thank you! I will return it after class." // Hadi: "No problem." ~ Eka forgot her {pencil case|lunch|homework|shoes}. ~ Baca ucapan pertama Eka. ~ Eka lupa membawa kotak pensil.
+Baca cerita ini. // Nina sat alone at lunch. She was new and very quiet. Tono moved his chair next to her and shared his fried rice. "Do you like football?" he asked. Nina smiled for the first time. ~ Nina sat alone because she was {new|angry|sick|late}. ~ Baca kalimat kedua. ~ Nina murid baru dan pendiam.
+Baca percakapan ini. // Eka: "Oh no, I forgot my pencil case." // Hadi: "You can use my pen." // Eka: "Thank you! I will return it after class." // Hadi: "No problem." ~ Hadi lends Eka a {pen|ruler|book|bag}. ~ Baca ucapan Hadi. ~ Hadi berkata "You can use my pen".
+Baca cerita ini. // Nina sat alone at lunch. She was new and very quiet. Tono moved his chair next to her and shared his fried rice. "Do you like football?" he asked. Nina smiled for the first time. ~ Tono shared his {fried rice|football|chair|book}. ~ Baca kalimat ketiga. ~ Tono berbagi nasi gorengnya.
 [sv_agreement] A good friend {listens|listen|listening|are listen} to your problems. ~ "A good friend" tunggal. ~ Subjek tunggal memakai kata kerja + s.
 You see an old woman carrying heavy bags. ~ The best offer is "{Can I help you?|Your bags are heavy.|Go away.|Why are you old?}" ~ Kalimat menawarkan bantuan. ~ "Can I help you?" menawarkan bantuan.
 Your friend is sad because he failed the test. ~ You can say, "{Don't worry, you can try again.|I told you so.|That is funny.|You are not smart.}" ~ Kalimat yang menyemangati. ~ Kata yang baik membuat teman merasa lebih baik.
 Dina says, "Thank you for your help." ~ The best answer is "{You're welcome.|I am fine.|See you.|Yes, please.}" ~ Jawaban atas terima kasih. ~ "You're welcome" berarti sama-sama.
-Being kind makes people feel {happy|bored|angry|scared}. ~ Bagaimana perasaan orang yang ditolong? ~ Kebaikan membuat orang bahagia.
+Baca percakapan ini. // Eka: "Oh no, I forgot my pencil case." // Hadi: "You can use my pen." // Eka: "Thank you! I will return it after class." // Hadi: "No problem." ~ Eka will return it {after class|tomorrow|next week|before class}. ~ Baca ucapan kedua Eka. ~ Eka akan mengembalikannya setelah pelajaran.
 Last week, a new student came to our class. || He {looked|look|looks|looking} very shy. || I invited him to play. ~ Peristiwa sudah terjadi. ~ Bentuk lampau: looked.
 My grandmother was sick. || I {made|make|maked|makes} her some soup. || She smiled and hugged me. ~ Bentuk lampau dari "make". ~ Make - made.
 A little cat was crying in the rain. || We {brought|bring|bringed|brings} it home. || Now it is healthy. ~ Bentuk lampau dari "bring". ~ Bring - brought.
@@ -147,57 +147,57 @@ A little cat was crying in the rain. || We {brought|bring|bringed|brings} it hom
 @ Susun kata-kata ini menjadi kalimat: "Dia menolongku kemarin." ~ She >> helped >> me >> yesterday ~ Subjek, kata kerja lampau, objek, waktu. ~ Objek dari "I" adalah "me".
 # ch-bahasa-inggris-8-3
 [sv_agreement] Trees {give|gives|giving|is give} us clean air. ~ "Trees" jamak. ~ Subjek jamak: give tanpa s.
-The Earth is our home, so we {must|mustn't|can't|don't} protect it. ~ Kewajiban. ~ "Must" berarti harus.
+Baca teks ini. // Bees help plants make fruit. They carry pollen from one flower to another. Without bees, we would have fewer apples and mangoes. You can help bees by planting flowers. ~ Bees carry {pollen|water|leaves|fruit} from flower to flower. ~ Baca kalimat kedua. ~ Lebah membawa serbuk sari (pollen).
 Plastic bags are {bad|good|well|better} for the sea. ~ Penyu bisa memakannya. ~ Bad berarti buruk.
-We can save water by {turning off|turning on|turn off|turned off} the tap. ~ Setelah "by" dipakai -ing dan artinya mematikan. ~ By + -ing: turning off.
+Baca teks ini. // Bees help plants make fruit. They carry pollen from one flower to another. Without bees, we would have fewer apples and mangoes. You can help bees by planting flowers. ~ Without bees, we would have {fewer|more|bigger|sweeter} mangoes. ~ Baca kalimat ketiga. ~ "Fewer" berarti lebih sedikit.
 We can save electricity by {switching off|switching on|switch off|switches off} the lights. ~ Mematikan lampu. ~ By + -ing: switching off.
-A place where many trees grow together is a {forest|desert|beach|road}. ~ Hutan. ~ Forest berarti hutan.
+Baca teks ini. // Bees help plants make fruit. They carry pollen from one flower to another. Without bees, we would have fewer apples and mangoes. You can help bees by planting flowers. ~ We can help bees by {planting flowers|cutting trees|eating honey|closing windows}. ~ Baca kalimat terakhir. ~ Teks itu menyarankan menanam bunga.
 Air pollution comes from {factories and cars|trees and flowers|rain and wind|birds and fish}. ~ Yang mengeluarkan asap. ~ Asap pabrik dan mobil mencemari udara.
 [sv_agreement] Global warming {makes|make|making|are make} the ice melt. ~ "Global warming" tunggal. ~ Subjek tunggal memakai kata kerja + s.
 If we plant trees, the air {will be|would been|was|is being} cleaner. ~ Kalimat pengandaian yang mungkin terjadi. ~ If + present, will + kata kerja.
-If it {rains|will rain|rained|raining} tomorrow, we will stay at home. ~ Setelah "if" dipakai simple present. ~ Conditional tipe 1: if + present, will.
+Baca teks ini. // Our class started a Green Friday. We ride bicycles to school and turn off the lights at break. In one month, the electricity bill went down by ten percent. ~ On Green Friday, students go to school by {bicycle|car|bus|motorcycle}. ~ Baca kalimat kedua. ~ Mereka naik sepeda.
 Recycling means {using materials again in a new product|throwing things away|burning trash|buying new things}. ~ Daur ulang. ~ Recycling mengolah bahan bekas menjadi barang baru.
-We should {reduce|increase|buy|burn} plastic waste. ~ Menjadi lebih sedikit. ~ Reduce berarti mengurangi.
+Baca teks ini. // Our class started a Green Friday. We ride bicycles to school and turn off the lights at break. In one month, the electricity bill went down by ten percent. ~ The students turn off the lights {at break|at night|during lessons|after dinner}. ~ Baca kalimat kedua. ~ Lampu dimatikan saat istirahat.
 A poster says "Go green!" ~ It means people should {care for the environment|paint everything green|buy green clothes|eat grass}. ~ Bukan soal warna. ~ "Go green" berarti peduli lingkungan.
 Rivers are important for us. || They {give|gives|giving|is give} water for the rice fields. || So, never throw trash into them. ~ "They" jamak. ~ "They give" tanpa s.
 Every Saturday we clean the beach. || We {collect|collects|collecting|is collect} plastic bottles. || Then we send them to a recycling center. ~ Subjek "we". ~ "We collect", tanpa s.
 Plastic takes a long time to break down. || Some bags {last|lasts|lasting|is last} for hundreds of years. || Please bring your own bag. ~ "Some bags" jamak. ~ Subjek jamak: last tanpa s.
 [sv_agreement] Every student {brings|bring|bringing|are bring} a plant to school. ~ "Every" diikuti benda tunggal. ~ Setelah every, kata kerja + s.
-We should plant {more|much more of|the more|manier} trees. ~ Bentuk perbandingan dari many. ~ More trees berarti lebih banyak pohon.
+Baca teks ini. // Our class started a Green Friday. We ride bicycles to school and turn off the lights at break. In one month, the electricity bill went down by ten percent. ~ The electricity bill {went down|went up|stayed the same|got lost}. ~ Baca kalimat terakhir. ~ Tagihan listrik turun sepuluh persen.
 @ Urutkan cara menanam pohon. ~ Dig a hole in the ground. >> Put the plant in the hole. >> Cover the roots with soil. >> Water the plant every day. ~ Lubangnya digali paling awal. ~ Dig, put, cover, water.
 @ Susun kata-kata ini menjadi kalimat: "Kita harus menghemat air." ~ We >> must >> save >> water ~ Subjek, lalu must, lalu kata kerja dasar. ~ Must + kata kerja dasar.
 # ch-bahasa-inggris-8-4
 {Do not|Does not|Not|No} throw your trash on the street. ~ Kalimat larangan. ~ Larangan memakai "Do not" + kata kerja dasar.
-Put your trash in the {bin|sink|bag of books|bed}. ~ Tempat sampah. ~ Bin berarti tempat sampah.
+Baca poster ini. // KEEP OUR RIVER CLEAN! // Do not throw plastic into the water. // Fish cannot read this sign, but you can. // Fine: Rp500,000 ~ The poster tells people not to {throw plastic into the river|read signs|eat fish|swim fast}. ~ Baca baris kedua. ~ Poster itu melarang membuang plastik ke air.
 Littering means {throwing trash in the wrong place|planting trees|cleaning the room|washing dishes}. ~ Membuang sampah sembarangan. ~ Littering adalah membuang sampah tidak pada tempatnya.
 [sv_agreement] Trash {makes|make|making|are make} the river dirty. ~ "Trash" tidak memakai s jamak. ~ "Trash" dianggap tunggal, jadi makes.
 Banana peels are {organic|plastic|metal|glass} waste. ~ Bisa membusuk. ~ Sampah organik berasal dari makhluk hidup.
-Plastic bottles are {inorganic|organic|natural|edible} waste. ~ Sulit membusuk. ~ Plastik termasuk sampah anorganik.
+Baca poster ini. // KEEP OUR RIVER CLEAN! // Do not throw plastic into the water. // Fish cannot read this sign, but you can. // Fine: Rp500,000 ~ People who break the rule must pay {Rp500,000|Rp50,000|Rp5,000|nothing}. ~ "Fine" di sini berarti denda. ~ Dendanya Rp500,000.
 Dirty water can make people {sick|healthy|rich|tall}. ~ Akibat air kotor. ~ Sick berarti sakit.
-You should wash your hands {before|after of|until|during of} eating. ~ Supaya kuman tidak masuk. ~ Before berarti sebelum.
+Baca poster ini. // KEEP OUR RIVER CLEAN! // Do not throw plastic into the water. // Fish cannot read this sign, but you can. // Fine: Rp500,000 ~ The word "fine" in the poster means {money you pay as a punishment|very good|a kind of fish|clean water}. ~ Ada jumlah uang setelah kata itu. ~ Di poster itu, "fine" berarti denda.
 You {should|should to|shoulds|are should} keep your room clean. ~ Setelah "should" tidak ada "to". ~ Should + kata kerja dasar.
-The river is full {of|with of|by|from} trash. ~ Pasangan kata "full". ~ Full of berarti penuh dengan.
+Baca cerita ini. // After the concert, the field was full of bottles. Most people went home. Sinta and five friends stayed for two hours and filled twelve bags with litter. The next day, the mayor called to thank them. ~ The field was full of {bottles|flowers|people|water}. ~ Baca kalimat pertama. ~ Lapangan penuh botol setelah konser.
 [sv_agreement] Many people {throw|throws|throwing|is throw} trash into the river. ~ "People" jamak. ~ Many people memakai kata kerja tanpa s.
-The river was clean ten years {ago|before of|last|since}. ~ Penanda masa lampau. ~ Ten years ago berarti sepuluh tahun yang lalu.
+Baca cerita ini. // After the concert, the field was full of bottles. Most people went home. Sinta and five friends stayed for two hours and filled twelve bags with litter. The next day, the mayor called to thank them. ~ Sinta and her friends filled {twelve|two|five|twenty} bags. ~ Baca kalimat ketiga. ~ Mereka mengisi dua belas kantong.
 A sign in the park shows a person throwing trash with a red line. ~ It means "{No littering.|Trash for sale.|Trash bin here.|Please run.}" ~ Garis merah berarti dilarang. ~ No littering: dilarang membuang sampah sembarangan.
 Your friend throws a wrapper on the floor. ~ You should say, "{Please put it in the bin.|Good job!|Throw another one.|I don't care.}" ~ Ajakan sopan. ~ "Please" membuat permintaan lebih sopan.
 Our canteen is clean. || The sellers {give|gives|giving|is give} us glass cups, not plastic ones. || We wash them after using them. ~ "The sellers" jamak. ~ Subjek jamak: give.
 Last year, the river smelled terrible. || Now it {smells|smell|smelling|smelled now} fresh. || The villagers cleaned it together. ~ "Now" menunjukkan sekarang, "it" tunggal. ~ Now + it smells.
 We made a poster yesterday. || It {said|say|sayed|saying} "Keep the park clean". || Many people read it. ~ Peristiwa kemarin. ~ Say - said.
-Volunteers {picked|pick|picking|picks} up trash on the beach last Sunday. ~ "Last Sunday" masa lampau. ~ Kata kerja lampau: picked.
+Baca cerita ini. // After the concert, the field was full of bottles. Most people went home. Sinta and five friends stayed for two hours and filled twelve bags with litter. The next day, the mayor called to thank them. ~ The mayor called to {thank them|punish them|sell bags|cancel the concert}. ~ Baca kalimat terakhir. ~ Wali kota menelepon untuk berterima kasih.
 @ Urutkan kegiatan bersih-bersih sungai. ~ We prepared gloves and bags. >> We went to the river. >> We picked up the trash. >> We sorted the trash. >> We sent the plastic to a recycling center. ~ Persiapan dilakukan dulu. ~ Prepared, went, picked up, sorted, sent.
 @ Susun kata-kata ini menjadi kalimat larangan: "Jangan membuang sampah di sungai." ~ Do not >> throw >> trash >> into >> the river ~ Larangan dimulai dengan "Do not". ~ Do not + kata kerja dasar + objek + tempat.
 # ch-bahasa-inggris-8-5
 Confident means {believing in yourself|feeling angry|being hungry|being late}. ~ Percaya diri. ~ Confident berarti percaya diri.
-I am proud {of|with|on|for of} my handwriting. ~ Pasangan kata "proud". ~ Proud of berarti bangga akan.
+Baca teks ini. // I used to hide my curly hair under a hat. One day, a little girl with curly hair said, "Your hair is like mine!" She looked so proud. I never wore that hat again. ~ The writer used to hide {curly hair|a small nose|a scar|short legs}. ~ Baca kalimat pertama. ~ Penulis menyembunyikan rambut keritingnya.
 I am good {at|on|in at|with of} drawing. ~ Pasangan kata "good" untuk keahlian. ~ Good at berarti pandai dalam.
-I am afraid {of|from|with|at} snakes. ~ Pasangan kata "afraid". ~ Afraid of berarti takut terhadap.
+Baca teks ini. // I used to hide my curly hair under a hat. One day, a little girl with curly hair said, "Your hair is like mine!" She looked so proud. I never wore that hat again. ~ The little girl felt {proud|ashamed|angry|scared}. ~ Baca kalimat ketiga. ~ Teks itu menulis "She looked so proud".
 [sv_agreement] Everyone {has|have|having|are have} their own talent. ~ "Everyone" dianggap tunggal. ~ Everyone memakai kata kerja tunggal: has.
-[sv_agreement] My freckles {make|makes|making|is make} me unique. ~ "Freckles" jamak. ~ Subjek jamak: make.
+Baca percakapan ini. // Rio: "I am too short for basketball." // Coach: "You are the fastest player here." // Rio: "Really?" // Coach: "Yes. Use what you have." ~ The coach says Rio is {fast|lazy|tall|careless}. ~ Cari kata "fastest". ~ Pelatih berkata Rio pemain tercepat.
 She is {taller|tall|tallest|more tall} than her sister, but they are both great. ~ Membandingkan dua orang. ~ Taller than untuk perbandingan.
-Don't compare yourself {to|than|from|in} others. ~ Pasangan kata "compare". ~ Compare ... to berarti membandingkan dengan.
+Baca teks ini. // I used to hide my curly hair under a hat. One day, a little girl with curly hair said, "Your hair is like mine!" She looked so proud. I never wore that hat again. ~ At the end, the writer {accepts the curly hair|buys a new hat|cuts the hair|hates the girl}. ~ Baca kalimat terakhir. ~ Penulis tidak lagi menutupi rambutnya.
 [tense] Last year I {was|were|is|been} shy, but now I am confident. ~ "I" di masa lampau. ~ I was untuk lampau.
-[tense] I {learned|learn|learns|learning} to swim last month. ~ "Last month" masa lampau. ~ Kata kerja lampau: learned.
+Baca percakapan ini. // Rio: "I am too short for basketball." // Coach: "You are the fastest player here." // Rio: "Really?" // Coach: "Yes. Use what you have." ~ The coach's message is to {use your own strengths|stop playing|become taller|copy others}. ~ Baca ucapan terakhir pelatih. ~ "Use what you have" berarti pakai kelebihanmu.
 A person who is brave is not {scared|strong|kind|smart}. ~ Lawan dari berani. ~ Scared berarti takut.
 Someone says something bad about your body. ~ A healthy answer is "{I like myself the way I am.|You are ugly too.|I hate myself.|You are right.}" ~ Jawaban yang percaya diri. ~ Menerima diri sendiri itu sehat.
 Your friend wants to sing but feels nervous. ~ You say, "{You can do it!|Don't sing.|Your voice is bad.|Go home.}" ~ Memberi semangat. ~ "You can do it" berarti kamu pasti bisa.
@@ -205,43 +205,43 @@ I used to hate my curly hair. || Now I {love|loves|loved now|loving} it. || It m
 Bima joined the art club last year. || He {drew|draw|drawed|draws} many pictures. || His pictures won a prize. ~ Bentuk lampau dari "draw". ~ Draw - drew - drawn.
 Nobody is perfect. || We all {make|makes|making|is make} mistakes. || Mistakes help us learn. ~ "We all" jamak. ~ Subjek jamak: make.
 {There is no need|There are no need|There no need|Is no need} to be the same as everyone. ~ "Need" tunggal. ~ There is no need berarti tidak perlu.
-Being different is {fine|fines|finely|fining}. ~ Kata sifat setelah "is". ~ Setelah "is" dipakai kata sifat, bukan kata keterangan.
+Baca percakapan ini. // Rio: "I am too short for basketball." // Coach: "You are the fastest player here." // Rio: "Really?" // Coach: "Yes. Use what you have." ~ Rio thinks he is too {short|slow|old|tall}. ~ Baca ucapan pertama Rio. ~ Rio merasa terlalu pendek.
 @ Urutkan cerita tentang menjadi percaya diri. ~ Nina was shy to speak in class. >> She practiced in front of the mirror. >> Her friends cheered for her. >> She gave a speech in front of the school. >> Now she loves public speaking. ~ Awalnya Nina malu. ~ Shy, practiced, cheered, speech, now loves.
 @ Susun kata-kata ini menjadi kalimat: "Aku bangga pada diriku sendiri." ~ I >> am >> proud >> of >> myself ~ Pakai "am" untuk "I". ~ I am proud of myself.
 # ch-bahasa-inggris-9-1
 [sv_agreement] The Komodo dragon {lives|live|living|are live} in East Nusa Tenggara. ~ "The Komodo dragon" tunggal. ~ Subjek tunggal memakai kata kerja + s.
-[sv_agreement] Orangutans {eat|eats|eating|is eat} fruits and leaves. ~ "Orangutans" jamak. ~ Subjek jamak: eat.
+Baca teks ini. // Orangutans live in the forests of Sumatra and Borneo. They eat fruit and sleep in nests high in the trees. A mother takes care of her baby for about seven years. Forest fires destroy their homes. ~ The danger for orangutans in the text is {forest fires|cold weather|too much fruit|other birds}. ~ Baca kalimat terakhir. ~ Kebakaran hutan merusak rumah mereka.
 A report text describes {things in general|one's own holiday|a love story|a personal letter}. ~ Contohnya "Orangutans are great apes". ~ Report text menjelaskan sesuatu secara umum.
-Komodo dragons are {carnivores|herbivores|insects|plants} because they eat meat. ~ Pemakan daging. ~ Carnivore berarti pemakan daging.
+Baca teks ini. // The maleo is a bird from Sulawesi. It buries its eggs in warm sand. Each egg is about five times bigger than a chicken egg. The chicks can fly soon after they come out of the sand. ~ The maleo buries its eggs in {warm sand|a tree|cold water|a nest of leaves}. ~ Baca kalimat kedua. ~ Telurnya dikubur di pasir hangat.
 The Javan rhino has {one horn|two horns|three horns|no horn}. ~ Namanya badak bercula satu. ~ Badak jawa bercula satu.
-The bird of paradise lives in {Papua|Aceh|Jakarta|Madura}. ~ Cenderawasih. ~ Bird of paradise adalah burung khas Papua.
+Baca teks ini. // The maleo is a bird from Sulawesi. It buries its eggs in warm sand. Each egg is about five times bigger than a chicken egg. The chicks can fly soon after they come out of the sand. ~ A maleo egg is {bigger|smaller|lighter|colder} than a chicken egg. ~ Baca kalimat ketiga. ~ Telur maleo sekitar lima kali lebih besar.
 The skin of an elephant is very {thick|thickness|thickly|thicken}. ~ Kata sifat setelah "is". ~ Setelah "to be" dipakai kata sifat: thick.
-An animal that is almost extinct is {endangered|dangerous|domestic|common}. ~ Terancam punah. ~ Endangered berarti terancam punah.
+Baca teks ini. // The maleo is a bird from Sulawesi. It buries its eggs in warm sand. Each egg is about five times bigger than a chicken egg. The chicks can fly soon after they come out of the sand. ~ Maleo chicks can {fly|swim|sing|dig a river} soon after they come out. ~ Baca kalimat terakhir. ~ Anak maleo bisa terbang segera setelah keluar dari pasir.
 Komodo dragons can grow up {to|in|at|of} three meters long. ~ Pasangan kata "grow up ...". ~ Grow up to berarti tumbuh sampai.
-The Komodo dragon is the {largest|larger|large|most large} lizard in the world. ~ Paling besar di dunia. ~ Superlatif: the largest.
+Baca teks ini. // Orangutans live in the forests of Sumatra and Borneo. They eat fruit and sleep in nests high in the trees. A mother takes care of her baby for about seven years. Forest fires destroy their homes. ~ Orangutans sleep {in nests in the trees|on the ground|in caves|in rivers}. ~ Baca kalimat kedua. ~ Mereka tidur di sarang di atas pohon.
 Anoas are {smaller|small|smallest|more small} than buffaloes. ~ Membandingkan dua hewan. ~ Smaller than untuk perbandingan.
 [sv_agreement] A tarsier {has|have|having|are have} big eyes. ~ "A tarsier" tunggal. ~ Subjek tunggal: has.
 Orangutans live in the forests of Sumatra and Kalimantan. || They {spend|spends|spending|is spend} most of their time in trees. || They build new nests every night. ~ "They" jamak. ~ They spend, tanpa s.
 The Sumatran tiger is orange with black stripes. || It {hunts|hunt|hunting|are hunt} deer and wild pigs. || It lives alone. ~ "It" tunggal. ~ It hunts, dengan s.
 Sea turtles lay eggs on the beach. || The eggs {hatch|hatches|hatching|is hatch} after about two months. || The babies run to the sea. ~ "The eggs" jamak. ~ Subjek jamak: hatch.
-The part of a report text that tells the general information is {general classification|re-orientation|resolution|moral}. ~ Bagian pembuka report text. ~ Report text: general classification, lalu description.
+Baca teks ini. // Orangutans live in the forests of Sumatra and Borneo. They eat fruit and sleep in nests high in the trees. A mother takes care of her baby for about seven years. Forest fires destroy their homes. ~ A mother orangutan cares for her baby for about {seven years|seven days|one year|two months}. ~ Baca kalimat ketiga. ~ Teks itu menulis "about seven years".
 We must protect animals {because|so|but|although} many of them are endangered. ~ Menunjukkan alasan. ~ Because berarti karena.
 Baca teks ini. // The Javan eagle lives in the forests of Java. It hunts small animals such as squirrels and lizards. ~ The second sentence tells about its {food|colour|size|nest}. ~ Makanannya apa? ~ "Hunts small animals" menjelaskan makanannya.
 @ Urutkan bagian report text tentang komodo. ~ The Komodo dragon is a giant lizard. >> Its body can reach three meters long. >> It eats deer and wild pigs. >> It lives on Komodo Island and Rinca Island. ~ Pengenalan umum ada di awal. ~ General classification, ciri fisik, makanan, lalu tempat hidup.
 @ Susun kata-kata ini menjadi kalimat: "Gajah lebih besar daripada harimau." ~ Elephants >> are >> bigger >> than >> tigers ~ Perbandingan: bigger than. ~ Subjek + are + bigger than + pembanding.
 # ch-bahasa-inggris-9-2
 [tense] Last holiday, we {went|go|goed|gone} to Bromo. ~ Bentuk lampau dari "go". ~ Go - went - gone.
-[tense] We {took|take|taked|taken} many photos at the beach yesterday. ~ Bentuk lampau dari "take". ~ Take - took - taken.
+Baca pesan ini. // Hi Tika, // We arrived in Bali this morning. It rained, so we visited a museum first. Tomorrow we will see the sunset at Jimbaran. I bought you a small bag. // Love, Mira ~ They visited a museum because {it rained|it was sunny|Tika asked them|the beach was closed}. ~ Cari kata "so". ~ Hari itu hujan, jadi mereka ke museum.
 [tense] The view {was|were|is|been} amazing that day. ~ "The view" tunggal, masa lampau. ~ The view was.
-[tense] We {stayed|stay|stays|staying} in a small hotel for two nights last month. ~ Masa lampau. ~ Kata kerja lampau: stayed.
+Baca pesan ini. // Hi Tika, // We arrived in Bali this morning. It rained, so we visited a museum first. Tomorrow we will see the sunset at Jimbaran. I bought you a small bag. // Love, Mira ~ Mira will see the sunset {tomorrow|this morning|last night|next month}. ~ Baca kalimat ketiga. ~ Mira menulis "Tomorrow we will see the sunset".
 A recount text tells about {past experiences|future plans|how to cook|general facts}. ~ Contohnya cerita liburan. ~ Recount text menceritakan pengalaman masa lalu.
-The first part of a recount text is {orientation|re-orientation|events|conclusion of a report}. ~ Siapa, di mana, kapan. ~ Orientation memperkenalkan tokoh, tempat, dan waktu.
+Baca teks ini. // Last holiday, we went to Lake Toba by bus. The trip took five hours. My father forgot the camera, so we drew pictures of the lake. Now those drawings hang on our wall. ~ The family went to Lake Toba by {bus|train|plane|car}. ~ Baca kalimat pertama. ~ Mereka naik bus.
 We went to Bali {by|with|on|in} plane. ~ Preposisi untuk alat transportasi. ~ By + kendaraan: by plane.
-We arrived {at|to|in to|on at} the station at five. ~ Tempat yang spesifik. ~ Arrive at untuk tempat tertentu, arrive in untuk kota.
+Baca teks ini. // Last holiday, we went to Lake Toba by bus. The trip took five hours. My father forgot the camera, so we drew pictures of the lake. Now those drawings hang on our wall. ~ They drew pictures because Father {forgot the camera|was a painter|lost the bus|sold the camera}. ~ Cari kata "so". ~ Kameranya tertinggal, jadi mereka menggambar.
 We arrived {in|at of|to|on} Yogyakarta in the evening. ~ Yogyakarta adalah kota. ~ Arrive in dipakai untuk kota.
-[tense] Did you {enjoy|enjoyed|enjoys|enjoying} the trip? ~ Setelah "did". ~ Did + kata kerja dasar.
+Baca pesan ini. // Hi Tika, // We arrived in Bali this morning. It rained, so we visited a museum first. Tomorrow we will see the sunset at Jimbaran. I bought you a small bag. // Love, Mira ~ Mira bought Tika a {bag|hat|shirt|book}. ~ Baca kalimat terakhir. ~ Mira membeli tas kecil.
 A person who travels for fun is a {tourist|driver|farmer|teacher}. ~ Wisatawan. ~ Tourist berarti wisatawan.
-You need a {ticket|recipe|ladder|broom} to get on the train. ~ Ditunjukkan di stasiun. ~ Ticket berarti tiket.
+Baca teks ini. // Last holiday, we went to Lake Toba by bus. The trip took five hours. My father forgot the camera, so we drew pictures of the lake. Now those drawings hang on our wall. ~ The drawings are now {on the wall|in the bus|in the lake|at school}. ~ Baca kalimat terakhir. ~ Gambar itu digantung di dinding.
 {Last weekend|Tomorrow|Next week|Every morning}, I visited my grandparents. ~ Kata kerja "visited" menunjukkan masa lampau. ~ Last weekend sesuai dengan past tense.
 Last Friday, my family and I went to Lombok. || We {swam|swim|swimmed|swum} at Gili Trawangan. || The water was very clear. ~ Bentuk lampau dari "swim". ~ Swim - swam - swum.
 On the first day, we climbed the hill. || It {was|is|were|be} very steep. || At last, we saw the sunrise. ~ Masa lampau dan tunggal. ~ It was.
@@ -252,17 +252,17 @@ You want to buy a train ticket. ~ You say, "{Two tickets to Solo, please.|Where 
 @ Susun kata-kata ini menjadi kalimat: "Kami tiba di bandara pukul enam." ~ We >> arrived >> at >> the airport >> at six ~ Arrive at untuk bandara. ~ We arrived at the airport at six.
 # ch-bahasa-inggris-9-3
 [tense] Once upon a time, there {lived|live|lives|living} a kind prince. ~ Dongeng memakai masa lampau. ~ Narrative memakai past tense: lived.
-[tense] The dragon {flew|fly|flied|flown} over the castle. ~ Bentuk lampau dari "fly". ~ Fly - flew - flown.
+Baca cerita ini. // Mila found a door in the old tree. Behind it, the sky was green and the rivers ran uphill. A fox with glasses said, "You are late. The queen lost her voice, and only you can sing." ~ The fox wears {glasses|a hat|shoes|a crown}. ~ Baca kalimat ketiga. ~ Rubah itu memakai kacamata.
 [tense] The witch {gave|give|gived|given} her a magic apple. ~ Bentuk lampau dari "give". ~ Give - gave.
-[tense] The girl {found|find|finded|founded} a secret door. ~ Bentuk lampau dari "find". ~ Find - found.
+Baca cerita ini. // Mila found a door in the old tree. Behind it, the sky was green and the rivers ran uphill. A fox with glasses said, "You are late. The queen lost her voice, and only you can sing." ~ The queen's problem is that she {lost her voice|lost her crown|cannot see|is late}. ~ Baca ucapan rubah. ~ Ratu kehilangan suaranya.
 A narrative text aims to {entertain the reader|give instructions|report news|sell a product}. ~ Dongeng untuk menghibur. ~ Narrative bertujuan menghibur.
-The part of a story where the problem starts is the {complication|orientation|resolution|coda}. ~ Masalah muncul. ~ Complication memunculkan masalah.
+Baca cerita ini. // A young dragon could not breathe fire. The other dragons laughed. One winter, a village boy got lost in the snow. The small dragon carried him home on its warm back. After that, nobody laughed. ~ The young dragon could not {breathe fire|walk|sleep|speak}. ~ Baca kalimat pertama. ~ Naga itu tidak bisa menyemburkan api.
 The part of a story where the problem is solved is the {resolution|complication|orientation|title}. ~ Masalah selesai. ~ Resolution menyelesaikan masalah.
-"{Once upon a time|First of all, boil water|In conclusion|According to the data}" is often used to start a fairy tale. ~ Pada zaman dahulu. ~ Once upon a time berarti pada suatu ketika.
+Baca cerita ini. // A young dragon could not breathe fire. The other dragons laughed. One winter, a village boy got lost in the snow. The small dragon carried him home on its warm back. After that, nobody laughed. ~ The boy got lost in the {snow|sea|desert|castle}. ~ Baca kalimat ketiga. ~ Anak itu tersesat di salju.
 A person who does magic in stories is a {wizard|farmer|teacher|doctor}. ~ Penyihir. ~ Wizard berarti penyihir.
-A strong building where a king lives is a {castle|cave|hut|market}. ~ Istana. ~ Castle berarti istana atau kastel.
+Baca cerita ini. // A young dragon could not breathe fire. The other dragons laughed. One winter, a village boy got lost in the snow. The small dragon carried him home on its warm back. After that, nobody laughed. ~ The lesson of the story is that {everyone has something to offer|fire is important|children must stay home|dragons are bad}. ~ Apa yang berhasil dilakukan naga kecil itu? ~ Walaupun tidak punya api, ia bisa menolong.
 The moral of a story is its {lesson|setting|title|length}. ~ Pelajaran yang diambil. ~ Moral adalah pesan cerita.
-While she {was walking|walks|walk|is walking} in the forest, she met a talking bird. ~ Kegiatan yang sedang berlangsung di masa lampau. ~ While + past continuous.
+Baca cerita ini. // Mila found a door in the old tree. Behind it, the sky was green and the rivers ran uphill. A fox with glasses said, "You are late. The queen lost her voice, and only you can sing." ~ The river in the story is strange because it {runs uphill|is very small|has fish|is cold}. ~ Biasanya sungai mengalir ke mana? ~ Sungai itu mengalir ke atas bukit.
 The boy was {brave|bravely|bravery|braver of}, so he entered the dark cave. ~ Kata sifat setelah "was". ~ Setelah to be dipakai kata sifat: brave.
 Long ago, a little girl lived near a magic forest. || One day, she {met|meet|meeted|meets} a giant. || The giant was very lonely. ~ Bentuk lampau dari "meet". ~ Meet - met.
 The knight heard a scream. || He {ran|run|runned|runs} into the tower. || He saved the princess and the old king. ~ Bentuk lampau dari "run". ~ Run - ran.
@@ -273,17 +273,17 @@ Baca kutipan cerita ini. // An old man came to the castle. He wore torn clothes,
 @ Susun kata-kata ini menjadi kalimat: "Sang putri membuka pintu rahasia itu." ~ The princess >> opened >> the secret >> door ~ Kata sifat ditulis sebelum benda. ~ Subjek + kata kerja lampau + adjektiva + benda.
 # ch-bahasa-inggris-9-4
 A procedure text tells us {how to make or do something|a love story|a past holiday|general facts}. ~ Contohnya cara membuat pot dari botol. ~ Procedure text menjelaskan cara melakukan sesuatu.
-Upcycling means {turning old things into something more useful|throwing old things away|buying new things|burning plastic}. ~ Barang bekas menjadi lebih bernilai. ~ Upcycling menaikkan nilai barang bekas.
+Baca petunjuk ini. // Make a Pencil Holder // 1. Clean an empty can. // 2. Cut some old cloth. // 3. Glue the cloth around the can. // 4. Wait for two hours before you use it. ~ The pencil holder is made from {an empty can|a new cup|a glass bottle|a shoe box}. ~ Baca langkah nomor 1. ~ Bahannya kaleng kosong.
 {Cut|Cuts|Cutting|Cutted} the bottle into two parts. ~ Kalimat perintah. ~ Imperative memakai kata kerja dasar.
-{Don't|Doesn't|Not|No} touch the glue with your bare hands. ~ Larangan. ~ Don't + kata kerja dasar.
+Baca petunjuk ini. // Make a Pencil Holder // 1. Clean an empty can. // 2. Cut some old cloth. // 3. Glue the cloth around the can. // 4. Wait for two hours before you use it. ~ The cloth goes {around|inside|under|far from} the can. ~ Baca langkah nomor 3. ~ Kain ditempel mengelilingi (around) kaleng.
 Use {scissors|spoons|pillows|buckets} to cut the paper. ~ Alat untuk memotong. ~ Scissors berarti gunting.
-You need {some|a|an|any of} paint and a brush. ~ Cat tidak bisa dihitung satu per satu. ~ Some paint untuk benda yang tidak bisa dihitung.
+Baca petunjuk ini. // Make a Pencil Holder // 1. Clean an empty can. // 2. Cut some old cloth. // 3. Glue the cloth around the can. // 4. Wait for two hours before you use it. ~ You must wait for {two hours|two days|one minute|a week} before you use it. ~ Baca langkah nomor 4. ~ Petunjuk itu menulis "two hours".
 Wait {until|by|since|during} the paint is dry. ~ Sampai kering. ~ Until berarti sampai.
-Fold the paper {carefully|careful|care|carefulness}. ~ Menerangkan kata kerja "fold". ~ Adverb memakai -ly: carefully.
+Baca teks ini. // Mr. Joko makes bags from old banners. He collects them after elections. One banner becomes four bags. He sells each bag for Rp25,000 and hires five neighbors to sew. ~ Mr. Joko's bags are made from old {banners|jeans|newspapers|tires}. ~ Baca kalimat pertama. ~ Tasnya dibuat dari spanduk bekas.
 The part that lists things we need is {materials|goal|re-orientation|moral}. ~ Bahan-bahan. ~ Materials memuat bahan.
-"After that" is used to show {sequence|cause|place|person}. ~ Urutan langkah. ~ After that menunjukkan langkah berikutnya.
+Baca teks ini. // Mr. Joko makes bags from old banners. He collects them after elections. One banner becomes four bags. He sells each bag for Rp25,000 and hires five neighbors to sew. ~ One banner becomes {four|five|two|twenty-five} bags. ~ Baca kalimat ketiga. ~ Satu spanduk menjadi empat tas.
 Glue the buttons {on|in|under of|into the under} the bottle to make eyes. ~ Menempel di permukaan. ~ On dipakai untuk permukaan.
-Old jeans can be {turned|turn|turning|turns} into a bag. ~ Kalimat pasif: can be + V3. ~ Can be + past participle: turned.
+Baca teks ini. // Mr. Joko makes bags from old banners. He collects them after elections. One banner becomes four bags. He sells each bag for Rp25,000 and hires five neighbors to sew. ~ The neighbors help Mr. Joko by {sewing|driving|voting|cooking}. ~ Baca kalimat terakhir. ~ Lima tetangga dipekerjakan untuk menjahit.
 Used cans can be {reused|reuse|reusing|reuses} as flower pots. ~ Kalimat pasif. ~ Can be + V3: reused.
 We made a lamp from old spoons. || The spoons {were glued|was glued|were glue|glued were} to the bottle. || It looks beautiful. ~ "The spoons" jamak dan pasif. ~ Were + V3: were glued.
 First, wash the jar. || Next, {paint it|paint them|paints it|painting it} blue. || Finally, put the flowers in. ~ "The jar" satu benda. ~ "It" menggantikan benda tunggal.
