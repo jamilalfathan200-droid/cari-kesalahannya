@@ -27,7 +27,11 @@ export async function compressImage(file: Blob): Promise<Blob> {
   if (!ctx) throw new Error('Canvas is not available')
   ctx.drawImage(bitmap, 0, 0, width, height)
   bitmap.close()
-  return new Promise((resolve, reject) =>
+  return canvasToJpeg(canvas)
+}
+
+export const canvasToJpeg = (canvas: HTMLCanvasElement) =>
+  new Promise<Blob>((resolve, reject) =>
     canvas.toBlob(
       (blob) =>
         blob ? resolve(blob) : reject(new Error('JPEG encode failed')),
@@ -35,4 +39,3 @@ export async function compressImage(file: Blob): Promise<Blob> {
       JPEG_QUALITY,
     ),
   )
-}

@@ -69,13 +69,15 @@ test('Rangkum halaman dan Tanya tutor: server menolak siswa, admin dapat hasil, 
   // Book page: the summary, and only the usable quiz question.
   const photo = `${OUT}/study-ai-photo.jpg`
   await page.screenshot({ path: photo, type: 'jpeg' })
-  const send = async () => {
+  const send = async (file: string) => {
     await page.goto(BASE + '/halaman')
     await page.getByText('Biologi', { exact: true }).click()
-    await page.locator('input[type=file]:not([capture])').setInputFiles(photo)
-    await page.getByRole('button', { name: 'Kirim foto' }).click()
+    await page.locator('input[type=file][accept*=pdf]').setInputFiles(file)
+    await page
+      .getByRole('button', { name: /^Kirim (foto|halaman ini)$/ })
+      .click()
   }
-  await send()
+  await send('tests/fixtures/buku-uji.pdf')
   await page.getByText('INTI-1:').waitFor({ timeout: 30000 })
   await page.getByText('KUIS-1:').waitFor()
   await expect(page.getByText('KUIS-RUSAK')).toHaveCount(0)
@@ -84,7 +86,7 @@ test('Rangkum halaman dan Tanya tutor: server menolak siswa, admin dapat hasil, 
   await page.getByRole('button', { name: 'Kirim laporan' }).click()
   await page.getByText('Terima kasih, laporanmu tercatat.').waitFor()
   await fake('/mode', { mode: 'cat' })
-  await send()
+  await send(photo)
   await page
     .getByText('Foto ini tidak terbaca sebagai halaman materi')
     .waitFor()

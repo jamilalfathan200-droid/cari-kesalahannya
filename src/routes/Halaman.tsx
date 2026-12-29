@@ -72,8 +72,8 @@ function PageReader() {
   return (
     <DetailLayout title={title} back="/foto">
       <p>
-        Foto satu halaman materi. Kamu dapat inti materinya dan kuis singkat
-        dari halaman itu.
+        Foto satu halaman materi, atau unggah gambar dan PDF. Kamu dapat inti
+        materinya dan kuis singkat dari halaman itu.
       </p>
       <div className="mt-6 flex flex-col gap-6">
         <ChoiceGroup
@@ -95,6 +95,7 @@ function PageReader() {
           alt="Foto halaman bukumu"
           sending={sending}
           sendingLabel="Membaca halaman"
+          files
           error={error}
           onPick={() => setError('')}
           onSend={(photo) => void send(photo)}
@@ -117,7 +118,8 @@ function PageReader() {
           </ul>
         </section>
         <p className="text-muted-foreground text-sm">
-          Foto dan hasilnya tidak disimpan. Jangan foto wajah atau data pribadi.
+          Foto dan hasilnya tidak disimpan. Dari file PDF, hanya halaman yang
+          kamu pilih yang dikirim. Jangan kirim wajah atau data pribadi.
           {!live && ' Prototipe: hasil berikutnya hanya contoh.'}
         </p>
       </div>

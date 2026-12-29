@@ -882,6 +882,14 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Done when: a student account sees both buttons and gets replies.
 - How to check (for the user): buka Foto PR dengan akun siswa; tombol "Rangkum halaman buku" terlihat.
 
+### T-69 Unggah file di Rangkum halaman buku
+- [x] status
+- Phase: 4 Integration · Depends on: T-66 · Feature: F-11
+- Goal: use a book page that is already on the phone, as an image or a PDF.
+- Do: "Unggah file" in `PhotoField` (only `/halaman`); `src/lib/pdf.ts`; page picker for PDFs.
+- Done when: a PDF opens, the page can be changed, and only that page is sent; other files get a clear refusal.
+- How to check (for the user): akun admin, Foto PR, "Rangkum halaman buku", "Unggah file (PDF atau gambar)".
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

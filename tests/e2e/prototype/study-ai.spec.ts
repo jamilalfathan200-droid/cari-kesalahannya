@@ -59,10 +59,54 @@ test('Rangkum halaman buku dan Tanya tutor: tertutup untuk siswa, terbuka untuk 
   await page.goto(BASE + '/foto')
   await page.getByRole('link', { name: /^Rangkum halaman buku/ }).click()
   await page.getByRole('heading', { name: 'Rangkum halaman buku' }).waitFor()
+  // A file: a broken one is refused, a PDF opens on page 1 and turns.
+  const upload = page.locator('input[type=file][accept*=pdf]')
+  await upload.setInputFiles(FIXTURES + 'bukan-foto.txt')
+  await page.getByText('File ini tidak bisa dibuka.').waitFor()
+  await audit(page, '/halaman kosong')
+  await shot('unggah')
+  await upload.setInputFiles(FIXTURES + 'buku-uji.pdf')
+  const preview = page.getByRole('img', { name: 'Foto halaman bukumu' })
+  /** Share of dark pixels per half of the preview: an empty page has none. */
+  const ink = () =>
+    preview.evaluate(async (el) => {
+      const img = el as HTMLImageElement
+      await img.decode()
+      const c = document.createElement('canvas')
+      c.width = img.naturalWidth
+      c.height = img.naturalHeight
+      const ctx = c.getContext('2d')!
+      ctx.drawImage(img, 0, 0)
+      const { data } = ctx.getImageData(0, 0, c.width, c.height)
+      const half = [0, 0]
+      for (let i = 0; i < data.length; i += 4)
+        if (data[i] < 100) half[i < data.length / 2 ? 0 : 1]++
+      return { height: c.height, top: half[0] > 5000, bottom: half[1] > 5000 }
+    })
+  await page.getByText('Halaman 1 yang akan dikirim.').waitFor()
+  expect(await ink()).toEqual({ height: 1600, top: true, bottom: false })
+  await page.getByRole('button', { name: 'Halaman berikutnya' }).click()
+  await page.getByText('Halaman 2 yang akan dikirim.').waitFor()
+  await expect(page.getByLabel('Halaman yang dirangkum')).toHaveValue('2')
+  expect(await ink()).toEqual({ height: 1600, top: false, bottom: true })
+  // Page 3 is a JPEG 2000 scan; 99 goes to the last page.
+  await page.getByLabel('Halaman yang dirangkum').fill('99')
+  await page.getByLabel('Halaman yang dirangkum').press('Enter')
+  await page.getByText('Halaman 3 yang akan dikirim.').waitFor()
+  expect(await ink()).toEqual({ height: 1600, top: true, bottom: false })
+  await expect(
+    page.getByRole('button', { name: 'Halaman berikutnya' }),
+  ).toBeDisabled()
+  await audit(page, '/halaman pdf')
+  await shot('pdf')
+  await page.getByRole('button', { name: 'Kirim halaman ini' }).waitFor()
+  await page.getByRole('button', { name: 'Ganti foto atau file' }).click()
   await page
     .locator('input[type=file]:not([capture])')
+    .first()
     .setInputFiles(FIXTURES + 'foto-uji.jpg')
-  await page.getByRole('img', { name: 'Foto halaman bukumu' }).waitFor()
+  await page.getByRole('button', { name: 'Ganti foto atau file' }).waitFor()
+  await expect(page.getByLabel('Halaman yang dirangkum')).toHaveCount(0)
   await page.getByRole('button', { name: 'Kirim foto' }).click()
   await page.getByText('Pilih mapelnya dulu.').waitFor()
   await page.getByText('Biologi', { exact: true }).click()

@@ -444,6 +444,7 @@ cari-kesalahannya/
 
 ### Book page and tutor (T-66, T-67)
 
+- PDF upload (T-69): `src/lib/pdf.ts` opens the file in the browser with `pdfjs-dist` (legacy build for older phones; about 2 MB, loaded only when a PDF is chosen) and draws the picked page as a JPEG of at most 1600 px, so `read-page` is unchanged and the PDF never leaves the phone. Decoders for scanned pages and missing fonts are served as hashed assets; Asian character maps are left out.
 - Gate: `STUDY_AI_OPEN` in `src/lib/features.ts`, read by the pages (`useStudyAi`) and by the Edge Functions (`requireStudyAi`), so one line opens both. Before opening: Cloudflare's answer on users under 18 (T-34), the new uses described on `/privasi`, and notice to parents.
 - The quiz is made for one photo and lives in the page only, so its answers do reach the browser; it is a self-test, not homework.
 - The answer check catches the answer as the model wrote it, not the same answer in other words; the prompt forbids that. When the model leaves `answer` empty for an exercise, nothing is checked.

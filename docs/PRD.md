@@ -233,8 +233,9 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Kartu yang "Belum hafal" muncul lagi di akhir. Hasil kartu tidak disimpan.
 
 **F-11 Rangkum halaman buku**
-- Akun admin memotret satu halaman materi dan mendapat inti materi, rumus kalau ada, dan kuis. Hasilnya ditandai "Dibuat oleh AI" dan ada tombol lapor.
+- Akun admin memotret satu halaman materi, memilih gambar dari galeri, atau mengunggah file (gambar atau PDF), lalu mendapat inti materi, rumus kalau ada, dan kuis. Hasilnya ditandai "Dibuat oleh AI" dan ada tombol lapor.
 - Foto yang bukan halaman materi, atau hanya berisi soal PR, ditolak dengan arahan ke Foto PR.
+- Dari PDF, siswa memilih satu halaman. PDF dibuka di HP; hanya gambar halaman itu yang dikirim. File lain (misalnya Word) dan PDF berkata sandi ditolak dengan penjelasan.
 - Kuis memberi dua kesempatan, baru menampilkan jawaban dan alasannya.
 - Foto dan hasilnya tidak disimpan.
 
@@ -253,7 +254,7 @@ Untuk F-11 dan F-22: akun siswa tidak melihat tombolnya, dan server menolak perm
 | Data awal | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), email orang tua, centang izin |
 | Beranda | Sapaan, target hari ini dan Ulangan Pintar, kotak mapel berwarna, tombol "Foto PR-ku" dan "Simulasi Ujian", kartu "Kesalahan yang sering kamu lewatkan" |
 | Rangkuman | Tab "Rangkuman" dan "Kartu hafalan" untuk satu bab, tombol ke latihan bab itu |
-| Rangkum halaman buku | Pilih mapel, foto satu halaman, lalu inti materi, rumus, dan kuis |
+| Rangkum halaman buku | Pilih mapel, foto satu halaman atau unggah gambar/PDF dan pilih halamannya, lalu inti materi, rumus, dan kuis |
 | Tanya tutor | Percakapan tentang satu bab, contoh pertanyaan, kolom tulis, tombol lapor |
 | Ulangan Pintar | Soal yang jatuh tempo hari ini, tampil seperti Latihan |
 | Simulasi Ujian | Pilihan mapel, bab, jumlah soal; lalu soal dengan sisa waktu; lalu hasil dan pembahasan |
