@@ -76,6 +76,7 @@ select pg_temp.expect((select count(*) from public.ai_reports) = 0, 'student can
 select pg_temp.expect((select count(*) from public.chapter_stats) = 1, 'student reads chapter_stats');
 select pg_temp.denied($$update public.profiles set role = 'admin' where id = '00000000-0000-0000-0000-0000000000a1'$$, 'student cannot make themselves admin');
 select pg_temp.denied($$update public.profiles set parent_token = gen_random_uuid() where id = '00000000-0000-0000-0000-0000000000a1'$$, 'student cannot change the parent token');
+select pg_temp.denied($$update public.profiles set study_ai_notice_at = now() where id = '00000000-0000-0000-0000-0000000000a1'$$, 'student cannot open the study tools without the notice to parents');
 update public.profiles set nickname = 'Ayu S' where id = '00000000-0000-0000-0000-0000000000a1';
 select pg_temp.expect((select nickname from public.profiles) = 'Ayu S', 'student edits own nickname');
 update public.profiles set nickname = 'Diretas' where id = '00000000-0000-0000-0000-0000000000b2';
@@ -112,6 +113,8 @@ reset role;
 insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000c3', 'c@example.com');
 set local role authenticated;
 select pg_temp.as_user('00000000-0000-0000-0000-0000000000c3');
+select pg_temp.denied($$insert into public.profiles (id, nickname, level, grade, parent_email, consent_at, study_ai_notice_at)
+  values ('00000000-0000-0000-0000-0000000000c3', 'Citra', 'SMA', 10, 'ortu-c@example.com', now(), now())$$, 'nobody signs up with the notice already sent');
 insert into public.profiles (id, nickname, level, grade, parent_email, consent_at)
 values ('00000000-0000-0000-0000-0000000000c3', 'Citra', 'SMA', 10, 'ortu-c@example.com', now());
 select pg_temp.expect((select role from public.profiles) = 'student', 'new user creates own student profile');

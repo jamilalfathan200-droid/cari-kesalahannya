@@ -1,4 +1,36 @@
 # ch-bahasa-inggris-10-1
+* Bahasa membuka cara pandang
++ Setiap bahasa punya kata yang tidak dimiliki bahasa lain. "Mager" sulit diterjemahkan satu kata. Belajar bahasa berarti belajar cara orang lain melihat dunia. Bahasa isyarat (sign language) juga bahasa utuh, BISINDO contohnya di Indonesia.
++ Contoh: "Every language keeps the memory of its speakers." Artinya, setiap bahasa menyimpan ingatan para penuturnya.
+~ mother tongue :: bahasa ibu
+~ bilingual dan multilingual :: menguasai dua bahasa, dan banyak bahasa
+~ native speaker :: penutur asli
+~ sign language :: bahasa isyarat
+~ endangered language :: bahasa yang terancam punah
+* Subjek dan kata kerja
++ Kata kerja mengikuti subjek utama, bukan kata terdekat. "The use of regional languages is important." Subjeknya use, jadi is. Each, every, everyone tunggal. "A number of students are", tetapi "the number of students is".
+~ subject-verb agreement :: kesesuaian subjek dan kata kerja
+~ The use of languages + is/are? :: is, karena subjeknya use
+~ a number of dan the number of :: sejumlah (jamak), dan jumlah dari (tunggal)
+* Gerund
++ Verb-ing yang jadi kata benda disebut gerund. Bisa jadi subjek ("Speaking two languages helps the brain"), objek ("I enjoy learning Korean"), atau setelah kata depan ("interested in learning"). Enjoy, avoid, finish diikuti gerund. Want, hope, decide diikuti to.
+~ gerund :: kata kerja + -ing yang berfungsi sebagai kata benda
+~ enjoy, avoid, finish + :: verb-ing
+~ want, hope, decide + :: to + kata kerja
+~ interested in + :: verb-ing atau kata benda
+* Menghubungkan ide
++ Although + kalimat, despite + kata benda: "Although English is hard, I like it." "Despite the difficulty, I like it." Jangan memakai although dan but bersamaan. While bisa berarti sedangkan.
+~ although dan despite :: walaupun, diikuti kalimat, dan diikuti kata benda
+~ Although ... but ... :: salah, pilih salah satu
+~ while (perbandingan) :: sedangkan
+* Membaca dan menulis
++ Saat membaca, cari main idea di awal paragraf dan tebak kata sulit dari konteks. Saat menulis, satu paragraf satu gagasan: topic sentence, supporting details, concluding sentence.
+~ main idea :: gagasan utama
+~ topic sentence, supporting details :: kalimat utama, dan rincian pendukung
+~ context clues :: petunjuk dari kalimat sekitar untuk menebak arti kata
+& Perbaiki: "Learning languages are fun." :: Learning languages is fun.
+& Perbaiki: "Although it is difficult, but I try." :: Although it is difficult, I try.
+& Lengkapi: She decided ... (learn) sign language. :: to learn
 - Kata kerja harus cocok dengan subjeknya: Language helps, languages help.
 - "Each" dan "every" diikuti kata benda tunggal: Each language has its own beauty.
 - "Although" menghubungkan dua hal yang berlawanan.
@@ -10,6 +42,36 @@
 > "Although English is difficult, I like it."
 ! "Many people" jamak, jadi "Many people speak", bukan "speaks".
 # ch-bahasa-inggris-10-2
+* Menggambarkan karya seni
++ Descriptive text membuat pembaca melihat karya lewat kata. Identification menyebut nama, pembuat, dan tempatnya. Description merinci ukuran, warna, bahan, dan suasana. "The Starry Night is an oil painting by Vincent van Gogh. It shows a swirling night sky."
+~ descriptive text :: teks yang menggambarkan satu objek tertentu
+~ identification dan description :: pengenalan objek, dan rincian cirinya
+~ It shows ... :: karya itu menampilkan ...
+~ in the foreground dan background :: di bagian depan, dan di latar belakang gambar
+* Kosakata seni
++ Painting (lukisan), sculpture (patung), carving (ukiran), pottery (tembikar), weaving (tenun), exhibition (pameran), masterpiece (karya agung), brushstroke (sapuan kuas). Batik: wax (malam), pattern (motif), dye (pewarna).
++ Contoh paragraf: "This mask comes from Cirebon. It is made of light wood and painted red. Its sharp eyes and thin mustache show a brave character. I like it because it looks alive." Perhatikan urutannya: asal, bahan, ciri, lalu pendapat.
+~ painting, sculpture, carving :: lukisan, patung, ukiran
+~ exhibition dan masterpiece :: pameran, dan karya agung
+~ pattern dan wax :: motif, dan malam (lilin batik)
+~ pottery dan weaving :: tembikar, dan tenun
+* Kalimat pasif
++ Kalau hasilnya lebih penting daripada pembuatnya, pakai pasif: be + V3. "The statue was carved in 1950." Present: is made. Past: was made. By disebut kalau pembuatnya penting.
+~ is painted dan was painted :: pasif masa kini, dan pasif masa lampau
+~ Kapan memakai by dalam pasif :: kalau pelakunya penting disebut
+~ make, paint, draw (V3) :: made, painted, drawn
+* Urutan kata sifat
++ Urutannya: opinion, size, age, shape, color, origin, material. "A beautiful small old brown Javanese wooden mask." Biasanya cukup dua atau tiga. Pakai kata yang kuat: vivid (cerah), delicate (halus), stunning (memukau).
+~ Urutan kata sifat :: opinion, size, age, shape, color, origin, material
+~ vivid, delicate, stunning :: cerah, halus, memukau
+* Memberi pendapat
++ "I find this painting calming because of its soft colors." Beri alasan dari yang terlihat. Kata: symbolize (melambangkan), express (mengungkapkan), represent (mewakili).
+~ symbolize dan express :: melambangkan, dan mengungkapkan
+~ I find it + kata sifat :: menurutku itu ..., misalnya I find it calming
+~ abstract dan realistic :: abstrak, dan realistis
+& Ubah jadi pasif: "Affandi painted this in 1950." :: This was painted by Affandi in 1950.
+& Urutkan: wooden / a / big / beautiful / chair :: a beautiful big wooden chair
+& Perbaiki: "The mask is maded in Cirebon." :: The mask is made in Cirebon.
 - Descriptive text menggambarkan karya, orang, atau tempat tertentu.
 - Kalimat pasif dipakai kalau yang penting benda atau hasilnya: The painting was made by Affandi.
 - Topic sentence memuat gagasan utama paragraf.
@@ -21,6 +83,36 @@
 > "This picture was painted by Raden Saleh."
 ! Kalimat pasif selalu memakai to be dan bentuk ketiga: was recognized, bukan was recognize.
 # ch-bahasa-inggris-10-3
+* News item
++ News item memberi tahu peristiwa yang dianggap penting. Bab ini membahas saat COVID-19 dinyatakan pandemi oleh WHO pada 11 Maret 2020. Endemic berarti ada terus di suatu daerah, epidemic menyebar cepat di satu wilayah, pandemic menyebar ke seluruh dunia.
+~ news item text :: teks berita tentang peristiwa penting
+~ endemic, epidemic, pandemic :: selalu ada di satu daerah, menyebar cepat di satu wilayah, dan mendunia
+~ WHO :: World Health Organization, badan kesehatan dunia
+* Susunannya
++ Headline singkat tanpa artikel. Newsworthy event merangkum inti. Background events menjelaskan latar. Sources berisi ucapan saksi atau ahli. Jawab 5W+1H di awal.
++ Contoh: "Jakarta. A free vaccine program was opened on Monday at the city hall. Hundreds of people came early. 'I feel safer now,' said one visitor." Ada peristiwa, latar, dan ucapan narasumber.
+~ newsworthy event :: inti peristiwa di awal berita
+~ background events dan sources :: latar belakang kejadian, dan komentar narasumber
+~ headline :: judul berita, singkat dan sering tanpa a, an, the
+* Kosakata kesehatan
++ Outbreak (wabah), spread (menyebar), infect (menulari), symptom (gejala), recover (sembuh), vaccine (vaksin), quarantine (karantina), lockdown (pembatasan), cure (obat atau menyembuhkan).
+~ outbreak dan spread :: wabah, dan menyebar
+~ symptom dan recover :: gejala, dan sembuh
+~ infect dan contagious :: menulari, dan menular
+~ quarantine dan vaccine :: karantina, dan vaksin
+* Keharusan di masa lalu
++ "Must" tidak punya bentuk lampau, jadi pakai had to: "We had to stay at home." Negatif: "We didn't have to go to school" (tidak perlu). Could untuk bisa di masa lalu, couldn't tidak bisa.
+~ had to :: harus (masa lalu)
+~ didn't have to :: tidak perlu (masa lalu)
+~ could dan couldn't :: bisa, dan tidak bisa di masa lalu
+* Mengutip orang
++ Reported speech memundurkan waktu: "I am worried" menjadi "She said she was worried." Kata now jadi then, today jadi that day. Kata kerja lain: stated, announced, explained.
+~ "I am tired," he said. (tidak langsung) :: He said that he was tired.
+~ announced dan stated :: mengumumkan, dan menyatakan
+~ now dan today dalam reported speech :: then dan that day
+& Perbaiki: "Last year we must wear masks." :: Last year we had to wear masks.
+& Ubah: "We need more vaccines," the doctor said. :: The doctor said that they needed more vaccines.
+& "Health Ministry Reports New Cases" termasuk bagian? :: headline
 - News item melaporkan kejadian penting. Isinya menjawab what, who, when, where, why, dan how.
 - Strukturnya: newsworthy events, background events, dan sources.
 - "Had to" menyatakan keharusan di masa lalu.
@@ -32,6 +124,37 @@
 > He said that he was sick.
 ! "Spread" tidak berubah di masa lalu: spread, spread, spread.
 # ch-bahasa-inggris-10-4
+* Kebiasaan baik
++ Pandemi mengajari kita kebiasaan yang tetap berguna: wash your hands, cover your cough, get enough sleep. Bab ini melatih memberi saran dan alasan. Kebiasaan ditulis dengan simple present: "I wash my hands before eating."
+~ wash your hands dan cover your cough :: cuci tanganmu, dan tutup batukmu
+~ hygiene :: kebersihan
+~ immune system :: sistem kekebalan tubuh
+~ prevent dan protect :: mencegah, dan melindungi
+~ keep your distance :: jaga jarak
+* Tingkatan saran
++ Dari halus ke kuat: could, should atau ought to, had better, must. Had better berisi peringatan: "You had better see a doctor" (kalau tidak, bisa buruk). Setelah had better kata kerja dasar, tanpa to.
+~ had better :: sebaiknya segera, ada peringatan di baliknya
+~ ought to :: sebaiknya, sama dengan should
+~ You had better + :: kata kerja dasar tanpa to
+~ Tingkat saran dari halus ke kuat :: could, should, had better, must
+* Enough dan too
++ Enough setelah kata sifat (strong enough), sebelum kata benda (enough sleep). Too berarti terlalu dan bernada buruk: "too tired to study".
+~ enough sleep dan strong enough :: cukup tidur, dan cukup kuat
+~ too ... to ... :: terlalu ... untuk ..., misalnya too sick to go
+* Kata kerja + ing
++ Avoid, keep, stop, suggest diikuti verb-ing: "Keep practicing." "I suggest taking a break." Suggest tidak diikuti to: "suggest to go" salah.
+~ keep + verb-ing :: terus melakukan
+~ suggest + verb-ing :: menyarankan, bukan suggest to
+~ avoid touching :: hindari menyentuh
+* Menulis poster atau artikel saran
++ Pakai judul jelas, daftar tips dengan kata kerja di awal, dan alasan singkat. Kata penghubung tujuan: so that, in order to. "Wear a mask in order to protect others."
++ Contoh artikel pendek: "Feeling tired every morning? You should check your sleep. Try going to bed before ten and avoid using your phone in bed. You had better drink enough water, too. Small habits keep you strong." Pembukanya bertanya, isinya saran, lalu ditutup dengan kalimat yang mudah diingat.
+~ in order to + :: kata kerja, artinya untuk
+~ so that + :: kalimat, artinya supaya
+~ stay hydrated dan get enough rest :: cukup minum, dan cukup istirahat
+& Perbaiki: "You had better to sleep now." :: You had better sleep now.
+& Lengkapi: She isn't ... to run. (cukup kuat) :: strong enough
+& Perbaiki: "He suggested to wear a mask." :: He suggested wearing a mask.
 - Saran memakai should, ought to, atau had better.
 - "Avoid" diikuti verb-ing: Avoid touching your face.
 - "Enough" ditulis sebelum kata benda (enough water) dan setelah kata sifat (warm enough).
@@ -44,6 +167,37 @@
 > "You should drink more water."
 ! "Exercise" sebagai olahraga secara umum dianggap tunggal: Exercise keeps you healthy.
 # ch-bahasa-inggris-10-5
+* Smart city, smart people
++ Smart city memakai teknologi supaya kota lebih nyaman: lampu lalu lintas otomatis, aplikasi lapor jalan rusak, tiket digital. Tetapi kota pintar butuh warga yang peduli juga. Menurutmu, apa yang paling dibutuhkan kotamu?
+~ smart city :: kota yang memakai teknologi untuk melayani warganya
+~ citizen dan community :: warga, dan masyarakat
+~ public service dan facility :: layanan umum, dan fasilitas
+~ sidewalk dan public transport :: trotoar, dan kendaraan umum
+* Menyampaikan pendapat
++ "I think", "In my opinion", "From my point of view", "I strongly believe". Bukan "According to me". According to dipakai untuk orang lain: "According to BPS". Tambahkan alasan: because, since, as.
+~ In my opinion :: menurut pendapatku
+~ according to :: menurut (orang lain atau sumber), bukan "according to me"
+~ from my point of view :: dari sudut pandangku
+* Setuju dan tidak
++ Setuju: "I totally agree", "That's a good point". Tidak setuju dengan sopan: "I see your point, but...", "I'm afraid I disagree". Bertanya: "What do you think about...?" Ingat, agree adalah kata kerja: "I agree", bukan "I am agree".
++ Contoh percakapan: "I think our town needs more sidewalks." "I see your point, but clean water comes first." "That's true. What about doing both step by step?" Mereka berbeda pendapat, tetapi tetap sopan dan mencari jalan tengah.
+~ I agree, bukan I am agree :: karena agree adalah kata kerja
+~ I see your point, but ... :: aku paham maksudmu, tetapi ...
+~ What do you think about ...? :: apa pendapatmu tentang ...?
+~ I'm afraid I disagree. :: maaf, saya tidak setuju
+* Menyambung alasan
++ Menambah: moreover, furthermore, in addition. Mempertentangkan: however, on the other hand. Menyimpulkan: therefore, in conclusion. Biasanya di awal kalimat dan diikuti koma.
+~ moreover, furthermore :: selain itu, menambah alasan
+~ however dan therefore :: namun, dan oleh karena itu
+~ in conclusion :: kesimpulannya
+~ Tanda baca setelah However :: koma
+* Kata tunggal yang menipu
++ Everybody, everyone, each, nobody memakai kata kerja tunggal: "Everybody needs clean air." People, police jamak: "People need parks." Information, advice, equipment tidak punya bentuk jamak.
+~ people dan everyone :: jamak, dan tunggal
+~ information dan advice :: tidak memakai -s
+& Perbaiki: "I am agree with you." :: I agree with you.
+& Perbaiki: "Everyone need clean water." :: Everyone needs clean water.
+& Lengkapi: The app is free. ..., it is easy to use. (selain itu) :: Moreover
 - Menyatakan pendapat: I think, In my opinion, I believe that.
 - Setuju: I agree with you. Tidak setuju: I'm afraid I disagree.
 - "Everybody" dan "each citizen" dianggap tunggal.
@@ -55,6 +209,37 @@
 > "I agree with your idea."
 ! "Moreover" menambah alasan, "however" menunjukkan pertentangan.
 # ch-bahasa-inggris-10-6
+* Rumah kita sedang sakit
++ Bab ini melatih membicarakan masalah lingkungan yang sedang terjadi dan solusinya. Kosakata intinya: climate change, greenhouse effect, fossil fuels, renewable energy, deforestation, carbon emission.
+~ climate change :: perubahan iklim
+~ fossil fuels dan renewable energy :: bahan bakar fosil, dan energi terbarukan
+~ deforestation :: penggundulan hutan
+~ greenhouse effect :: efek rumah kaca
+~ carbon emission :: emisi karbon
+* Sedang berubah
++ Present continuous untuk hal yang berubah sekarang: "Sea levels are rising." Bentuk ganda comparative menunjukkan perubahan terus: "getting warmer and warmer".
+~ is getting warmer :: makin hangat
+~ sea level is rising :: permukaan laut sedang naik
+~ more and more people :: makin banyak orang
+* Sudah terjadi
++ Present perfect menghubungkan masa lalu dengan sekarang: "Many species have disappeared." Simple past kalau waktunya disebut: "The flood happened in 2020." Since titik mulai, for lamanya.
++ Contoh paragraf: "Our planet has changed a lot. Forests have disappeared and the weather is getting hotter. In 2020, many cities were flooded. We cannot fix everything alone, but we can start by using less plastic and planting more trees." Perhatikan, present perfect untuk perubahan, present continuous untuk yang sedang berlangsung, dan simple past karena tahunnya disebut.
+~ present perfect dan simple past :: hasilnya terasa sekarang, dan waktunya disebut jelas
+~ since dan for :: sejak (titik waktu), dan selama (lamanya)
+~ melt, rise, lose (V3) :: melted, risen, lost
+~ already dan yet :: sudah, dan belum (di kalimat negatif atau tanya)
+* Stop, remember, try
++ Stop + verb-ing berhenti melakukan: "Stop burning plastic." Stop to + verb berhenti untuk melakukan: "He stopped to pick up the trash." Artinya berbeda jauh.
+~ stop burning dan stop to burn :: berhenti membakar, dan berhenti supaya bisa membakar
+~ remember to turn off :: ingat untuk mematikan
+* Mengajak bertindak
++ "What can we do?" "We can switch to LED lamps." "Instead of driving, take the bus." Instead of diikuti kata benda atau verb-ing. Tutup presentasimu dengan satu ajakan jelas.
+~ instead of + :: verb-ing atau kata benda, artinya daripada
+~ switch to dan cut down on :: beralih ke, dan mengurangi
+~ sustainable :: berkelanjutan
+& Lengkapi: The temperature ... (increase) since 1900. :: has increased
+& Perbaiki: "I have visited there last year." :: I visited there last year.
+& Bahasa Inggrisnya "Berhentilah memakai kantong plastik"? :: Stop using plastic bags.
 - Present continuous dipakai untuk perubahan yang sedang terjadi: The Earth is getting warmer.
 - Present perfect dipakai untuk kejadian yang dampaknya masih terasa: The ice has melted.
 - "Stop + verb-ing" berarti berhenti melakukan.
@@ -66,6 +251,38 @@
 > "The temperature has risen since 2000."
 ! "Since" untuk titik awal (since 2000), "for" untuk lama waktu (for ten years).
 # ch-bahasa-inggris-11-1
+* Cakap digital
++ Digital literacy bukan sekadar bisa memakai aplikasi. Kamu perlu mencari informasi, menilai kebenarannya, membuat konten, dan menjaga keamanan. Identitasmu di internet juga bagian dari dirimu: foto profil, komentar, dan unggahan membentuk kesan orang.
+~ digital literacy :: kecakapan memakai teknologi dengan aman, kritis, dan bijak
+~ digital footprint :: jejak digital
+~ online identity :: gambaran diri seseorang di internet
+* Kosakata keamanan
++ Password, privacy settings, two-factor authentication, scam (penipuan), hacker, suspicious link (tautan mencurigakan), reliable source (sumber tepercaya), log out. "Never share your password with anyone."
++ Contoh nasihat: "Think twice before clicking a link. If a message asks for your password, delete it and tell an adult."
+~ scam dan suspicious link :: penipuan, dan tautan mencurigakan
+~ reliable source :: sumber tepercaya
+~ two-factor authentication :: verifikasi dua langkah
+~ hoax dan fact-check :: berita bohong, dan memeriksa fakta
+* Present perfect
++ Pakai untuk hal yang mulai di masa lalu dan masih berlaku: "I have used this app since 2022." Atau pengalaman tanpa menyebut waktu: "Have you ever been hacked?" Kalau menekankan lamanya kegiatan, pakai present perfect continuous: "I have been waiting for an hour."
+~ Have you ever ...? :: pernahkah kamu ...?
+~ present perfect continuous :: has/have been + verb-ing, menekankan lamanya
+~ ever dan never :: pernah (tanya), dan tidak pernah
+~ since 2022 dan for two years :: sejak 2022, dan selama dua tahun
+* Urutan dengan before dan after
++ Kalau subjeknya sama, pakai verb-ing: "After checking the facts, she shared the news." Ini membuat kalimat ringkas. Hati-hati, subjeknya harus sama: "After reading the news, the phone rang" salah karena telepon tidak membaca.
+~ before + verb-ing :: sebelum melakukan
+~ after checking :: setelah memeriksa
+~ dangling modifier :: keterangan yang subjeknya tidak cocok dengan kalimat utama
+* Menulis tentang dirimu
++ Tulis profil singkat yang jujur dan aman: minat, karya, tujuan, tanpa alamat atau nomor telepon. Saat berpendapat tentang media sosial, tunjukkan sisi baik dan buruknya.
+~ Yang tidak ditulis di profil umum :: alamat rumah, nomor telepon, dan jadwal harian
+~ cyberbullying :: perundungan siber
+~ screen time :: lama waktu memakai layar
+~ content creator :: pembuat konten
+& Lengkapi: She ... (not/change) her password for two years. :: has not changed
+& Perbaiki: "I have joined Instagram in 2020." :: I joined Instagram in 2020.
+& Gabungkan: I read the email. Then I deleted it. (After) :: After reading the email, I deleted it.
 - Digital literacy berarti memakai teknologi dengan cakap, aman, dan bijak.
 - Present perfect dipakai untuk hal yang dimulai dulu dan masih berlangsung.
 - "Before + verb-ing" menyatakan urutan: Before sharing the news, check the source.
@@ -76,6 +293,37 @@
 > "She has used the app for three years."
 ! Setelah before dan after, kata kerja memakai -ing kalau tidak ada subjek.
 # ch-bahasa-inggris-11-2
+* Explanation text
++ Explanation text menjelaskan proses terjadinya sesuatu: How Rain Forms, Why Floods Happen. Pembaca ingin tahu urutan dan sebabnya. Beda dengan procedure yang menyuruh melakukan, explanation hanya menerangkan.
+~ explanation text :: teks yang menjelaskan mengapa atau bagaimana sesuatu terjadi
+~ Beda explanation dan procedure :: menjelaskan proses, dan memberi langkah untuk dilakukan
+~ Contoh judul explanation text :: How Acid Rain Forms, Why Leaves Change Color
+* Susunannya
++ General statement mengenalkan fenomena. Sequenced explanation memaparkan tahap demi tahap. Closing merangkum. Gambar atau diagram alur sangat membantu sebelum menulis.
++ Contoh: "Rain is part of the water cycle. First, the sun heats the sea and the water evaporates. Next, the vapor rises, cools, and forms clouds. Finally, the drops become heavy and fall as rain." Perhatikan urutannya dan kata kerjanya yang memakai simple present.
+~ general statement :: pembuka yang mengenalkan fenomena
+~ sequence of explanation :: rangkaian tahap atau sebab akibat
+~ closing (conclusion) :: rangkuman di akhir
+* Bahasa yang dipakai
++ Simple present karena fakta umum. Kalimat pasif karena prosesnya yang penting: "Water is heated by the sun." Kata kerja tindakan: evaporates, rises, cools, falls. Penghubung waktu: first, then, after that.
+~ is heated by the sun :: dipanaskan oleh matahari
+~ evaporate, condense, fall :: menguap, mengembun, jatuh
+~ Tenses dalam explanation text :: simple present, sering dengan kalimat pasif
+* Sebab dan akibat
++ Because, since, as (karena) diikuti kalimat. Due to, because of diikuti kata benda: "due to heavy rain". As a result, consequently, therefore (akibatnya). Lead to, cause, result in (menyebabkan).
+~ due to + :: kata benda, artinya karena
+~ lead to dan result in :: menyebabkan
+~ as a result dan therefore :: akibatnya, dan oleh karena itu
+~ cause (kata kerja) :: menyebabkan, misalnya Smoke causes acid rain
+* Kosakata alam
++ Water cycle, evaporation, condensation, precipitation, vapor, erosion, landslide, ozone layer, sea level. Latih dengan menjelaskan diagram siklus air ke temanmu dalam bahasa Inggris.
+~ water vapor dan droplets :: uap air, dan titik-titik air
+~ landslide dan erosion :: tanah longsor, dan erosi
+~ precipitation :: turunnya air dari awan, misalnya hujan
+~ sea level dan ozone layer :: permukaan laut, dan lapisan ozon
+& Ubah jadi pasif: "The sun heats the ocean." :: The ocean is heated by the sun.
+& Pilih: The road was closed (because / because of) the flood. :: because of
+& Lengkapi: Warm air ... (rise) and then cools. :: rises
 - Explanation text menjelaskan mengapa atau bagaimana sesuatu terjadi.
 - Strukturnya: general statement, sequence of explanation, dan conclusion.
 - Memakai simple present dan kalimat pasif.
@@ -87,6 +335,37 @@
 > "The waste is burned."
 ! "Because" diikuti kalimat, "because of" diikuti kata benda: because of pollution.
 # ch-bahasa-inggris-11-3
+* Sehat untuk masa depan
++ Topik bab ini makanan, olahraga, tidur, dan kesehatan mental. Kamu belajar memberi saran yang beralasan. "Teenagers need eight to ten hours of sleep because their brains are still developing."
+~ balanced diet :: pola makan seimbang
+~ junk food dan nutritious food :: makanan cepat saji kurang sehat, dan makanan bergizi
+~ regular exercise :: olahraga teratur
+~ mental health :: kesehatan mental
+* Memberi saran
++ Should dan ought to sama, ought to lebih formal. Had better memberi peringatan. It is important to..., It's a good idea to... juga berguna. Subjunctive: "It is important that he eat well", kata kerjanya dasar.
+~ It is important to + :: kata kerja dasar, misalnya It is important to rest
+~ ought to dan ought not to :: sebaiknya, dan sebaiknya tidak
+~ It is important that he rest :: kata kerja tetap dasar walau subjeknya he
+* Pertentangan dan cara
++ However di awal kalimat baru atau setelah titik koma: "He exercises; however, he sleeps late." But menghubungkan langsung. By + verb-ing menyatakan cara: "Reduce stress by breathing deeply."
+~ however dan but :: awal kalimat baru dengan koma, dan penghubung dalam satu kalimat
+~ by + verb-ing :: dengan cara, misalnya by walking
+~ reduce stress :: mengurangi stres
+~ in spite of :: walaupun, diikuti kata benda atau verb-ing
+* Quantifier
++ Many, a few untuk yang bisa dihitung. Much, a little untuk yang tidak. A lot of untuk keduanya. "Few" berarti hampir tidak ada, "a few" beberapa. "Too much sugar", "too many snacks".
+~ too much dan too many :: terlalu banyak untuk tak bisa dihitung, dan bisa dihitung
+~ few dan a few :: hampir tidak ada, dan beberapa
+~ little dan a little :: hampir tidak ada, dan sedikit
+~ a lot of :: banyak, untuk kedua jenis benda
+* Menulis artikel kesehatan
++ Buka dengan masalah atau data, beri dua atau tiga saran dengan alasan, tutup dengan ajakan. Sebut sumber: "According to the WHO". Jangan memberi saran medis sembarangan, sarankan ke dokter. Contoh pembuka: "Do you skip breakfast? You are not alone."
+~ according to the WHO :: menurut WHO
+~ consult a doctor :: berkonsultasi dengan dokter
+~ habit dan lifestyle :: kebiasaan, dan gaya hidup
+& Perbaiki: "You ought drink more water." :: You ought to drink more water.
+& Lengkapi: He eats too ... sugar. :: much
+& Bahasa Inggrisnya "Kamu bisa mengurangi stres dengan berolahraga"? :: You can reduce stress by exercising.
 - Teks tentang kesehatan sering berisi saran dan alasan.
 - "Ought to" artinya sama dengan should.
 - "However" menunjukkan pertentangan dan diikuti koma.
@@ -98,6 +377,37 @@
 > "Fast food is cheap. However, it is not healthy."
 ! Dua subjek dengan "and" memakai kata kerja jamak: Sleep and food make us healthy.
 # ch-bahasa-inggris-11-4
+* Tokoh lingkungan Indonesia
++ Biography menceritakan hidup seseorang yang pantas dikenal. Di bab ini tokohnya pejuang lingkungan, misalnya Aleta Baun, perempuan adat Mollo di Nusa Tenggara Timur yang melawan tambang marmer dengan menenun di lokasi, dan mendapat Goldman Prize 2013.
+~ biography :: teks yang menceritakan kehidupan seseorang, ditulis orang lain
+~ Aleta Baun :: pejuang lingkungan dari NTT, peraih Goldman Environmental Prize 2013
+~ autobiography :: riwayat hidup yang ditulis tokohnya sendiri
+~ environmental activist :: aktivis lingkungan
+* Susunannya
++ Orientation: nama, tempat dan tanggal lahir. Events: masa kecil, pendidikan, perjuangan, prestasi, urut waktu. Reorientation: keadaan sekarang atau pengaruhnya.
++ Contoh orientation: "Aleta Baun is an indigenous leader from Timor. She led her community to protect their mountains from mining." Setelah itu baru ceritakan peristiwa pentingnya satu per satu.
+~ orientation (biography) :: pengenalan tokoh, kelahiran, dan latar belakang
+~ events (biography) :: peristiwa penting berurutan
+~ was born in dan was born on :: lahir di tempat atau tahun, dan lahir pada tanggal
+* Bahasa
++ Simple past untuk yang sudah terjadi, simple present kalau masih berlaku, present perfect untuk pengaruh yang masih terasa: "She has inspired many people." Past perfect untuk yang lebih dulu: "Before she was 30, she had planted 1,000 trees."
+~ has inspired :: telah menginspirasi, dampaknya masih terasa
+~ used to + kata kerja :: dulu biasa, sekarang tidak lagi
+~ be used to + verb-ing :: sudah terbiasa melakukan
+* Relative clause
++ Who untuk orang, which untuk benda, that untuk keduanya, whose untuk kepunyaan, where untuk tempat. "She is a woman whose work saved the forest." Kalau hanya keterangan tambahan, pakai koma dan jangan memakai that.
+~ who, which, whose, where :: untuk orang, benda, kepunyaan, dan tempat
+~ whose :: yang ... nya, misalnya whose work
+~ that setelah koma :: tidak boleh, pakai who atau which
+* Kosakata perjuangan
++ Protect, protest, mining (pertambangan), indigenous people (masyarakat adat), award (penghargaan), dedicate (mengabdikan), achieve (mencapai), courage (keberanian), influence (pengaruh).
+~ indigenous people :: masyarakat adat
+~ dedicate dan achieve :: mengabdikan, dan mencapai
+~ award dan achievement :: penghargaan, dan prestasi
+~ courage dan determination :: keberanian, dan keteguhan
+& Gabungkan: "He is a teacher. He planted mangroves." :: He is a teacher who planted mangroves.
+& Lengkapi: She ... (bear) in 1980. :: was born
+& Perbaiki: "The village which I live is clean." :: The village where I live is clean.
 - Biography menceritakan kehidupan seseorang secara berurutan.
 - Strukturnya: orientation, events, dan reorientation.
 - Memakai simple past. Kalau tokohnya masih aktif, keadaan sekarang memakai simple present.
@@ -109,6 +419,37 @@
 > "She is an activist who plants mangroves."
 ! "Used to swim" berarti dulu biasa berenang. "Is used to swimming" berarti sudah terbiasa.
 # ch-bahasa-inggris-11-5
+* Uang dan pilihan
++ Mengatur uang bukan soal banyaknya, tetapi ke mana perginya. Needs dulu, baru wants. Cara mudah 50/30/20: 50% needs, 30% wants, 20% savings. Catat selama seminggu dan kamu akan kaget.
+~ needs dan wants :: kebutuhan, dan keinginan
+~ Aturan 50/30/20 :: 50% kebutuhan, 30% keinginan, 20% tabungan
+~ allowance :: uang saku
+* Kosakata
++ Income (pendapatan), expense (pengeluaran), budget (anggaran), save (menabung), debt (utang), interest (bunga), afford (mampu membeli), invest, loan (pinjaman), receipt (struk), discount.
+~ income dan expense :: pendapatan, dan pengeluaran
+~ budget dan savings :: anggaran, dan tabungan
+~ debt, loan, interest :: utang, pinjaman, bunga
+~ afford :: mampu membeli, misalnya I can't afford it
+~ impulsive buying :: belanja tanpa rencana
+* Kata yang sering tertukar
++ Borrow meminjam dari: "I borrowed money from Dina." Lend meminjamkan ke: "Dina lent me money." Spend money on + benda atau verb-ing: "He spends money on snacks." Cost dipakai untuk barang: "It costs Rp50,000."
+~ borrow from dan lend to :: meminjam dari, dan meminjamkan kepada
+~ spend money on + :: kata benda atau verb-ing
+~ cost dan price :: berharga (kata kerja), dan harga (kata benda)
+* Conditional
++ Type 1 mungkin terjadi: "If I save every week, I will buy a bicycle." Type 2 khayalan sekarang: "If I had a million dollars, I would build a school." Type 0 fakta: "If you spend more than you earn, you get into debt."
+~ conditional type 0 :: fakta umum, if + present, present
+~ conditional type 2 :: khayalan sekarang, if + past, would + verb
+~ If I were rich, ... :: kalau aku kaya (nyatanya tidak), memakai were
+* Merencanakan
++ Tentukan financial goal yang jelas: "I want to save Rp600,000 in six months to buy shoes." Berarti Rp100.000 per bulan. Hindari utang untuk hal yang tidak perlu dan waspadai pinjaman online ilegal.
++ Contoh catatan: "My allowance is Rp100,000 a week. I spend Rp60,000 on food and save Rp20,000." Dari situ terlihat sisanya untuk apa.
+~ financial goal :: tujuan keuangan
+~ emergency fund :: dana darurat
+~ in order to save :: supaya bisa menabung
+& Perbaiki: "Can you borrow me your pen?" :: Can you lend me your pen?
+& Lengkapi: If she ... (work) hard, she will get a bonus. :: works
+& Kamu tidak kaya sekarang. "If I ... rich, I would travel." :: were
 - Kosakata uang: income, expense, budget, saving, debt, dan interest.
 - "Need" adalah kebutuhan, "want" keinginan.
 - Conditional tipe 1 dipakai untuk akibat yang mungkin terjadi.
@@ -120,6 +461,36 @@
 > "Can I borrow your pen?"
 ! "Money" tidak bisa dihitung: much money, bukan many money.
 # ch-bahasa-inggris-12-1
+* Kisah masa depan yang ramah
++ Narrative tidak harus dongeng lama. Science fiction membayangkan masa depan: robot perawat, kota di bawah laut. Yang membuatnya bagus tetap sama: tokoh yang ingin sesuatu, penghalang, dan perubahan.
+~ science fiction :: fiksi ilmiah tentang teknologi atau masa depan
+~ utopia dan dystopia :: dunia ideal, dan dunia masa depan yang buruk
+~ Tujuan narrative text :: menghibur dan memberi pelajaran
+* Susunan dan unsur
++ Orientation, complication, rising action, climax, resolution, coda. Unsurnya character, setting, plot, point of view, theme. Konflik bisa melawan diri sendiri, orang lain, alam, atau teknologi. Contoh pembuka: "In 2090, the city had no cars, only quiet trees."
+~ climax :: puncak ketegangan
+~ rising action :: masalah yang makin memuncak
+~ theme dan moral value :: gagasan pokok, dan pesan cerita
+~ protagonist dan antagonist :: tokoh utama, dan penentangnya
+* Past perfect
++ Kalau dua kejadian lampau, yang lebih dulu memakai had + V3: "When she arrived, the ship had left." Kapal berangkat dulu, baru ia tiba. Penandanya before, after, by the time, already.
+~ had + V3 :: kejadian yang terjadi lebih dulu di masa lampau
+~ by the time :: pada saat, misalnya By the time we came, he had gone
+~ write, know, break (V3) :: written, known, broken
+* Kalimat langsung dan tidak langsung
++ Waktu mundur satu langkah: am jadi was, will jadi would, can jadi could, V2 jadi had + V3. Kata ganti dan waktu ikut berubah: tomorrow jadi the next day, here jadi there. Pertanyaan memakai if atau whether dan urutannya jadi pernyataan.
+~ will, can, may (tidak langsung) :: would, could, might
+~ tomorrow dan yesterday (tidak langsung) :: the next day, dan the day before
+~ "Are you ready?" he asked. (tidak langsung) :: He asked if I was ready.
+~ Perintah tidak langsung :: told someone to + kata kerja
+* Gaya bercerita
++ First person (I) terasa dekat, third person (he, she) lebih luas. Pakai strong verbs: dashed daripada ran quickly. Tunjukkan perasaan lewat tindakan: "Her hands trembled."
+~ first person dan third person :: pencerita I, dan pencerita he atau she
+~ show, don't tell :: tunjukkan lewat tindakan, bukan menyebut perasaannya
+~ flashback :: kilas balik ke masa lalu
+& Lengkapi: The robot ... (finish) the work before we woke up. :: had finished
+& Ubah: "I can fly," said the robot. :: The robot said that it could fly.
+& Ubah: "Close the door," she told him. :: She told him to close the door.
 - Narrative memakai simple past, dan past perfect untuk kejadian yang lebih dulu.
 - Strukturnya: orientation, complication, resolution, dan kadang reorientation.
 - Pada kalimat tidak langsung, waktu kata kerja mundur satu langkah.
@@ -132,6 +503,36 @@
 > Leo said that he was tired.
 ! Past perfect dipakai untuk kejadian yang terjadi lebih dulu, bukan untuk semua kejadian masa lalu.
 # ch-bahasa-inggris-12-2
+* Berargumen
++ Argumentative text meyakinkan pembaca lewat alasan dan bukti, sekaligus menjawab pendapat yang berlawanan. Topik bab ini uang elektronik: praktis, tetapi apakah aman untuk semua orang?
+~ argumentative text :: teks berisi pendapat yang dibela dengan alasan dan bukti
+~ thesis statement :: kalimat posisi penulis di awal
+~ evidence :: bukti: data, contoh, pendapat ahli
+* Susunannya
++ Introduction dengan thesis, beberapa paragraf argument dengan evidence, counterargument dan rebuttal (bantahan), lalu conclusion. Mengakui kelemahan justru membuat tulisanmu lebih dipercaya.
++ Contoh: "E-money makes small payments faster. For instance, passengers can enter a train station in seconds. Some people worry about safety. However, a PIN and a daily limit can reduce the risk. Therefore, e-money is a good choice for daily use." Coba cari claim, contoh, pendapat lawan, dan bantahannya.
+~ counterargument dan rebuttal :: pendapat lawan, dan bantahan terhadapnya
+~ claim, reason, evidence :: pernyataan, alasan, dan bukti
+~ conclusion :: menegaskan kembali tesis tanpa ide baru
+* Kosakata e-money
++ Cashless (nontunai), transaction, convenient (praktis), secure (aman), top up (isi ulang), balance (saldo), merchant (penjual), fee (biaya), wallet, fraud (penipuan).
+~ cashless dan cash :: nontunai, dan uang tunai
+~ top up dan balance :: isi ulang, dan saldo
+~ convenient dan secure :: praktis, dan aman
+~ fraud dan fee :: penipuan, dan biaya
+* Bahasa argumen
++ Urutan: firstly, secondly, finally. Contoh: for instance, such as. Pertentangan: although, nevertheless. Tingkat keyakinan (hedging): may, tends to, is likely to. Hindari always tanpa bukti.
+~ firstly, for instance, nevertheless :: pertama, misalnya, meskipun demikian
+~ hedging :: melembutkan pernyataan, misalnya may dan tends to
+~ is likely to :: kemungkinan akan
+* Menyatakan pilihan
++ Prefer A to B: "I prefer paying by card to paying in cash." Would rather + verb + than + verb: "I would rather save than spend." Setelah prefer memakai to, setelah would rather memakai than.
+~ prefer A to B :: lebih suka A daripada B
+~ would rather ... than ... :: lebih suka, diikuti kata kerja dasar
+~ pay by card dan pay in cash :: membayar dengan kartu, dan tunai
+& Perbaiki: "I prefer tea than coffee." :: I prefer tea to coffee.
+& "Some people say cash is safer. However, ..." Bagian apa? :: counterargument dan rebuttal
+& Lengkapi: I would rather ... (walk) than drive. :: walk
 - Argumentative text berisi pendapat yang didukung alasan dan bukti.
 - Strukturnya: thesis, arguments, counter argument, dan conclusion.
 - Penanda urutan: firstly, secondly, finally, dan in conclusion.
@@ -143,6 +544,37 @@
 > "I prefer paying cash to using e-money."
 ! Counter argument harus dijawab, bukan hanya disebut.
 # ch-bahasa-inggris-12-3
+* Mengajak dengan alasan
++ Hortatory exposition membujuk pembaca untuk bertindak. Topiknya netiquette, sopan santun di internet. Tulisanmu berhasil kalau pembaca bukan hanya setuju, tetapi juga berubah.
+~ hortatory exposition :: teks yang membujuk pembaca melakukan atau tidak melakukan sesuatu
+~ netiquette :: sopan santun di internet, dari internet dan etiquette
+* Susunan dan bedanya
++ Thesis, arguments, recommendation. Saudaranya, analytical exposition, hanya meyakinkan bahwa sesuatu penting dan ditutup reiteration. Lihat paragraf terakhirnya: ada saran "should" berarti hortatory.
++ Contoh penutup hortatory: "Words on a screen can hurt a real person. Therefore, we should read our message again before we press send." Contoh penutup analytical: "In short, polite words keep online spaces safe." Yang pertama mengajak bertindak, yang kedua hanya menegaskan kembali.
+~ recommendation :: saran tindakan di akhir hortatory exposition
+~ analytical exposition :: meyakinkan pembaca, diakhiri reiteration
+~ reiteration :: penegasan ulang tesis
+~ thesis (hortatory) :: pengenalan masalah dan posisi penulis
+* Aturan sopan daring
++ Think before you post. Respect others' privacy. Don't type in all caps. Avoid spamming. Give credit. Jangan membalas trolling. "Ask yourself: would I say this face to face?"
+~ all caps :: huruf besar semua, terkesan berteriak
+~ give credit :: menyebut pemilik karya
+~ spamming dan trolling :: mengirim pesan berulang, dan memancing keributan
+~ Think before you post. :: pikirkan sebelum mengunggah
+* Bahasa
++ Simple present, modal (should, must, ought to), kata evaluatif (important, harmful, crucial), dan penghubung (furthermore, therefore). Passive juga sering: "Personal data must be protected." Pola modal pasif: modal + be + V3.
+~ must be protected :: harus dilindungi
+~ Modal pasif :: modal + be + V3
+~ harmful dan crucial :: berbahaya, dan sangat penting
+~ It is necessary to ... :: perlu untuk ...
+* Menulis
++ Satu argumen satu paragraf: point, explanation, example. Pakai contoh yang dekat, misalnya grup kelas. Rekomendasi harus bisa dilakukan: "Therefore, students should check their tone before sending messages."
+~ Rumus paragraf PEE :: point, explanation, example
+~ Rekomendasi yang baik :: jelas dan bisa dilakukan
+~ tone :: nada atau kesan tulisan
+& Ubah jadi pasif: "We must respect others' privacy." :: Others' privacy must be respected.
+& Teks ditutup "In short, netiquette is important." Jenisnya? :: analytical exposition (reiteration)
+& Teks ditutup "Therefore, we should think before posting." Jenisnya? :: hortatory exposition
 - Hortatory exposition bertujuan membujuk pembaca untuk melakukan sesuatu.
 - Strukturnya: thesis, arguments, dan recommendation.
 - Analytical exposition diakhiri reiteration, hortatory diakhiri recommendation.
@@ -154,6 +586,38 @@
 > Jadi recommendation.
 ! "Manners" (sopan santun) selalu jamak: Good manners are important.
 # ch-bahasa-inggris-12-4
+* Dua sisi satu masalah
++ Discussion text menyajikan pendapat yang mendukung dan menolak dengan adil. Topiknya carbon footprint: perlukah mobil pribadi dibatasi? Penulis tidak langsung memihak, baru di akhir memberi kesimpulan.
+~ discussion text :: teks yang menyajikan dua sisi pendapat tentang suatu masalah
+~ Beda discussion dan exposition :: discussion menampilkan dua sisi, exposition satu sisi
+~ carbon footprint :: jumlah gas rumah kaca yang dihasilkan kegiatan seseorang
+* Susunannya
++ Issue memperkenalkan masalah, arguments for mendukung, arguments against menolak, lalu conclusion atau recommendation. Beri porsi yang seimbang.
++ Contoh: "Should cities limit private cars? Supporters say it will clean the air. Opponents argue that buses are still crowded and late. Both sides have a point, so better buses should come first." Dalam empat kalimat, semua bagiannya sudah ada.
+~ issue :: pengenalan masalah yang diperdebatkan
+~ arguments for dan against :: alasan mendukung, dan alasan menolak
+~ conclusion or recommendation :: kesimpulan atau saran di akhir
+~ supporters dan opponents :: pendukung, dan penentang
+* Bahasa dua sisi
++ Pertentangan: on the other hand, whereas, while, in contrast, however. Menyebut pihak: some people argue that..., others believe that... Memakai simple present dan modal.
+~ whereas dan in contrast :: sedangkan, dan sebaliknya
+~ Some people argue that ... :: sebagian orang berpendapat bahwa ...
+~ on the other hand :: di sisi lain
+~ both ... and ... dan neither ... nor ... :: baik ... maupun ..., dan tidak ... juga tidak ...
+* Kosakata iklim
++ Emission, public transport, carpool (berbagi mobil), solar panel, consumption, offset (mengimbangi), impact, electricity, reduce. "Flying produces more emissions than taking a train."
+~ carpool dan public transport :: berbagi tumpangan, dan kendaraan umum
+~ consumption dan emission :: pemakaian, dan emisi
+~ impact dan effect :: dampak, dan pengaruh
+~ solar panel dan renewable :: panel surya, dan terbarukan
+* Perbandingan dan simpulan
++ The more..., the more...: "The more we drive, the more carbon we produce." Simpulkan dengan menimbang: "Considering both sides, cities should improve public transport before limiting cars."
+~ The more ..., the more ... :: makin ..., makin ...
+~ considering both sides :: dengan mempertimbangkan kedua sisi
+~ less dan fewer :: lebih sedikit untuk tak bisa dihitung, dan bisa dihitung
+& Lengkapi: Cars are fast, ... buses carry more people. (sedangkan) :: whereas
+& Pilih: (less / fewer) cars on the road :: fewer
+& Teks hanya memuat alasan setuju lalu mengajak. Apakah discussion? :: bukan, itu hortatory exposition
 - Discussion text menyajikan dua sisi sebuah masalah.
 - Strukturnya: issue, arguments for, arguments against, dan conclusion or recommendation.
 - Penghubung pertentangan: on the other hand, whereas, while, dan however.

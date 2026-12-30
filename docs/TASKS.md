@@ -875,12 +875,13 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Notes: checked with a stand-in AI only, as T-66.
 
 ### T-68 Buka T-66 dan T-67 untuk siswa
-- [ ] status
-- Phase: 6 Deploy · Depends on: T-34 (Cloudflare's answer), T-66, T-67 · Feature: F-11, F-22 · **Owner: user** decides
-- Goal: students can use both tools.
-- Do: 1) add both uses to `/privasi` and let the owner approve the text; 2) tell parents, as `/privasi` promises; 3) set `STUDY_AI_OPEN` to true and update the two specs in `tests/e2e/*/study-ai.spec.ts`.
-- Done when: a student account sees both buttons and gets replies.
-- How to check (for the user): buka Foto PR dengan akun siswa; tombol "Rangkum halaman buku" terlihat.
+- [x] status
+- Phase: 6 Deploy · Depends on: T-66, T-67 · Feature: F-11, F-22 · **Owner: user** decided on 30 Desember 2026
+- Goal: students can use both tools, and their parents know first.
+- Do: text on `/privasi`; `profiles.study_ai_notice_at` (migration `20261230000000`); `notify-parent` covers new students; `announce-study-ai` and `/admin/kabar` cover existing ones; `STUDY_AI_OPEN` removed.
+- Done when: a student whose parent was told gets replies, any other student is refused by the server and sees why, and a student cannot set the column.
+- How to check (for the user): Profil, Halaman admin, "Kabar ortu", lalu "Kirim email dan buka fiturnya". Setelah itu masuk dengan akun siswa dan buka "Rangkum materi" di Beranda.
+- Notes: Cloudflare has not answered the question about users under 18 (T-34). Its terms, read on 25 Desember 2026, set no age limit for end users.
 
 ### T-69 Unggah file di Rangkum halaman buku
 - [x] status
@@ -889,6 +890,24 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Do: "Unggah file" in `PhotoField` (only `/halaman`); `src/lib/pdf.ts`; page picker for PDFs.
 - Done when: a PDF opens, the page can be changed, and only that page is sent; other files get a clear refusal.
 - How to check (for the user): akun admin, Foto PR, "Rangkum halaman buku", "Unggah file (PDF atau gambar)".
+
+### T-70 Rangkum materi: banyak halaman, lengkap, buat soal
+- [x] status
+- Phase: 4 Integration · Depends on: T-66, T-69 · Feature: F-11
+- Goal: photos or a file of up to 10 pages become a complete summary, and questions on request.
+- Do: `PagePicker`; `read-page` returns explained sections; `make-quiz`; "Rangkum materi" as the first card on Beranda; the last summary survives a reload.
+- Done when: every page gets its own summary, a failed page can be tried again alone, and "Buat soal lain" gives other questions.
+- How to check (for the user): Beranda, "Rangkum materi", pilih mapel, foto dua halaman, "Rangkum", lalu "Buat soal".
+- Notes: checked with a stand-in AI only. How complete the real model's summary is still has to be tried on the live app. The free AI quota is shared by everyone and resets every day.
+
+### T-71 Penjelasan lengkap dan kartu hafalan untuk 309 bab
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-65 · Feature: F-21
+- Goal: a chapter can be understood from its summary alone, in casual language.
+- Do: at least 4 explained parts and 250 words per chapter; 15 to 30 cards; the opening sentence names every feature.
+- Done when: `materi.test.ts` passes for all 309 chapters.
+- How to check (for the user): buka satu bab, "Baca rangkuman", lalu tab "Kartu hafalan".
+- Notes: written with AI from general knowledge and not reviewed by a teacher.
 
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status

@@ -1,4 +1,34 @@
 # ch-biologi-7-1
+* Apa bedanya dengan benda mati
++ Mobil bisa bergerak dan butuh bensin, tetapi bukan makhluk hidup. Makhluk hidup punya semua ciri sekaligus, bukan cuma satu dua. Tumbuhan juga bergerak, hanya pelan, misalnya bunga matahari yang mengikuti cahaya. Menghilangkan zat sisa juga dilakukan semua makhluk hidup, contohnya kita berkeringat.
+~ Iritabilitas :: peka terhadap rangsang, contohnya putri malu yang menutup saat disentuh
+~ Respirasi :: proses mengubah makanan menjadi energi, biasanya memakai oksigen
+~ Ekskresi :: mengeluarkan zat sisa metabolisme, misalnya keringat dan urine
+~ Reproduksi :: berkembang biak supaya jenisnya tidak punah
+~ Adaptasi :: menyesuaikan diri dengan lingkungan
+* Kenapa perlu dikelompokkan
++ Ada jutaan jenis makhluk hidup. Tanpa dikelompokkan, mencarinya seperti mencari buku di perpustakaan tanpa rak. Klasifikasi memudahkan mengenali, membandingkan, dan melihat hubungan kekerabatan. Makin rendah tingkatnya, makin banyak persamaannya dan makin sedikit anggotanya.
+~ Klasifikasi :: mengelompokkan makhluk hidup berdasarkan persamaan dan perbedaan ciri
+~ Urutan takson dari terbesar :: kingdom, filum atau divisi, kelas, ordo, famili, genus, spesies
+~ Spesies :: kelompok yang bisa kawin dan menghasilkan keturunan yang subur
+~ Carolus Linnaeus :: tokoh yang membuat sistem penamaan ilmiah dua kata
+* Nama ilmiah
++ Orang Jawa menyebut gedang, orang Sunda menyebut cau, padahal sama-sama pisang. Supaya tidak bingung, dipakai nama ilmiah yang berlaku di seluruh dunia. Tulis dua kata: genus dengan huruf besar, spesies dengan huruf kecil, dicetak miring atau digarisbawahi. Padi adalah Oryza sativa.
+~ Tata nama ganda (binomial) :: nama ilmiah dua kata, kata pertama genus dan kedua penunjuk spesies
+* Lima kingdom
++ Monera bersel satu tanpa membran inti, contohnya bakteri. Protista kebanyakan bersel satu dengan membran inti, contohnya amuba dan alga. Fungi adalah jamur, tidak bisa membuat makanan sendiri. Plantae membuat makanan dengan fotosintesis. Animalia memakan makhluk lain dan bisa berpindah tempat.
+~ Monera :: bersel satu, tanpa membran inti, contohnya bakteri
+~ Protista :: punya membran inti dan susunannya sederhana, contohnya amuba dan alga
+~ Fungi :: jamur, tidak berklorofil, menyerap makanan dari lingkungannya
+~ Plantae :: tumbuhan, berklorofil dan bisa berfotosintesis
+~ Animalia :: hewan, tidak punya dinding sel, memakan makhluk lain
+* Kunci determinasi dan contoh pengelompokan
++ Kunci determinasi adalah daftar pertanyaan berpasangan untuk mengenali makhluk hidup, seperti permainan tebak-tebakan. Hewan dibagi menjadi bertulang belakang (ikan, amfibi, reptil, burung, mamalia) dan tidak bertulang belakang (serangga, cacing, siput). Tumbuhan berbiji dibagi monokotil dan dikotil.
+~ Kunci determinasi :: pernyataan berpasangan untuk menentukan jenis makhluk hidup
+~ Vertebrata :: hewan bertulang belakang: ikan, amfibi, reptil, burung, mamalia
+~ Monokotil dan dikotil :: berkeping satu berakar serabut, dan berkeping dua berakar tunggang
+& Paus termasuk ikan atau mamalia? :: mamalia, karena menyusui dan bernapas dengan paru-paru
+& Penulisan nama ilmiah harimau: Panthera Tigris benar? :: salah, yang benar Panthera tigris
 - Ciri makhluk hidup: bernapas, bergerak, makan, tumbuh, berkembang biak, peka terhadap rangsang, dan mengeluarkan zat sisa.
 - Klasifikasi mengelompokkan makhluk hidup berdasarkan persamaan ciri supaya mudah dipelajari.
 - Urutan takson dari terbesar: kingdom, filum (atau divisi), kelas, ordo, famili, genus, spesies.
@@ -10,6 +40,36 @@
 > Jadi Oryza sativa, dicetak miring atau digarisbawahi terpisah.
 ! Paus dan lumba-lumba bukan ikan. Keduanya mamalia karena menyusui dan bernapas dengan paru-paru.
 # ch-biologi-7-2
+* Rumah besar makhluk hidup
++ Kolam kecil saja sudah merupakan ekosistem: ada ikan, tumbuhan, lumut, air, cahaya, dan suhu. Bagian yang hidup disebut biotik, yang tidak hidup disebut abiotik. Keduanya saling memengaruhi. Kalau air tercemar, ikan mati, lalu burung pemakan ikan juga kelaparan.
+~ Biotik :: bagian ekosistem yang hidup, misalnya hewan, tumbuhan, bakteri
+~ Abiotik :: bagian tak hidup, misalnya air, cahaya, suhu, tanah
+~ Individu :: satu makhluk hidup tunggal
+~ Populasi :: kumpulan makhluk sejenis di satu tempat dan waktu yang sama
+~ Komunitas :: kumpulan beberapa populasi yang berinteraksi
+~ Biosfer :: seluruh bagian bumi yang ditempati makhluk hidup
+* Siapa makan siapa
++ Rumput dimakan belalang, belalang dimakan katak, katak dimakan ular. Urutan ini disebut rantai makanan. Di alam, rantai saling bersambung jadi jaring makanan. Tumbuhan disebut produsen, pemakannya konsumen, dan jamur serta bakteri menguraikan sisa menjadi zat hara. Anak panah berarti "dimakan oleh".
+~ Produsen :: membuat makanan sendiri, misalnya tumbuhan hijau
+~ Konsumen I, II, III :: pemakan tumbuhan, pemakan konsumen I, dan pemakan konsumen II
+~ Dekomposer :: pengurai sisa makhluk hidup, misalnya bakteri dan jamur
+~ Rantai makanan dan jaring makanan :: satu urutan makan dan gabungan banyak rantai
+* Hubungan antar makhluk hidup
++ Lebah mendapat nektar dan bunga terbantu penyerbukannya, itu mutualisme. Anggrek menempel di pohon tanpa merugikan, itu komensalisme. Benalu dan kutu merugikan inangnya, itu parasitisme. Ada juga predasi (memangsa) dan kompetisi (bersaing).
+~ Mutualisme :: keduanya untung, contohnya lebah dan bunga
+~ Komensalisme :: satu untung, yang lain tidak rugi, contohnya anggrek dan pohon
+~ Parasitisme :: satu untung, yang lain rugi, contohnya kutu dan manusia
+~ Predasi dan kompetisi :: memangsa, dan bersaing mendapat makanan atau tempat
+* Keseimbangan yang bisa rusak
++ Kalau ular di sawah habis diburu, tikus berkembang pesat dan padi rusak. Menghilangkan satu makhluk bisa mengganggu semuanya. Ancaman terbesar adalah penebangan hutan, perburuan, pencemaran, dan spesies dari luar yang mendesak spesies asli.
+~ Spesies invasif :: spesies dari luar yang berkembang pesat dan mengganggu spesies asli
+* Menjaga keanekaragaman
++ Indonesia termasuk negara dengan keanekaragaman hayati terbesar di dunia. Pelestarian di tempat asli dilakukan lewat taman nasional dan cagar alam. Di luar tempat asli lewat kebun raya dan kebun binatang. Kamu bisa ikut dengan tidak membeli hewan langka, mengurangi plastik, dan menanam pohon.
+~ In situ :: pelestarian di habitat asli, misalnya Taman Nasional Ujung Kulon untuk badak
+~ Ex situ :: pelestarian di luar habitat asli, misalnya Kebun Raya Bogor
+& Padi, tikus, ular, elang. Kalau ular habis, tikus? :: bertambah
+& Ikan remora dan hiu termasuk simbiosis apa? :: komensalisme
+& Kumpulan semua ikan mas di satu kolam disebut? :: populasi
 - Ekosistem adalah hubungan timbal balik antara makhluk hidup (biotik) dan lingkungannya (abiotik).
 - Urutan satuan: individu, populasi, komunitas, ekosistem, biosfer.
 - Produsen membuat makanan sendiri, konsumen memakan makhluk lain, dan dekomposer menguraikan sisa makhluk hidup.
@@ -21,6 +81,37 @@
 > Elang kekurangan makanan.
 ! Panah pada rantai makanan menunjuk ke pemakannya: padi → tikus artinya padi dimakan tikus.
 # ch-biologi-8-1
+* Kenapa kita makan
++ Makanan memberi energi, membangun tubuh, dan menjaga kesehatan. Karbohidrat dan lemak memberi energi, protein membangun dan memperbaiki, vitamin dan mineral mengatur kerja tubuh, serat melancarkan buang air. Ikuti "Isi Piringku": setengah piring sayur dan buah, setengahnya lagi makanan pokok dan lauk.
+~ Fungsi karbohidrat :: sumber energi utama
+~ Fungsi protein :: membangun dan memperbaiki sel tubuh
+~ Fungsi lemak :: cadangan energi dan pelarut vitamin A, D, E, K
+~ Uji amilum dengan iodin (lugol) :: warnanya menjadi biru kehitaman
+* Perjalanan makanan
++ Di mulut makanan dikunyah dan pati mulai dicerna oleh air liur. Lewat kerongkongan makanan didorong gerak meremas, disebut peristaltik. Lambung mengaduknya dengan asam dan pepsin. Di usus halus hampir semua dicerna tuntas dan diserap lewat jonjot yang disebut vili. Usus besar menyerap air, sisanya keluar lewat anus.
+~ Urutan saluran pencernaan :: mulut, kerongkongan, lambung, usus halus, usus besar, anus
+~ Gerak peristaltik :: gerak meremas yang mendorong makanan di saluran pencernaan
+~ Pencernaan mekanik dan kimiawi :: memecah dengan gerakan dan memecah dengan enzim
+~ Vili :: jonjot di usus halus yang memperluas permukaan penyerapan
+* Enzim dan kelenjar
++ Enzim ibarat gunting khusus. Tiap enzim hanya memotong satu jenis zat. Hati membuat empedu yang memecah lemak jadi butiran kecil, dan pankreas membuat beberapa enzim sekaligus.
+~ Amilase, pepsin, lipase :: memecah karbohidrat, protein, dan lemak
+~ Empedu :: dibuat hati, memecah lemak menjadi butiran kecil
+* Darah dan jantung
++ Jantung sebesar kepalan tangan berdetak sekitar 70 kali per menit. Bagian kanan memompa darah kotor ke paru-paru, bagian kiri memompa darah bersih ke seluruh tubuh. Karena kerjanya berat, dinding bilik kiri paling tebal. Pembuluh keluar jantung disebut arteri, yang kembali disebut vena, dan yang paling halus disebut kapiler, tempat pertukaran zat.
+~ Sel darah merah :: membawa oksigen dengan hemoglobin
+~ Sel darah putih :: melawan kuman penyakit
+~ Keping darah (trombosit) :: membekukan darah saat luka
+~ Plasma darah :: cairan darah yang mengangkut sari makanan dan zat sisa
+~ Arteri, vena, kapiler :: membawa darah keluar jantung, kembali ke jantung, dan tempat pertukaran zat
+~ Peredaran darah kecil dan besar :: jantung ke paru-paru lalu kembali, dan jantung ke seluruh tubuh lalu kembali
+* Gangguan dan pencegahan
++ Maag karena asam lambung berlebih, diare karena kuman, sembelit karena kurang serat dan air. Anemia berarti kurang hemoglobin, membuat cepat lelah, bisa dicegah dengan makan kaya zat besi. Tekanan darah tinggi dan penyakit jantung dikurangi dengan olahraga, tidak merokok, dan mengurangi garam serta lemak.
+~ Anemia :: kekurangan sel darah merah atau hemoglobin
+~ Hipertensi :: tekanan darah tinggi
+& Di mana sari makanan paling banyak diserap? :: usus halus
+& Kenapa bilik kiri dindingnya paling tebal? :: memompa darah ke seluruh tubuh
+& Zat gizi untuk memperbaiki sel yang rusak? :: protein
 - Makanan dicerna di mulut, lambung, dan usus halus. Penyerapan sari makanan terjadi di usus halus, penyerapan air terutama di usus besar.
 - Enzim amilase memecah karbohidrat, pepsin memecah protein, dan lipase memecah lemak.
 - Darah terdiri dari plasma, sel darah merah (membawa oksigen), sel darah putih (melawan kuman), dan keping darah (membekukan darah).
@@ -31,6 +122,35 @@
 > Amilase mengubah amilum menjadi maltosa, yaitu gula yang manis.
 ! Tidak semua arteri membawa darah kaya oksigen. Arteri paru-paru membawa darah kaya karbon dioksida.
 # ch-biologi-8-2
+* Bernapas untuk apa
++ Sel butuh oksigen untuk mengubah makanan jadi energi, dan menghasilkan karbon dioksida yang harus dibuang. Kita bernapas sekitar 15 sampai 20 kali per menit, lebih cepat saat olahraga karena butuh energi lebih banyak.
+~ Pernapasan :: mengambil oksigen dan mengeluarkan karbon dioksida
+~ Urutan saluran napas :: hidung, faring, laring, trakea, bronkus, bronkiolus, alveolus
+* Jalan udara
++ Di hidung udara disaring rambut, dilembapkan, dan dihangatkan. Karena itu bernapas lewat hidung lebih baik daripada lewat mulut. Trakea punya cincin tulang rawan supaya tetap terbuka. Di ujungnya ada jutaan alveolus, gelembung kecil berdinding tipis yang dikelilingi kapiler. Di situ oksigen masuk ke darah dan karbon dioksida keluar.
+~ Alveolus :: gelembung paru-paru tempat pertukaran oksigen dan karbon dioksida
+~ Fungsi rambut hidung :: menyaring debu dan kuman
+~ Epiglotis :: katup yang menutup saluran napas saat menelan
+~ Difusi gas :: gas bergerak dari tempat berkadar tinggi ke rendah
+* Mekanisme pernapasan
++ Menarik napas (inspirasi) terjadi saat diafragma mendatar dan rongga dada membesar, sehingga tekanan di paru-paru turun dan udara masuk. Menghembuskan (ekspirasi) kebalikannya. Pernapasan dada memakai otot antar rusuk, pernapasan perut memakai diafragma.
+~ Inspirasi :: rongga dada membesar, udara masuk
+~ Ekspirasi :: rongga dada mengecil, udara keluar
+~ Pernapasan perut :: memakai otot diafragma
+* Membuang zat sisa
++ Tubuh punya empat alat pembuangan. Ginjal menyaring darah jadi urine. Kulit mengeluarkan keringat, sekaligus mendinginkan tubuh. Paru-paru mengeluarkan karbon dioksida dan uap air. Hati merombak sel darah merah tua dan racun. Kotoran dari anus bukan ekskresi, tetapi sisa pencernaan yang disebut defekasi.
+~ Ekskresi :: mengeluarkan zat sisa metabolisme
+~ Defekasi :: mengeluarkan sisa pencernaan lewat anus
+~ Nefron :: satuan penyaring terkecil di ginjal
+~ Filtrasi, reabsorpsi, augmentasi :: penyaringan darah, penyerapan kembali zat berguna, dan penambahan zat sisa
+~ Urutan jalan urine :: ginjal, ureter, kandung kemih, uretra
+* Gangguan dan cara mencegah
++ Asma menyempitkan saluran napas. TBC disebabkan bakteri dan bisa sembuh kalau obatnya diminum sampai tuntas. Batu ginjal bisa dicegah dengan cukup minum dan tidak menahan kencing. Gagal ginjal perlu cuci darah. Hindari rokok dan pakai masker di tempat berpolusi.
+~ Batu ginjal :: endapan garam dan mineral di ginjal, sering karena kurang minum
+~ Cuci darah (hemodialisis) :: penyaringan darah dengan mesin karena ginjal tidak bekerja
+& Kenapa kita berkeringat saat panas? :: untuk mendinginkan tubuh dan membuang zat sisa
+& Urine mengandung glukosa, kemungkinan penyakit apa? :: diabetes melitus
+& Kenapa napas di kaca membuatnya berembun? :: udara napas mengandung uap air
 - Udara masuk lewat hidung, faring, laring, trakea, bronkus, bronkiolus, lalu alveolus. Pertukaran gas terjadi di alveolus.
 - Saat menarik napas, diafragma mendatar dan rongga dada membesar.
 - Alat ekskresi: ginjal (urine), kulit (keringat), paru-paru (CO₂ dan uap air), dan hati (empedu).
@@ -41,6 +161,36 @@
 > Penyaringan terjadi di glomerulus, jadi glomerulusnya mungkin rusak.
 ! Feses bukan hasil ekskresi. Pengeluaran sisa pencernaan disebut defekasi.
 # ch-biologi-8-3
+* Tanah bukan sekadar kotoran
++ Di segenggam tanah hidup jutaan bakteri, jamur, dan hewan kecil. Tanah menyimpan air, memberi zat hara, dan jadi tempat berpijak. Isinya campuran mineral dari batuan, bahan organik, air, dan udara. Untuk membentuk beberapa sentimeter saja dibutuhkan ratusan tahun, jadi tanah harus dijaga.
+~ Penyusun tanah :: mineral, bahan organik, air, dan udara
+~ Humus :: sisa makhluk hidup yang membusuk, berwarna gelap dan menyuburkan tanah
+* Terbentuknya tanah
++ Batuan pecah karena panas, dingin, air, dan angin (pelapukan fisika), karena bereaksi dengan air dan asam (pelapukan kimia), dan karena akar serta lumut (pelapukan biologi). Pecahannya bercampur sisa makhluk hidup dan lama-lama menjadi tanah berlapis.
+~ Pelapukan fisika :: batuan pecah karena suhu, air, dan angin
+~ Pelapukan kimia :: batuan berubah karena bereaksi dengan air, asam, atau oksigen
+~ Pelapukan biologi :: batuan hancur karena makhluk hidup, misalnya akar dan lumut
+* Lapisan dan jenis tanah
++ Kalau kamu melihat tebing yang terpotong, tampak lapisan yang disebut horizon. Paling atas gelap dan subur, makin ke bawah makin berbatu. Tanah juga berbeda dari ukuran butirnya. Pasir butirnya besar dan cepat kering. Liat butirnya sangat halus dan lengket. Lempung (loam) campuran yang pas untuk menanam.
+~ Horizon tanah :: lapisan-lapisan tanah dari permukaan sampai batuan induk
+~ Tanah lapisan atas (topsoil) :: paling subur, kaya humus dan makhluk hidup
+~ Tanah pasir :: butirnya besar, cepat meloloskan air, kurang subur
+~ Tanah liat :: butirnya sangat halus, lengket, dan menahan air
+~ Tanah lempung (loam) :: campuran pasir, debu, dan liat, cocok untuk tanaman
+* Makhluk hidup di tanah
++ Cacing membuat lubang sehingga udara dan air mudah masuk. Bakteri dan jamur mengurai daun jatuh jadi zat hara. Bakteri di bintil akar kacang mengikat nitrogen dari udara. Jadi tanah yang banyak cacingnya biasanya subur.
+~ Peran cacing tanah :: menggemburkan tanah dan membantu mengurai bahan organik
+~ Peran bakteri bintil akar :: mengikat nitrogen dari udara untuk tanaman kacang-kacangan
+~ Unsur hara utama tanaman :: nitrogen (N), fosfor (P), dan kalium (K)
+* Menjaga tanah
++ Hujan di lahan gundul mengikis lapisan subur, disebut erosi, dan bisa menyebabkan longsor. Cara mencegahnya: menanam pohon, membuat terasering, dan menanam bergantian (rotasi). Kurangi pupuk dan pestisida kimia berlebihan, pakai kompos, dan jangan buang baterai sembarangan karena mengandung logam berat.
+~ Erosi :: terkikisnya lapisan tanah oleh air atau angin
+~ Terasering :: lahan miring dibuat bertingkat untuk mengurangi erosi
+~ Rotasi tanaman :: menanam jenis berbeda bergantian supaya hara tanah terjaga
+~ Kompos :: pupuk dari sampah organik yang diuraikan
+& Tanaman kaktus cocok di tanah apa? :: tanah berpasir
+& pH tanah terlalu asam. Apa yang ditambahkan? :: kapur
+& Kenapa hutan gundul mudah longsor? :: tidak ada akar yang menahan tanah dan air
 - Tanah terbentuk dari pelapukan batuan dan sisa makhluk hidup.
 - Lapisan tanah atas kaya humus dan paling subur.
 - Cacing, jamur, dan bakteri menguraikan bahan organik dan menggemburkan tanah.
@@ -51,6 +201,36 @@
 > Terasering memperlambat aliran air, jadi erosi berkurang.
 ! Pupuk kimia berlebihan membuat tanah rusak. Seimbangkan dengan pupuk organik.
 # ch-biologi-8-4
+* Satuan terkecil kehidupan
++ Tubuhmu tersusun dari puluhan triliun sel. Bakteri cukup satu sel saja. Robert Hooke pertama kali melihat kotak-kotak kecil di irisan gabus tahun 1665 dan menamainya cell. Yang ia lihat sebenarnya sel mati. Antonie van Leeuwenhoek kemudian melihat makhluk hidup kecil di air.
+~ Sel :: unit terkecil penyusun dan pelaksana kegiatan makhluk hidup
+~ Robert Hooke :: penemu dan pemberi nama sel dari pengamatan gabus
+~ Uniseluler dan multiseluler :: bersel satu dan bersel banyak
+* Isi sel
++ Bayangkan sel sebagai pabrik. Membran adalah pagar dan penjaga pintu, inti adalah ruang direktur, mitokondria pembangkit listrik, ribosom mesin pembuat protein, dan vakuola gudang. Kloroplas di tumbuhan seperti dapur bertenaga matahari.
+~ Membran sel :: mengatur zat yang masuk dan keluar sel
+~ Inti sel (nukleus) :: mengatur kegiatan sel dan menyimpan materi genetik
+~ Sitoplasma :: cairan tempat organel berada
+~ Mitokondria :: tempat menghasilkan energi
+~ Ribosom :: tempat membuat protein
+~ Kloroplas :: tempat fotosintesis, berisi klorofil
+~ Vakuola :: menyimpan air dan zat lain, besar pada tumbuhan
+* Sel hewan dan sel tumbuhan
++ Sel tumbuhan punya dinding sel yang kaku, jadi bentuknya cenderung kotak dan batangnya bisa tegak tanpa tulang. Sel hewan lebih lentur dan bentuknya beragam. Sel akar tidak punya kloroplas karena tidak terkena cahaya.
+~ Dinding sel :: lapisan kaku di luar membran sel tumbuhan, dari selulosa
+~ Yang hanya ada di sel tumbuhan :: dinding sel, kloroplas, dan vakuola besar
+* Dari sel ke organisme
++ Sel sejenis bergabung jadi jaringan, beberapa jaringan jadi organ, organ bekerja sama jadi sistem organ, dan semuanya jadi satu organisme. Contoh: sel otot, jaringan otot, jantung, sistem peredaran darah, manusia. Sel berubah bentuk sesuai tugasnya, disebut spesialisasi.
+~ Jaringan :: kumpulan sel sejenis dengan tugas sama
+~ Organ :: kumpulan beberapa jaringan yang bekerja sama, misalnya jantung
+~ Spesialisasi sel :: sel punya bentuk khusus sesuai fungsinya, misalnya sel saraf panjang
+* Memakai mikroskop
++ Mulai dari lensa objektif perbesaran paling kecil, atur cahaya dengan cermin, fokuskan dengan pemutar kasar lalu halus. Preparat basah dibuat dari irisan sangat tipis yang ditetesi air dan ditutup kaca. Jangan menyentuh lensa dengan jari.
+~ Lensa okuler dan objektif :: lensa dekat mata dan lensa dekat benda
+~ Preparat :: benda tipis yang disiapkan untuk diamati di mikroskop
+& Okuler 10×, objektif 40×. Perbesaran total? :: 400 kali
+& Organel yang banyak di sel otot? :: mitokondria
+& Kenapa sel tumbuhan bentuknya lebih kaku? :: punya dinding sel
 - Sel adalah unit terkecil penyusun makhluk hidup.
 - Bagian sel: membran (mengatur keluar masuk zat), sitoplasma, inti (mengatur kegiatan sel), dan mitokondria (menghasilkan energi).
 - Sel tumbuhan punya dinding sel, kloroplas, dan vakuola besar. Sel hewan tidak punya dinding sel dan kloroplas.
@@ -61,6 +241,38 @@
 > $10 \times 40 = 400$ kali.
 ! Sel tumbuhan juga punya mitokondria, bukan hanya kloroplas.
 # ch-biologi-8-5
+* Rangka tubuh
++ Orang dewasa punya sekitar 206 tulang, bayi malah lebih banyak karena sebagian masih terpisah. Rangka menegakkan badan, melindungi organ (tengkorak melindungi otak, rusuk melindungi jantung dan paru-paru), dan membuat sel darah di sumsumnya.
+~ Fungsi rangka :: menopang tubuh, melindungi organ, tempat melekat otot, dan membuat sel darah
+~ Tulang pipa, pipih, pendek :: contohnya tulang paha, tulang rusuk, tulang pergelangan
+~ Tulang rawan :: tulang lentur, ada di telinga, hidung, dan ujung tulang
+~ Tulang keras :: tulang kuat karena banyak kalsium dan fosfor
+* Sendi
++ Sendi adalah tempat dua tulang bertemu. Tanpa sendi kita sekaku patung. Sendi peluru di bahu dan pinggul bebas ke segala arah, sendi engsel di siku dan lutut seperti pintu, sendi putar di leher, sendi pelana di pangkal ibu jari. Cairan sendi membuat gerakannya licin.
+~ Sendi :: hubungan antartulang yang memungkinkan gerak
+~ Sendi peluru :: bergerak ke segala arah, di bahu dan pinggul
+~ Sendi engsel :: bergerak satu arah, di siku dan lutut
+~ Sendi putar :: gerakan memutar, di leher
+~ Sendi pelana :: bergerak ke dua arah, di pangkal ibu jari
+~ Cairan sinovial :: pelumas di dalam sendi
+* Otot
++ Otot hanya bisa menarik, tidak bisa mendorong. Karena itu otot bekerja berpasangan. Saat lengan ditekuk, bisep memendek dan trisep memanjang. Saat diluruskan sebaliknya. Kontraksi butuh energi, jadi saat olahraga badan terasa panas dan lelah.
+~ Otot lurik (rangka) :: bekerja sadar, melekat di rangka
+~ Otot polos :: bekerja tanpa sadar, ada di organ dalam seperti lambung
+~ Otot jantung :: hanya di jantung, bekerja tanpa sadar terus menerus
+~ Antagonis :: dua otot bekerja berlawanan, misalnya bisep dan trisep
+~ Tendon dan ligamen :: penghubung otot dengan tulang, dan tulang dengan tulang
+* Gangguan
++ Patah tulang disebut fraktur, jangan diurut, tetapi dibidai dan dibawa ke rumah sakit. Kurang vitamin D menyebabkan rakitis. Osteoporosis membuat tulang orang tua keropos. Terkilir berarti ligamennya tertarik. Kram adalah otot yang berkontraksi terus.
+~ Skoliosis, kifosis, lordosis :: tulang belakang melengkung ke samping, bungkuk, dan terlalu melengkung ke depan
+~ Fraktur :: patah atau retaknya tulang
+~ Osteoporosis :: tulang keropos karena kekurangan kalsium
+* Merawatnya
++ Minum susu atau makan ikan teri untuk kalsium, berjemur sebentar di pagi hari untuk vitamin D, olahraga teratur, duduk tegak, dan jangan membawa tas berat di satu bahu.
+~ Zat gizi untuk tulang :: kalsium, fosfor, dan vitamin D
+& Saat menekuk lengan, otot mana yang memendek? :: bisep
+& Otot apa yang menggerakkan usus? :: otot polos
+& Kenapa tulang disebut alat gerak pasif? :: tulang bergerak karena ditarik otot
 - Rangka menopang tubuh, melindungi organ, dan tempat melekatnya otot. Tulang disebut alat gerak pasif, otot alat gerak aktif.
 - Sendi peluru bergerak ke segala arah (bahu), sendi engsel satu arah (siku), sendi pelana (ibu jari), dan sendi putar (leher).
 - Otot lurik bekerja secara sadar, otot polos dan otot jantung tidak disadari.
@@ -71,6 +283,35 @@
 > Trisep berelaksasi (memanjang).
 ! Otot jantung bentuknya bergaris seperti otot lurik, tetapi bekerjanya tidak disadari.
 # ch-biologi-9-1
+* Tumbuh dan berkembang itu beda
++ Badanmu makin tinggi, itu pertumbuhan, bisa diukur dengan meteran dan tidak bisa kembali. Suaramu berubah dan cara berpikirmu makin matang, itu perkembangan. Keduanya terjadi bersamaan. Pertumbuhan terjadi karena sel bertambah banyak dan membesar.
+~ Pertumbuhan :: bertambah ukuran dan jumlah sel, bisa diukur, tidak bisa kembali
+~ Perkembangan :: proses menuju dewasa, tidak bisa diukur dengan angka
+* Pada tumbuhan
++ Biji berkecambah kalau cukup air, oksigen, dan suhu yang pas. Air masuk dulu ke biji (imbibisi) lalu akar keluar. Bagian yang terus tumbuh ada di ujung akar dan ujung batang, disebut meristem. Batang dikotil juga membesar karena kambium, sedangkan kelapa tidak punya kambium.
+~ Perkecambahan :: munculnya tumbuhan kecil dari biji
+~ Epigeal dan hipogeal :: keping biji terangkat ke atas tanah (kacang hijau) dan tetap di dalam tanah (jagung)
+~ Pertumbuhan primer :: memanjang di ujung akar dan batang
+~ Pertumbuhan sekunder :: membesar karena kambium, pada dikotil
+~ Lingkaran tahun :: garis pada batang yang bisa dipakai menaksir umur pohon
+* Faktor yang memengaruhi
++ Faktor dalam adalah gen dan hormon. Auksin memanjangkan batang dan rusak oleh cahaya, jadi kecambah di tempat gelap tumbuh sangat tinggi tetapi pucat, disebut etiolasi. Faktor luar adalah cahaya, air, suhu, nutrisi, dan kelembapan.
+~ Etiolasi :: tumbuh sangat cepat, pucat, dan lemah karena di tempat gelap
+~ Auksin :: hormon yang memanjangkan batang, terurai oleh cahaya
+~ Etilen :: hormon gas yang mematangkan buah
+* Pada hewan
++ Dari satu sel (zigot) hewan membelah jadi morula, blastula, gastrula, lalu terbentuk organ. Setelah menetas atau lahir, ada yang berubah bentuk total, disebut metamorfosis. Kupu-kupu punya tahap pupa, belalang tidak. Katak berubah dari berudu yang bernapas dengan insang jadi katak yang bernapas dengan paru-paru.
+~ Metamorfosis sempurna :: telur, larva, pupa, dewasa, misalnya kupu-kupu, lalat, nyamuk
+~ Metamorfosis tidak sempurna :: telur, nimfa, dewasa, misalnya belalang dan kecoak
+~ Morula, blastula, gastrula :: tahap awal pembelahan zigot hewan
+* Pada manusia
++ Manusia tumbuh dari janin, bayi, balita, anak, remaja, dewasa, sampai lansia. Masa puber biasanya mulai umur 8 sampai 14 tahun. Laki-laki suaranya memberat dan mimpi basah, perempuan mulai menstruasi. Semua itu normal. Jaga kebersihan, makan bergizi, cukup tidur, dan jangan ragu bertanya ke orang tua atau guru.
+~ Pubertas :: masa saat organ reproduksi mulai matang karena hormon
+~ Hormon puber laki-laki dan perempuan :: testosteron dan estrogen
+~ Ciri kelamin sekunder :: perubahan saat puber, misalnya suara berat atau payudara membesar
+& Tahap pupa ada pada belalang atau kupu-kupu? :: kupu-kupu
+& Kenapa buah yang disimpan bersama lebih cepat matang? :: karena gas etilen terkumpul
+& Berat badan bertambah termasuk apa? :: pertumbuhan
 - Pertumbuhan adalah bertambahnya ukuran dan tidak bisa kembali. Pertumbuhan bisa diukur.
 - Perkembangan adalah proses menuju dewasa, misalnya tumbuhan berbunga.
 - Pada tumbuhan, pertumbuhan primer memanjangkan batang dan akar, pertumbuhan sekunder membesarkan batang.
@@ -81,6 +322,36 @@
 > Di tempat gelap auksin bekerja penuh, sehingga batang memanjang cepat (etiolasi).
 ! Tinggi badan bertambah termasuk pertumbuhan. Suara yang berubah termasuk perkembangan.
 # ch-biologi-9-2
+* Sistem saraf
++ Sistem saraf seperti jaringan kabel super cepat. Satuannya sel saraf atau neuron. Neuron sensorik membawa pesan dari indra ke pusat, neuron motorik membawa perintah ke otot. Otak besar untuk berpikir, otak kecil untuk keseimbangan, batang otak mengatur napas dan detak jantung.
+~ Neuron :: sel saraf, satuan penyusun sistem saraf
+~ Neuron sensorik dan motorik :: membawa rangsang dari indra ke pusat, dan membawa perintah ke otot
+~ Otak besar :: mengatur berpikir, ingatan, dan gerak sadar
+~ Otak kecil :: mengatur keseimbangan dan koordinasi gerak
+~ Gerak refleks :: gerak cepat tanpa berpikir, melewati sumsum tulang belakang
+~ Urutan gerak sadar :: rangsang, reseptor, saraf sensorik, otak, saraf motorik, efektor
+* Indra dan hormon
++ Lima indra: mata, telinga, hidung, lidah, kulit. Selain saraf, tubuh juga diatur hormon yang dibawa darah. Kerjanya lebih lambat tetapi lebih lama. Adrenalin membuat jantung berdebar saat takut. Insulin menurunkan gula darah. Hipofisis di otak mengatur kelenjar lain.
+~ Hormon :: zat pengatur yang dibuat kelenjar dan dibawa darah
+~ Insulin :: menurunkan kadar gula darah, dibuat pankreas
+~ Adrenalin :: menyiapkan tubuh saat takut atau tegang
+* Sistem reproduksi
++ Pada laki-laki, testis membuat sperma dan testosteron. Pada perempuan, ovarium melepas satu sel telur kira-kira tiap 28 hari. Kalau tidak dibuahi, dinding rahim luruh jadi menstruasi. Kalau dibuahi di tuba falopi, zigot menempel di rahim dan tumbuh sekitar 9 bulan. Plasenta menyalurkan makanan dan oksigen.
+~ Testis dan ovarium :: penghasil sperma dan penghasil sel telur
+~ Ovulasi :: lepasnya sel telur dari ovarium
+~ Menstruasi :: luruhnya dinding rahim karena sel telur tidak dibuahi
+~ Fertilisasi :: bertemunya sperma dan sel telur, di tuba falopi
+~ Plasenta :: penyalur makanan dan oksigen dari ibu ke janin
+* Menjaga kesehatan reproduksi
++ Ganti pakaian dalam setiap hari, bersihkan dengan air bersih, dan ganti pembalut tiap beberapa jam. HIV, sifilis, dan gonore bisa menular lewat hubungan seksual. Tubuhmu milikmu, jadi tolak dan laporkan sentuhan yang tidak pantas kepada orang dewasa yang kamu percaya.
+~ HIV :: virus yang menyerang kekebalan tubuh dan bisa menyebabkan AIDS
+* Homeostasis
++ Tubuh selalu berusaha stabil, seperti AC yang menyala dan mati sendiri. Kalau panas, kita berkeringat dan pembuluh kulit melebar. Kalau dingin, kita menggigil. Kalau kurang minum, urine jadi pekat. Kalau gula darah naik setelah makan, insulin keluar.
+~ Homeostasis :: kemampuan tubuh menjaga keadaan dalam tetap stabil
+~ Suhu tubuh normal :: sekitar 36,5 sampai 37,5°C
+& Tangan menyentuh panci panas lalu tertarik. Gerak apa? :: gerak refleks
+& Kenapa urine pekat saat kurang minum? :: ginjal menyerap kembali lebih banyak air
+& Tempat janin berkembang? :: rahim
 - Sistem saraf terdiri dari saraf pusat (otak dan sumsum tulang belakang) dan saraf tepi.
 - Otak besar mengatur berpikir, otak kecil mengatur keseimbangan, dan batang otak mengatur napas serta detak jantung.
 - Gerak refleks tidak diolah otak lebih dulu, tetapi lewat sumsum tulang belakang.
@@ -92,6 +363,37 @@
 > Saraf motorik memerintah otot untuk menarik tangan.
 ! Hormon bekerja lebih lambat dari saraf, tetapi pengaruhnya lebih lama.
 # ch-biologi-9-3
+* Kenapa kamu mirip orang tuamu
++ Sifat diturunkan lewat gen yang ada di kromosom, di dalam inti sel. Setengah dari ayah, setengah dari ibu. Manusia punya 46 kromosom atau 23 pasang. Sepasang di antaranya menentukan jenis kelamin: XX perempuan, XY laki-laki.
+~ Gen :: pembawa sifat keturunan, bagian dari DNA
+~ Kromosom :: struktur di inti sel yang membawa gen, manusia punya 46
+~ DNA :: molekul berbentuk tangga terpilin yang menyimpan informasi genetik
+~ Kromosom kelamin :: XX untuk perempuan, XY untuk laki-laki
+* Istilah yang perlu dihafal
++ Huruf besar untuk sifat dominan, huruf kecil untuk resesif. Kalau pasangannya sama (MM atau mm) disebut homozigot, kalau berbeda (Mm) disebut heterozigot. Genotipe adalah susunan hurufnya, fenotipe adalah yang terlihat.
+~ Dominan :: sifat yang menutupi sifat lain, ditulis huruf besar
+~ Resesif :: sifat yang tertutup, muncul hanya kalau berpasangan sama, ditulis huruf kecil
+~ Genotipe :: susunan gen, misalnya Mm
+~ Fenotipe :: sifat yang tampak, misalnya bunga merah
+~ Homozigot dan heterozigot :: pasangan gen sama (MM, mm) dan berbeda (Mm)
+* Percobaan Mendel
++ Mendel menyilangkan kacang ercis berkali-kali dan menghitung hasilnya. Tanaman tinggi disilangkan dengan pendek menghasilkan semua tinggi. Lalu keturunannya disilangkan lagi, muncul 3 tinggi dan 1 pendek. Pakai kotak Punnett untuk menghitung. Kalau sifatnya bercampur (merah dan putih jadi merah muda), namanya intermediet dengan perbandingan 1 : 2 : 1.
+~ Gregor Mendel :: bapak genetika, meneliti kacang ercis
+~ Persilangan monohibrid :: persilangan dengan satu sifat beda, F2-nya 3 : 1
+~ Persilangan dihibrid :: persilangan dengan dua sifat beda, F2-nya 9 : 3 : 3 : 1
+~ Intermediet :: sifat campuran karena dominan tidak penuh, F2-nya 1 : 2 : 1
+* Bioteknologi
++ Bioteknologi memakai makhluk hidup untuk membuat sesuatu yang berguna. Yang konvensional sudah ada sejak lama: tempe dengan jamur Rhizopus, tapai dengan ragi, yoghurt dengan bakteri. Yang modern mengubah gen langsung, misalnya bakteri yang diberi gen manusia untuk membuat insulin.
+~ Mikroorganisme pembuat tempe :: jamur Rhizopus
+~ Mikroorganisme pembuat yoghurt :: Lactobacillus bulgaricus dan Streptococcus thermophilus
+~ Mikroorganisme pembuat tapai dan roti :: ragi Saccharomyces cerevisiae
+~ Transgenik :: makhluk hidup yang diberi gen dari makhluk lain
+~ Kultur jaringan :: memperbanyak tanaman dari sepotong jaringan
+* Manfaat dan kekhawatiran
++ Bioteknologi membantu membuat obat, pangan, dan mengolah limbah. Tetapi perlu diawasi: alergi, dampak pada tanaman liar, dan masalah etika seperti kloning manusia.
+& Mm × mm menghasilkan perbandingan? :: 1 Mm : 1 mm
+& MM × mm, keturunan pertamanya? :: semua Mm
+& Peluang anak laki-laki? :: 50%
 - Gen menentukan sifat dan terletak di kromosom.
 - Sifat dominan menutupi sifat resesif. Genotipe adalah susunan gen (Mm), fenotipe sifat yang tampak (merah).
 - Persilangan Mm × Mm menghasilkan perbandingan fenotipe 3 : 1 kalau dominan penuh.
@@ -101,6 +403,34 @@
 > Yang merah 2 dari 4, yaitu 50%.
 ! Mm dan MM terlihat sama, tetapi genotipenya berbeda.
 # ch-biologi-9-4
+* Apa itu pencemaran
++ Lingkungan disebut tercemar kalau ada zat atau energi masuk sampai mengganggu kehidupan. Zatnya disebut polutan. Sesuatu jadi polutan kalau jumlahnya melebihi batas, tempatnya salah, atau waktunya salah. Karbon dioksida wajar di udara, tetapi kalau berlebihan jadi masalah.
+~ Pencemaran (polusi) :: masuknya zat atau energi ke lingkungan sampai mengganggu makhluk hidup
+~ Polutan :: zat atau benda penyebab pencemaran
+* Pencemaran air
++ Air tercemar biasanya keruh, berbau, berbusa, atau berwarna. Penyebabnya limbah rumah, pabrik, dan pertanian. Pupuk yang hanyut membuat alga meledak, menutup permukaan, dan menghabiskan oksigen sehingga ikan mati. Merkuri dari tambang bisa menumpuk di ikan lalu termakan manusia.
+~ Eutrofikasi :: alga tumbuh meledak karena pupuk atau detergen, oksigen air habis
+~ Contoh penyakit karena merkuri :: Minamata, merusak saraf
+~ BOD :: kebutuhan oksigen bakteri untuk mengurai limbah, makin tinggi makin tercemar
+* Pencemaran udara
++ Asap kendaraan, pabrik, dan kebakaran hutan menghasilkan karbon monoksida, sulfur dioksida, dan debu. CO berbahaya karena mengikat hemoglobin. SO₂ dan NOx menyebabkan hujan asam. Karbon dioksida dan metana menahan panas sehingga bumi makin hangat. CFC menipiskan ozon.
+~ Karbon monoksida :: gas tak berbau yang mengikat hemoglobin sehingga tubuh kekurangan oksigen
+~ Penyebab hujan asam :: sulfur dioksida dan nitrogen oksida
+~ Efek rumah kaca :: panas bumi tertahan oleh gas seperti CO₂ dan metana
+* Pencemaran tanah dan suara
++ Plastik butuh ratusan tahun untuk terurai. Baterai dan pestisida meracuni tanah. Sampah organik seperti daun bisa jadi kompos. Kebisingan di atas 85 desibel dalam waktu lama merusak pendengaran.
+~ Sampah organik dan anorganik :: mudah terurai (sisa makanan) dan sulit terurai (plastik)
+~ Limbah B3 rumah tangga :: baterai, lampu, obat kedaluwarsa, dan botol pestisida
+* Mengatasinya
++ Mulai dari 3R: kurangi, pakai ulang, daur ulang. Kurangi paling penting. Pilah sampah, naik sepeda, tanam pohon, dan olah limbah sebelum dibuang. Tanaman seperti eceng gondok bisa menyerap zat pencemar, disebut fitoremediasi, tetapi pertumbuhannya harus dikendalikan.
+~ 3R :: reduce (mengurangi), reuse (memakai ulang), recycle (mendaur ulang)
+~ Bioremediasi :: memulihkan lingkungan dengan mikroorganisme
+~ Fitoremediasi :: memulihkan lingkungan dengan tumbuhan
+~ IPAL :: instalasi pengolahan air limbah
+~ Ecobrick :: botol plastik yang diisi padat sampah plastik untuk bahan bangunan
+& Memakai botol minum sendiri termasuk apa? :: reduce atau mengurangi sampah
+& Ikan mati setelah alga meledak. Kenapa? :: oksigen dalam air habis
+& Kenapa CO lebih berbahaya di ruang tertutup? :: gasnya menumpuk, tidak berbau, dan mengikat hemoglobin
 - Pencemaran bisa terjadi di air, udara, dan tanah.
 - Penyebabnya antara lain limbah rumah tangga, limbah pabrik, asap kendaraan, dan pestisida berlebihan.
 - Eutrofikasi adalah ledakan pertumbuhan alga karena terlalu banyak pupuk atau detergen di air.

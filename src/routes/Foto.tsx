@@ -87,8 +87,8 @@ export default function Foto() {
         <div className="mt-5">
           <ListCard
             to="/halaman"
-            title="Rangkum halaman buku"
-            subtitle="Foto satu halaman materi, dapat rangkuman dan kuis."
+            title="Rangkum materi"
+            subtitle="Foto buku atau unggah PDF, dapat rangkuman dan soal."
           />
         </div>
       )}

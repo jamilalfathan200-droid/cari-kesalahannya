@@ -167,6 +167,10 @@ const router = createBrowserRouter([
                           })),
                       },
                       {
+                        path: 'kabar',
+                        lazy: page(() => import('@/routes/admin/AdminKabar')),
+                      },
+                      {
                         path: 'cadangan',
                         lazy: page(
                           () => import('@/routes/admin/AdminCadangan'),

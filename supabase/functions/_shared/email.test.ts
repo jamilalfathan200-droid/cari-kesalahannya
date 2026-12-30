@@ -1,6 +1,6 @@
 import { assertEquals, assertRejects, assertStringIncludes } from '@std/assert'
 import { HttpError } from './cors.ts'
-import { parentNotice, sendEmail } from './email.ts'
+import { parentNotice, sendEmail, studyAiNotice } from './email.ts'
 
 const notice = parentNotice({
   nickname: 'Dita <b>',
@@ -25,6 +25,19 @@ Deno.test('the nickname cannot inject HTML', () => {
   assertEquals(notice.html.includes('<b>'), false)
   assertStringIncludes(notice.html, 'Dita &lt;b&gt;')
 })
+
+Deno.test(
+  'the new-feature email says what is sent to the AI and how to refuse',
+  () => {
+    const { text } = studyAiNotice({
+      nickname: 'Dita',
+      siteUrl: 'https://carikes.example',
+      token: 't1',
+    })
+    assertStringIncludes(text, 'Cloudflare')
+    assertStringIncludes(text, 'https://carikes.example/hapus-data?token=t1')
+  },
+)
 
 Deno.test('sends through Resend with the key in a header', async () => {
   const calls: { url: string; init: RequestInit }[] = []

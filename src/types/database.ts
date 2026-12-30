@@ -469,6 +469,7 @@ export type Database = {
           parent_notified_at: string | null
           parent_token: string
           role: string
+          study_ai_notice_at: string | null
         }
         ComputedFields: never
         Insert: {
@@ -483,6 +484,7 @@ export type Database = {
           parent_notified_at?: string | null
           parent_token?: string
           role?: string
+          study_ai_notice_at?: string | null
         }
         Update: {
           consent_at?: string
@@ -496,6 +498,7 @@ export type Database = {
           parent_notified_at?: string | null
           parent_token?: string
           role?: string
+          study_ai_notice_at?: string | null
         }
         Relationships: []
       }

@@ -1,4 +1,34 @@
 # ch-kimia-7-1
+* Apa itu zat
++ Semua benda di sekitarmu, termasuk udara, adalah zat atau materi: punya massa dan menempati ruang. Coba masukkan gelas terbalik ke air, airnya tidak bisa penuh karena ada udara di dalam. Zat tersusun dari partikel yang sangat kecil dan selalu bergerak.
+~ Zat (materi) :: sesuatu yang punya massa dan menempati ruang
+~ Partikel :: bagian sangat kecil penyusun zat yang selalu bergerak
+* Tiga wujud zat
++ Bedanya ada di susunan partikel. Pada zat padat partikelnya rapat dan hanya bergetar di tempat. Pada zat cair masih dekat tetapi bisa saling berpindah. Pada gas sangat berjauhan dan bergerak bebas. Karena itu gas gampang dimampatkan, sedangkan air tidak.
+~ Zat padat :: bentuk dan volume tetap, partikelnya rapat dan teratur
+~ Zat cair :: volume tetap, bentuk mengikuti wadah
+~ Gas :: bentuk dan volume berubah, mengisi seluruh ruang
+~ Difusi :: penyebaran partikel dari tempat pekat ke tempat kurang pekat, misalnya bau parfum
+* Perubahan wujud
++ Kalau dipanaskan partikel bergerak makin cepat dan saling menjauh, jadi es jadi air lalu jadi uap. Kalau didinginkan kebalikannya. Bagian luar gelas es yang basah itu uap air di udara yang mengembun, bukan air yang merembes. Kapur barus makin kecil karena menyublim.
+~ Mencair (melebur) :: padat menjadi cair
+~ Membeku :: cair menjadi padat
+~ Menguap :: cair menjadi gas
+~ Mengembun :: gas menjadi cair
+~ Menyublim :: padat langsung menjadi gas
+~ Mengkristal (deposisi) :: gas langsung menjadi padat
+~ Perubahan yang menyerap kalor :: mencair, menguap, menyublim
+* Perubahan fisika dan kimia
++ Kalau zatnya tetap sama, itu perubahan fisika: gula larut, kertas dipotong. Kalau jadi zat baru, itu perubahan kimia: kayu terbakar, besi berkarat, nasi basi. Biasanya perubahan kimia susah dikembalikan.
+~ Perubahan fisika :: tidak menghasilkan zat baru
+~ Perubahan kimia :: menghasilkan zat baru
+* Massa jenis
++ Satu kilogram kapas dan satu kilogram besi beratnya sama, tetapi kapas jauh lebih besar. Massa jenis menunjukkan seberapa padat zat itu. Benda yang massa jenisnya lebih kecil dari air akan mengapung. Minyak mengapung di atas air karena alasan ini. Untuk benda tak beraturan, ukur volumenya dari kenaikan air di gelas ukur.
+~ Massa jenis air :: 1 g/cm³ atau 1.000 kg/m³
+~ Mengukur volume benda tak beraturan :: celupkan ke gelas ukur, hitung kenaikan airnya
+& Benda 50 g bervolume 25 cm³. Massa jenisnya? :: 2 g/cm³
+& Kenapa es mengapung di air? :: massa jenis es lebih kecil dari air
+& Kenapa bagian luar gelas es basah? :: uap air di udara mengembun
 - Zat padat punya bentuk dan volume tetap. Zat cair volumenya tetap, bentuknya mengikuti wadah. Gas mengisi seluruh ruang.
 - Perubahan fisika tidak menghasilkan zat baru, contohnya es mencair. Perubahan kimia menghasilkan zat baru, contohnya kertas terbakar.
 - Tanda perubahan kimia: muncul gas, endapan, perubahan warna, atau perubahan suhu.
@@ -10,6 +40,36 @@
 > $\rho = 2,7$ g/cm³.
 ! Garam larut dalam air adalah perubahan fisika, karena garamnya bisa didapat lagi dengan penguapan.
 # ch-kimia-8-1
+* Kenapa campuran dipisahkan
++ Air laut mengandung garam, air sungai mengandung lumpur, tinta hitam berisi beberapa warna. Kita sering butuh salah satu bagiannya saja. Kuncinya mencari sifat yang berbeda: ukuran, titik didih, kelarutan, atau daya tarik magnet. Setiap bagian campuran masih punya sifat aslinya, jadi bisa dipisahkan tanpa reaksi kimia.
+~ Campuran :: gabungan beberapa zat yang masih punya sifat masing-masing
+~ Dasar pemisahan campuran :: perbedaan sifat fisika seperti ukuran, titik didih, dan kelarutan
+* Menyaring dan mengendapkan
++ Filtrasi memakai saringan berlubang kecil, cairannya lolos dan padatannya tertahan, misalnya menyaring ampas teh. Yang tertahan disebut residu, yang lolos disebut filtrat. Filtrasi tidak bisa memisahkan garam dari air, karena garam sudah larut. Dekantasi lebih sederhana: diamkan sampai mengendap lalu tuang airnya.
+~ Filtrasi (arti) :: memisahkan padatan yang tidak larut dari cairan dengan saringan
+~ Residu dan filtrat :: zat yang tertahan di saringan dan cairan yang lolos
+~ Dekantasi :: menuang cairan setelah padatannya mengendap
+~ Sentrifugasi :: memisahkan dengan diputar cepat, misalnya sel darah dan plasma
+* Memakai perbedaan titik didih
++ Pada distilasi, campuran dipanaskan, zat yang titik didihnya rendah menguap duluan, lalu uapnya didinginkan jadi cair lagi. Dengan cara ini dibuat air murni dan minyak atsiri. Minyak bumi dipisahkan dengan distilasi bertingkat. Kalau yang diinginkan padatannya, airnya diuapkan saja, seperti petani garam.
+~ Distilasi (arti) :: penguapan lalu pengembunan, berdasarkan beda titik didih
+~ Distilasi bertingkat :: distilasi untuk banyak zat sekaligus, dipakai pada minyak bumi
+~ Evaporasi :: menguapkan pelarut sampai tertinggal zat padatnya
+~ Kristalisasi (arti) :: membentuk kristal padat dari larutan, contohnya garam
+* Kromatografi, sublimasi, dan lainnya
++ Teteskan tinta di kertas saring lalu celupkan ujungnya ke air. Warnanya terpisah karena kecepatan rambatnya berbeda. Cara ini dipakai memeriksa pewarna makanan dan obat. Sublimasi untuk zat yang langsung jadi gas, seperti kapur barus dan iodin. Magnet dipakai untuk memisahkan besi, dan corong pisah untuk air dan minyak.
+~ Kromatografi :: memisahkan zat berdasarkan kecepatan rambat pada kertas atau bahan lain
+~ Sublimasi :: memisahkan zat yang mudah menyublim, misalnya kapur barus
+~ Corong pisah :: memisahkan dua cairan yang tidak bercampur, misalnya minyak dan air
+~ Ekstraksi :: mengambil zat dengan pelarut, misalnya menyeduh teh
+* Memilih cara yang tepat
++ Untuk campuran rumit, gabungkan beberapa cara. Pasir, garam, dan serbuk besi: tarik besinya dengan magnet, larutkan sisanya di air, saring pasirnya, lalu uapkan airnya untuk dapat garam. Penjernihan air di PDAM juga bertahap: diendapkan, disaring, lalu diberi kaporit untuk membunuh kuman.
+~ Fungsi tawas pada penjernihan air :: menggumpalkan kotoran supaya mudah mengendap
+~ Fungsi kaporit :: membunuh kuman dalam air
+& Cara mendapat garam dari air laut? :: evaporasi dan kristalisasi
+& Cara memisahkan pasir dari air? :: filtrasi atau dekantasi
+& Cara memisahkan alkohol dari air? :: distilasi
+& Cara mengetahui warna penyusun tinta? :: kromatografi
 - Campuran bisa dipisahkan berdasarkan sifat zatnya, misalnya ukuran, titik didih, atau kelarutan.
 - Filtrasi (penyaringan) memisahkan padatan yang tidak larut dari cairan.
 - Distilasi (penyulingan) memisahkan cairan berdasarkan titik didih.
@@ -21,6 +81,37 @@
 > Uapkan air garamnya sampai garam mengkristal.
 ! Penyaringan tidak bisa memisahkan garam yang sudah larut, karena partikelnya ikut lolos.
 # ch-kimia-8-2
+* Mengelompokkan zat
++ Zat dibagi dua: zat murni dan campuran. Zat murni hanya terdiri dari satu jenis, bisa unsur atau senyawa. Campuran terdiri dari beberapa zat. Emas 24 karat itu unsur, air murni itu senyawa, udara itu campuran.
+~ Zat murni :: zat yang terdiri dari satu jenis saja, yaitu unsur atau senyawa
+~ Unsur :: zat paling sederhana yang tidak bisa diuraikan dengan reaksi kimia biasa
+~ Senyawa :: gabungan kimia dua unsur atau lebih dengan perbandingan tetap
+* Unsur dan lambangnya
++ Ada 118 unsur yang sudah dikenal. Lambangnya diambil dari nama Latin, jadi kadang tidak mirip: besi Fe (ferrum), emas Au (aurum), natrium Na. Huruf pertama selalu besar, huruf kedua kecil. Co itu kobalt, sedangkan CO itu karbon monoksida. Unsur dibagi menjadi logam, nonlogam, dan metaloid.
+~ Lambang besi, emas, perak, tembaga :: Fe, Au, Ag, Cu
+~ Lambang natrium, kalium, kalsium :: Na, K, Ca
+~ Logam :: mengilap, menghantar panas dan listrik, bisa ditempa
+~ Nonlogam :: tidak mengilap, rapuh, kebanyakan tidak menghantar listrik
+~ Metaloid :: sifatnya di antara logam dan nonlogam, misalnya silikon
+* Senyawa
++ Sifat senyawa berbeda jauh dari unsurnya. Natrium meledak kalau kena air, klorin gas beracun, tetapi gabungannya garam dapur yang kita makan. Rumus kimianya memberi tahu isi molekul: $H_2O$ berarti 2 hidrogen dan 1 oksigen. $CO_2$ berarti 1 karbon dan 2 oksigen.
+~ Sifat senyawa :: berbeda dari sifat unsur penyusunnya
+~ Rumus kimia garam dapur dan gula pasir :: NaCl dan $C_{12}H_{22}O_{11}$
+~ Atom :: bagian terkecil unsur yang masih punya sifat unsur itu
+~ Molekul :: gabungan dua atom atau lebih
+~ Molekul unsur dan molekul senyawa :: atomnya sejenis ($O_2$) dan berbeda ($H_2O$)
+* Campuran
++ Campuran homogen merata sampai tidak bisa dibedakan, disebut larutan, seperti air gula, udara, dan kuningan. Yang tidak merata disebut heterogen, seperti air pasir dan salad. Di antaranya ada koloid, seperti susu dan santan, yang tampak merata tetapi sebenarnya tidak.
+~ Campuran homogen :: tercampur merata, contohnya larutan gula dan udara
+~ Campuran heterogen :: tidak merata, contohnya air dan pasir
+~ Pelarut dan zat terlarut :: zat yang jumlahnya lebih banyak dan zat yang larut di dalamnya
+* Membedakan senyawa dan campuran
++ Senyawa punya perbandingan tetap dan hanya bisa diurai dengan reaksi kimia. Campuran perbandingannya bebas dan bisa dipisahkan dengan cara fisika. Air selalu 2 hidrogen dan 1 oksigen, tetapi teh boleh manis atau tawar.
+~ Beda senyawa dan campuran :: senyawa perbandingannya tetap dan diurai dengan reaksi kimia, campuran bebas dan dipisah secara fisika
+& Udara termasuk apa? :: campuran homogen
+& $O_2$ itu unsur atau senyawa? :: unsur (molekul unsur)
+& Berapa atom dalam satu molekul $C_6H_{12}O_6$? :: 24 atom
+& Beda Co dan CO? :: Co unsur kobalt, CO senyawa karbon monoksida
 - Unsur adalah zat tunggal yang tidak bisa diuraikan lagi dengan reaksi kimia biasa, contohnya oksigen dan besi.
 - Senyawa terdiri dari dua unsur atau lebih yang bergabung secara kimia dengan perbandingan tetap, contohnya air (H₂O).
 - Campuran terdiri dari beberapa zat yang tidak bergabung secara kimia dan perbandingannya bebas.
@@ -32,6 +123,35 @@
 > Air sirop berisi air, gula, dan pewarna, jadi campuran.
 ! O₂ adalah molekul unsur, bukan senyawa, karena atomnya sejenis.
 # ch-kimia-8-3
+* Zat tambahan dalam makanan
++ Coba baca kemasan camilanmu. Ada pewarna, penyedap, pengawet. Itu zat aditif, ditambahkan supaya makanan lebih menarik, enak, atau tahan lama. Tidak semuanya buruk. Yang penting jenisnya diizinkan BPOM dan jumlahnya tidak berlebihan.
+~ Zat aditif :: zat yang sengaja ditambahkan ke makanan untuk warna, rasa, tekstur, atau keawetan
+~ Aditif alami :: berasal dari tumbuhan atau hewan, misalnya kunyit dan gula
+~ Aditif buatan :: dibuat di pabrik, misalnya aspartam dan tartrazin
+~ BPOM :: badan yang mengawasi obat dan makanan di Indonesia
+* Jenis zat aditif
++ Pewarna alami: kunyit (kuning), pandan (hijau), buah naga (merah). Pemanis buatan jauh lebih manis dari gula tetapi hampir tanpa kalori. Pengawet mencegah kuman tumbuh. Penyedap seperti MSG menguatkan rasa gurih. Ada juga pengental, pengemulsi, dan antioksidan.
+~ Pewarna alami hijau, kuning, merah :: daun pandan, kunyit, dan buah naga atau bit
+~ Pemanis buatan :: aspartam, sakarin, siklamat
+~ Pengawet :: garam, gula, asam benzoat
+~ Penyedap :: bawang (alami) dan MSG (buatan)
+~ Antioksidan makanan :: zat yang mencegah makanan menjadi tengik, misalnya vitamin C
+* Yang dilarang
++ Sebagian pedagang nakal memakai bahan yang bukan untuk makanan. Rhodamin B pewarna tekstil merah mencolok, methanyl yellow kuning mencolok, formalin untuk mayat, boraks untuk membuat solder. Semuanya bisa merusak hati, ginjal, atau memicu kanker. Cirinya: warna terlalu mencolok, bakso terlalu kenyal, tahu tidak basi berhari-hari dan tidak dihinggapi lalat.
+~ Rhodamin B dan methanyl yellow :: pewarna tekstil merah dan kuning, dilarang untuk makanan
+~ Formalin dan boraks :: pengawet mayat dan pengenyal berbahaya, dilarang untuk makanan
+* Zat adiktif
++ Adiktif berarti membuat ketagihan. Kopi dan teh mengandung kafein yang ringan. Rokok mengandung nikotin (adiktif), tar (memicu kanker), dan karbon monoksida (mengurangi oksigen darah). Rokok elektrik juga mengandung nikotin. Alkohol merusak hati dan mengganggu kesadaran.
+~ Zat adiktif :: zat yang menimbulkan ketagihan
+~ Nikotin, tar, dan CO pada rokok :: membuat ketagihan, memicu kanker, dan mengurangi oksigen dalam darah
+* Narkoba dan cara menolaknya
++ Narkotika seperti ganja, heroin, dan kokain, serta psikotropika seperti sabu dan ekstasi, mengganggu kerja otak. Ada yang memacu (stimulan), menenangkan (depresan), atau membuat berhalusinasi (halusinogen). Pemakai yang ketagihan bisa mengalami sakaw. Tolak dengan tegas, pilih teman yang baik, dan cerita ke orang dewasa yang dipercaya. Pecandu bisa dibantu lewat rehabilitasi.
+~ Stimulan, depresan, halusinogen :: memacu saraf, menekan saraf, dan menyebabkan halusinasi
+~ BNN :: Badan Narkotika Nasional, menangani pencegahan dan rehabilitasi narkoba
+~ Sakaw :: gejala sakit saat pecandu berhenti memakai
+& Ciri tahu berformalin? :: awet berhari-hari, kenyal, dan tidak dihinggapi lalat
+& Kafein termasuk aditif atau adiktif? :: adiktif, tetapi ringan
+& Apa akibat memakai sakarin berlebihan pada rasa? :: meninggalkan rasa pahit
 - Zat aditif ditambahkan ke makanan, misalnya pewarna, pemanis, pengawet, dan penyedap.
 - Contoh alami: kunyit untuk warna kuning, gula untuk pemanis, garam untuk pengawet. Contoh buatan: tartrazin, aspartam, MSG.
 - Rhodamin B, methanyl yellow, formalin, dan boraks dilarang untuk makanan.
@@ -42,6 +162,36 @@
 > Rhodamin B adalah pewarna tekstil, jadi berbahaya kalau dimakan.
 ! Tidak semua zat aditif buatan dilarang. Yang berizin aman kalau tidak melebihi batas.
 # ch-kimia-9-1
+* Reaksi kimia dan persamaannya
++ Saat reaksi, ikatan lama putus dan atom tersusun ulang menjadi zat baru. Atomnya tidak hilang dan tidak bertambah. Karena itu persamaan reaksi harus setara. Caranya hanya menambah angka di depan rumus (koefisien), jangan mengubah angka kecil di dalam rumus.
+~ Reaktan :: zat yang bereaksi, ditulis di kiri
+~ Produk :: zat hasil reaksi, ditulis di kanan
+~ Koefisien :: angka di depan rumus kimia untuk menyetarakan reaksi
+~ Tanda terjadi reaksi kimia :: ada gas, endapan, perubahan warna, atau perubahan suhu
+* Energi dalam reaksi
++ Membakar kayu mengeluarkan panas, itu eksoterm. Fotosintesis dan memasak telur menyerap panas, itu endoterm. Kalau kamu memegang wadah reaksi eksoterm terasa hangat, kalau endoterm terasa dingin.
+~ Eksoterm :: melepas panas ke lingkungan
+~ Endoterm :: menyerap panas dari lingkungan
+* Mempercepat reaksi
++ Teh lebih cepat larut di air panas, dan gula halus lebih cepat larut daripada gula batu. Reaksi terjadi saat partikel bertumbukan. Suhu tinggi, konsentrasi pekat, dan permukaan luas membuat tumbukannya lebih sering. Katalis mempercepat reaksi tanpa ikut habis, contohnya enzim di tubuh kita.
+~ Laju reaksi :: seberapa cepat reaksi berlangsung
+~ Empat faktor laju reaksi :: suhu, konsentrasi, luas permukaan, dan katalis
+~ Katalis :: zat yang mempercepat reaksi tetapi tidak habis
+* Asam dan basa
++ Asam rasanya masam dan bisa merusak logam, contohnya cuka dan jeruk. Basa rasanya pahit dan licin, contohnya sabun. Jangan pernah mencicipi bahan kimia, pakai lakmus atau indikator. Skala pH dari 0 sampai 14, makin kecil makin asam. Indikator alami bisa dari kol ungu atau bunga sepatu.
+~ Asam :: pH di bawah 7, mengubah lakmus biru jadi merah
+~ Basa :: pH di atas 7, mengubah lakmus merah jadi biru
+~ Indikator alami :: kol ungu, bunga sepatu, kunyit
+~ Netralisasi :: asam bereaksi dengan basa menghasilkan garam dan air
+~ Garam :: senyawa hasil reaksi asam dan basa, misalnya NaCl
+* Reaksi di sekitar kita
++ Obat maag berisi basa untuk menetralkan asam lambung. Sengatan lebah yang asam bisa dikurangi dengan sabun. Petani memberi kapur ke tanah yang asam. Hujan asam terjadi karena gas buangan bereaksi dengan air hujan, merusak bangunan dan tanaman. Besi berkarat karena bereaksi dengan oksigen dan air.
+~ Hujan asam :: hujan ber-pH rendah karena gas $SO_2$ dan $NO_x$ larut dalam air
+~ Cara mencegah karat :: cat, oli, atau pelapisan logam lain
+& Setarakan $H_2 + O_2 \rightarrow H_2O$. :: $2H_2 + O_2 \rightarrow 2H_2O$
+& 10 g zat A bereaksi habis dengan 5 g zat B. Massa produknya? :: 15 g
+& pH air murni? :: 7
+& Kenapa kerupuk remuk lebih cepat melempem? :: luas permukaannya lebih besar
 - Dalam reaksi kimia, zat yang bereaksi disebut reaktan dan hasilnya disebut produk.
 - Persamaan reaksi harus setara: jumlah tiap jenis atom di kiri dan kanan sama.
 - Reaksi eksoterm melepas panas, reaksi endoterm menyerap panas.

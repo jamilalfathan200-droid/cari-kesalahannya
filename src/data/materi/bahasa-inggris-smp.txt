@@ -1,4 +1,35 @@
 # ch-bahasa-inggris-7-1
+* Menyapa dan memperkenalkan diri
++ Saat bertemu orang baru, mulai dengan sapaan, sebut nama, lalu tanyakan namanya. "Hi, I'm Raka. What's your name?" Jawaban "Nice to meet you" adalah "Nice to meet you, too". Good morning dipakai pagi, good afternoon siang sampai sore, good evening malam saat bertemu, good night saat berpisah atau mau tidur.
+~ Nice to meet you :: senang bertemu denganmu, dijawab "Nice to meet you, too."
+~ Good evening dan good night :: selamat malam saat bertemu, dan saat berpisah atau mau tidur
+~ How are you? :: apa kabar?, dijawab "I'm fine, thank you."
+~ Where are you from? :: kamu berasal dari mana?, dijawab "I'm from Bandung."
+* To be: am, is, are
++ Bahasa Inggris butuh kata "adalah" walau di bahasa Indonesia sering hilang. "Saya senang" menjadi "I am happy", bukan "I happy". I pakai am, he she it pakai is, you we they pakai are. Negatifnya tambah not: "She is not tired." Tanya dibalik: "Are you a student?"
+~ Pasangan I, you, he :: I am, you are, he is
+~ Kalimat negatif to be :: tambah not, misalnya They are not late
+~ Kalimat tanya to be :: to be di depan, misalnya Is she your sister?
+* Simple present
++ Untuk kebiasaan dan fakta, pakai kata kerja biasa. Kalau subjeknya he, she, it, tambahkan -s atau -es: "He plays", "She watches". Kata berakhiran y setelah konsonan jadi -ies: study menjadi studies. "Have" jadi "has".
+~ He, she, it + kata kerja :: ditambah -s atau -es, misalnya She sings
+~ study, watch, go untuk he/she :: studies, watches, goes
+~ I have dan he has :: punya, bentuknya mengikuti subjek
+* Menggambarkan orang
++ Kata sifat diletakkan sebelum bendanya: "long hair", bukan "hair long". Penampilan memakai has ("She has short hair") atau is ("He is tall"). Sifatnya: friendly, shy, funny, kind, diligent.
+~ Urutan kata sifat dan benda :: kata sifat dulu, misalnya curly hair
+~ tall, short, slim :: tinggi, pendek, langsing
+~ curly, straight, wavy :: keriting, lurus, bergelombang
+~ shy, friendly, diligent :: pemalu, ramah, rajin
+* Hobi dan kepunyaan
++ Setelah like dan love, kata kerjanya biasanya ditambah -ing: "I like drawing." Kata milik diletakkan di depan benda: my book, her bag, their house. Untuk nama, pakai 's: Dina's cat.
+~ I like + kegiatan :: kata kerja ditambah -ing, misalnya I like cooking
+~ my, your, his, her, our, their :: milikku, milikmu, miliknya (lk), miliknya (pr), milik kami, milik mereka
+~ Dina's bag :: tas milik Dina
+~ hobby, favorite, age :: hobi, kesukaan, umur
+& Perbaiki: "She have a long hair." :: She has long hair.
+& Lengkapi: My brother ... (play) football every Sunday. :: plays
+& Bahasa Inggrisnya "Mereka adalah temanku"? :: They are my friends.
 - Pakai "I am", "you/we/they are", dan "he/she/it is" untuk memperkenalkan diri atau orang lain.
 - Pada simple present, kata kerja ditambah -s atau -es kalau subjeknya he, she, atau it: She likes reading.
 - "Have" dipakai untuk I, you, we, they. "Has" untuk he, she, it.
@@ -11,6 +42,36 @@
 > Pakai has: "My sister has long hair."
 ! Kata benda jamak seperti "my brothers" memakai are dan have, bukan is dan has.
 # ch-bahasa-inggris-7-2
+* Bicara soal makanan
++ Untuk menanyakan kesukaan: "What's your favorite food?" Jawab: "My favorite food is rendang because it's spicy and tender." Menolak dengan sopan: "No, thank you. I'm full." Menawarkan: "Would you like some tea?"
++ Contoh percakapan: "Would you like some soup?" "Yes, please. It smells good!" Jawab ramah, lalu ucapkan terima kasih.
+~ Would you like some tea? :: maukah kamu teh?, cara sopan menawarkan
+~ No, thank you. I'm full. :: tidak, terima kasih, saya kenyang
+~ delicious, tasteless :: enak, hambar
+~ sweet, sour, salty, bitter, spicy :: manis, asam, asin, pahit, pedas
+* Bisa dihitung atau tidak
++ Telur bisa dihitung: an egg, two eggs. Beras, gula, air tidak: some rice, a glass of water. A dipakai sebelum bunyi konsonan, an sebelum bunyi vokal: a banana, an apple. "How many" untuk yang bisa dihitung, "how much" untuk yang tidak.
+~ a dan an :: sebelum bunyi konsonan, dan sebelum bunyi vokal
+~ How many dan how much :: berapa untuk benda bisa dihitung, dan tidak bisa dihitung
+~ a slice of, a cup of, a bowl of :: seiris, secangkir, semangkuk
+~ Contoh benda tak bisa dihitung :: rice, water, sugar, milk, bread
+* There is, there are, some, any
++ "There is an egg", "There are three eggs", "There is some milk". Some untuk kalimat positif dan tawaran, any untuk negatif dan tanya: "There isn't any sugar." "Is there any butter?"
+~ There is some dan there isn't any :: ada sedikit, dan tidak ada sama sekali
+~ Some dalam pertanyaan :: boleh kalau menawarkan, misalnya Would you like some cake?
+* Resep
++ Resep memakai kalimat perintah tanpa subjek: "Chop the onions." Kata kerja dapur: cut (potong), slice (iris), boil (rebus), fry (goreng), stir (aduk), pour (tuang), steam (kukus). Urutannya first, next, then, finally.
+~ boil, fry, steam :: merebus, menggoreng, mengukus
+~ chop, slice, peel :: mencincang, mengiris, mengupas
+~ stir, pour, add :: mengaduk, menuang, menambahkan
+~ ingredients dan utensils :: bahan, dan peralatan
+* Makanan daerah
++ Ceritakan makanan daerahmu: "Gudeg is a traditional food from Yogyakarta. It is made from young jackfruit. It tastes sweet." Pola "It is made from..." berguna untuk menjelaskan bahan.
+~ It is made from ... :: terbuat dari ...
+~ It tastes ... :: rasanya ...
+& Perbaiki: "There is two apple." :: There are two apples.
+& Lengkapi: How ... sugar do you need? :: much
+& Bahasa Inggrisnya "Rebus airnya"? :: Boil the water.
 - "There is" untuk benda tunggal, "there are" untuk jamak.
 - Benda yang bisa dihitung memakai a, an, atau angka. Yang tidak bisa dihitung memakai some, a glass of, a plate of.
 - "Some" dipakai di kalimat positif, "any" di kalimat negatif dan tanya.
@@ -22,6 +83,37 @@
 > "I need some rice."
 ! "An" dipakai sebelum bunyi vokal: an apple, an egg. Bukan "a apple".
 # ch-bahasa-inggris-7-3
+* Ruangan di rumah
++ Rumah punya living room (ruang tamu atau keluarga), kitchen, bedroom, bathroom, dining room, garage, dan yard. Latih dengan menempel kertas nama di tiap ruangan rumahmu. "House" adalah bangunannya, "home" terasa lebih hangat, tempat kita merasa pulang.
+~ living room dan dining room :: ruang keluarga, dan ruang makan
+~ kitchen, bathroom, bedroom :: dapur, kamar mandi, kamar tidur
+~ house dan home :: bangunan rumah, dan rumah sebagai tempat merasa nyaman
+* Perabot
++ Di bedroom ada bed, pillow, blanket, wardrobe. Di kitchen ada stove, sink, refrigerator. Di living room ada sofa, cushion, shelf. Hafalkan per ruangan supaya mudah.
+~ wardrobe, pillow, blanket :: lemari baju, bantal, selimut
+~ stove, sink, refrigerator :: kompor, wastafel, kulkas
+~ shelf dan drawer :: rak, dan laci
+~ curtain, carpet, mirror :: gorden, karpet, cermin
+* Menyebut letak
++ In untuk di dalam, on untuk di atas menempel, under di bawah, behind di belakang, in front of di depan, next to di sebelah, between di antara dua benda. "The cat is under the table." Kalau bendanya lebih dari dua, pakai among.
+~ in, on, under :: di dalam, di atas (menempel), di bawah
+~ behind dan in front of :: di belakang, dan di depan
+~ next to dan between :: di sebelah, dan di antara dua benda
+~ above dan on :: di atas tanpa menempel, dan di atas menempel
+* There is dan there are
++ "There is a lamp on the desk." "There are two pillows on the bed." Tanyakan: "Is there a TV in your room?" Jawab: "Yes, there is" atau "No, there isn't".
+~ Is there ...? :: apakah ada ...?, dijawab Yes, there is atau No, there isn't
+~ Where is my book? :: di mana bukuku?, dijawab It's on the shelf.
+* Pekerjaan rumah
++ Sweep (menyapu), mop (mengepel), do the laundry (mencuci baju), water the plants, take out the trash. Meminta tolong dengan sopan: "Could you help me wash the dishes, please?" Bagi tugas dengan adil di rumah.
+~ sweep the floor dan mop the floor :: menyapu lantai, dan mengepel lantai
+~ do the laundry dan wash the dishes :: mencuci baju, dan mencuci piring
+~ make the bed :: merapikan tempat tidur
+~ water the plants dan take out the trash :: menyiram tanaman, dan membuang sampah
+~ Could you help me, please? :: bisakah kamu menolongku?, permintaan sopan
+& Perbaiki: "There are a chair in the kitchen." :: There is a chair in the kitchen.
+& Bola di antara dua kursi. The ball is ... the two chairs. :: between
+& Bahasa Inggrisnya "Kucing itu di belakang pintu"? :: The cat is behind the door.
 - Nama ruangan: living room, kitchen, bedroom, bathroom, dan dining room.
 - Kata depan tempat: in, on, under, behind, between, next to, dan in front of.
 - "There is/are" dipakai untuk menyebut isi ruangan.
@@ -32,6 +124,37 @@
 > "There are two chairs behind the table."
 ! "Between" untuk di antara dua benda, "among" untuk di antara banyak.
 # ch-bahasa-inggris-7-4
+* Kegiatan sehari-hari
++ Ceritakan harimu: "I wake up at five, take a shower, and go to school at six thirty." Karena ini kebiasaan, pakai simple present. Urutkan dengan first, then, after that. Kata seperti usually membuat kalimatmu lebih tepat.
++ Contoh: "My day starts at five. I help my mother, then I walk to school with my brother."
+~ wake up, take a shower, have breakfast :: bangun, mandi, sarapan
+~ do homework dan go to bed :: mengerjakan PR, dan pergi tidur
+~ Kapan simple present dipakai :: untuk kebiasaan, jadwal, dan fakta
+* Seberapa sering
++ Dari paling sering: always (100%), usually, often, sometimes, rarely, never (0%). Letaknya sebelum kata kerja: "I always pray in the morning." Tetapi setelah to be: "She is never late."
+~ always, usually, often :: selalu, biasanya, sering
+~ sometimes, rarely, never :: kadang-kadang, jarang, tidak pernah
+~ Letak kata keterangan frekuensi :: sebelum kata kerja utama, tetapi setelah to be
+~ How often ...? :: seberapa sering ...?, dijawab misalnya twice a week
+~ once, twice, three times :: sekali, dua kali, tiga kali
+* Waktu dan kata depan
++ At untuk jam: at 7 o'clock. On untuk hari dan tanggal: on Monday. In untuk bulan, tahun, dan bagian hari: in July, in the morning. Tetapi at night. Jam 07.30 bisa "seven thirty" atau "half past seven", 07.45 "a quarter to eight".
+~ at, on, in untuk waktu :: jam, hari atau tanggal, dan bulan atau tahun
+~ half past seven :: 07.30
+~ a quarter to eight :: 07.45
+~ at night dan in the morning :: di malam hari, dan di pagi hari
+* Negatif dan tanya
++ Pakai do atau does, lalu kata kerjanya kembali ke bentuk dasar. "She doesn't like math", bukan "doesn't likes". "Does he play basketball?" Jawab "Yes, he does."
+~ don't dan doesn't :: untuk I, you, we, they, dan untuk he, she, it
+~ Kata kerja setelah does :: bentuk dasar tanpa -s
+* Pelajaran dan ekskul
++ Mata pelajaran: science, history, physical education, art. Ekskul disebut extracurricular activities: scouting, choir, traditional dance. "I join the scout because I like camping."
+~ subject dan schedule :: mata pelajaran, dan jadwal
+~ science, history, PE :: IPA, sejarah, olahraga
+~ extracurricular activity :: kegiatan ekstrakurikuler
+& Perbaiki: "He don't goes to school on Sunday." :: He doesn't go to school on Sunday.
+& Lengkapi: Our English class starts ... 9 a.m. ... Monday. :: at, on
+& Letak yang benar untuk always: "She is late." :: She is always late.
 - Simple present dipakai untuk kebiasaan dan jadwal.
 - Kata keterangan frekuensi: always, usually, often, sometimes, never. Letaknya sebelum kata kerja utama.
 - "At" untuk jam, "on" untuk hari, "in" untuk bulan dan bagian hari.
@@ -43,6 +166,37 @@
 > "She doesn't go to school on Sunday."
 ! Setelah does, kata kerja tidak ditambah -s lagi.
 # ch-bahasa-inggris-7-5
+* Bagian sekolah
++ Ruang di sekolah: classroom, library, laboratory, canteen, teachers' room, principal's office, hall, restroom, schoolyard. Kenalkan sekolahmu: "My school has 24 classrooms and a big library."
+~ library dan laboratory :: perpustakaan, dan laboratorium
+~ principal's office dan teachers' room :: ruang kepala sekolah, dan ruang guru
+~ schoolyard, hall, restroom :: halaman sekolah, aula, toilet
+~ canteen dan health unit :: kantin, dan UKS
+* Memberi arah
++ "Excuse me, where is the library?" "Go straight, then turn left. It's next to the lab." Untuk lantai pakai on: on the first floor. Kata berguna: go upstairs (naik tangga), across from (seberang), at the corner (di sudut).
++ Contoh percakapan: "Excuse me, where is the health unit?" "Go straight and turn right at the canteen. It's across from the hall." "Thank you!" "You're welcome." Coba ganti tempatnya dengan ruang di sekolahmu.
+~ go straight, turn left, turn right :: jalan lurus, belok kiri, belok kanan
+~ across from dan at the corner :: di seberang, dan di sudut
+~ upstairs dan downstairs :: di lantai atas, dan di lantai bawah
+~ Excuse me, where is ...? :: permisi, di mana ...?
+* Aturan
++ Must untuk harus: "You must wear a uniform." Mustn't untuk dilarang: "You mustn't run in the corridor." Don't have to berarti tidak perlu, bukan dilarang. Can untuk boleh atau bisa.
+~ must dan must not :: harus, dan dilarang
+~ don't have to :: tidak perlu
+~ can :: bisa atau boleh
+~ May I go to the restroom? :: bolehkah saya ke toilet?
+* Benda jamak
++ Umumnya tambah -s: pens. Berakhiran s, x, ch, sh tambah -es: boxes, classes. Konsonan + y jadi -ies: libraries. Ada yang tidak beraturan: child, children; man, men; foot, feet; person, people.
+~ box, class, library (jamak) :: boxes, classes, libraries
+~ child, person, foot (jamak) :: children, people, feet
+~ this, that, these, those :: ini (satu, dekat), itu (satu, jauh), ini (banyak), itu (banyak)
+* Sekolah yang nyaman
++ Buat poster aturan atau denah dengan keterangan bahasa Inggris. Kata sifat untuk tempat: clean, comfortable, quiet, crowded, spacious. "Our library is quiet and comfortable."
+~ quiet dan crowded :: tenang, dan ramai sesak
+~ spacious dan comfortable :: luas, dan nyaman
+& Perbaiki: "There are many childs in the class." :: There are many children in the class.
+& "You ... bring your umbrella, it isn't raining." (tidak perlu) :: don't have to
+& Bahasa Inggrisnya "Kelas saya di lantai dua"? :: My classroom is on the second floor.
 - Tempat di sekolah: library, laboratory, canteen, principal's office, dan schoolyard.
 - Memberi arah: go straight, turn left, turn right, next to, across from.
 - "Must" berarti harus, "must not" berarti dilarang.
@@ -54,6 +208,37 @@
 > "You must not run in the library."
 ! Setelah must, kata kerja selalu bentuk dasar, tanpa "to".
 # ch-bahasa-inggris-8-1
+* Merayakan 17 Agustus
++ Hari Kemerdekaan disebut Independence Day. Lombanya punya nama: tug of war (tarik tambang), sack race (balap karung), greasy pole climbing (panjat pinang), cracker-eating contest (makan kerupuk). Upacara bendera disebut flag ceremony.
+~ Independence Day :: Hari Kemerdekaan
+~ tug of war dan sack race :: tarik tambang, dan balap karung
+~ greasy pole climbing :: panjat pinang
+~ cracker-eating contest :: lomba makan kerupuk
+~ flag ceremony :: upacara bendera
+* Simple past
++ Untuk kejadian yang sudah selesai, kata kerjanya berubah. Beraturan ditambah -ed: join, joined; carry, carried; stop, stopped. Tak beraturan harus dihafal: go, went; run, ran; take, took; fall, fell.
+~ go, run, take (bentuk lampau) :: went, ran, took
+~ win, eat, buy (bentuk lampau) :: won, ate, bought
+~ carry dan stop (bentuk lampau) :: carried dan stopped
+* Was dan were
++ "I was tired but we were happy." Was untuk I, he, she, it. Were untuk you, we, they. Negatifnya wasn't, weren't.
+~ was dan were :: untuk I, he, she, it, dan untuk you, we, they
+~ There was dan there were :: dulu ada satu, dan dulu ada banyak
+* Negatif dan tanya
++ Pakai did, lalu kata kerja kembali ke dasar: "We didn't win." "Did you join the race?" "Yes, I did." Kesalahan paling umum: "didn't won". Kata did sudah menunjukkan masa lalu.
+~ didn't + kata kerja :: bentuk dasar, misalnya didn't go
+~ Did you ...? :: pertanyaan masa lalu, dijawab Yes, I did atau No, I didn't
+~ When did you arrive? :: kapan kamu tiba?
+* Menceritakannya
++ Urutkan: kapan, di mana, dengan siapa, apa yang terjadi, bagaimana rasanya. Penanda waktu: last August, two days ago, yesterday. Tutup dengan perasaan: excited (gembira), proud (bangga), disappointed (kecewa).
++ Contoh cerita: "Last August, my village held a sack race. I fell twice, but everyone cheered for me. We didn't win, but we laughed all day. I was tired and happy." Pendek, urut, dan ada perasaannya. Semua kata kerjanya memakai bentuk lampau.
+~ yesterday, last week, two days ago :: kemarin, minggu lalu, dua hari lalu
+~ excited, proud, disappointed :: gembira, bangga, kecewa
+~ It was so much fun! :: seru sekali!
+~ cheer dan participate :: bersorak menyemangati, dan ikut serta
+& Perbaiki: "We didn't won the game." :: We didn't win the game.
+& Lengkapi: They ... (be) very happy last night. :: were
+& Ubah ke lampau: "I eat crackers." :: I ate crackers.
 - Simple past dipakai untuk kejadian yang sudah selesai.
 - Kata kerja beraturan ditambah -ed: celebrate menjadi celebrated. Yang tidak beraturan berubah: win menjadi won, eat menjadi ate.
 - "Was" untuk I, he, she, it. "Were" untuk you, we, they.
@@ -65,6 +250,38 @@
 > "We didn't win the race."
 ! Penanda masa lalu dan bentuk kata kerja harus cocok. "Yesterday I go" salah, yang benar "Yesterday I went".
 # ch-bahasa-inggris-8-2
+* Kebaikan dalam kata
++ Kebaikan mudah ditunjukkan dengan ucapan. "Thank you for helping me." "I'm sorry for being late." Setelah for, kata kerjanya memakai -ing. Menjawab terima kasih: "You're welcome" atau "No problem". Menjawab maaf: "It's okay."
+~ Thank you for helping me. :: terima kasih sudah menolongku
+~ I'm sorry for being late. :: maaf aku terlambat
+~ You're welcome :: sama-sama
+~ Kata kerja setelah for :: memakai -ing
+* Menawarkan bantuan
++ "Can I help you?" "Let me carry your bag." "Do you need a hand?" Menerima: "Yes, please." Menolak: "No, thanks. I can manage."
+~ Do you need a hand? :: butuh bantuan?
+~ Let me carry it. :: biar aku yang bawa
+~ I can manage. :: aku bisa sendiri
+* Cerita pengalaman
++ Susunannya orientation (siapa, kapan, di mana), events (urutan kejadian), dan reorientation (kesan). Pakai simple past. "Last Monday, I found a wallet near the gate. First, I looked for the owner. Then, I gave it to my teacher."
++ Contoh lanjutan: "The owner was an old man. He smiled and thanked me. I didn't ask for anything, but I felt warm all day." Bagian terakhir inilah kesannya. Coba ceritakan satu kebaikan yang pernah kamu terima.
+~ orientation, events, reorientation :: pengenalan, urutan kejadian, dan kesan penutup
+~ first, then, after that, finally :: pertama, lalu, setelah itu, akhirnya
+~ find, give, feel (bentuk lampau) :: found, gave, felt
+~ while dan when :: sambil atau ketika sedang, dan ketika
+* Sifat baik
++ Kind (baik), honest (jujur), generous (murah hati), patient (sabar), helpful (suka menolong), polite (sopan), caring (peduli). Lawannya sering memakai awalan: impolite, impatient, dishonest, unkind.
+~ generous dan patient :: murah hati, dan sabar
+~ polite dan impolite :: sopan, dan tidak sopan
+~ honest dan dishonest :: jujur, dan tidak jujur
+~ caring dan helpful :: peduli, dan suka menolong
+* Memberi nasihat
++ "You should listen to your friend." "Why don't you say sorry?" "If I were you, I would talk to her." Nasihat umum memakai simple present: "A true friend never bullies."
+~ You should ... :: kamu sebaiknya ...
+~ Why don't you ...? :: kenapa tidak kamu ...?, saran yang halus
+~ Stop bullying! :: hentikan perundungan!
+& Perbaiki: "Thank you for help me." :: Thank you for helping me.
+& Lengkapi: Yesterday she ... (give) me her umbrella. :: gave
+& Bahasa Inggrisnya "Dia sabar dan jujur" (perempuan)? :: She is patient and honest.
 - Cerita pengalaman memakai simple past.
 - Kata penghubung urutan: first, then, after that, finally.
 - Nasihat dan sifat umum memakai simple present: A good friend listens.
@@ -76,6 +293,37 @@
 > "Thank you for helping me."
 ! "Told" diikuti orangnya (told me), "said" tidak langsung diikuti orangnya (said to me).
 # ch-bahasa-inggris-8-3
+* Bumi butuh bantuan
++ Kata kunci lingkungan: pollution (polusi), global warming (pemanasan global), flood (banjir), drought (kekeringan), endangered animals (hewan terancam). Hafalkan bersama contohnya: "Air pollution makes people sick."
+~ pollution dan global warming :: polusi, dan pemanasan global
+~ flood dan drought :: banjir, dan kekeringan
+~ environment dan nature :: lingkungan, dan alam
+~ plastic waste :: sampah plastik
+* Kalau ... maka
++ Conditional type 1 untuk hal yang mungkin terjadi. Bagian if memakai simple present, bagian lain memakai will. "If we cut down all the trees, floods will happen." Kalau if di depan, pakai koma. Kalau di belakang, tidak perlu.
+~ Letak koma pada kalimat if :: dipakai kalau if di depan
+~ unless :: kecuali kalau, sama dengan if ... not
+~ Setelah if memakai will? :: tidak, pakai simple present
+~ If we save water, ... :: we will have enough water
+* Should dan must
++ Should saran, must keharusan. Setelahnya kata kerja dasar tanpa to: "We must protect the sea." Negatifnya shouldn't dan mustn't.
+~ should dan must :: sebaiknya, dan harus
+~ Kata kerja setelah should, must, can, will :: bentuk dasar tanpa to
+* Tindakan nyata
++ By + verb-ing menjelaskan caranya: "We can save energy by turning off the lights." Kegiatan lain: bring your own bottle, plant trees, use public transport, reduce plastic.
+~ by turning off the lights :: dengan mematikan lampu
+~ reduce, reuse, recycle :: mengurangi, memakai ulang, mendaur ulang
+~ plant trees dan save energy :: menanam pohon, dan menghemat energi
+~ bring your own bottle :: bawa botol minummu sendiri
+* Membuat ajakan
++ "Let's plant trees!" "Don't waste water!" "Save our planet!" Kalimat ajakan pendek dan kuat. Tambahkan alasan: because, so that.
++ Contoh pidato pendek: "Friends, our river is dirty. Fish are dying because of plastic waste. If we keep throwing trash, we will lose our clean water. We must act now. Let's bring our own bottles and join the river clean-up on Sunday!" Ada masalah, sebab, akibat, keharusan, lalu ajakan. Coba ganti sungai dengan masalah lain di sekitarmu.
+~ Let's ... :: ayo ...
+~ Don't waste water! :: jangan boros air!
+~ because dan so that :: karena, dan supaya
+& Perbaiki: "If it will rain, we stay at home." :: If it rains, we will stay at home.
+& Lengkapi: If people ... (throw) trash into the river, fish will die. :: throw
+& Bahasa Inggrisnya "Kita harus melindungi hutan"? :: We must protect the forest.
 - Kalimat pengandaian tipe 1 dipakai untuk hal yang mungkin terjadi.
 - "Should" dan "must" dipakai untuk saran dan keharusan.
 - Kata lingkungan: pollution, plastic waste, recycle, global warming, dan save energy.
@@ -86,6 +334,38 @@
 > "If we plant trees, the air will be cleaner."
 ! "Will" hanya di bagian hasil, bukan di bagian if.
 # ch-bahasa-inggris-8-4
+* Tanda dan larangan
++ Tanda umum: No littering (dilarang membuang sampah sembarangan), No parking, Keep clean, Keep off the grass (jangan injak rumput), Watch your step (hati-hati melangkah). No diikuti kata benda atau verb-ing, Don't diikuti kata kerja dasar.
+~ No littering :: dilarang membuang sampah sembarangan
+~ Keep off the grass :: jangan menginjak rumput
+~ Watch your step dan wet floor :: hati-hati melangkah, dan lantai basah
+~ No + verb-ing dan Don't + verb :: No smoking, dan Don't smoke
+* Jenis sampah
++ Organic waste (sisa makanan, daun) bisa jadi compost. Inorganic waste (plastic, glass, metal) lama terurai. Sampah berbahaya disebut hazardous waste, misalnya baterai. Kata litter bisa berarti sampah berserakan atau membuang sembarangan.
+~ organic waste :: sampah yang mudah membusuk, misalnya kulit pisang
+~ inorganic waste :: sampah yang sulit terurai, misalnya botol plastik
+~ hazardous waste :: sampah berbahaya, misalnya baterai
+~ compost :: kompos
+~ trash bin dan garbage truck :: tempat sampah, dan truk sampah
+* Sebab dan akibat
++ Because diikuti sebab: "The river smells because people litter." So diikuti akibat: "People litter, so the river smells." Because of diikuti kata benda: "because of the trash". Make + objek + kata sifat: "Trash makes the river dirty."
+~ because dan because of :: diikuti kalimat, dan diikuti kata benda
+~ so :: jadi, diikuti akibat
+~ make + objek + kata sifat :: membuat ... menjadi ..., misalnya makes us sick
+* Saran dan keharusan
++ "You should sort your trash." "You shouldn't burn plastic." "We have to clean our class." Have to berubah jadi has to untuk he, she, it.
+~ sort the trash :: memilah sampah
+~ have to dan has to :: harus, sesuai subjeknya
+~ burn dan throw away :: membakar, dan membuang
+* Poster
++ Satu gambar, satu kalimat kuat: "Small act, big impact." "Put it in, not on." Pakai kata kerja di awal. Hindari kalimat panjang.
++ Contoh teks poster: "Our beach is not a bin. Take your trash home and keep the sea blue." Ada larangan halus, ajakan, dan alasan.
+~ Small act, big impact. :: tindakan kecil, dampak besar
+~ Slogan yang baik :: pendek, jelas, dan mudah diingat
+~ awareness campaign :: kampanye penyadaran
+& Perbaiki: "No smoke here." :: No smoking here.
+& Gabungkan dengan so: "The floor was wet. She fell." :: The floor was wet, so she fell.
+& Kulit jeruk termasuk organic atau inorganic waste? :: organic waste
 - Larangan memakai "Don't + verb" atau "No + verb-ing": No littering.
 - Saran memakai should dan shouldn't.
 - Sebab dan akibat: because, so, dan make + object + kata sifat.
@@ -98,6 +378,39 @@
 > "Don't throw trash into the river."
 ! "Trash" tidak bisa dihitung, jadi kata kerjanya tunggal: Trash makes the river dirty.
 # ch-bahasa-inggris-8-5
+* Menerima diri sendiri
++ "Embrace yourself" berarti menerima dirimu apa adanya. Setiap orang punya strengths (kelebihan) dan weaknesses (kekurangan). Bicara baik ke diri sendiri: "I'm not good at singing, but I'm good at drawing."
+~ embrace yourself :: terimalah dirimu apa adanya
+~ strength dan weakness :: kelebihan, dan kekurangan
+~ good at + verb-ing :: pandai dalam, misalnya good at drawing
+~ self-confidence dan insecure :: rasa percaya diri, dan merasa tidak percaya diri
+* Membandingkan dua
++ Kata pendek tambah -er: taller, faster. Kata panjang pakai more: more patient. Ejaannya kadang berubah: big, bigger; happy, happier. Jangan memakai dua-duanya: "more taller" salah.
+~ big dan happy (comparative) :: bigger dan happier
+~ good dan bad (comparative) :: better dan worse
+~ than :: daripada, misalnya She is taller than me
+~ as tall as :: sama tinggi dengan
+* Yang paling
++ Pakai the + -est atau the most: the fastest, the most creative. Tak beraturan: good, better, best; bad, worse, worst. "Everyone is the best version of themselves."
+~ good, better, best :: baik, lebih baik, terbaik
+~ bad, worse, worst :: buruk, lebih buruk, terburuk
+~ the most beautiful :: yang paling indah
+* Dulu dan sekarang
++ Used to untuk keadaan atau kebiasaan yang sudah berubah: "I used to be shy, but now I'm confident." Bentuk negatifnya didn't use to.
+~ used to :: dulu biasanya, sekarang tidak lagi
+~ I used to be shy. :: dulu aku pemalu
+~ Everyone + kata kerja :: tunggal, misalnya Everyone has a talent
+* Saling menguatkan
++ Beri pujian tulus: "You did a great job!" "I like your idea." Menanggapi pujian cukup "Thank you!" Hentikan ejekan tentang tubuh (body shaming). Setiap orang unik.
++ Contoh paragraf: "I used to hate my curly hair. My friends had straighter hair than mine. Now I love it because it makes me unique. I am not the best singer, but I am good at making people laugh." Ada used to, comparative, dan superlative sekaligus.
+~ You did a great job! :: kerjamu bagus sekali!
+~ unique dan talent :: unik, dan bakat
+~ body shaming :: mengejek bentuk tubuh orang
+~ compliment :: pujian
+~ Don't compare yourself to others. :: jangan membandingkan dirimu dengan orang lain
+& Perbaiki: "Budi is more taller than Andi." :: Budi is taller than Andi.
+& Lengkapi: This is ... (good) day of my life. :: the best
+& Bahasa Inggrisnya "Dulu aku takut air"? :: I used to be afraid of water.
 - Membandingkan dua hal memakai comparative: taller, more confident.
 - Yang paling di antara semuanya memakai superlative: the tallest, the most confident.
 - "Good at" diikuti kata benda atau verb-ing: good at drawing.
@@ -110,6 +423,37 @@
 > "She is taller than me."
 ! Bentuk tidak beraturan: good, better, the best. Bad, worse, the worst.
 # ch-bahasa-inggris-9-1
+* Report text
++ Report text menjelaskan suatu jenis secara umum, seperti ensiklopedia. "Orangutans are large primates" membahas semua orangutan. Kalau membahas satu, misalnya "My cat Milo", itu descriptive text. Tidak ada pendapat pribadi di dalamnya.
+~ report text :: teks yang menjelaskan sesuatu secara umum berdasarkan fakta
+~ Beda report dan descriptive :: report membahas seluruh jenis, descriptive satu objek khusus
+* Susunannya
++ General classification menyebut termasuk kelompok apa. Description merinci: ciri fisik, habitat, makanan, perilaku, dan status. Tiap paragraf satu hal.
++ Contoh: "Tarsiers are small primates. They live in the forests of Sulawesi. They have very large eyes and can turn their heads almost all the way around. At night, they hunt insects." Kalimat pertama menggolongkan, sisanya merinci.
+~ general classification :: bagian yang memperkenalkan dan menggolongkan objek
+~ description :: rincian ciri, habitat, makanan, dan perilaku
+~ Topik paragraf report hewan :: appearance, habitat, diet, behavior
+* Bahasa yang dipakai
++ Simple present karena fakta: "They live in trees." Subjek jamak atau umum. Pakai kata seperti belong to (termasuk), consist of, up to (sampai). Kalimat pasif juga sering: "They are found in Sulawesi."
+~ belong to :: termasuk dalam, misalnya belong to the cat family
+~ are found in :: ditemukan di
+~ up to :: sampai, misalnya up to three meters long
+~ Kenapa memakai simple present :: karena berisi fakta umum
+* Kosakata fauna
++ Mammal, reptile, bird, amphibian, primate. Bagian tubuh: tail, claw, beak, wing, fur, scale. Sifat makan: herbivore, carnivore, omnivore. Nocturnal aktif malam. Endemic hanya ada di satu daerah.
+~ mammal, reptile, primate :: mamalia, reptil, primata
+~ claw, beak, tail, fur :: cakar, paruh, ekor, bulu mamalia
+~ nocturnal dan endemic :: aktif malam hari, dan hanya ada di satu daerah
+~ predator dan prey :: pemangsa, dan mangsa
+~ lay eggs :: bertelur
+* Melindungi mereka
++ Hewan Indonesia yang terancam: Sumatran tiger, Javan rhino, Bali myna. Penyebabnya habitat loss dan illegal hunting. "They are endangered because people destroy their habitat."
+~ endangered dan extinct :: terancam punah, dan sudah punah
+~ habitat loss dan illegal hunting :: hilangnya habitat, dan perburuan liar
+~ conservation :: pelestarian
+& Perbaiki: "Komodo dragon live in Indonesia." :: Komodo dragons live in Indonesia.
+& "Anoas are the smallest buffaloes." Bagian apa? :: general classification
+& Hewan aktif di malam hari disebut ... animals. :: nocturnal
 - Report text menjelaskan sesuatu secara umum, misalnya hewan.
 - Strukturnya: general classification dan description.
 - Memakai simple present dan kata benda umum: Komodo dragons are reptiles.
@@ -121,6 +465,37 @@
 > "Cats are mammals."
 ! Kalau subjeknya jamak, kata kerjanya tanpa -s: Elephants eat grass.
 # ch-bahasa-inggris-9-2
+* Menceritakan perjalanan
++ Recount text menceritakan pengalaman yang sudah terjadi. Orang membacanya untuk ikut merasakan. Mulai dengan siapa, ke mana, kapan, lalu urutan kejadian, dan tutup dengan kesan.
++ Contoh: "Last holiday, my family and I went to Dieng. We left at midnight and arrived before sunrise. While we were waiting, it became very cold. Then the sky turned orange. It was the best morning of my life." Kalimat terakhir adalah reorientation.
+~ recount text :: teks yang menceritakan kembali pengalaman masa lalu
+~ Tujuan recount text :: memberi tahu atau menghibur lewat pengalaman
+~ reorientation :: penutup berisi kesan atau pendapat
+* Past continuous dan simple past
++ Past continuous untuk kegiatan yang sedang berlangsung saat sesuatu terjadi: "We were having lunch when it started to rain." While diikuti kegiatan yang berlangsung, when diikuti kejadian singkat.
+~ while + past continuous :: ketika sedang, misalnya while I was walking
+~ when + simple past :: ketika, untuk kejadian singkat
+~ was/were + verb-ing :: sedang melakukan pada waktu lampau
+* Kata kerja perjalanan
++ Leave, left (berangkat); fly, flew (terbang); see, saw (melihat); buy, bought; spend, spent (menghabiskan). Visit diikuti langsung tempatnya: "visited Borobudur", bukan "visited to Borobudur".
+~ leave, fly, see (bentuk lampau) :: left, flew, saw
+~ spend, bring, buy (bentuk lampau) :: spent, brought, bought
+~ visit + tempat :: tanpa to, misalnya We visited Lombok
+~ go to + tempat :: memakai to, misalnya We went to Lombok
+* Kendaraan dan tempat
++ By + kendaraan: by train, by boat. On foot untuk jalan kaki. Arrive in kota atau negara, arrive at tempat kecil. Get on naik bus, get off turun.
+~ arrive in dan arrive at :: tiba di kota atau negara, dan di tempat kecil
+~ get on dan get off :: naik kendaraan umum, dan turun
+~ on foot :: berjalan kaki
+~ luggage, ticket, departure :: bagasi, tiket, keberangkatan
+* Membuatnya hidup
++ Tambahkan detail: apa yang dilihat, dimakan, dirasakan. Pakai kata sifat -ed untuk perasaan (I was amazed) dan -ing untuk penyebabnya (The view was amazing).
+~ amazed dan amazing :: merasa kagum, dan mengagumkan
+~ bored dan boring :: merasa bosan, dan membosankan
+~ breathtaking view :: pemandangan yang menakjubkan
+& Lengkapi: I ... (sleep) when the phone rang. :: was sleeping
+& Perbaiki: "The trip was very excited." :: The trip was very exciting.
+& Bahasa Inggrisnya "Kami pergi ke Bali naik pesawat"? :: We went to Bali by plane.
 - Recount text menceritakan pengalaman masa lalu.
 - Strukturnya: orientation, events, dan reorientation.
 - Memakai simple past dan penghubung waktu.
@@ -132,6 +507,38 @@
 > "Last holiday, we went to Bromo and saw the sunrise."
 ! Semua kata kerja dalam satu cerita harus ikut masa lalu, bukan hanya yang pertama.
 # ch-bahasa-inggris-9-3
+* Narrative text
++ Narrative menceritakan kisah untuk menghibur dan memberi pelajaran: fable (binatang), legend (asal-usul), fairy tale (dongeng), myth (dewa). Beda dengan recount, narrative punya masalah yang harus diselesaikan.
+~ narrative text :: cerita untuk menghibur, punya masalah dan penyelesaian
+~ fable, legend, myth :: cerita binatang, asal-usul tempat, dan cerita dewa
+~ fairy tale :: dongeng, misalnya Cinderella
+~ Beda narrative dan recount :: narrative punya konflik, recount menceritakan pengalaman nyata
+* Susunannya
++ Orientation mengenalkan tokoh dan latar. Complication memunculkan masalah. Resolution menyelesaikan, bisa bahagia atau sedih. Kadang ada coda berisi pesan.
++ Contoh cerita mini: "Once upon a time, a small turtle lived near a lake. One day, the lake became dry and all the animals were thirsty. The turtle walked for three days and found a hidden spring. He came back and showed the way. Since then, nobody laughed at slow animals." Coba tandai orientation, complication, dan resolution di cerita itu. Apa pesannya? Yang lambat pun bisa sangat berguna.
+~ orientation (narrative) :: pengenalan tokoh, tempat, dan waktu
+~ complication :: munculnya masalah
+~ resolution :: penyelesaian masalah
+~ moral value :: pesan atau pelajaran dari cerita
+* Bahasa cerita
++ Simple past sepanjang cerita: "The prince fought the dragon." Kata keterangan membuat hidup: suddenly (tiba-tiba), slowly, angrily. Pembuka "Once upon a time", penutup "They lived happily ever after".
+~ Once upon a time :: pada suatu ketika
+~ happily ever after :: bahagia selamanya
+~ suddenly dan finally :: tiba-tiba, dan akhirnya
+~ become, find, fight (bentuk lampau) :: became, found, fought
+* Dialog
++ Ucapan memakai tanda petik, bisa tetap memakai present: "I am hungry," said the wolf. Kata kerja selain said: asked, shouted, whispered, replied.
+~ shouted, whispered, replied :: berteriak, berbisik, menjawab
+~ Tenses di dalam tanda petik :: boleh present karena itu ucapan tokohnya
+* Dunia fantasi
++ Kosakata: kingdom, castle, giant, witch, magic, spell, curse, brave, wicked. Buat ceritamu: siapa tokohnya, apa keinginannya, siapa penghalangnya, bagaimana ia berhasil.
+~ witch, giant, castle :: penyihir, raksasa, istana
+~ spell dan curse :: mantra, dan kutukan
+~ brave dan wicked :: berani, dan jahat
+~ character, setting, plot :: tokoh, latar, dan alur
+& "One day, a giant destroyed the village." Bagian apa? :: complication
+& Lengkapi: The king ... (become) very ill. :: became
+& Perbaiki: "Once upon a time, there live a girl." :: Once upon a time, there lived a girl.
 - Narrative text bertujuan menghibur pembaca.
 - Strukturnya: orientation, complication, dan resolution.
 - Memakai simple past: Once upon a time, there lived a king.
@@ -143,6 +550,36 @@
 > Jadi termasuk resolution.
 ! "There was" untuk satu tokoh, "there were" untuk lebih dari satu.
 # ch-bahasa-inggris-9-4
+* Upcycling
++ Upcycling mengubah barang bekas jadi benda yang lebih bernilai, misalnya botol jadi lampu. Recycling menghancurkan dan membuat bahan baru. Reuse memakai lagi apa adanya. Bab ini mengajarkan menulis petunjuk membuatnya dalam bahasa Inggris.
+~ upcycling :: mengubah barang bekas menjadi benda yang lebih bernilai
+~ recycling dan reusing :: mengolah menjadi bahan baru, dan memakai lagi apa adanya
+~ used materials :: bahan bekas
+* Procedure text
++ Susunannya goal (tujuan, biasanya judul), materials atau ingredients (bahan dan alat), steps (langkah), kadang result. Judulnya "How to Make a Pencil Case".
++ Contoh: "How to Make a Bottle Vase. Materials: a plastic bottle, scissors, and paint. Steps: First, cut the top of the bottle. Next, paint it and wait until it dries. Finally, fill it with water and flowers."
+~ goal, materials, steps :: tujuan, alat dan bahan, langkah-langkah
+~ How to ... :: cara ..., pola judul procedure text
+~ tools dan materials :: alat, dan bahan
+* Kata kerja membuat
++ Cut (gunting), fold (lipat), glue (lem), stick (tempel), draw (gambar), measure (ukur), punch a hole (lubangi), tie (ikat), decorate (hias), wait until dry. Kalimatnya perintah, larangannya memakai don't.
+~ fold, stick, tie :: melipat, menempel, mengikat
+~ measure dan mark :: mengukur, dan menandai
+~ punch a hole :: melubangi
+~ decorate dan paint :: menghias, dan mengecat
+* Kapan, berapa lama, untuk apa
++ Until berarti sampai: "Wait until it dries." For menyatakan lama: "for ten minutes." To + kata kerja menyatakan tujuan: "Use scissors to cut the bottle." Before dan after mengatur urutan. Keterangan cara: carefully, gently.
+~ until dan for :: sampai, dan selama
+~ carefully dan gently :: hati-hati, dan pelan-pelan
+~ before dan after + verb-ing :: sebelum dan sesudah melakukan
+~ use ... to ... :: pakai ... untuk ...
+* Memamerkan karya
++ Tunjukkan karyamu: "This lamp is made from an old bottle. First, I cleaned it." Jelaskan manfaat bagi lingkungan. "It is made of" kalau bahannya masih terlihat, "made from" kalau sudah berubah.
+~ made of dan made from :: bahannya masih terlihat, dan bahannya sudah berubah
+~ handmade dan useful :: buatan tangan, dan berguna
+& Perbaiki: "You are cut the paper." (langkah) :: Cut the paper.
+& Lengkapi: Leave it ... two hours. :: for
+& Meja kayu: "The table is made ... wood." :: of
 - Procedure text menjelaskan cara membuat atau melakukan sesuatu.
 - Strukturnya: goal, materials, dan steps.
 - Memakai kalimat perintah: Cut, Fold, Glue, Paint.

@@ -1,4 +1,34 @@
 # ch-geografi-7-1
+* Mengenal lingkungan sekitar
++ Coba jelaskan letak rumahmu. Kalau kamu bilang "di belakang masjid", itu lokasi relatif, karena dilihat dari tempat lain. Kalau memakai garis lintang dan bujur seperti di GPS, itu lokasi absolut yang tidak berubah. Lingkungan terdiri dari alam, manusia, dan budaya yang saling memengaruhi.
+~ Lokasi absolut :: letak tetap berdasarkan garis lintang dan garis bujur
+~ Lokasi relatif :: letak yang dilihat dari daerah di sekitarnya
+~ Garis lintang dan garis bujur :: garis mendatar dari khatulistiwa, dan garis tegak dari kutub ke kutub
+~ Garis khatulistiwa :: garis lintang 0° yang membagi bumi menjadi utara dan selatan
+* Membaca peta
++ Peta punya judul, skala, legenda, arah mata angin, garis tepi, dan sumber. Skala 1 : 100.000 berarti 1 cm di peta sama dengan 1 km sebenarnya. Beda peta dan denah: denah hanya untuk daerah kecil. Globe adalah tiruan bumi berbentuk bola.
+~ Peta :: gambar permukaan bumi yang diperkecil dengan skala
+~ Skala :: perbandingan jarak di peta dengan jarak sebenarnya
+~ Legenda :: keterangan simbol pada peta
+~ Peta umum dan peta khusus :: menggambarkan semua kenampakan, dan hanya satu tema
+~ Atlas dan globe :: kumpulan peta, dan tiruan bumi berbentuk bola
+* Hubungan antarruang
++ Desa penghasil sayur mengirim ke kota, kota mengirim alat pertanian ke desa. Inilah interaksi antarruang. Terjadinya karena saling melengkapi, ada jalan yang mudah dilalui, dan tidak ada tempat lain yang lebih dekat menyediakan barang yang sama.
+~ Interaksi antarruang :: hubungan timbal balik antarwilayah berupa pergerakan orang, barang, dan informasi
+~ Syarat interaksi antarruang :: saling melengkapi, mudah dijangkau, dan tidak ada pilihan lain yang lebih dekat
+* Menjadi anggota masyarakat
++ Kamu tidak lahir langsung tahu cara antre atau mengucapkan terima kasih. Kamu belajar dari keluarga, teman, sekolah, dan media. Proses ini disebut sosialisasi. Keluarga yang paling pertama. Aturan masyarakat disebut norma: ada norma agama, kesusilaan, kesopanan, dan hukum.
+~ Sosialisasi :: proses belajar nilai dan norma masyarakat
+~ Agen sosialisasi :: keluarga, teman sebaya, sekolah, dan media massa
+~ Nilai dan norma :: hal yang dianggap baik, dan aturan yang mengatur perilaku
+~ Empat jenis norma :: agama, kesusilaan, kesopanan, dan hukum
+* Interaksi sosial
++ Interaksi terjadi kalau ada kontak dan komunikasi. Kontak tidak harus bertemu, bisa lewat telepon atau chat. Interaksi bisa mendekatkan, seperti kerja sama dan akulturasi, atau menjauhkan, seperti persaingan dan pertentangan.
+~ Syarat interaksi sosial :: kontak sosial dan komunikasi
+~ Asosiatif dan disosiatif :: interaksi yang mendekatkan, dan yang menjauhkan
+& Skala 1 : 200.000, jarak di peta 4 cm. Jarak sebenarnya? :: 8 km
+& Warna biru di peta menunjukkan? :: perairan
+& Kerja bakti termasuk interaksi apa? :: asosiatif (kerja sama)
 - Lokasi absolut memakai garis lintang dan bujur. Lokasi relatif dilihat dari daerah di sekitarnya.
 - Komponen peta: judul, skala, arah mata angin, legenda, dan sumber.
 - Interaksi antarruang terjadi karena wilayah saling melengkapi, misalnya desa memasok sayur ke kota.
@@ -10,6 +40,35 @@
 > 400.000 cm = 4 km.
 ! 1 km = 100.000 cm. Jangan salah menghitung jumlah nol.
 # ch-geografi-7-2
+* Bentuk permukaan bumi
++ Indonesia punya gunung, dataran tinggi, dataran rendah, pantai, sungai, dan laut dalam. Bentuk ini lahir dari dua tenaga. Tenaga dari dalam bumi membangun gunung dan patahan. Tenaga dari luar seperti air dan angin mengikis dan mengendapkan.
+~ Tenaga endogen :: tenaga dari dalam bumi: tektonik, vulkanik, dan gempa
+~ Tenaga eksogen :: tenaga dari luar bumi: pelapukan, erosi, dan pengendapan
+~ Dataran rendah dan dataran tinggi :: daerah datar di bawah sekitar 200 m, dan daerah datar di ketinggian
+~ Erosi dan sedimentasi :: pengikisan tanah, dan pengendapan hasil kikisan
+~ Abrasi :: pengikisan pantai oleh gelombang laut
+* Alam dan cara hidup
++ Di pantai banyak nelayan dan petani garam, di dataran rendah sawah, di dataran tinggi kebun teh dan sayur. Rumah di daerah dingin atapnya rendah dan tertutup, di daerah panas banyak ventilasinya. Rumah panggung melindungi dari banjir dan binatang. Jadi manusia menyesuaikan diri dengan alam, tetapi juga mengubahnya.
+~ Pekerjaan di pantai, dataran rendah, dataran tinggi :: nelayan, petani padi, petani sayur dan teh
+~ Fungsi rumah panggung :: melindungi dari banjir dan binatang
+* Beragamnya suku dan budaya
++ Indonesia punya lebih dari 1.300 suku dan sekitar 700 bahasa daerah. Penyebabnya antara lain bentuk negara kepulauan, perbedaan alam, dan pengaruh budaya luar karena letaknya di jalur dagang. Setiap daerah punya rumah adat, pakaian, tarian, dan makanan sendiri.
+~ Penyebab keberagaman budaya Indonesia :: bentuk kepulauan, perbedaan alam, dan pengaruh budaya luar
+~ Bhinneka Tunggal Ika :: berbeda-beda tetapi tetap satu
+~ Akulturasi :: percampuran dua budaya tanpa menghilangkan ciri aslinya
+~ Asimilasi :: percampuran dua budaya menjadi budaya baru
+* Flora, fauna, dan cuaca
++ Hewan di Indonesia bagian barat mirip Asia, bagian timur mirip Australia, bagian tengah khas. Pembatasnya garis Wallace dan garis Weber. Iklim Indonesia tropis: panas, lembap, dan hujannya banyak. Cuaca berubah tiap hari, iklim adalah kebiasaan jangka panjang.
+~ Garis Wallace dan garis Weber :: garis pembagi wilayah hewan Indonesia bagian barat, tengah, dan timur
+~ Hewan khas bagian tengah :: komodo, anoa, babirusa
+~ Ciri iklim tropis :: suhu tinggi sepanjang tahun, lembap, dan banyak hujan
+* Menjaga lingkungan dan perbedaan
++ Penebangan liar, sampah, dan pembakaran hutan mengancam lingkungan. Sementara prasangka mengancam kerukunan. Mulai dari hal kecil: buang sampah pada tempatnya, hormati ibadah teman, dan pelajari budaya daerah lain.
+~ Toleransi :: menghargai perbedaan orang lain
+~ Reboisasi :: menanam kembali hutan yang gundul
+& Kenapa di pegunungan cocok untuk teh? :: suhunya sejuk dan hujannya cukup
+& Masjid Kudus dengan menara mirip candi adalah contoh? :: akulturasi
+& Delta terbentuk karena proses? :: pengendapan di muara sungai
 - Bentuk muka bumi beragam: gunung, dataran tinggi, dataran rendah, pantai, dan laut.
 - Tenaga endogen berasal dari dalam bumi (tektonik, vulkanik), tenaga eksogen dari luar (angin, air, pelapukan).
 - Keadaan alam memengaruhi pekerjaan, rumah, dan makanan penduduk.
@@ -20,6 +79,37 @@
 > Sayur dan teh tumbuh baik di suhu rendah.
 ! Pelapukan menghancurkan batuan di tempatnya, erosi memindahkan hasilnya.
 # ch-geografi-8-1
+* Di mana letak Indonesia
++ Ada dua cara menyebut letak. Letak astronomis memakai lintang dan bujur. Letak geografis dilihat dari sekitarnya: di antara dua benua dan dua samudra. Posisi silang ini membuat Indonesia ramai dilalui perdagangan sejak dulu.
+~ Letak astronomis Indonesia :: 6° LU - 11° LS dan 95° BT - 141° BT
+~ Letak geografis Indonesia :: di antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik
+~ Akibat letak lintang :: beriklim tropis
+~ Akibat letak bujur :: terbagi menjadi tiga zona waktu
+~ WIB, WITA, WIT :: masing-masing berbeda 1 jam, WIT paling cepat
+* Musim dan angin
++ Angin muson berganti arah dua kali setahun. Oktober sampai April angin dari Asia membawa banyak uap air, jadi musim hujan. April sampai Oktober angin dari Australia kering, jadi kemarau. Perubahan iklim membuat jadwal ini makin sulit ditebak.
+~ Angin muson barat :: bertiup dari Asia sekitar Oktober sampai April, membawa hujan
+~ Angin muson timur :: bertiup dari Australia sekitar April sampai Oktober, bersifat kering
+~ Pancaroba :: masa peralihan antarmusim
+* Kekayaan alam
++ Sumber daya yang bisa pulih: hutan, ikan, tanah, air. Yang habis: minyak, batu bara, emas, nikel. Tambang tersebar tidak merata, misalnya timah di Bangka Belitung dan tembaga di Papua. Laut Indonesia sangat luas, menyimpan ikan, mutiara, dan energi.
+~ Sumber daya alam dapat diperbarui :: bisa pulih kembali, misalnya hutan, ikan, dan air
+~ Sumber daya alam tidak dapat diperbarui :: akan habis, misalnya minyak bumi dan batu bara
+~ Penghasil timah, tembaga, minyak bumi :: Bangka Belitung, Papua, dan Riau
+~ Fungsi hutan :: penghasil oksigen, penyimpan air, dan rumah satwa
+~ Fungsi hutan bakau :: menahan abrasi dan tempat ikan bertelur
+* Kerusakan dan pelestarian
++ Hutan ditebang tanpa ditanam lagi, terumbu karang dibom, tambang meninggalkan lubang. Pelestarian bisa lewat tebang pilih, reboisasi, terasering, larangan pukat harimau, dan pembuatan taman nasional. Pakai seperlunya supaya cucu kita masih menikmati.
+~ Tebang pilih :: menebang hanya pohon tua dan membiarkan yang muda
+~ Terasering :: membuat lahan miring bertingkat supaya tidak erosi
+~ Pukat harimau dilarang karena :: menangkap ikan kecil dan merusak dasar laut
+~ Pembangunan berkelanjutan :: memakai sumber daya tanpa merugikan generasi mendatang
+* Penduduk
++ Jumlah penduduk dipengaruhi kelahiran, kematian, dan perpindahan. Pulau Jawa paling padat. Perpindahan dari desa ke kota disebut urbanisasi, dari pulau padat ke jarang disebut transmigrasi.
+~ Urbanisasi dan transmigrasi :: pindah dari desa ke kota, dan dari pulau padat ke pulau jarang penduduk
+& Pukul 08.00 WIB sama dengan pukul berapa WITA? :: 09.00 WITA
+& Kenapa Indonesia ramai dilalui kapal dagang? :: letaknya di antara dua benua dan dua samudra
+& Batu bara termasuk sumber daya apa? :: tidak dapat diperbarui
 - Indonesia terletak di antara 6° LU sampai 11° LS dan 95° BT sampai 141° BT.
 - Letak geografisnya di antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik.
 - Akibat letak lintang, Indonesia beriklim tropis. Angin muson membawa musim hujan dan kemarau.
@@ -30,6 +120,36 @@
 > Udara membawa banyak uap air, lalu turun sebagai hujan sekitar Oktober sampai April.
 ! Pembagian waktu (WIB, WITA, WIT) karena letak bujur, sedangkan iklim karena letak lintang.
 # ch-geografi-9-1
+* Benua dan samudra
++ Permukaan bumi sekitar 71% air dan 29% daratan. Benuanya Asia, Afrika, Amerika, Antartika, Eropa, dan Australia. Asia paling luas dan paling banyak penduduknya. Samudranya Pasifik, Atlantik, Hindia, Arktik, dan Selatan. Gunung tertinggi Everest di Asia, sungai terpanjang Nil di Afrika.
+~ Benua terbesar dan terkecil :: Asia dan Australia
+~ Samudra terluas :: Pasifik
+~ Gunung tertinggi dan gurun panas terluas :: Everest dan Sahara
+~ Persentase perairan di bumi :: sekitar 71%
+~ Garis pemisah Asia dan Eropa :: Pegunungan Ural
+* Iklim dan kehidupan
++ Daerah tropis panas dan banyak hujan, di kutub sangat dingin. Di daerah sedang ada empat musim: semi, panas, gugur, dingin. Cara berpakaian, makanan, dan rumah penduduk mengikuti iklimnya. Orang di gurun memakai baju longgar menutup badan supaya tidak kehilangan air.
+~ Iklim tropis :: 23,5° LU sampai 23,5° LS, panas sepanjang tahun
+~ Empat musim :: semi, panas, gugur, dingin, di daerah beriklim sedang
+* Manusia mengubah, alam membalas
++ Manusia membuka hutan, membangun kota, dan membendung sungai. Akibatnya bisa banjir, longsor, dan pemanasan global. Sebaliknya letusan gunung atau kekeringan bisa memaksa orang pindah. Hubungannya dua arah.
+~ Dampak pembukaan hutan :: banjir, longsor, dan hilangnya satwa
+~ Pemanasan global :: naiknya suhu rata-rata bumi karena gas rumah kaca
+* Perubahan sosial budaya
++ Dulu orang berkirim surat, sekarang chat. Perubahan bisa lambat (evolusi) atau cepat (revolusi), direncanakan atau tidak. Penyebab dari dalam: penemuan, penduduk, konflik. Dari luar: bencana, perang, pengaruh budaya lain. Ada yang mendorong seperti pendidikan, ada yang menghambat seperti menutup diri.
+~ Perubahan sosial budaya :: berubahnya cara hidup, nilai, dan kebiasaan masyarakat
+~ Evolusi dan revolusi :: perubahan lambat dan perubahan cepat
+~ Difusi budaya :: penyebaran budaya dari satu daerah ke daerah lain
+~ Modernisasi :: perubahan menuju cara hidup yang lebih maju dan rasional
+~ Westernisasi :: meniru gaya hidup Barat tanpa menyaring
+* Globalisasi
++ Dunia terasa makin kecil. Kamu bisa menonton drama Korea dan memakai ponsel buatan Tiongkok. Manfaatnya ilmu dan peluang kerja. Risikonya budaya lokal terlupakan dan gaya hidup boros. Kuncinya menyaring: ambil yang baik, tetap bangga pada batik dan bahasa daerah.
+~ Globalisasi :: makin terhubungnya negara di dunia lewat teknologi, perdagangan, dan budaya
+~ Sikap menghadapi globalisasi :: menyaring pengaruh luar dan menjaga budaya sendiri
+~ Contoh budaya Indonesia yang diakui UNESCO :: batik, wayang, keris, angklung
+& Kerajinan yang diakui UNESCO tahun 2009? :: batik
+& Penemuan internet termasuk penyebab perubahan dari mana? :: penemuan baru
+& Bagian bumi yang mengalami musim semi, panas, gugur, dingin? :: daerah beriklim sedang
 - Bumi terdiri dari benua dan samudra. Benua terbesar Asia, samudra terluas Pasifik.
 - Iklim dibagi menurut lintang: tropis, subtropis, sedang, dan dingin.
 - Manusia mengubah lingkungannya, dan perubahan alam juga memengaruhi manusia.
@@ -40,6 +160,36 @@
 > Negatif: gaya hidup konsumtif dan kurang mengenal budaya sendiri.
 ! Benua Australia berbeda dari negara Australia. Benuanya juga mencakup pulau di sekitarnya, seperti Papua.
 # ch-geografi-9-2
+* Kenapa negara butuh negara lain
++ Indonesia tidak menghasilkan cukup gandum, padahal kita suka mi dan roti. Sebaliknya banyak negara butuh minyak sawit dan batu bara kita. Selain dagang, masalah seperti iklim, wabah, dan kejahatan lintas negara hanya bisa diatasi bersama.
+~ Tujuan kerja sama internasional :: memenuhi kebutuhan, menjaga perdamaian, dan menyelesaikan masalah bersama
+~ Penghambat kerja sama :: perbedaan ideologi, konflik, dan kebijakan melindungi produk sendiri
+* Bentuk kerja sama
++ Bilateral dua negara, misalnya Indonesia dan Jepang. Regional satu kawasan, misalnya ASEAN. Multilateral banyak negara dari mana saja, misalnya PBB. Bidangnya ekonomi, sosial, budaya, politik, dan keamanan.
+~ Bilateral :: kerja sama dua negara
+~ Regional :: kerja sama negara dalam satu kawasan
+~ Multilateral :: kerja sama banyak negara
+* ASEAN
++ Berdiri 8 Agustus 1967 lewat Deklarasi Bangkok. Tokohnya Adam Malik (Indonesia), Tun Abdul Razak (Malaysia), Narciso Ramos (Filipina), S. Rajaratnam (Singapura), dan Thanat Khoman (Thailand). Kemudian Brunei, Vietnam, Laos, Myanmar, dan Kamboja bergabung. Timor Leste resmi menjadi anggota kesebelas pada Oktober 2025.
+~ Tokoh pendiri ASEAN dari Indonesia :: Adam Malik
+~ Lima negara pendiri ASEAN :: Indonesia, Malaysia, Filipina, Singapura, Thailand
+~ Letak sekretariat ASEAN :: Jakarta
+~ Arti lambang ASEAN :: ikatan batang padi, melambangkan persatuan negara anggota
+~ SEA Games :: pertandingan olahraga antarnegara Asia Tenggara tiap dua tahun
+* PBB dan lainnya
++ PBB berdiri 24 Oktober 1945 setelah Perang Dunia II, markasnya di New York. Badannya antara lain WHO untuk kesehatan, UNESCO untuk pendidikan, UNICEF untuk anak, FAO untuk pangan. Dewan Keamanan punya lima anggota tetap dengan hak veto. Ada juga WTO untuk perdagangan, OPEC untuk minyak, dan Gerakan Non-Blok.
+~ Markas PBB :: New York, Amerika Serikat
+~ WHO, UNESCO, UNICEF, FAO :: kesehatan, pendidikan dan budaya, anak-anak, dan pangan
+~ Anggota tetap Dewan Keamanan PBB :: Amerika Serikat, Rusia, Tiongkok, Inggris, Prancis
+* Peran Indonesia
++ Politik luar negeri kita bebas aktif: bebas menentukan sikap dan aktif menjaga perdamaian. Buktinya Konferensi Asia Afrika di Bandung 1955, ikut mendirikan Gerakan Non-Blok, dan mengirim Pasukan Garuda.
+~ Politik bebas aktif :: tidak memihak blok mana pun dan aktif menjaga perdamaian dunia
+~ Konferensi Asia Afrika :: di Bandung, 18-24 April 1955
+~ Pasukan Garuda :: pasukan perdamaian dari Indonesia untuk PBB
+~ Gerakan Non-Blok :: kelompok negara yang tidak memihak blok Barat atau Timur
+& Hari ulang tahun PBB? :: 24 Oktober
+& Kerja sama Indonesia dan Australia di bidang pendidikan termasuk? :: bilateral
+& Badan PBB yang menangani wabah? :: WHO
 - Negara bekerja sama karena punya kebutuhan, sumber daya, dan masalah yang berbeda.
 - Bilateral antara dua negara, regional satu kawasan (ASEAN), dan multilateral banyak negara (PBB).
 - ASEAN didirikan 8 Agustus 1967 di Bangkok oleh Indonesia, Malaysia, Filipina, Singapura, dan Thailand.

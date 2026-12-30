@@ -149,7 +149,7 @@ Deno.test(
   'every reply shape can be sent, without the limits Workers AI refuses',
   async () => {
     const shapes = Object.entries(prompts).filter(([n]) => n.endsWith('Reply'))
-    assertEquals(shapes.length, 11)
+    assertEquals(shapes.length, 12)
     for (const [name, shape] of shapes) {
       const f = fake([ok(), ok()])
       await callAi({ ...ask, schema: shape as z.ZodType }, f.deps).catch(

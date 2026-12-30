@@ -188,31 +188,35 @@ http
             ? {
                 is_book_page: true,
                 title: 'HALAMAN-1: Fotosintesis',
-                points: ['INTI-1: tumbuhan membuat glukosa dari air dan CO2.'],
-                formulas: [{ name: 'Bahan', text: 'H2O + CO2' }],
-                quiz: [
+                sections: [
                   {
-                    question: 'KUIS-1: di mana fotosintesis terjadi?',
-                    correct: 'Kloroplas',
-                    wrong: ['Mitokondria', 'Inti sel'],
-                    explanation: 'ALASAN-K: klorofil ada di kloroplas.',
-                  },
-                  {
-                    question: 'KUIS-RUSAK: pilihannya kembar.',
-                    correct: 'Ya',
-                    wrong: ['ya', 'Tidak'],
-                    explanation: '',
+                    heading: 'Pengertian',
+                    text: 'INTI-1: tumbuhan membuat glukosa dari air dan CO2.',
+                    points: ['Klorofil: zat hijau daun.'],
                   },
                 ],
+                formulas: [{ name: 'Bahan', text: 'H2O + CO2' }],
               }
-            : {
-                is_book_page: false,
-                title: '',
-                points: [],
-                formulas: [],
-                quiz: [],
-              },
+            : { is_book_page: false, title: '', sections: [], formulas: [] },
         )
+      }
+      if (/^Kamu membuat \d+ soal/.test(system)) {
+        return reply(res, {
+          quiz: [
+            {
+              question: 'KUIS-1: di mana fotosintesis terjadi?',
+              correct: 'Kloroplas',
+              wrong: ['Mitokondria', 'Inti sel'],
+              explanation: 'ALASAN-K: klorofil ada di kloroplas.',
+            },
+            {
+              question: 'KUIS-RUSAK: pilihannya kembar.',
+              correct: 'Ya',
+              wrong: ['ya', 'Tidak'],
+              explanation: '',
+            },
+          ],
+        })
       }
       if (system.startsWith('Kamu menemani siswa')) {
         // The first reply gives the answer away: the server must ask again.

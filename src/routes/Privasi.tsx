@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react'
 import { PageHeader } from '@/components/layout/PageHeader'
 
-// Text for PRD F-10, approved by the owner on 2026-12-25. The contact email comes from
+// Text for PRD F-10, approved by the owner on 2026-12-25; the study tools were added on
+// 2026-12-30 at the owner's request (T-68). The contact email comes from
 // VITE_CONTACT_EMAIL. Plain words: students and parents both read it.
 
 function Part({
@@ -34,7 +35,8 @@ export default function Privasi() {
     <>
       <PageHeader title="Aturan pakai dan privasi" back="/" />
       <p className="text-muted-foreground mt-3 text-sm">
-        Terakhir diubah 25 Desember 2026
+        Terakhir diubah 30 Desember 2026. Yang baru: Rangkum materi dan Tanya
+        tutor AI.
       </p>
       <p className="mt-4">
         carikes (Cari Kesalahannya) dipakai siswa SMP dan SMA, jadi kami hanya
@@ -54,8 +56,15 @@ export default function Privasi() {
             kesalahannya.
           </li>
           <li>Foto PR, teks yang terbaca dari foto, dan petunjuk dari AI.</li>
-          <li>Laporan yang kamu kirim lewat tombol Laporkan.</li>
+          <li>
+            Laporan yang kamu kirim lewat tombol Laporkan, bersama tulisan AI
+            yang kamu laporkan.
+          </li>
         </ul>
+        <p>
+          Halaman buku atau file yang kamu rangkum, rangkumannya, soal yang
+          dibuat darinya, dan percakapanmu dengan tutor AI tidak kami simpan.
+        </p>
       </Part>
 
       <Part id="tidak-diminta" title="Yang tidak kami minta">
@@ -74,6 +83,10 @@ export default function Privasi() {
             muncul.
           </li>
           <li>Supaya AI bisa membaca foto PR dan memberi petunjuk.</li>
+          <li>
+            Supaya AI bisa merangkum materi, membuat soal, dan menjawab
+            pertanyaan pelajaranmu.
+          </li>
           <li>Supaya orang tua tahu kamu memakai carikes.</li>
         </ul>
         <p>Data tidak dijual dan tidak dipakai untuk iklan.</p>
@@ -109,11 +122,12 @@ export default function Privasi() {
         <ul>
           <li>Supabase: menyimpan data dan mengurus login.</li>
           <li>
-            Cloudflare Workers AI: membaca foto PR, memeriksa jawaban, dan
-            menyusun petunjuk. Menurut Cloudflare, kiriman ini tidak disimpan
-            setelah dijawab dan tidak dipakai untuk melatih AI. Yang dikirim
-            hanya foto, teks soal, jawaban yang kamu ketik, jenjang, dan kelas,
-            tanpa nama atau email.
+            Cloudflare Workers AI: membaca foto PR, memeriksa jawaban, menyusun
+            petunjuk, merangkum halaman buku, membuat soal, dan menjawab di
+            Tanya tutor. Menurut Cloudflare, kiriman ini tidak disimpan setelah
+            dijawab dan tidak dipakai untuk melatih AI. Yang dikirim hanya foto
+            atau halaman yang kamu pilih, teks soal dan rangkuman, tulisan yang
+            kamu ketik, jenjang, dan kelas, tanpa nama atau email.
           </li>
           <li>Vercel: tempat aplikasi ini berjalan.</li>
           <li>
@@ -127,15 +141,17 @@ export default function Privasi() {
       <Part id="pakai-ai" title="Memakai AI dengan aman">
         <ul>
           <li>
-            Bacaan foto, petunjuk, dan tanggapan di Foto PR ditulis oleh AI,
-            bukan manusia. Bagian itu selalu diberi label AI.
+            Petunjuk dan tanggapan di Foto PR, hasil Rangkum materi, dan jawaban
+            Tanya tutor ditulis oleh AI, bukan manusia. Bagian itu selalu diberi
+            label AI.
           </li>
           <li>
             AI bisa salah. Cocokkan dengan buku atau tanya gurumu kalau ragu.
           </li>
           <li>
             Jangan menulis nama lengkap, alamat, nomor HP, atau kata sandi di
-            kotak jawaban. Tutup nama di kertas PR sebelum memotret.
+            kotak jawaban atau pertanyaan. Tutup nama di kertas PR sebelum
+            memotret.
           </li>
           <li>
             Kalau jawaban AI keliru atau membuatmu tidak nyaman, tekan Laporkan.
@@ -151,8 +167,8 @@ export default function Privasi() {
       <Part id="aturan-pakai" title="Aturan pakai">
         <ul>
           <li>
-            Pakai carikes untuk belajar. Yang boleh difoto hanya soal dan
-            pekerjaanmu.
+            Pakai carikes untuk belajar. Yang boleh difoto atau diunggah hanya
+            soal, pekerjaanmu, dan materi pelajaran untuk belajarmu sendiri.
           </li>
           <li>
             Jangan mengirim foto orang, data pribadi orang lain, atau isi yang

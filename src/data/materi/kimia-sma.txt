@@ -1,4 +1,33 @@
 # ch-kimia-10-1
+* Kimia di sekitar kita
++ Sabun, obat, plastik, makanan, sampai napasmu semuanya kimia. Kimia mempelajari zat: tersusun dari apa, sifatnya bagaimana, dan berubah jadi apa. Masalahnya, sebagian kegiatan kimia menghasilkan limbah dan boros energi. Dari situ muncul gagasan kimia hijau.
+~ Ilmu kimia :: ilmu tentang susunan, sifat, dan perubahan zat beserta energinya
+~ Limbah B3 :: limbah bahan berbahaya dan beracun
+* Apa itu kimia hijau
++ Kimia hijau berarti merancang proses dan produk kimia supaya bahan berbahaya tidak dihasilkan sejak awal. Lebih baik mencegah daripada membersihkan. Jadi bukan sekadar membuang limbah dengan benar, tetapi membuat limbahnya sesedikit mungkin. Gagasan ini dirumuskan Paul Anastas dan John Warner tahun 1998 dalam 12 prinsip.
+~ Kimia hijau :: merancang produk dan proses kimia yang mengurangi atau meniadakan zat berbahaya
+~ Pencetus 12 prinsip kimia hijau :: Paul Anastas dan John Warner
+~ Beda kimia hijau dan pengolahan limbah :: kimia hijau mencegah sejak awal, pengolahan limbah membersihkan setelah terjadi
+* Dua belas prinsipnya
++ Supaya mudah, kelompokkan jadi empat. Soal limbah: cegah limbah, dan usahakan semua atom bahan masuk ke produk. Soal keamanan: pakai cara, bahan, pelarut, dan proses yang tidak berbahaya. Soal hemat: hemat energi, pakai bahan terbarukan, kurangi langkah yang tidak perlu, dan pakai katalis. Soal setelahnya: produknya mudah terurai, prosesnya dipantau, dan kecelakaan dicegah.
+~ Mencegah limbah :: lebih baik tidak menghasilkan limbah daripada mengolahnya
+~ Ekonomi atom (arti) :: seberapa banyak atom bahan yang benar-benar masuk ke produk
+~ Bahan baku terbarukan :: bahan yang bisa tumbuh atau pulih kembali, misalnya dari tumbuhan
+~ Peran katalis dalam kimia hijau :: mempercepat reaksi, menghemat energi, dan bisa dipakai lagi
+~ Rancangan mudah terurai :: produk dibuat agar terurai jadi zat tidak berbahaya setelah dipakai
+~ Efisiensi energi :: sebisa mungkin reaksi berjalan pada suhu dan tekanan biasa
+~ Pelarut yang lebih aman :: misalnya air sebagai pengganti pelarut organik beracun
+* Contoh nyata
++ Plastik dari pati singkong, cat berbahan dasar air, biodiesel dari minyak jelantah, pupuk kompos, dan deterjen yang mudah terurai adalah contohnya. Mencuci kering memakai karbon dioksida cair juga mengganti pelarut beracun. Di rumah kamu bisa memakai cuka dan soda kue untuk membersihkan.
+~ Bioplastik :: plastik dari bahan hayati, misalnya pati singkong
+~ Biodiesel :: bahan bakar dari minyak nabati atau minyak jelantah
+* Hubungannya dengan masa depan bumi
++ Kimia hijau membantu mencapai Tujuan Pembangunan Berkelanjutan (SDGs), misalnya air bersih, energi bersih, dan produksi yang bertanggung jawab. Reaksi dengan ekonomi atom 100% berarti semua atom terpakai. Contohnya reaksi penggabungan $A + B \rightarrow C$.
+~ SDGs :: 17 tujuan pembangunan berkelanjutan yang disepakati negara anggota PBB
+& Jenis reaksi yang ekonomi atomnya 100%? :: reaksi penggabungan, $A + B \rightarrow C$
+& Massa reaktan 100 g, produk yang diinginkan 80 g. Ekonomi atomnya? :: 80%
+& Membuang limbah ke tempat khusus, apakah itu inti kimia hijau? :: bukan, intinya mencegah limbah terbentuk
+& Contoh pemanfaatan minyak jelantah? :: biodiesel atau sabun
 - Kimia hijau berusaha mencegah limbah sejak awal, bukan membersihkannya setelah terjadi.
 - Ada 12 prinsip kimia hijau, misalnya ekonomi atom, bahan yang lebih aman, energi hemat, dan bahan baku terbarukan.
 - Katalis dipakai supaya reaksi lebih hemat energi dan bahan.
@@ -10,6 +39,35 @@
 > Plastiknya lebih mudah terurai di alam.
 ! Bahan alami tidak otomatis aman. Tetap periksa sifat dan jumlahnya.
 # ch-kimia-10-2
+* Perubahan fisika dan kimia
++ Es mencair tetap air, jadi itu perubahan fisika. Kertas terbakar jadi abu dan gas, itu perubahan kimia karena terbentuk zat baru. Tandanya bisa berupa gelembung gas, endapan, perubahan warna, perubahan suhu, atau cahaya. Tetapi hati-hati, air mendidih juga bergelembung padahal hanya perubahan fisika.
+~ Perubahan fisika :: perubahan wujud atau bentuk tanpa zat baru
+~ Perubahan kimia :: perubahan yang menghasilkan zat baru
+~ Ciri reaksi kimia :: timbul gas, endapan, perubahan warna, perubahan suhu, atau cahaya
+* Menulis persamaan reaksi
++ Zat awal disebut reaktan, ditulis di kiri. Zat hasil disebut produk, ditulis di kanan. Wujudnya ditulis (s), (l), (g), atau (aq). Contohnya gas hidrogen dan oksigen menjadi air: $2H_2(g) + O_2(g) \rightarrow 2H_2O(l)$.
+~ Reaktan :: zat yang bereaksi, di sebelah kiri tanda panah
+~ Produk :: zat hasil reaksi, di sebelah kanan tanda panah
+~ Arti (s), (l), (g), (aq) :: padat, cair, gas, dan larut dalam air
+~ Koefisien :: angka di depan rumus, menunjukkan perbandingan jumlah partikel
+~ Indeks :: angka kecil di dalam rumus, tidak boleh diubah saat menyetarakan
+* Menyetarakan
++ Atom tidak hilang, jadi jumlah tiap unsur kiri dan kanan harus sama. Ubah koefisiennya saja, jangan indeksnya. Mengubah $H_2O$ jadi $H_2O_2$ berarti mengganti zatnya. Urutan yang mudah: setarakan logam dan nonlogam dulu, lalu hidrogen, terakhir oksigen.
+~ Urutan menyetarakan :: unsur lain dulu, lalu H, terakhir O
+~ Alasan reaksi harus setara :: atom tidak bisa diciptakan atau dimusnahkan
+* Hukum dasar kimia
++ Lavoisier menemukan massa sebelum dan sesudah reaksi sama. Proust menemukan perbandingan massa unsur dalam senyawa selalu tetap, misalnya air selalu 1 : 8. Dalton menemukan kalau dua unsur membentuk beberapa senyawa, perbandingannya bilangan bulat sederhana. Gay-Lussac untuk volume gas, dan Avogadro menyatakan gas bervolume sama berisi jumlah molekul sama.
+~ Hukum Proust :: perbandingan massa unsur dalam suatu senyawa selalu tetap
+~ Hukum Dalton :: kelipatan perbandingan massa unsur berupa bilangan bulat sederhana
+~ Hukum Gay-Lussac :: perbandingan volume gas yang bereaksi berupa bilangan bulat sederhana
+~ Hukum Avogadro :: gas bervolume sama pada suhu dan tekanan sama berisi jumlah molekul sama
+* Reaksi dalam kehidupan
++ Fotosintesis, pernapasan, pembakaran, perkaratan, dan pencernaan semuanya reaksi kimia. Pembakaran sempurna menghasilkan $CO_2$ dan air. Kalau oksigennya kurang, muncul CO yang beracun dan tidak berbau, jadi jangan menyalakan mesin di garasi tertutup.
+~ Pembakaran tidak sempurna :: pembakaran kurang oksigen, menghasilkan CO dan jelaga
+& Setarakan $CH_4 + O_2 \rightarrow CO_2 + H_2O$. :: koefisiennya 1, 2, 1, 2
+& Perbandingan massa H dan O dalam air? :: 1 : 8
+& 4 g hidrogen bereaksi habis dengan 32 g oksigen. Massa airnya? :: 36 g
+& Apakah melarutkan gula termasuk reaksi kimia? :: bukan, itu perubahan fisika
 - Hukum Lavoisier: massa zat sebelum dan sesudah reaksi sama.
 - Hukum Proust: perbandingan massa unsur dalam satu senyawa selalu tetap.
 - Hukum Dalton: kalau dua unsur membentuk lebih dari satu senyawa, perbandingan massanya bilangan bulat sederhana.
@@ -21,6 +79,38 @@
 > Massa air 36 g.
 ! Massa seolah berkurang saat kayu dibakar karena gasnya lepas ke udara. Di wadah tertutup massanya tetap.
 # ch-kimia-10-3
+* Bagian-bagian atom
++ Atom sangat kecil dan sebagian besar isinya ruang kosong. Di tengah ada inti berisi proton dan neutron, di sekelilingnya elektron. Jumlah proton menentukan jenis unsurnya. Kalau atom seukuran stadion, intinya cuma sebesar kelereng di tengah lapangan.
+~ Proton :: partikel bermuatan positif di inti
+~ Neutron :: partikel tak bermuatan di inti
+~ Elektron :: partikel bermuatan negatif di sekitar inti
+~ Nomor atom :: jumlah proton, menentukan jenis unsur
+~ Nomor massa :: jumlah proton dan neutron
+~ Isotop :: atom unsur sama dengan jumlah neutron berbeda
+* Perkembangan model atom
++ Dalton membayangkan bola pejal. Thomson menemukan elektron, modelnya seperti roti kismis. Rutherford menembakkan partikel alfa ke lempeng emas dan menemukan inti. Bohr menaruh elektron di lintasan tertentu. Model modern menyebut daerah kemungkinan elektron sebagai orbital.
+~ Model atom Dalton :: bola pejal yang tidak bisa dibagi
+~ Model atom Thomson :: bola positif dengan elektron tersebar seperti kismis di roti
+~ Model atom Rutherford :: inti kecil positif dikelilingi elektron
+~ Model atom Bohr :: elektron mengelilingi inti di lintasan dengan energi tertentu
+* Konfigurasi dan elektron valensi
++ Elektron mengisi kulit K, L, M, dan seterusnya dari dalam, misalnya natrium dengan 11 elektron: 2, 8, 1. Elektron di kulit terluar disebut elektron valensi dan menentukan sifat kimia unsurnya. Atom cenderung ingin punya 8 elektron terluar seperti gas mulia, jadi ada yang melepas dan ada yang menerima elektron.
+~ Elektron valensi :: elektron di kulit terluar yang menentukan sifat kimia
+~ Kation dan anion :: ion positif (melepas elektron) dan ion negatif (menerima elektron)
+* Membaca tabel periodik
++ Kolom tegak disebut golongan, isinya unsur dengan elektron valensi sama sehingga sifatnya mirip. Baris mendatar disebut periode, menunjukkan jumlah kulit. Sebelah kiri logam, sebelah kanan atas nonlogam. Gas mulia di ujung kanan sangat stabil.
+~ Golongan :: kolom tegak, unsurnya punya elektron valensi yang sama
+~ Periode :: baris mendatar, menunjukkan jumlah kulit elektron
+~ Golongan IA, VIIA, VIIIA :: logam alkali, halogen, dan gas mulia
+* Sifat periodik dan nanoteknologi
++ Dalam satu periode dari kiri ke kanan, jari-jari atom mengecil karena tarikan inti makin kuat, sedangkan energi ionisasi dan keelektronegatifan cenderung naik. Dari atas ke bawah dalam satu golongan terbalik. Bahan berukuran 1 sampai 100 nanometer punya sifat yang bisa berbeda dari bahan besarnya, dipakai di tabir surya, obat, dan layar.
+~ Energi ionisasi :: energi untuk melepas satu elektron terluar dari atom gas
+~ Keelektronegatifan :: kemampuan atom menarik elektron dalam ikatan
+~ Jari-jari atom dalam satu periode :: mengecil dari kiri ke kanan
+~ Ukuran nanomaterial :: 1 sampai 100 nanometer
+& Konfigurasi natrium (Z = 11)? :: 2, 8, 1
+& Unsur 2, 8, 7 ada di golongan dan periode berapa? :: golongan VIIA, periode 3
+& Ion $Mg^{2+}$ (Z = 12) punya berapa elektron? :: 10
 - Atom terdiri dari proton (+) dan neutron (netral) di inti, serta elektron (-) di sekitarnya.
 - Nomor atom adalah jumlah proton. Nomor massa adalah jumlah proton dan neutron.
 - Isotop punya nomor atom sama, tetapi nomor massa berbeda.
@@ -33,6 +123,36 @@
 > Neutron $23 - 11 = 12$.
 ! Ion bermuatan positif berarti kehilangan elektron, bukan mendapat proton.
 # ch-kimia-10-4
+* Apa itu stoikiometri
++ Stoikiometri adalah hitungan resep dalam kimia. Kalau resep kue butuh 2 telur untuk 1 loyang, kamu bisa menghitung telur untuk 5 loyang. Dalam kimia, "resepnya" adalah koefisien reaksi. Masalahnya atom terlalu kecil untuk dihitung satu-satu, jadi dipakai satuan mol.
+~ Stoikiometri :: perhitungan jumlah zat dalam reaksi kimia
+~ Mol :: satuan jumlah zat, 1 mol berisi $6{,}02 \times 10^{23}$ partikel
+~ Bilangan Avogadro :: $6{,}02 \times 10^{23}$
+* Massa atom dan massa molekul
++ Massa atom relatif (Ar) dilihat di tabel periodik. Massa molekul relatif (Mr) didapat dengan menjumlahkan Ar semua atomnya. Untuk $H_2O$: $2 \times 1 + 16 = 18$. Angka ini langsung menjadi massa satu mol dalam gram, jadi 1 mol air massanya 18 gram.
+~ Ar :: massa atom relatif, dibandingkan dengan $\frac{1}{12}$ massa karbon-12
+~ Mr :: jumlah Ar semua atom dalam molekul
+~ Massa molar :: massa satu mol zat dalam gram, angkanya sama dengan Ar atau Mr
+* Jembatan mol
++ Mol adalah jembatan antara massa, jumlah partikel, volume gas, dan larutan. Apa pun datanya, ubah dulu ke mol. Pada keadaan STP (0°C, 1 atm), 1 mol gas apa pun volumenya 22,4 liter. Pada keadaan kamar (25°C, 1 atm) sekitar 24,4 liter. Untuk keadaan lain pakai $PV = nRT$.
+~ Massa dari mol :: massa = mol × Mr
+~ Volume molar STP :: 22,4 liter per mol pada 0°C dan 1 atm
+~ Keadaan kamar (RTP) :: 25°C dan 1 atm, sekitar 24,4 liter per mol
+* Hitungan reaksi
++ Empat langkahnya: setarakan reaksi, ubah yang diketahui ke mol, bandingkan koefisien untuk mencari mol yang ditanya, lalu ubah ke satuan yang diminta. Koefisien membandingkan mol, bukan gram. Ini kesalahan paling sering.
+~ Arti koefisien reaksi :: perbandingan mol zat yang bereaksi dan dihasilkan
+~ Pereaksi pembatas :: pereaksi yang habis lebih dulu, menentukan banyak hasil
+~ Cara mencari pereaksi pembatas :: bagi mol tiap pereaksi dengan koefisiennya, yang terkecil pembatas
+* Rumus empiris, rumus molekul, dan kadar
++ Rumus empiris adalah perbandingan atom paling sederhana. Rumus molekul adalah jumlah sebenarnya. Glukosa $C_6H_{12}O_6$ rumus empirisnya $CH_2O$. Untuk mencarinya, bagi massa atau persen tiap unsur dengan Ar, lalu sederhanakan. Dengan cara yang sama, kita bisa menghitung persen unsur dalam pupuk.
+~ Rumus empiris :: perbandingan atom paling sederhana dalam senyawa
+~ Rumus molekul :: jumlah atom sebenarnya, kelipatan dari rumus empiris
+~ Persen massa unsur :: $\frac{\text{jumlah atom} \times A_r}{M_r} \times 100\%$
+& Mol dari 36 g air (Mr 18)? :: 2 mol
+& Volume 0,5 mol gas pada STP? :: 11,2 liter
+& Mr $CO_2$ (C = 12, O = 16)? :: 44
+& $2H_2 + O_2 \rightarrow 2H_2O$. 4 mol $H_2$ menghasilkan berapa mol air? :: 4 mol
+& Rumus empiris $C_2H_4O_2$? :: $CH_2O$
 - Satu mol berisi $6,02 \times 10^{23}$ partikel.
 - Massa molar (Mr dalam g/mol) dihitung dari jumlah Ar semua atom penyusunnya.
 - Pada keadaan standar (0°C, 1 atm), 1 mol gas bervolume 22,4 liter.
@@ -46,6 +166,37 @@
 > $n = \frac{36}{18} = 2$ mol.
 ! Volume 22,4 liter per mol hanya untuk gas pada keadaan standar.
 # ch-kimia-11-1
+* Dari orbit ke orbital
++ Bohr membayangkan elektron mengitari inti seperti planet. Kenyataannya elektron tidak punya jalur yang pasti. Yang bisa diketahui hanya daerah tempat elektron paling mungkin ditemukan, disebut orbital. Orbital s berbentuk bola, orbital p seperti balon terpilin.
+~ Orbital :: daerah di sekitar inti dengan kemungkinan terbesar menemukan elektron
+~ Bentuk orbital s dan p :: bola dan seperti dumbel (balon terpilin)
+* Bilangan kuantum
++ Alamat tiap elektron ditulis dengan empat bilangan. Bilangan utama n menunjukkan kulit, azimut l menunjukkan subkulit, magnetik m menunjukkan orbital, dan spin s menunjukkan arah putar. Ibarat alamat: kota, jalan, rumah, kamar. Tidak ada dua elektron dengan keempat bilangan yang sama.
+~ Bilangan kuantum utama (n) :: menunjukkan kulit atau tingkat energi, nilainya 1, 2, 3, ...
+~ Bilangan kuantum azimut (l) :: menunjukkan subkulit, s = 0, p = 1, d = 2, f = 3
+~ Bilangan kuantum magnetik (m) :: menunjukkan orbital, dari -l sampai +l
+~ Bilangan kuantum spin (s) :: arah putar elektron, $+\frac{1}{2}$ atau $-\frac{1}{2}$
+* Aturan mengisi elektron
++ Elektron mengisi dari energi terendah: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, dan seterusnya. Pada orbital setingkat, elektron mengisi satu-satu dulu seperti penumpang bus yang memilih kursi kosong. Satu orbital maksimal dua elektron dengan arah putar berlawanan. Kromium dan tembaga jadi pengecualian karena subkulit d setengah penuh atau penuh lebih stabil.
+~ Aturan Aufbau :: elektron mengisi orbital dari tingkat energi terendah
+~ Aturan Hund :: orbital setingkat diisi satu elektron dulu, baru berpasangan
+~ Larangan Pauli :: tidak ada dua elektron dengan empat bilangan kuantum yang sama
+~ Konfigurasi Cr dan Cu :: $[Ar]\,3d^5 4s^1$ dan $[Ar]\,3d^{10} 4s^1$
+* Menentukan golongan dan periode
++ Kulit terbesar menunjukkan periode. Kalau elektron terakhir di s atau p, itu golongan utama (A), dan nomornya jumlah elektron s dan p terluar. Kalau terakhir di d, itu golongan transisi (B). Contoh: $_{17}Cl$ berakhir $3s^2 3p^5$, jadi golongan VIIA periode 3.
+~ Periode dari konfigurasi :: nilai n terbesar
+~ Golongan utama :: jumlah elektron s dan p di kulit terluar
+~ Unsur transisi :: unsur yang elektron terakhirnya mengisi subkulit d
+~ Saat ion logam transisi terbentuk :: elektron 4s dilepas lebih dulu daripada 3d
+* Sifat keperiodikan
++ Dari kiri ke kanan muatan inti bertambah tetapi kulitnya sama, jadi elektron ditarik lebih kuat. Akibatnya jari-jari mengecil, sedangkan energi ionisasi dan keelektronegatifan naik. Ada sedikit pengecualian pada energi ionisasi, misalnya N lebih besar dari O karena subkulit p nitrogen setengah penuh.
+~ Afinitas elektron :: energi yang terlibat saat atom gas menerima satu elektron
+~ Unsur paling elektronegatif :: fluorin
+~ Dari atas ke bawah dalam golongan :: jari-jari membesar, energi ionisasi mengecil
+& Konfigurasi $_{11}Na$? :: $1s^2 2s^2 2p^6 3s^1$
+& Golongan dan periode $_{16}S$? :: VIA, periode 3
+& Banyak elektron tidak berpasangan pada $_7N$? :: 3
+& Bilangan l untuk subkulit d? :: 2
 - Konfigurasi elektron mengisi subkulit dari energi terendah: 1s, 2s, 2p, 3s, 3p, 4s, 3d, dan seterusnya (Aufbau).
 - Aturan Hund: elektron mengisi orbital satu per satu dulu. Larangan Pauli: satu orbital paling banyak dua elektron dengan spin berlawanan.
 - Golongan utama ditentukan elektron valensi, periode ditentukan jumlah kulit.
@@ -58,6 +209,37 @@
 > Tiga kulit, jadi periode 3.
 ! Saat atom transisi menjadi ion, elektron 4s dilepas lebih dulu daripada 3d.
 # ch-kimia-11-2
+* Kenapa atom berikatan
++ Atom gas mulia tenang karena kulit terluarnya penuh. Atom lain ingin seperti itu, jadi mereka melepas, menerima, atau berbagi elektron. Aturan 8 elektron terluar disebut oktet, sedangkan untuk hidrogen dan helium cukup 2, disebut duplet.
+~ Aturan oktet :: atom cenderung punya 8 elektron di kulit terluar
+~ Aturan duplet :: hidrogen cukup punya 2 elektron
+~ Struktur Lewis :: gambar elektron valensi memakai titik atau garis
+* Ikatan ion
++ Logam gampang melepas elektron, nonlogam gampang menerima. Natrium memberi satu elektron ke klorin, lalu keduanya saling tarik sebagai ion positif dan negatif, jadilah garam dapur. Senyawa ion keras tetapi rapuh, titik lelehnya tinggi, dan menghantarkan listrik saat leleh atau larut, tidak saat padat.
+~ Ikatan ion :: serah terima elektron antara logam dan nonlogam
+~ Sifat senyawa ion :: titik leleh tinggi, rapuh, menghantar listrik saat leleh atau larut
+* Ikatan kovalen
++ Sesama nonlogam berbagi elektron. Bisa satu pasang (tunggal), dua (rangkap dua), atau tiga (rangkap tiga) seperti pada $N_2$. Kalau pasangan elektronnya berasal dari satu atom saja, disebut kovalen koordinasi. Kalau tarikannya tidak seimbang, ikatannya polar.
+~ Ikatan kovalen :: pemakaian bersama pasangan elektron oleh nonlogam
+~ Kovalen koordinasi :: pasangan elektron bersama berasal dari satu atom saja
+~ Ikatan polar :: pasangan elektron lebih tertarik ke atom yang lebih elektronegatif
+~ Molekul nonpolar :: molekul yang tarikannya saling meniadakan, misalnya $CO_2$ dan $CH_4$
+~ Pasangan elektron bebas :: pasangan elektron valensi yang tidak dipakai berikatan
+* Ikatan logam dan bentuk molekul
++ Pada logam, elektron terluar bebas bergerak seperti lautan elektron. Karena itu logam menghantarkan listrik dan bisa ditempa. Bentuk molekul ditentukan teori VSEPR: pasangan elektron saling menjauh. Pasangan bebas menolak lebih kuat, jadi sudut ikatan air (104,5°) lebih kecil daripada metana (109,5°).
+~ Ikatan logam :: tarikan antara ion positif logam dan lautan elektron
+~ Teori VSEPR :: bentuk molekul ditentukan tolakan antarpasangan elektron
+~ Bentuk $CH_4$, $NH_3$, $H_2O$ :: tetrahedral, piramida trigonal, dan bentuk V
+~ Bentuk $CO_2$ dan $BF_3$ :: linear dan segitiga datar
+* Gaya antarmolekul
++ Gaya ini lebih lemah dari ikatan kimia, tetapi menentukan titik didih. Yang terkuat adalah ikatan hidrogen, antara H yang terikat pada N, O, atau F dengan molekul lain. Karena itulah air mendidih di 100°C padahal molekulnya kecil. Molekul nonpolar hanya punya gaya London yang membesar kalau molekulnya besar.
+~ Ikatan hidrogen :: tarikan antara H yang terikat pada N, O, atau F dengan N, O, atau F lain
+~ Gaya dipol-dipol :: tarikan antara molekul polar
+~ Gaya London :: tarikan lemah sesaat, ada pada semua molekul
+& NaCl berikatan apa? :: ion
+& Berapa pasang elektron ikatan pada $N_2$? :: 3 pasang
+& Kenapa air titik didihnya lebih tinggi dari $H_2S$? :: air punya ikatan hidrogen
+& Kenapa NaCl padat tidak menghantar listrik? :: ionnya tidak bisa bergerak bebas
 - Atom berikatan untuk mencapai susunan elektron yang stabil, umumnya 8 elektron valensi (oktet).
 - Ikatan ion terjadi karena serah terima elektron, biasanya antara logam dan nonlogam.
 - Ikatan kovalen terjadi karena pemakaian bersama pasangan elektron antarnonlogam.
@@ -68,6 +250,36 @@
 > H dan O sama-sama nonlogam, jadi H₂O berikatan kovalen.
 ! Ikatan hidrogen adalah gaya antarmolekul, bukan ikatan di dalam satu molekul air.
 # ch-kimia-11-3
+* Mengulang konsep mol
++ Mol menghubungkan dunia atom dengan timbangan. Ubah dulu semua data ke mol: massa dibagi Mr, volume gas STP dibagi 22,4, atau molaritas dikali volume larutan dalam liter. Setelah itu baru memakai koefisien reaksi.
+~ Mol dari larutan :: $n = M \times V$ dengan V dalam liter
+~ Mol dari massa :: $n = \frac{m}{M_r}$
+~ Persamaan gas ideal :: $PV = nRT$ dengan $R = 0{,}082$ L atm/mol K
+~ Dua gas pada P dan T sama :: $\frac{n_1}{V_1} = \frac{n_2}{V_2}$
+* Konsentrasi larutan
++ Konsentrasi menunjukkan seberapa pekat larutan. Yang paling sering adalah molaritas, mol zat terlarut tiap liter larutan. Saat diencerkan, jumlah molnya tetap, jadi berlaku $M_1V_1 = M_2V_2$. Molalitas memakai kilogram pelarut, dan tidak berubah oleh suhu.
+~ Molaritas (M) :: mol zat terlarut tiap liter larutan
+~ Molalitas (m) :: mol zat terlarut tiap kilogram pelarut
+~ Pengenceran :: $M_1 V_1 = M_2 V_2$
+~ Molaritas dari persen massa :: $M = \frac{10 \times \% \times \rho}{M_r}$
+* Pereaksi pembatas
++ Kalau ada 10 roti dan 3 daging, burgermu cuma jadi 3, dagingnya membatasi. Reaksi juga begitu. Bagi mol tiap pereaksi dengan koefisiennya. Yang hasilnya paling kecil habis lebih dulu. Tabel mula-mula, bereaksi, sisa sangat membantu supaya tidak bingung.
+~ Pereaksi pembatas :: pereaksi yang habis lebih dulu dan menentukan banyak hasil
+~ Tabel m-b-s :: tabel mol mula-mula, bereaksi, dan sisa
+* Rumus empiris, molekul, dan hidrat
++ Untuk mencari rumus empiris, bagi massa tiap unsur dengan Ar, lalu bagi semuanya dengan angka terkecil. Rumus molekul didapat dengan membandingkan Mr. Hidrat adalah kristal yang mengikat air, misalnya $CuSO_4 \cdot 5H_2O$ yang biru. Kalau dipanaskan airnya lepas dan warnanya jadi putih.
+~ Rumus empiris :: perbandingan mol atom paling sederhana
+~ Mencari n rumus molekul :: $n = \frac{M_r}{M_r \text{ rumus empiris}}$
+~ Hidrat :: kristal yang mengikat molekul air, misalnya $CuSO_4 \cdot 5H_2O$
+* Hasil reaksi dan kemurnian
++ Di laboratorium hasil nyata biasanya lebih sedikit daripada perhitungan, karena ada yang tumpah, tersisa, atau bereaksi lain. Perbandingannya disebut persen hasil. Bahan juga jarang 100% murni, jadi hitung dulu massa zat murninya sebelum memakai mol.
+~ Persen kemurnian :: $\frac{\text{massa zat murni}}{\text{massa sampel}} \times 100\%$
+~ Alasan persen hasil di bawah 100% :: sebagian zat hilang, tidak bereaksi, atau bereaksi samping
+& Mol dalam 200 mL larutan 0,5 M? :: 0,1 mol
+& 100 mL larutan 2 M diencerkan jadi 400 mL. Konsentrasinya? :: 0,5 M
+& $N_2 + 3H_2 \rightarrow 2NH_3$. 1 mol $N_2$ dan 6 mol $H_2$. Pembatasnya? :: $N_2$
+& Kadar C dalam $CO_2$ (C = 12, O = 16)? :: 27,3%
+& Hasil teoretis 20 g, hasil nyata 15 g. Persen hasilnya? :: 75%
 - Perbandingan koefisien menunjukkan perbandingan mol, bukan perbandingan massa.
 - Pereaksi pembatas adalah zat yang habis lebih dulu. Zat ini menentukan jumlah produk.
 - Rumus empiris adalah perbandingan atom paling sederhana, rumus molekul jumlah sebenarnya.
@@ -80,6 +292,37 @@
 > Yang lebih kecil H₂, jadi H₂ pereaksi pembatas.
 ! Pereaksi pembatas bukan yang molnya paling sedikit, tetapi yang hasil bagi mol dengan koefisiennya paling kecil.
 # ch-kimia-11-4
+* Karbon yang istimewa
++ Karbon punya 4 elektron valensi, jadi bisa membentuk 4 ikatan. Ia juga bisa saling menyambung jadi rantai panjang, bercabang, atau melingkar. Itulah kenapa senyawa karbon jumlahnya jutaan. Hidrokarbon hanya terdiri dari karbon dan hidrogen.
+~ Hidrokarbon :: senyawa yang hanya terdiri dari karbon dan hidrogen
+~ Atom C primer, sekunder, tersier, kuarterner :: mengikat 1, 2, 3, dan 4 atom C lain
+~ Jenuh dan tak jenuh :: hanya ikatan tunggal, dan punya ikatan rangkap
+* Alkana, alkena, alkuna
++ Alkana hanya punya ikatan tunggal, alkena punya satu ikatan rangkap dua, alkuna satu rangkap tiga. Awalan namanya mengikuti jumlah karbon: met, et, prop, but, pent, heks, hept, okt, non, dek. Anggota berurutan selalu berbeda $CH_2$.
+~ Alkana :: hidrokarbon berikatan tunggal, misalnya metana dan propana
+~ Alkena :: hidrokarbon dengan satu ikatan rangkap dua, misalnya etena
+~ Alkuna :: hidrokarbon dengan satu ikatan rangkap tiga, misalnya etuna (asetilena)
+~ Awalan 1 sampai 5 karbon :: met, et, prop, but, pent
+~ Benzena :: $C_6H_6$, hidrokarbon aromatik berbentuk cincin
+* Memberi nama
++ Cari rantai terpanjang, itulah nama utamanya. Beri nomor dari ujung yang paling dekat ke ikatan rangkap, atau ke cabang kalau tidak ada rangkap. Sebutkan nomor dan nama cabang (metil, etil), lalu nama utama. Contoh: 2-metilbutana. Cabang yang sama diberi awalan di atau tri.
+~ Rantai utama :: rantai karbon terpanjang yang memuat ikatan rangkap kalau ada
+~ Alkil :: cabang dari alkana yang kehilangan satu H, misalnya metil $-CH_3$
+* Isomer dan sifat
++ Isomer adalah senyawa dengan rumus molekul sama tetapi strukturnya berbeda. Butana punya 2, pentana punya 3. Makin panjang rantai makin tinggi titik didihnya, tetapi makin banyak cabang makin rendah. Alkena bisa punya isomer cis dan trans karena ikatan rangkap tidak bisa diputar.
+~ Isomer :: rumus molekul sama, struktur berbeda
+~ Isomer cis dan trans :: gugus sejenis di sisi yang sama dan di sisi berseberangan ikatan rangkap
+~ Pengaruh cabang pada titik didih :: makin bercabang makin rendah
+* Reaksi dan minyak bumi
++ Alkana mengalami substitusi, alkena mengalami adisi (ikatan rangkapnya terbuka). Air brom yang jadi tak berwarna menandakan ada ikatan rangkap. Minyak bumi dipisahkan dengan distilasi bertingkat berdasarkan titik didih: gas, bensin, nafta, minyak tanah, solar, lalu residu. Mutu bensin dinyatakan dengan angka oktan, makin tinggi makin tidak mudah mengetuk.
+~ Reaksi adisi :: ikatan rangkap terbuka dan mengikat atom lain
+~ Reaksi substitusi :: atom H digantikan atom lain
+~ Aturan Markovnikov :: H masuk ke atom C rangkap yang H-nya lebih banyak
+~ Distilasi bertingkat :: pemisahan minyak bumi berdasarkan titik didih
+~ Bilangan oktan :: ukuran ketahanan bensin terhadap ketukan mesin
+& Rumus alkana dengan 6 karbon? :: $C_6H_{14}$
+& Berapa isomer $C_5H_{12}$? :: 3
+& Etena ditambah $H_2$ menghasilkan? :: etana
 - Hidrokarbon hanya terdiri dari karbon dan hidrogen.
 - Alkana hanya punya ikatan tunggal, alkena punya satu ikatan rangkap dua, alkuna satu ikatan rangkap tiga.
 - Nama diambil dari rantai karbon terpanjang. Penomoran dimulai dari ujung yang memberi nomor terkecil.
@@ -93,6 +336,35 @@
 > Rumusnya C₄H₁₀, namanya butana.
 ! Pada alkena, rantai utama harus memuat ikatan rangkapnya, walaupun ada rantai yang lebih panjang.
 # ch-kimia-11-5
+* Sistem dan lingkungan
++ Reaksi kimia selalu melibatkan energi. Bagian yang kita amati disebut sistem, sisanya lingkungan. Entalpi (H) adalah kandungan panas sistem pada tekanan tetap. Yang bisa diukur hanya perubahannya, $\Delta H$.
+~ Sistem terbuka, tertutup, terisolasi :: bertukar zat dan energi, hanya energi, dan tidak keduanya
+~ Entalpi :: kandungan panas sistem pada tekanan tetap
+* Eksoterm dan endoterm
++ Reaksi eksoterm melepas panas sehingga lingkungan terasa hangat, contohnya pembakaran dan pernapasan. $\Delta H$-nya negatif. Endoterm menyerap panas sehingga lingkungan jadi dingin, contohnya fotosintesis dan kompres dingin instan. $\Delta H$-nya positif. Ingat: tanda dilihat dari sisi sistem.
+~ Eksoterm :: melepas kalor, $\Delta H < 0$, lingkungan jadi hangat
+~ Endoterm :: menyerap kalor, $\Delta H > 0$, lingkungan jadi dingin
+~ Diagram tingkat energi eksoterm :: produk lebih rendah daripada reaktan
+* Jenis entalpi standar
++ Keadaan standar adalah 25°C dan 1 atm. Entalpi pembentukan untuk membuat 1 mol senyawa dari unsurnya, penguraian kebalikannya, dan pembakaran untuk membakar 1 mol zat. Unsur bebas dalam bentuk paling stabil punya entalpi pembentukan nol.
+~ Entalpi pembentukan standar :: $\Delta H$ saat 1 mol senyawa terbentuk dari unsur-unsurnya
+~ Entalpi penguraian standar :: kebalikan entalpi pembentukan, tandanya berlawanan
+~ Entalpi pembakaran standar :: $\Delta H$ saat 1 mol zat dibakar sempurna
+~ Entalpi pembentukan unsur bebas :: 0, misalnya $O_2$ dan $H_2$
+* Menghitung perubahan entalpi
++ Ada empat cara. Pertama kalorimeter: hitung panas yang diterima air, lalu bagi mol, dan beri tanda minus kalau suhunya naik. Kedua hukum Hess: jumlahkan beberapa reaksi. Kalau reaksinya dibalik tandanya dibalik, kalau dikali 2 $\Delta H$-nya juga dikali 2. Ketiga dari entalpi pembentukan. Keempat dari energi ikatan.
+~ Hukum Hess :: $\Delta H$ hanya bergantung keadaan awal dan akhir, bukan jalannya reaksi
+~ Reaksi dibalik :: tanda $\Delta H$ dibalik
+~ Reaksi dikali n :: $\Delta H$ dikali n
+~ Energi ikatan :: energi untuk memutus 1 mol ikatan dalam wujud gas
+~ $\Delta H$ dari kalorimeter :: $\Delta H = -\frac{q}{n}$
+* Bahan bakar
++ Bahan bakar dibandingkan dari panas yang dihasilkan tiap gram. Hidrogen paling besar dan hasil bakarnya cuma air, tetapi sulit disimpan. Pembakaran yang tidak sempurna menghasilkan panas lebih sedikit dan gas CO yang beracun.
+~ Nilai kalor :: panas dari pembakaran tiap gram bahan bakar
+& Memutus ikatan menyerap atau melepas energi? :: menyerap
+& 100 g air naik 10°C (c = 4,2 J/g°C). Kalornya? :: 4.200 J
+& $A \rightarrow B$ $\Delta H = +50$ kJ. $\Delta H$ untuk $B \rightarrow A$? :: -50 kJ
+& Fotosintesis eksoterm atau endoterm? :: endoterm
 - Reaksi eksoterm melepas kalor, jadi ΔH negatif. Reaksi endoterm menyerap kalor, jadi ΔH positif.
 - Hukum Hess: ΔH hanya bergantung pada keadaan awal dan akhir, bukan jalannya reaksi.
 - Kalau reaksi dibalik, tanda ΔH ikut dibalik. Kalau reaksi dikali 2, ΔH juga dikali 2.
@@ -105,6 +377,35 @@
 > $\Delta H = -200$ kJ, jadi reaksinya eksoterm.
 ! Pada energi ikatan urutannya reaktan dikurangi produk, kebalikan dari entalpi pembentukan.
 # ch-kimia-11-6
+* Cepat atau lambatnya reaksi
++ Kembang api meledak dalam sekejap, besi berkarat bertahun-tahun. Laju reaksi mengukur seberapa cepat konsentrasi reaktan berkurang atau produk bertambah tiap detik. Di awal reaksi lajunya besar, lalu melambat karena reaktannya makin sedikit.
+~ Laju reaksi :: perubahan konsentrasi tiap satuan waktu, satuannya M/s
+~ Laju dari koefisien :: untuk $aA \rightarrow bB$, $\frac{1}{a} v_A = \frac{1}{b} v_B$
+* Teori tumbukan
++ Supaya bereaksi, partikel harus bertumbukan dengan energi cukup dan arah yang tepat. Energi minimum itu disebut energi aktivasi. Ibarat mendorong bola melewati bukit: kalau dorongannya kurang, bola menggelinding balik.
+~ Tumbukan efektif :: tumbukan dengan energi cukup dan arah tepat sehingga terjadi reaksi
+~ Energi aktivasi :: energi minimum agar reaksi terjadi
+* Faktor yang memengaruhi
++ Konsentrasi tinggi berarti partikel lebih rapat dan lebih sering bertumbukan. Serbuk bereaksi lebih cepat dari bongkahan karena permukaannya luas. Suhu tinggi membuat partikel bergerak cepat dan lebih banyak yang melewati energi aktivasi. Katalis membuka jalan dengan energi aktivasi lebih rendah dan tidak habis dipakai.
++ Contohnya di rumah: makanan disimpan di kulkas supaya lambat busuk, daging dipotong kecil supaya cepat empuk, dan enzim di deterjen membantu menghancurkan noda.
+~ Pengaruh konsentrasi :: makin besar, tumbukan makin sering
+~ Pengaruh luas permukaan :: makin halus zat padat, makin cepat reaksinya
+~ Pengaruh suhu :: energi gerak naik sehingga tumbukan efektif lebih banyak
+~ Katalis :: zat yang mempercepat reaksi dengan menurunkan energi aktivasi, tidak habis bereaksi
+~ Inhibitor :: zat yang memperlambat reaksi
+~ Katalis homogen dan heterogen :: wujudnya sama dan berbeda dengan pereaksi
+* Persamaan laju dan orde
++ Orde menunjukkan seberapa kuat pengaruh konsentrasi. Orde ini dicari dari percobaan, bukan dari koefisien. Bandingkan dua percobaan yang hanya satu konsentrasinya berubah. Kalau konsentrasi dua kali dan laju tetap, ordenya 0. Kalau laju dua kali, orde 1. Kalau empat kali, orde 2.
+~ Orde reaksi :: pangkat konsentrasi pada persamaan laju, dari hasil percobaan
+~ Orde total :: jumlah semua orde
+~ Orde 0, 1, 2 saat konsentrasi 2 kali :: laju tetap, 2 kali, dan 4 kali
+~ Tetapan laju (k) :: tetapan yang nilainya berubah kalau suhu atau katalis berubah
+* Mekanisme reaksi
++ Kebanyakan reaksi terjadi lewat beberapa tahap kecil. Tahap yang paling lambat menentukan laju keseluruhan, seperti jalan sempit yang membuat macet seluruh rute.
+~ Tahap penentu laju :: tahap paling lambat dalam mekanisme reaksi
+& $v = k[A]^2[B]$. Orde totalnya? :: 3
+& Laju dua kali tiap naik 10°C. Naik 30°C jadi berapa kali? :: 8 kali
+& Apakah katalis mengubah $\Delta H$? :: tidak
 - Laju reaksi adalah berkurangnya reaktan atau bertambahnya produk tiap satuan waktu.
 - Teori tumbukan: reaksi terjadi kalau partikel bertumbukan dengan energi cukup dan arah yang tepat.
 - Laju bertambah kalau konsentrasi, suhu, atau luas permukaan bertambah.
@@ -117,6 +418,36 @@
 > $m = 2$, jadi orde A adalah 2.
 ! Orde reaksi tidak selalu sama dengan koefisien reaksi.
 # ch-kimia-11-7
+* Reaksi dua arah
++ Ada reaksi yang bisa berjalan bolak-balik. Awalnya reaksi ke kanan cepat, lalu reaksi ke kiri makin cepat, sampai akhirnya sama. Saat itu jumlah zat tidak berubah lagi, tetapi reaksi tetap berjalan di kedua arah. Seperti eskalator: orang naik dan turun sama banyak, jumlah orang di atas tetap.
+~ Reaksi reversibel :: reaksi yang bisa berlangsung ke dua arah
+~ Kesetimbangan dinamis :: laju reaksi maju sama dengan laju reaksi balik, konsentrasi tetap
+~ Kesetimbangan homogen dan heterogen :: semua zat sefase dan zat berbeda fase
+* Tetapan kesetimbangan
++ $K_c$ adalah hasil kali konsentrasi produk dibagi reaktan, masing-masing dipangkatkan koefisiennya. Zat padat dan cairan murni tidak dimasukkan. K besar berarti banyak produk. Nilai K hanya berubah kalau suhunya berubah. $K_p$ memakai tekanan gas.
+~ Zat yang tidak masuk $K_c$ :: padatan (s) dan cairan murni (l)
+~ K sangat besar :: produk lebih banyak daripada reaktan saat setimbang
+~ Yang bisa mengubah nilai K :: hanya suhu
+~ Reaksi dibalik (nilai K) :: $K' = \frac{1}{K}$
+~ Reaksi dikali n (nilai K) :: $K' = K^n$
+~ $\Delta n$ pada $K_p$ :: jumlah koefisien gas produk dikurangi gas reaktan
+* Memprediksi arah
++ Hitung Q dengan rumus yang sama tetapi memakai konsentrasi saat ini. Kalau Q lebih kecil dari K, reaksi bergerak ke kanan. Kalau lebih besar, ke kiri. Untuk soal hitungan, buat tabel mula-mula, bereaksi, setimbang.
+~ Q lebih kecil dari K :: reaksi bergeser ke kanan
+~ Derajat disosiasi (α) :: $\frac{\text{mol terurai}}{\text{mol mula-mula}}$
+* Asas Le Chatelier
++ Kalau kesetimbangan diganggu, sistem bergeser untuk mengurangi gangguan itu. Reaktan ditambah, bergeser ke kanan. Suhu dinaikkan, bergeser ke arah endoterm. Tekanan dinaikkan atau volume diperkecil, bergeser ke jumlah mol gas yang lebih sedikit. Katalis tidak menggeser, hanya mempercepat tercapainya setimbang.
+~ Asas Le Chatelier :: sistem setimbang bergeser untuk mengurangi pengaruh gangguan
+~ Suhu dinaikkan :: bergeser ke arah reaksi endoterm
+~ Volume diperkecil :: bergeser ke sisi dengan mol gas lebih sedikit
+~ Pengaruh katalis pada kesetimbangan :: mempercepat tercapainya, tidak menggeser
+* Di industri dan tubuh
++ Pembuatan amonia (Haber-Bosch) butuh kompromi: suhu rendah memberi hasil banyak tetapi lambat, jadi dipakai suhu sekitar 450°C, tekanan tinggi, dan katalis besi. Di tubuh, hemoglobin mengikat oksigen di paru-paru dan melepasnya di jaringan juga karena pergeseran kesetimbangan.
+~ Proses Haber-Bosch :: $N_2 + 3H_2 \rightleftharpoons 2NH_3$, memakai katalis besi
+~ Proses kontak :: pembuatan asam sulfat dengan katalis $V_2O_5$
+& $K_c$ untuk $CaCO_3(s) \rightleftharpoons CaO(s) + CO_2(g)$? :: $[CO_2]$
+& $N_2 + 3H_2 \rightleftharpoons 2NH_3$, volume diperkecil. Bergeser ke mana? :: kanan
+& Kc = 4. Kc reaksi kebalikannya? :: 0,25
 - Kesetimbangan dinamis terjadi saat laju reaksi maju sama dengan laju reaksi balik. Reaksinya tetap berjalan.
 - Asas Le Chatelier: kalau sistem diganggu, kesetimbangan bergeser untuk mengurangi gangguan itu.
 - Menambah reaktan menggeser ke arah produk. Menaikkan suhu menggeser ke arah endoterm.
@@ -129,6 +460,38 @@
 > Kesetimbangan bergeser ke kanan, sehingga NH₃ bertambah.
 ! Zat padat murni dan cairan murni tidak ditulis dalam rumus $K_c$.
 # ch-kimia-12-1
+* Teori asam dan basa
++ Arrhenius: asam menghasilkan $H^+$ di air, basa menghasilkan $OH^-$. Bronsted-Lowry: asam memberi proton, basa menerima. Lewis: asam menerima pasangan elektron, basa memberi. Pada teori Bronsted-Lowry, asam yang sudah memberi proton menjadi basa konjugatnya.
+~ Asam dan basa Arrhenius :: menghasilkan $H^+$ dan menghasilkan $OH^-$ dalam air
+~ Asam dan basa Bronsted-Lowry :: pemberi proton dan penerima proton
+~ Asam dan basa Lewis :: penerima dan pemberi pasangan elektron
+~ Pasangan konjugat :: dua zat yang berbeda satu proton, misalnya $NH_4^+$ dan $NH_3$
+* Kuat, lemah, dan pH
++ Asam kuat terionisasi seluruhnya, misalnya HCl. Asam lemah hanya sebagian, misalnya cuka. pH berskala logaritma, jadi turun satu angka berarti sepuluh kali lebih asam. Untuk basa, cari pOH dulu lalu kurangkan dari 14.
+~ Asam kuat dan asam lemah :: HCl, $H_2SO_4$, $HNO_3$ dan $CH_3COOH$, $H_2CO_3$
+~ Turun 1 satuan pH :: 10 kali lebih asam
+~ Indikator lakmus :: merah dalam asam, biru dalam basa
+* Titrasi, garam, dan penyangga
++ Titrasi mencari konsentrasi yang belum diketahui dengan menambahkan larutan standar sampai indikator berubah. Garam dari asam lemah dan basa kuat bersifat basa, dari asam kuat dan basa lemah bersifat asam, ikut yang kuat. Larutan penyangga menjaga pH hampir tetap, terdiri dari asam lemah dan basa konjugatnya. Darah kita juga penyangga dengan pH sekitar 7,4.
+~ Titrasi (netralisasi) :: $a M_a V_a = b M_b V_b$
+~ Hidrolisis garam :: garam bereaksi dengan air sehingga larutannya asam atau basa
+~ Larutan penyangga :: larutan yang pH-nya hampir tidak berubah saat ditambah sedikit asam, basa, atau air
+~ Penyangga dalam darah :: $H_2CO_3$ dan $HCO_3^-$, menjaga pH sekitar 7,4
+* Kelarutan
++ Garam yang sukar larut punya batas. $K_{sp}$ adalah hasil kali konsentrasi ion saat jenuh. Kalau hasil kali ion lebih besar dari $K_{sp}$, terbentuk endapan. Ion senama membuat garam makin sukar larut.
+~ $K_{sp}$ :: hasil kali konsentrasi ion dalam larutan jenuh, dipangkatkan koefisiennya
+~ Syarat mengendap :: hasil kali ion lebih besar dari $K_{sp}$
+* Koloid
++ Koloid ada di antara larutan dan suspensi, ukuran partikelnya 1 sampai 1000 nm. Susu, kabut, santan, dan mayones termasuk koloid. Ciri khasnya menghamburkan cahaya, disebut efek Tyndall, seperti sorot lampu di kabut. Koloid bisa menggumpal kalau dipanaskan atau diberi elektrolit, contohnya karet dari lateks yang diberi asam.
+~ Koloid :: campuran dengan partikel berukuran 1 sampai 1000 nm
+~ Efek Tyndall :: penghamburan cahaya oleh partikel koloid
+~ Gerak Brown :: gerak zigzag partikel koloid karena ditumbuk molekul medium
+~ Koagulasi :: penggumpalan koloid
+~ Emulsi dan aerosol :: cairan dalam cairan (susu) dan partikel dalam gas (kabut)
+~ Emulgator :: zat yang menstabilkan emulsi, misalnya sabun dan kuning telur
+& pH larutan HCl 0,01 M? :: 2
+& pH larutan NaOH 0,1 M? :: 13
+& Larutan $CH_3COONa$ asam atau basa? :: basa
 - Asam melepaskan H⁺ dan basa melepaskan OH⁻ di dalam air (Arrhenius). Menurut Brønsted-Lowry, asam memberi proton dan basa menerima proton.
 - Asam kuat terion sempurna, contohnya HCl. Asam lemah terion sebagian, contohnya CH₃COOH.
 - Larutan penyangga mempertahankan pH walaupun ditambah sedikit asam atau basa.
@@ -143,6 +506,38 @@
 > $pH = -\log 10^{-2} = 2$.
 ! pH turun 1 berarti keasaman naik 10 kali, bukan naik sedikit.
 # ch-kimia-12-2
+* Reaksi redoks
++ Redoks terdiri dari dua kejadian yang selalu bersamaan: satu melepas elektron (oksidasi), satu menerima (reduksi). Cara melihatnya lewat bilangan oksidasi: naik berarti teroksidasi, turun berarti tereduksi. Zat yang tereduksi disebut oksidator karena membuat zat lain teroksidasi.
+~ Oksidasi :: melepas elektron, bilangan oksidasi naik
+~ Reduksi :: menerima elektron, bilangan oksidasi turun
+~ Oksidator :: zat yang mengalami reduksi
+~ Reduktor :: zat yang mengalami oksidasi
+~ Biloks O dan H pada umumnya :: -2 dan +1
+* Menyetarakan redoks
++ Pakai cara setengah reaksi. Pisahkan oksidasi dan reduksi, setarakan unsur selain O dan H, tambahkan air untuk O, $H^+$ untuk H, lalu elektron untuk muatan. Samakan jumlah elektronnya, jumlahkan. Dalam suasana basa, netralkan $H^+$ dengan menambah $OH^-$ di kedua sisi.
+~ Cara setengah reaksi :: menyetarakan oksidasi dan reduksi terpisah lalu menggabungkannya
+* Sel volta
++ Baterai mengubah energi kimia jadi listrik. Logam yang lebih mudah teroksidasi jadi anode, yang lain katode. Di sel volta, anode kutub negatif dan katode kutub positif. Jembatan garam menjaga muatan tetap seimbang. Reaksinya berjalan sendiri kalau potensial selnya positif.
++ Pada deret volta, logam di kiri lebih reaktif dan bisa mengusir logam di kanannya dari larutan. Zn bisa bereaksi dengan $CuSO_4$, tetapi Cu tidak bisa dengan $ZnSO_4$.
+~ Sel volta :: mengubah energi kimia menjadi listrik, reaksinya spontan
+~ Anode dan katode :: anode tempat oksidasi, katode tempat reduksi, di semua sel
+~ Kutub pada sel volta :: anode negatif, katode positif
+~ Jembatan garam :: menjaga keseimbangan muatan kedua larutan
+~ Reaksi spontan :: $E°_{sel} > 0$
+* Elektrolisis
++ Kebalikannya, elektrolisis memakai listrik untuk memaksa reaksi. Di sini katode kutub negatif dan anode positif. Dipakai untuk menyepuh emas, memurnikan tembaga, dan membuat aluminium. Banyak zat yang dihasilkan sebanding dengan muatan listrik. Ion logam aktif seperti $Na^+$ dalam larutan tidak tereduksi, airnya yang tereduksi menjadi $H_2$.
+~ Elektrolisis :: energi listrik dipakai untuk menjalankan reaksi yang tidak spontan
+~ Kutub pada elektrolisis :: katode negatif, anode positif
+~ Penyepuhan :: benda yang dilapisi di katode, logam pelapis di anode
+~ 1 faraday :: 96.500 coulomb, muatan 1 mol elektron
+~ Hukum Faraday II :: $\frac{m_1}{m_2} = \frac{e_1}{e_2}$ untuk arus dan waktu yang sama
+* Korosi
++ Karat terjadi karena besi teroksidasi oleh oksigen dan air, dan lebih cepat di dekat laut karena ada garam. Cegah dengan cat, oli, pelapisan seng, atau perlindungan katodik: menempelkan logam yang lebih reaktif seperti magnesium supaya logam itu yang berkarat duluan.
+~ Penyebab karat besi :: oksigen dan air, dipercepat garam dan asam
+~ Perlindungan katodik :: melindungi besi dengan logam lebih reaktif yang dikorbankan, misalnya Mg
+& Biloks Mn dalam $KMnO_4$? :: +7
+& $E°$ Cu = +0,34 V, Zn = -0,76 V. Potensial selnya? :: 1,10 V
+& Yang dihasilkan di katode saat elektrolisis larutan NaCl? :: gas $H_2$
 - Oksidasi adalah pelepasan elektron, bilangan oksidasinya naik. Reduksi adalah penerimaan elektron, bilangan oksidasinya turun.
 - Sel volta mengubah energi kimia menjadi listrik. Sel elektrolisis memakai listrik untuk menjalankan reaksi.
 - Oksidasi selalu terjadi di anode, reduksi selalu di katode.
@@ -155,6 +550,38 @@
 > $E° = 0,34 - (-0,76) = 1,10$ V.
 ! Ingat "anode oksidasi, katode reduksi". Ini berlaku di kedua jenis sel.
 # ch-kimia-12-3
+* Apa itu gugus fungsi
++ Gugus fungsi adalah bagian molekul yang menentukan sifatnya. Etana itu gas, tetapi kalau satu H diganti OH jadilah etanol yang cair dan larut air. Jadi dua senyawa dengan jumlah karbon sama bisa sangat berbeda kalau gugusnya berbeda.
+~ Gugus fungsi :: atom atau kelompok atom yang menentukan sifat khas senyawa karbon
+~ Isomer fungsi :: rumus molekul sama tetapi gugus fungsinya berbeda, misalnya alkohol dan eter
+* Alkohol dan eter
++ Alkohol punya gugus -OH dan namanya berakhiran -ol. Titik didihnya tinggi karena ada ikatan hidrogen. Eter punya -O- di tengah, titik didihnya rendah dan mudah menguap. Alkohol bisa dioksidasi: primer jadi aldehida lalu asam karboksilat, sekunder jadi keton, tersier tidak bereaksi. Metanol sangat beracun, bisa membuat buta.
+~ Alkohol :: R-OH, namanya berakhiran -ol
+~ Eter :: R-O-R', alkoksi alkana, dulu dipakai sebagai obat bius
+~ Oksidasi alkohol primer :: menjadi aldehida, lalu asam karboksilat
+~ Oksidasi alkohol sekunder :: menjadi keton
+~ Oksidasi alkohol tersier :: tidak terjadi
+* Aldehida dan keton
++ Keduanya punya gugus C=O. Bedanya, pada aldehida ada di ujung rantai, pada keton di tengah. Cara membedakannya dengan pereaksi Tollens dan Fehling: aldehida menghasilkan cermin perak dan endapan merah bata, keton tidak bereaksi. Contohnya formalin (metanal) untuk mengawetkan mayat dan aseton (propanon) untuk menghapus cat kuku.
+~ Aldehida :: R-CHO, namanya berakhiran -al
+~ Keton :: R-CO-R', namanya berakhiran -on
+~ Uji Tollens positif :: terbentuk cermin perak, menandakan aldehida
+~ Uji Fehling positif :: terbentuk endapan merah bata, menandakan aldehida
+~ Metanal dan propanon :: formaldehida (bahan formalin) dan aseton
+* Asam karboksilat dan ester
++ Asam karboksilat punya -COOH, bersifat asam lemah, contohnya asam cuka dan asam format pada semut. Kalau direaksikan dengan alkohol, terbentuk ester yang baunya harum seperti buah. Reaksi kebalikannya disebut hidrolisis. Kalau lemak direaksikan dengan basa, dihasilkan sabun.
+~ Asam karboksilat :: R-COOH, misalnya asam etanoat (cuka)
+~ Ester :: R-COO-R', berbau harum, dipakai sebagai perisa
+~ Esterifikasi :: asam karboksilat + alkohol menjadi ester + air
+~ Saponifikasi :: lemak + basa menjadi sabun + gliserol
+* Haloalkana dan amina
++ Haloalkana adalah alkana yang H-nya diganti halogen. CFC dulu dipakai di kulkas dan merusak ozon. Amina mengandung nitrogen, bersifat basa lemah, dan sering berbau amis. Benzena dan turunannya banyak dipakai untuk obat, pewarna, dan pengawet.
+~ Haloalkana :: R-X dengan X halogen, contohnya kloroform dan CFC
+~ Amina :: R-NH₂, bersifat basa, berbau amis
+~ Fenol :: benzena dengan gugus -OH, dipakai sebagai antiseptik
+& Nama $CH_3CH_2OH$? :: etanol
+& Nama $CH_3COCH_3$? :: propanon (aseton)
+& $CH_3COOH + C_2H_5OH$ menghasilkan? :: etil etanoat dan air
 - Gugus fungsi menentukan sifat senyawa karbon.
 - Gugus -OH dimiliki alkohol, -O- eter, -CHO aldehida, -CO- keton, -COOH asam karboksilat, dan -COO- ester.
 - Alkohol primer teroksidasi menjadi aldehida, lalu asam karboksilat. Alkohol sekunder menjadi keton.
@@ -168,6 +595,37 @@
 > Hasilnya etil etanoat dan air.
 ! Alkohol dan eter berisomer fungsi. Rumus molekulnya sama, tetapi gugus dan sifatnya berbeda.
 # ch-kimia-12-4
+* Molekul raksasa
++ Makromolekul adalah molekul sangat besar. Banyak di antaranya polimer, yaitu rangkaian unit kecil yang disebut monomer, seperti kereta dengan banyak gerbong. Ada yang alami seperti pati, protein, dan karet, ada juga buatan seperti plastik.
+~ Polimer :: molekul besar dari banyak monomer yang bersambung
+~ Monomer :: unit kecil penyusun polimer
+~ Polimerisasi adisi :: monomer berikatan rangkap bergabung tanpa hasil samping, misalnya polietena
+~ Polimerisasi kondensasi :: monomer bergabung sambil melepas molekul kecil seperti air, misalnya nilon
+~ Termoplastik dan termoset :: bisa dilelehkan ulang (botol PET) dan tidak bisa (melamin)
+* Karbohidrat
++ Karbohidrat sumber energi utama. Monosakarida paling sederhana: glukosa, fruktosa, galaktosa. Disakarida terdiri dari dua: sukrosa, maltosa, laktosa. Polisakarida panjang: amilum, glikogen, selulosa. Pati diuji dengan iodin dan menjadi biru tua. Manusia tidak bisa mencerna selulosa, tetapi seratnya melancarkan pencernaan.
+~ Monosakarida :: glukosa, fruktosa, galaktosa
+~ Disakarida :: sukrosa, maltosa, laktosa
+~ Polisakarida :: amilum, glikogen, selulosa
+~ Penyusun sukrosa :: glukosa dan fruktosa
+~ Uji iodin :: amilum menjadi biru tua
+* Protein
++ Protein tersusun dari asam amino yang dihubungkan ikatan peptida. Ada 20 asam amino, sebagian harus didapat dari makanan. Fungsinya banyak: membangun otot, enzim, antibodi, dan hormon. Kalau dipanaskan atau kena asam, bentuknya rusak (denaturasi), seperti putih telur yang jadi padat saat digoreng.
+~ Asam amino :: monomer protein, punya gugus -NH₂ dan -COOH
+~ Ikatan peptida :: ikatan -CO-NH- yang menghubungkan asam amino
+~ Uji biuret :: protein menjadi ungu
+~ Denaturasi :: rusaknya bentuk protein karena panas, asam, atau zat kimia
+* Lemak dan minyak
++ Lemak tersusun dari gliserol dan tiga asam lemak, dan bukan polimer. Lemak jenuh biasanya padat di suhu ruang, contohnya mentega. Lemak tak jenuh biasanya cair, contohnya minyak zaitun. Minyak cair bisa dibuat padat dengan hidrogenasi, tetapi kalau sebagian bisa menghasilkan lemak trans yang tidak baik untuk jantung.
+~ Penyusun lemak :: gliserol dan tiga asam lemak
+~ Lemak jenuh dan tak jenuh :: tanpa ikatan rangkap (padat) dan dengan ikatan rangkap (cair)
+* Plastik dan lingkungan
++ Plastik awet, ringan, dan murah, tetapi sulit terurai dan pecah jadi mikroplastik. Kode angka di bawah botol menunjukkan jenisnya, misalnya 1 untuk PET yang sebaiknya tidak dipakai berulang. Solusinya kurangi, pakai ulang, daur ulang, dan kembangkan plastik dari bahan hayati.
+~ PVC, PE, PET :: pipa, kantong plastik, dan botol minum
+~ Karet alam :: poliisoprena, dikuatkan dengan belerang lewat vulkanisasi
+& Hasil akhir pencernaan amilum? :: glukosa
+& Monomer polietena? :: etena
+& Apakah lemak termasuk polimer? :: bukan
 - Makromolekul (polimer) tersusun dari banyak monomer.
 - Karbohidrat: monosakarida (glukosa), disakarida (sukrosa), dan polisakarida (amilum, selulosa).
 - Protein tersusun dari asam amino yang dihubungkan ikatan peptida.
@@ -178,6 +636,33 @@
 > Warna biru kehitaman berarti makanan mengandung amilum.
 ! Uji biuret (ungu) untuk protein, uji Benedict (merah bata) untuk gula pereduksi. Jangan tertukar.
 # ch-kimia-12-5
+* Sifat yang bergantung jumlah
++ Air garam mendidih di atas 100°C dan membeku di bawah 0°C. Perubahan ini tidak bergantung pada jenis zatnya, tetapi pada banyaknya partikel terlarut. Itulah sifat koligatif. Ada empat: penurunan tekanan uap, kenaikan titik didih, penurunan titik beku, dan tekanan osmosis.
+~ Sifat koligatif :: sifat larutan yang bergantung pada jumlah partikel terlarut, bukan jenisnya
+~ Empat sifat koligatif :: tekanan uap turun, titik didih naik, titik beku turun, dan ada tekanan osmosis
+* Satuan konsentrasi
++ Titik didih dan titik beku memakai molalitas (mol per kilogram pelarut). Tekanan uap memakai fraksi mol. Osmosis memakai molaritas. Molalitas dipakai karena massa pelarut tidak berubah saat suhunya naik.
+~ Molalitas :: $m = \frac{\text{massa}}{M_r} \times \frac{1000}{\text{gram pelarut}}$
+~ Fraksi mol :: $x_t = \frac{n_t}{n_t + n_p}$
+* Elektrolit dan daya hantar
++ Larutan yang bisa menyalakan lampu disebut elektrolit karena mengandung ion yang bergerak. Garam, asam kuat, dan basa kuat terurai sempurna sehingga lampunya terang. Cuka terurai sebagian, lampunya redup. Gula tidak terurai, jadi lampunya mati.
+~ Elektrolit kuat :: terionisasi sempurna, lampu terang, misalnya NaCl dan HCl
+~ Elektrolit lemah :: terionisasi sebagian, misalnya $CH_3COOH$ dan $NH_3$
+~ Nonelektrolit :: tidak terionisasi, misalnya gula, urea, dan alkohol
+~ Penyebab larutan menghantar listrik :: ion yang bergerak bebas
+* Faktor van 't Hoff
++ Satu NaCl pecah jadi dua ion, jadi pengaruhnya dua kali lipat dibanding gula. $CaCl_2$ jadi tiga ion. Faktor pengali ini disebut i. Karena itu pada konsentrasi sama, larutan elektrolit punya titik didih lebih tinggi dan titik beku lebih rendah.
+~ Nilai i untuk NaCl, $CaCl_2$, gula :: 2, 3, dan 1
+~ Derajat ionisasi (α) :: bagian zat yang terurai, 1 untuk elektrolit kuat dan 0 untuk nonelektrolit
+~ Hukum Raoult :: $\Delta P = x_t \cdot P°$, tekanan uap turun sebanding fraksi mol zat terlarut
+* Dalam kehidupan
++ Garam ditabur di jalan bersalju supaya esnya mencair. Etilen glikol dicampur ke air radiator supaya tidak cepat mendidih atau membeku. Es putar dibuat dengan es yang diberi garam. Cairan infus harus isotonik dengan darah, kalau tidak sel darah bisa mengerut atau pecah. Air laut bisa ditawarkan dengan osmosis balik.
+~ Isotonik, hipertonik, hipotonik :: tekanan osmosis sama, lebih besar, dan lebih kecil
+~ Osmosis balik :: air didorong tekanan besar melewati membran, dipakai menawarkan air laut
+~ Zat antibeku radiator :: etilen glikol
+& 1 mol gula dalam 1 kg air (K_b = 0,52). Titik didihnya? :: 100,52°C
+& 1 molal NaCl (K_f = 1,86). Titik bekunya? :: -3,72°C
+& Kenapa cairan infus harus isotonik? :: supaya sel darah tidak mengerut atau pecah
 - Sifat koligatif bergantung pada jumlah partikel zat terlarut, bukan jenisnya.
 - Ada empat: penurunan tekanan uap, kenaikan titik didih, penurunan titik beku, dan tekanan osmosis.
 - Larutan elektrolit punya partikel lebih banyak karena terion, jadi dikalikan faktor van 't Hoff (i).

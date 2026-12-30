@@ -1,4 +1,35 @@
 # ch-geografi-10-1
+* Geografi bukan hafalan nama kota
++ Geografi menjawab pertanyaan "di mana", "kenapa di sana", dan "apa akibatnya". Kenapa kota besar banyak di dekat pantai? Kenapa sawah banyak di lereng gunung api? Kata ini berasal dari geo (bumi) dan graphein (menulis). Tokoh awalnya Eratosthenes, yang juga menghitung keliling bumi.
+~ Geografi :: ilmu tentang gejala di permukaan bumi serta hubungan manusia dan lingkungannya dalam ruang
+~ Eratosthenes :: tokoh yang pertama memakai istilah geografi dan menghitung keliling bumi
+~ Rumus pertanyaan geografi :: apa, di mana, kapan, mengapa, siapa, bagaimana (5W+1H)
+* Objek kajian
++ Objek material adalah yang dipelajari, yaitu gejala geosfer. Objek formal adalah cara memandangnya, yaitu sudut pandang keruangan. Banjir bisa dipelajari ahli ekonomi, tetapi ahli geografi melihat letak, sebaran, dan kaitannya dengan wilayah sekitar.
+~ Objek material :: gejala geosfer: atmosfer, litosfer, hidrosfer, biosfer, antroposfer
+~ Objek formal :: sudut pandang keruangan, kelingkungan, dan kewilayahan
+~ Antroposfer :: lapisan kehidupan manusia
+* Konsep dan prinsip
++ Ada sepuluh konsep dasar: lokasi, jarak, keterjangkauan, pola, morfologi, aglomerasi, nilai kegunaan, interaksi, diferensiasi area, dan keterkaitan ruang. Aglomerasi berarti mengelompok, misalnya kawasan industri. Lokasi absolut memakai lintang dan bujur, lokasi relatif dilihat dari sekitarnya dan bisa berubah nilainya.
+~ Lokasi absolut dan relatif :: letak menurut lintang dan bujur, dan letak menurut keadaan sekitar
+~ Aglomerasi :: gejala mengelompok di satu tempat, misalnya kawasan industri
+~ Morfologi :: bentuk permukaan bumi, misalnya dataran dan pegunungan
+~ Keterjangkauan :: mudah atau sulitnya suatu tempat dicapai
+~ Diferensiasi area :: perbedaan ciri antarwilayah
+~ Prinsip persebaran :: gejala tersebar tidak merata di permukaan bumi
+~ Prinsip interelasi :: ada hubungan antargejala
+~ Prinsip deskripsi dan korologi :: menjelaskan dengan data dan peta, dan menggabungkan ketiganya dalam ruang
+* Pendekatan
++ Pendekatan keruangan melihat pola dan letak. Pendekatan kelingkungan melihat hubungan manusia dengan alam. Kompleks wilayah menggabungkan keduanya, misalnya mengatasi banjir Jakarta dengan melihat daerah Bogor juga.
+~ Pendekatan keruangan :: menekankan letak, sebaran, dan pola
+~ Pendekatan kelingkungan (ekologi) :: menekankan hubungan manusia dan lingkungan
+~ Pendekatan kompleks wilayah :: gabungan keduanya, melihat hubungan antarwilayah
+* Cabang ilmunya
++ Geografi fisik mempelajari alam seperti iklim dan tanah. Geografi manusia mempelajari penduduk, ekonomi, dan kota. Geografi teknik memakai peta, penginderaan jauh, dan SIG. Semuanya berguna untuk tata kota, mitigasi bencana, dan pertanian.
+~ Geografi fisik dan geografi manusia :: mempelajari gejala alam, dan mempelajari penduduk serta kegiatannya
+& Harga tanah dekat stasiun lebih mahal. Konsep apa? :: nilai kegunaan atau lokasi relatif
+& Permukiman memanjang mengikuti sungai. Konsep apa? :: pola
+& Banjir di hilir karena hutan hulu gundul. Pendekatan apa? :: kompleks wilayah
 - Geografi mempelajari gejala di permukaan bumi serta hubungan manusia dengan lingkungannya dalam ruang.
 - Pendekatan geografi: keruangan, kelingkungan (ekologi), dan kompleks wilayah.
 - Prinsip geografi: persebaran, interelasi, deskripsi, dan korologi.
@@ -8,6 +39,37 @@
 > Lokasi dekat stasiun mudah dijangkau, jadi konsep lokasi dan keterjangkauan.
 ! Objek material adalah apa yang dipelajari, objek formal adalah sudut pandangnya.
 # ch-geografi-10-2
+* Membaca peta
++ Peta menyederhanakan permukaan bumi yang bulat ke bidang datar. Komponennya judul, skala, legenda, arah mata angin, garis astronomis, inset, sumber, dan tahun. Tanpa skala dan legenda, gambar itu hanya denah. Warna juga punya arti: biru untuk air, hijau untuk dataran rendah, cokelat untuk pegunungan.
+~ Peta :: gambaran permukaan bumi pada bidang datar yang diperkecil dengan skala
+~ Legenda :: keterangan arti simbol pada peta
+~ Inset :: peta kecil yang menunjukkan posisi daerah terhadap wilayah lebih luas
+~ Peta tematik :: peta dengan satu tema, misalnya curah hujan
+~ Garis kontur :: garis yang menghubungkan tempat dengan ketinggian sama
+~ Kontur rapat :: lerengnya curam
+* Skala dan proyeksi
++ Skala 1 : 50.000 berarti 1 cm di peta sama dengan 50.000 cm atau 0,5 km. Makin kecil angka penyebutnya, makin besar skalanya dan makin rinci. Karena bumi bulat, setiap peta datar pasti ada yang menyimpang. Proyeksi kerucut cocok untuk lintang sedang, silinder untuk khatulistiwa, azimutal untuk kutub.
+~ Proyeksi peta :: cara memindahkan bentuk bumi yang lengkung ke bidang datar
+~ Proyeksi silinder, kerucut, azimutal :: cocok untuk khatulistiwa, lintang sedang, dan kutub
+~ Konform, ekuivalen, ekuidistan :: mempertahankan bentuk, luas, dan jarak
+* Penginderaan jauh
++ Satelit dan drone memotret bumi dari jauh dengan sensor. Hasilnya disebut citra. Citra ditafsirkan memakai unsur seperti bentuk, rona, tekstur, pola, dan asosiasi. Lapangan sepak bola dikenali dari bentuk persegi panjang dengan gawang. Dipakai untuk prakiraan cuaca, memantau hutan, dan bencana.
+~ Penginderaan jauh :: mengambil informasi objek tanpa menyentuhnya, memakai sensor
+~ Sensor aktif dan pasif :: memancarkan gelombang sendiri (radar), dan memakai cahaya matahari
+~ Rona dan tekstur :: gelap terangnya objek, dan halus kasarnya objek pada citra
+~ Asosiasi :: mengenali objek dari benda lain di dekatnya, misalnya rel dan stasiun
+* Sistem Informasi Geografis
++ SIG menyimpan peta sebagai lapisan-lapisan data yang bisa ditumpuk. Untuk mencari daerah rawan longsor, tumpuk peta lereng, tanah, dan hujan. Ini disebut overlay. Buffer membuat zona, misalnya 100 meter dari sungai. Aplikasi peta di HP memakai SIG juga.
+~ SIG :: sistem komputer untuk menyimpan, mengolah, dan menampilkan data keruangan
+~ Data vektor dan raster :: titik, garis, area, dan data berbentuk kotak-kotak piksel
+~ Data atribut :: keterangan tentang objek, misalnya nama dan jumlah penduduk
+~ Overlay :: menumpuk beberapa peta untuk mendapat informasi baru
+~ Buffer :: membuat zona dengan jarak tertentu dari objek
+* Mengolah peta
++ Untuk memperbesar peta dua kali, penyebut skalanya dibagi dua. Kalau skala peta tidak ada, bandingkan dengan peta lain atau jarak sebenarnya. Beda tinggi bisa dihitung dari interval kontur.
+& Skala 1 : 100.000, jarak di peta 5 cm. Jarak sebenarnya? :: 5 km
+& Interval kontur peta 1 : 50.000? :: 25 m
+& Peta 1 : 200.000 diperbesar 2 kali. Skalanya? :: 1 : 100.000
 - Peta adalah gambaran permukaan bumi pada bidang datar dengan skala dan proyeksi tertentu.
 - Skala besar (1 : 10.000) memperlihatkan daerah sempit secara rinci. Skala kecil (1 : 1.000.000) memperlihatkan daerah luas.
 - Penginderaan jauh mengambil data tanpa menyentuh objek, misalnya dengan satelit atau drone.
@@ -20,6 +82,37 @@
 > Intervalnya 25 meter.
 ! Angka pembagi yang besar berarti skalanya kecil, bukan besar.
 # ch-geografi-10-3
+* Meneliti itu bertanya dengan rapi
++ Penelitian geografi mencari jawaban tentang gejala di permukaan bumi dengan cara yang bisa diperiksa orang lain. Mulai dari hal dekat, misalnya kenapa jalan dekat sekolah selalu banjir. Sifatnya harus objektif, sistematis, dan berdasarkan data.
+~ Penelitian geografi :: mencari jawaban tentang gejala geosfer dengan metode ilmiah
+~ Syarat rumusan masalah :: jelas, berupa pertanyaan, dan bisa dijawab dengan data
+~ Hipotesis :: dugaan sementara yang akan diuji
+~ Judul penelitian yang baik :: memuat variabel, tempat, dan waktu
+* Mengumpulkan data
++ Data primer kamu ambil sendiri lewat observasi, wawancara, angket, atau pengukuran. Data sekunder dari sumber lain seperti BPS dan BMKG. Data kuantitatif berupa angka, kualitatif berupa penjelasan. Siapkan alat: GPS, kamera, catatan, dan daftar pertanyaan.
+~ Data primer :: data yang dikumpulkan langsung oleh peneliti
+~ Data sekunder :: data dari pihak lain, misalnya BPS, BMKG, dan buku
+~ Data kuantitatif dan kualitatif :: berupa angka, dan berupa uraian
+~ Observasi :: mengamati langsung di lapangan
+~ Angket (kuesioner) :: daftar pertanyaan tertulis untuk responden
+~ Studi literatur :: mengumpulkan data dari buku, jurnal, dan dokumen
+* Populasi dan sampel
++ Kalau mau tahu pendapat warga satu kecamatan, tidak perlu bertanya ke semuanya. Ambil sampel yang mewakili. Cara acak memberi peluang sama. Kalau warganya beragam, bagi dulu per kelompok (berstrata). Kadang dipilih dengan alasan tertentu, disebut purposive.
+~ Populasi :: seluruh objek yang diteliti
+~ Sampel :: sebagian populasi yang mewakili
+~ Sampel acak berstrata :: populasi dibagi lapisan, lalu diambil acak dari tiap lapisan
+~ Purposive sampling :: sampel dipilih karena alasan tertentu
+* Mengolah dan menganalisis
++ Data diperiksa (editing), diberi kode (coding), dan ditabelkan (tabulasi). Lalu dianalisis, dan ciri khas geografi: hasilnya dipetakan supaya sebarannya terlihat. Sajikan dengan tabel, grafik, dan peta.
+~ Editing, coding, tabulasi :: memeriksa data, memberi kode, dan menyusun ke tabel
+~ Analisis keruangan :: menafsirkan data berdasarkan letak dan sebarannya, sering dengan peta
+* Laporan
++ Laporan berisi pendahuluan, tinjauan pustaka, metode, hasil dan pembahasan, kesimpulan dan saran, serta daftar pustaka. Kesimpulan menjawab rumusan masalah, bukan menambah hal baru. Tulis sumber dengan jujur, jangan menyalin.
+~ Susunan laporan penelitian :: pendahuluan, tinjauan pustaka, metode, hasil dan pembahasan, penutup
+~ Plagiarisme :: mengambil karya orang lain tanpa menyebut sumber
+& Data jumlah penduduk dari BPS termasuk data apa? :: sekunder
+& Mewawancarai petani langsung menghasilkan data apa? :: primer
+& Kesimpulan harus sesuai dengan apa? :: rumusan masalah dan data
 - Penelitian dimulai dari merumuskan masalah, membuat hipotesis, mengumpulkan data, mengolah, lalu menyimpulkan.
 - Data primer diambil langsung (observasi, wawancara, angket), data sekunder dari sumber yang sudah ada (BPS, buku).
 - Sampel mewakili populasi. Teknik acak memberi peluang yang sama kepada semua anggota.
@@ -30,6 +123,35 @@
 > Jadi termasuk data primer.
 ! Data kualitatif berupa uraian, data kuantitatif berupa angka.
 # ch-geografi-10-4
+* Lahirnya alam semesta dan tata surya
++ Teori Ledakan Besar menyatakan alam semesta mulai mengembang dari keadaan sangat rapat dan panas sekitar 13,8 miliar tahun lalu. Tata surya terbentuk dari awan gas dan debu yang berputar (teori nebula), bagian tengahnya jadi matahari dan sisanya jadi planet.
+~ Teori Big Bang :: alam semesta mengembang dari keadaan sangat rapat dan panas sekitar 13,8 miliar tahun lalu
+~ Teori nebula :: tata surya terbentuk dari awan gas dan debu yang berputar, oleh Kant dan Laplace
+~ Bukti alam semesta mengembang :: galaksi saling menjauh (pergeseran merah)
+~ Umur bumi :: sekitar 4,6 miliar tahun
+* Bumi yang berubah
++ Bumi awalnya sangat panas, lalu mendingin dan membentuk lapisan. Sejarahnya dibagi menjadi masa: Prakambrium, Paleozoikum, Mesozoikum (masa dinosaurus), dan Kenozoikum (masa mamalia dan manusia).
+~ Skala waktu geologi :: Prakambrium, Paleozoikum, Mesozoikum, Kenozoikum
+~ Masa dinosaurus :: Mesozoikum (Trias, Jura, Kapur)
+* Benua yang bergerak
++ Wegener melihat pantai Amerika Selatan dan Afrika cocok seperti potongan puzzle. Fosil dan batuannya juga sama. Ia menyimpulkan dulu ada satu benua, Pangaea, yang pecah menjadi Laurasia dan Gondwana. Penggeraknya baru jelas lewat teori lempeng: arus konveksi di mantel.
+~ Alfred Wegener :: pencetus teori apungan benua
+~ Pangaea :: benua tunggal yang pecah menjadi Laurasia dan Gondwana
+~ Bukti apungan benua :: garis pantai cocok, fosil sama, dan batuan serupa
+~ Teori tektonik lempeng :: litosfer terbagi menjadi lempeng yang bergerak karena konveksi mantel
+~ Konvergen, divergen, transform :: bertumbukan, menjauh, dan bergeser
+* Rotasi dan revolusi
++ Karena rotasi, ada siang malam, gerak semu harian matahari, dan pembelokan angin (efek Coriolis). Tiap 15 derajat bujur berbeda satu jam. Karena revolusi dan sumbu miring, ada musim dan gerak semu tahunan matahari: 21 Maret di khatulistiwa, 21 Juni di utara, 23 September di khatulistiwa, 22 Desember di selatan.
+~ Beda waktu per 15 derajat bujur :: 1 jam
+~ Efek Coriolis :: pembelokan arah angin dan arus karena rotasi bumi
+~ Gerak semu tahunan matahari :: seolah berpindah antara 23,5° LU dan 23,5° LS akibat revolusi
+~ WIB, WITA, WIT :: GMT+7, GMT+8, GMT+9
+* Kenapa bumi bisa ditinggali
++ Jaraknya pas dari matahari sehingga air tetap cair, atmosfernya mengandung oksigen dan melindungi dari meteor, dan medan magnetnya menahan angin matahari. Karena itu menjaga bumi penting, belum ada penggantinya.
+~ Zona layak huni :: jarak dari bintang yang memungkinkan air berbentuk cair
+& Jakarta pukul 10.00 WIB. Di Papua pukul berapa? :: 12.00 WIT
+& 21 Juni, siang lebih panjang di belahan bumi mana? :: utara
+& Himalaya terbentuk karena batas lempeng apa? :: konvergen antara dua lempeng benua
 - Bumi terbentuk sekitar 4,6 miliar tahun lalu.
 - Teori lempeng tektonik menjelaskan benua bergerak karena lempengnya bergerak. Wegener mengusulkan apungan benua dari Pangaea.
 - Rotasi bumi menyebabkan siang dan malam, perbedaan waktu, dan pembelokan arah angin.
@@ -40,6 +162,35 @@
 > Setiap 15° berselisih 1 jam: $\frac{30}{15} = 2$ jam. Kota B lebih dulu.
 ! Daerah yang lebih ke timur waktunya lebih dulu, bukan lebih lambat.
 # ch-geografi-10-5
+* Batuan
++ Litosfer tersusun dari batuan yang terus berputar bentuknya. Magma membeku jadi batuan beku. Batuan beku hancur, terangkut, mengendap, lalu mengeras jadi sedimen. Kalau tertekan dan terpanaskan jadi metamorf. Kalau meleleh kembali jadi magma. Batu kapur berubah jadi marmer, contoh metamorf.
+~ Batuan beku :: dari magma yang membeku, misalnya granit, basal, andesit
+~ Batuan sedimen :: dari endapan yang mengeras, misalnya batu pasir, batu kapur, batu bara
+~ Batuan metamorf :: berubah karena suhu dan tekanan, misalnya marmer dan batu sabak
+~ Siklus batuan :: perubahan terus menerus magma, beku, sedimen, metamorf
+* Tenaga endogen
++ Tenaga dari dalam bumi membangun permukaan. Tektonisme ada dua: epirogenetik yang lambat dan luas, orogenetik yang lebih cepat dan sempit membentuk pegunungan. Batuan lentur terlipat, batuan keras patah. Bagian patahan yang turun disebut graben, yang naik disebut horst.
+~ Tenaga endogen :: tenaga dari dalam bumi: tektonisme, vulkanisme, gempa
+~ Epirogenetik dan orogenetik :: gerakan lambat meliputi daerah luas, dan gerakan lebih cepat di daerah sempit
+~ Antiklin dan sinklin :: puncak lipatan dan lembah lipatan
+~ Horst dan graben :: bagian patahan yang naik dan yang turun
+~ Intrusi dan ekstrusi magma :: magma membeku di dalam bumi, dan keluar ke permukaan
+~ Tipe gunung api perisai, strato, maar :: landai (letusan lelehan), kerucut berlapis, dan kawah dari satu letusan besar
+* Tenaga eksogen
++ Tenaga dari luar meratakan permukaan. Air sungai membuat lembah V dan ngarai, laut mengikis tebing, angin membentuk bukit pasir, gletser membuat lembah U. Hasil endapannya bisa berupa delta di muara. Di daerah kapur, air melarutkan batuan sehingga ada gua, stalaktit, dan dolina.
+~ Tenaga eksogen :: tenaga dari luar bumi: pelapukan, erosi, sedimentasi, gerakan massa
+~ Abrasi dan deflasi :: pengikisan oleh air laut, dan pengikisan oleh angin
+~ Karst :: bentang alam batu kapur yang larut, dengan gua dan dolina
+~ Stalaktit dan stalagmit :: menggantung di atap gua, dan tumbuh dari lantai gua
+~ Delta :: endapan sungai di muara
+* Tanah
++ Tanah Indonesia beragam. Andosol dari abu vulkanik sangat subur dan ada di sekitar gunung api. Aluvial dari endapan sungai cocok untuk sawah. Laterit sudah tercuci hujan sehingga kurang subur. Gambut asam dan mudah terbakar.
+~ Tanah andosol :: dari abu vulkanik, subur, di sekitar gunung api
+~ Tanah aluvial :: dari endapan sungai, subur, cocok untuk sawah
+~ Tanah laterit dan gambut :: tercuci dan kurang subur, serta berasal dari tumbuhan rawa dan asam
+& Selisih S-P 3 menit. Jarak episentrum? :: 2.000 km
+& Marmer berasal dari batuan apa? :: batu kapur
+& Danau Toba terbentuk karena? :: letusan gunung api besar (vulkano-tektonik)
 - Litosfer adalah lapisan batuan bumi. Batuan terbagi menjadi beku, sedimen, dan metamorf.
 - Tenaga endogen: tektonisme, vulkanisme, dan gempa. Tenaga eksogen: pelapukan, erosi, dan sedimentasi.
 - Lipatan terjadi pada batuan lentur, patahan pada batuan keras.
@@ -51,6 +202,37 @@
 > $(3 - 1) \times 1.000 = 2.000$ km.
 ! Marmer berasal dari batu gamping yang berubah, jadi termasuk batuan metamorf.
 # ch-geografi-10-6
+* Selimut udara
++ Atmosfer melindungi bumi dari meteor dan sinar ultraviolet serta menjaga suhu. Isinya 78% nitrogen, 21% oksigen, sisanya argon, karbon dioksida, dan lainnya. Makin tinggi udaranya makin tipis. Pesawat terbang di sekitar puncak troposfer supaya terhindar dari cuaca buruk.
+~ Susunan udara :: nitrogen 78%, oksigen 21%, argon hampir 1%, dan CO₂ sekitar 0,04%
+~ Troposfer :: lapisan paling bawah, tempat terjadinya cuaca
+~ Stratosfer :: lapisan tempat ozon
+~ Mesosfer :: lapisan tempat meteor terbakar
+~ Termosfer :: lapisan yang memantulkan gelombang radio, tempat aurora
+* Unsur cuaca
++ Yang diamati adalah suhu, tekanan, kelembapan, angin, awan, dan hujan. Suhu dipengaruhi sudut datang matahari, ketinggian, dan jarak dari laut. Kelembapan menunjukkan banyaknya uap air. Alatnya termometer, barometer, higrometer, anemometer, dan ombrometer.
+~ Alat pengukur kelembapan, angin, hujan :: higrometer, anemometer, ombrometer
+~ Isoterm, isobar, isohyet :: garis suhu sama, tekanan sama, dan curah hujan sama
+~ Cuaca dan iklim :: keadaan udara sesaat di daerah sempit, dan rata-rata jangka panjang di daerah luas
+* Angin dan hujan
++ Daratan cepat panas dan cepat dingin, laut sebaliknya. Karena itu siang bertiup angin laut, malam angin darat, dimanfaatkan nelayan. Angin muson barat (Oktober sampai April) membawa hujan, muson timur membawa kemarau. Angin fohn kering dan panas turun dari gunung, misalnya Bahorok di Sumatra Utara.
+~ Angin darat dan angin laut :: bertiup malam ke laut, dan siang ke darat
+~ Angin muson barat dan timur :: membawa musim hujan, dan membawa musim kemarau
+~ Angin fohn :: angin kering dan panas yang turun dari pegunungan, misalnya Bahorok dan Kumbang
+~ Hujan orografis :: hujan karena udara naik di lereng gunung
+~ Hujan zenithal (konveksi) :: hujan karena pemanasan kuat, biasanya sore hari
+~ Daerah bayangan hujan :: lereng di balik gunung yang kering
+* Klasifikasi iklim
++ Iklim matahari membagi bumi berdasarkan lintang. Koppen memakai suhu dan curah hujan: A tropis, B kering, C sedang, D dingin, E kutub. Schmidt-Ferguson membandingkan bulan kering dan basah. Junghuhn berdasarkan ketinggian dan tanaman: karet di bawah, teh dan kopi di sejuk.
+~ Iklim Koppen A sampai E :: tropis, kering, sedang, dingin, kutub
+~ Nilai Q Schmidt-Ferguson :: rata-rata bulan kering dibagi bulan basah, dikali 100%
+~ Iklim Junghuhn :: berdasarkan ketinggian dan jenis tanaman
+* Perubahan iklim
++ El Nino membuat Indonesia lebih kering karena air hangat bergeser ke Pasifik timur. La Nina sebaliknya, hujan lebih banyak. Di luar itu, suhu bumi rata-rata terus naik karena gas rumah kaca.
+~ El Nino dan La Nina :: Indonesia lebih kering, dan Indonesia lebih banyak hujan
+& Suhu pantai 27°C. Suhu di ketinggian 1.000 m? :: 21°C
+& Bagian lapisan atmosfer yang memuat ozon? :: stratosfer
+& Iklim Indonesia menurut Koppen umumnya? :: A (tropis)
 - Lapisan atmosfer dari bawah: troposfer, stratosfer, mesosfer, termosfer, eksosfer. Cuaca terjadi di troposfer, ozon berada di stratosfer.
 - Cuaca berlaku singkat di daerah sempit, iklim rata-rata cuaca dalam waktu lama di daerah luas.
 - Suhu turun sekitar 0,6°C setiap naik 100 m.
@@ -62,6 +244,38 @@
 > $27 - 9 = 18$°C.
 ! El Nino membuat Indonesia lebih kering, La Nina membuat lebih basah.
 # ch-geografi-10-7
+* Air di bumi
++ Sekitar 71% permukaan bumi tertutup air, tetapi 97% di antaranya asin. Air tawar cuma sekitar 3%, dan sebagian besar membeku di kutub. Jadi air yang bisa kita minum sangat sedikit.
+~ Hidrosfer :: lapisan air di bumi, meliputi laut, sungai, danau, es, air tanah, dan uap
+~ Persentase air tawar :: sekitar 3% dari seluruh air di bumi
+* Siklus air
++ Air laut menguap, jadi awan, turun sebagai hujan, meresap atau mengalir, lalu kembali ke laut. Siklus pendek turun di laut lagi, siklus sedang turun di darat, siklus panjang turun sebagai salju dulu. Kalau tanah tertutup beton, air tidak meresap dan banjir.
+~ Evaporasi dan transpirasi :: penguapan dari air dan tanah, dan penguapan dari tumbuhan
+~ Kondensasi :: uap air berubah menjadi titik air (awan)
+~ Presipitasi :: turunnya air dari awan, misalnya hujan dan salju
+~ Infiltrasi dan perkolasi :: masuknya air ke tanah, dan merembesnya air makin dalam
+~ Run off :: air hujan yang mengalir di permukaan
+* Sungai, danau, dan air tanah
++ Sungai punya hulu yang deras, tengah, dan hilir yang tenang. Pola alirannya bisa seperti pohon (dendritik), menyebar dari puncak (radial), atau memusat. Danau bisa terbentuk karena vulkanik, tektonik, atau buatan manusia (waduk). Air tanah dangkal ada di atas lapisan kedap, air artesis di antara dua lapisan kedap.
+~ DAS :: wilayah yang menampung hujan dan mengalirkannya ke satu sungai utama
+~ Pola aliran dendritik dan radial :: seperti cabang pohon, dan menyebar atau memusat pada kerucut gunung
+~ Meander :: kelokan sungai
+~ Air artesis :: air tanah tertekan di antara dua lapisan kedap
+~ Akuifer :: lapisan batuan yang bisa menyimpan dan mengalirkan air
+* Laut
++ Laut makin dalam makin gelap dan dingin. Kadar garamnya (salinitas) rata-rata 35 per mil, lebih tinggi kalau penguapannya besar. Gelombang terjadi karena angin, pasang surut karena bulan dan matahari, arus karena angin dan beda suhu serta kadar garam.
+~ Zona litoral, neritik, batial, abisal :: pasang surut, sampai 200 m, sampai sekitar 2.000 m, dan lebih dalam
+~ Salinitas :: kadar garam air laut, rata-rata 35 per mil
+~ Pasang purnama dan pasang perbani :: pasang terbesar saat bulan baru dan purnama, dan terkecil saat bulan separuh
+~ Upwelling :: naiknya air dalam yang kaya hara, tempat berkumpulnya ikan
+~ Batas laut teritorial dan ZEE :: 12 mil laut dan 200 mil laut dari garis pangkal
+* Menjaga air
++ Buat biopori dan sumur resapan, jaga hutan di hulu, jangan buang sampah ke sungai, dan hemat air. Pengambilan air tanah berlebihan membuat tanah turun dan air laut merembes ke darat (intrusi), seperti yang terjadi di Jakarta.
+~ Intrusi air laut :: air asin merembes ke air tanah di darat
+~ Biopori :: lubang resapan kecil untuk menyerap air hujan dan sampah organik
+& Penampang sungai 20 m², kecepatan 2 m/s. Debitnya? :: 40 m³/s
+& Kenapa hutan di hulu penting? :: menyerap air sehingga mengurangi banjir dan kekeringan
+& Penyebab utama pasang surut? :: gravitasi bulan, lalu matahari
 - Hidrosfer mencakup semua air di bumi. Sebagian besar adalah air laut.
 - Siklus hidrologi: evaporasi, transpirasi, kondensasi, presipitasi, infiltrasi, dan aliran permukaan.
 - Daerah aliran sungai (DAS) menampung hujan dan mengalirkannya ke satu sungai utama.
@@ -73,6 +287,38 @@
 > $Q = 30$ m³/s.
 ! Air tanah dangkal berada di atas lapisan kedap air, air artesis terjepit di antara dua lapisan kedap air.
 # ch-geografi-11-1
+* Letak Indonesia
++ Secara astronomis Indonesia ada di 6° LU sampai 11° LS dan 95° BT sampai 141° BT. Akibatnya beriklim tropis dan punya tiga zona waktu. Secara geografis berada di antara Asia dan Australia serta Samudra Hindia dan Pasifik. Secara geologis di pertemuan tiga lempeng, jadi banyak gunung api, gempa, dan tambang.
+~ Letak astronomis Indonesia :: 6° LU - 11° LS dan 95° BT - 141° BT
+~ Letak geografis Indonesia :: di antara benua Asia dan Australia, serta Samudra Hindia dan Pasifik
+~ Letak geologis Indonesia :: pertemuan Lempeng Eurasia, Indo-Australia, dan Pasifik
+~ Akibat letak astronomis :: iklim tropis dan tiga zona waktu
+* Negara kepulauan
++ Indonesia punya lebih dari 17.000 pulau. Lewat Deklarasi Djuanda 1957, laut di antara pulau dinyatakan sebagai bagian wilayah, bukan pemisah. Ini diakui dunia lewat UNCLOS 1982. Kapal asing boleh lewat di jalur tertentu, ALKI. Selat Malaka adalah salah satu jalur dagang tersibuk di dunia.
+~ Deklarasi Djuanda :: pernyataan 13 Desember 1957 bahwa laut antarpulau adalah wilayah Indonesia
+~ UNCLOS 1982 :: hukum laut internasional yang mengakui negara kepulauan
+~ ALKI :: tiga alur laut kepulauan yang boleh dilalui kapal asing
+~ Poros maritim dunia :: gagasan Indonesia sebagai pusat kegiatan laut dunia
+~ Laut teritorial, zona tambahan, ZEE :: 12, 24, dan 200 mil laut dari garis pangkal
+* Sumber daya alam
++ Batu bara banyak di Kalimantan Timur, Kalimantan Selatan, dan Sumatra Selatan. Minyak di Riau. Emas dan tembaga di Papua. Nikel di Sulawesi dan Maluku Utara, penting untuk baterai. Timah di Bangka Belitung. Laut punya ikan, garam, rumput laut, dan energi. Hutan memberi kayu, rotan, dan menyimpan karbon.
+~ Daerah penghasil nikel :: Sulawesi dan Maluku Utara
+~ Daerah penghasil timah :: Bangka Belitung
+~ Daerah penghasil batu bara :: Kalimantan Timur, Kalimantan Selatan, dan Sumatra Selatan
+~ Daerah penghasil emas dan tembaga :: Papua (Grasberg)
+~ Sumber daya dapat dan tidak dapat diperbarui :: hutan, air, ikan, dan tambang, minyak
+* Mengelola dengan bijak
++ Penambangan tanpa reklamasi meninggalkan lubang dan racun. Prinsip ekoefisiensi: hasil sebanyak mungkin dengan kerusakan sekecil mungkin. AMDAL wajib sebelum proyek besar. Hilirisasi berarti mengolah bahan mentah di dalam negeri supaya nilainya naik.
+~ Ekoefisiensi :: memanfaatkan sumber daya dengan hasil maksimal dan dampak lingkungan minimal
+~ Reklamasi tambang :: memperbaiki lahan bekas tambang
+~ Hilirisasi :: mengolah bahan mentah di dalam negeri agar nilainya bertambah
+~ AMDAL :: kajian dampak proyek terhadap lingkungan
+* Peluang dan tantangan
++ Posisi silang memberi keuntungan dagang dan wisata, tetapi juga membuka jalan penyelundupan, pencurian ikan, dan sengketa batas. Karena itu perlu pelabuhan yang baik dan pengawasan laut.
+~ Illegal fishing :: penangkapan ikan tanpa izin
+& 1 mil laut berapa kilometer? :: sekitar 1,852 km
+& Kenapa Indonesia banyak gempa? :: berada di pertemuan tiga lempeng
+& Kapal asing boleh lewat ALKI? :: boleh, dengan aturan
 - Letak silang Indonesia di antara dua benua dan dua samudra membuatnya strategis untuk perdagangan.
 - Indonesia punya tiga jalur laut kepulauan (ALKI) yang dilalui kapal dunia.
 - Batas laut teritorial 12 mil, zona tambahan 24 mil, dan ZEE 200 mil laut.
@@ -83,6 +329,36 @@
 > Indonesia berhak atas ikan di ZEE, jadi itu pelanggaran.
 ! Di ZEE kapal asing boleh lewat, tetapi tidak boleh mengambil sumber daya tanpa izin.
 # ch-geografi-11-2
+* Kenapa sebarannya berbeda
++ Kelapa tumbuh di pantai, teh di pegunungan, kaktus di gurun. Yang menentukan adalah iklim, tanah, ketinggian, makhluk lain, dan manusia. Sejarah pergerakan benua juga berpengaruh. Dulu Sumatra, Jawa, dan Kalimantan menyatu dengan Asia (Paparan Sunda), sedangkan Papua menyatu dengan Australia (Paparan Sahul).
+~ Faktor persebaran flora dan fauna :: klimatik, edafik, fisiografi, biotik, dan sejarah geologi
+~ Faktor edafik :: faktor tanah
+~ Paparan Sunda dan Paparan Sahul :: dangkalan yang dulu menyatu dengan Asia, dan dengan Australia
+* Bioma dunia
++ Hutan hujan tropis paling kaya jenis dan hijau sepanjang tahun. Sabana berupa padang rumput dengan pohon jarang. Gurun kurang air. Hutan gugur meranggas di musim dingin. Taiga hutan pinus di daerah dingin. Tundra tanahnya beku dan hanya lumut serta perdu yang hidup.
+~ Hutan hujan tropis :: hujan sepanjang tahun, jenisnya paling beragam
+~ Sabana :: padang rumput diselingi pohon, misalnya di Nusa Tenggara
+~ Gurun :: curah hujan sangat rendah, tumbuhan xerofit seperti kaktus
+~ Taiga :: hutan pohon berdaun jarum di daerah dingin
+~ Tundra :: tanah membeku, hanya lumut dan tumbuhan kecil
+* Wilayah persebaran hewan dunia
++ Wallace membagi dunia jadi enam: Neartik (Amerika Utara), Neotropik (Amerika Selatan), Paleartik (Eropa dan Asia Utara), Etiopia (Afrika), Oriental (Asia Selatan dan Tenggara), dan Australis.
+~ Wilayah Oriental :: Asia Selatan dan Tenggara: gajah, harimau, orangutan
+~ Wilayah Etiopia :: Afrika: jerapah, gorila, zebra
+~ Wilayah Australis :: Australia dan Papua: kanguru, kiwi, cenderawasih
+~ Wilayah Neotropik :: Amerika Selatan: kungkang, armadilo, anakonda
+* Di Indonesia
++ Bagian barat berciri Asia: hewan besar menyusui. Bagian timur berciri Australia: hewan berkantong dan burung berwarna-warni. Bagian tengah (Sulawesi, Nusa Tenggara, sebagian Maluku) punya hewan khas. Garis Wallace lewat Selat Makassar dan Selat Lombok. Garis Weber di antara Maluku dan Sulawesi.
+~ Letak garis Wallace :: Selat Makassar sampai Selat Lombok
+~ Contoh fauna Asiatis, peralihan, Australis :: harimau, anoa, kanguru pohon
+* Melestarikan
++ Cagar alam melindungi seluruh isinya dan tidak untuk wisata umum, suaka margasatwa melindungi hewan, taman nasional dibagi zona sehingga sebagian bisa untuk wisata dan penelitian. Ancaman terbesar adalah alih fungsi hutan dan perburuan.
+~ Cagar alam dan suaka margasatwa :: melindungi tumbuhan dan ekosistem, dan melindungi satwa
+~ Taman nasional :: kawasan dengan sistem zona untuk pelestarian, penelitian, dan wisata
+~ Taman laut terkenal :: Bunaken, Wakatobi, Raja Ampat
+& Badak bercula satu dilindungi di? :: Taman Nasional Ujung Kulon
+& Komodo termasuk fauna? :: peralihan
+& Matoa berasal dari? :: Papua
 - Persebaran flora dan fauna dipengaruhi iklim, tanah, bentuk muka bumi, dan manusia.
 - Bioma dunia antara lain hutan hujan tropis, sabana, gurun, taiga, dan tundra.
 - Flora Indonesia: Asiatis (meranti), peralihan, dan Australis (matoa, eukaliptus).
@@ -93,6 +369,36 @@
 > Garis Wallace memisahkan keduanya.
 ! Sabana punya padang rumput dengan pohon jarang, stepa hampir tanpa pohon.
 # ch-geografi-11-3
+* Menghitung penduduk
++ Data penduduk didapat dari sensus (10 tahun sekali), survei, dan registrasi. Sensus de facto mencatat orang di tempat ia ditemui, de jure di tempat tinggal resminya. Indonesia adalah negara berpenduduk terbanyak keempat di dunia, lebih dari 280 juta jiwa.
+~ Sensus :: pencacahan seluruh penduduk, biasanya 10 tahun sekali
+~ De facto dan de jure :: dicatat di tempat ditemui, dan dicatat sesuai tempat tinggal resmi
+~ Pertumbuhan alami :: kelahiran dikurangi kematian
+~ Pertumbuhan total :: (lahir - mati) + (masuk - keluar)
+* Ukuran kependudukan
++ Angka kelahiran dan kematian dihitung per 1.000 penduduk. Rasio jenis kelamin adalah jumlah laki-laki per 100 perempuan. Kepadatan aritmetik membagi penduduk dengan luas wilayah, kepadatan agraris membagi petani dengan luas lahan pertanian.
+~ Angka kematian kasar (CDR) :: jumlah kematian dibagi penduduk, dikali 1.000
+~ Rasio jenis kelamin :: jumlah laki-laki dibagi perempuan, dikali 100
+~ Pronatalitas dan antinatalitas :: pendorong kelahiran (nikah muda), dan penghambat kelahiran (KB)
+~ Migrasi, urbanisasi, transmigrasi :: pindah tempat, pindah dari desa ke kota, dan pindah dari pulau padat ke jarang
+* Piramida dan bonus demografi
++ Piramida limas berarti banyak anak-anak, granat berarti seimbang, batu nisan terbalik berarti banyak orang tua. Bonus demografi memberi peluang ekonomi maju, tetapi hanya kalau penduduk mudanya berpendidikan dan punya pekerjaan. Kalau tidak, justru banyak pengangguran.
+~ Piramida ekspansif (limas) :: banyak usia muda, kelahiran tinggi
+~ Piramida stasioner (granat) :: kelahiran dan kematian seimbang
+~ Piramida konstruktif (batu nisan) :: banyak usia tua, kelahiran rendah
+~ Bonus demografi :: usia produktif jauh lebih banyak daripada nonproduktif
+~ Usia produktif :: 15 sampai 64 tahun
+* Penduduk dan lingkungan
++ Makin banyak orang makin besar kebutuhan air, pangan, dan lahan. Persebaran penduduk juga timpang, lebih dari separuh tinggal di Jawa. Akibatnya sawah jadi perumahan, sampah menumpuk, dan air tanah turun. Malthus dulu memperkirakan penduduk tumbuh lebih cepat daripada pangan.
+~ Teori Malthus :: penduduk bertambah seperti deret ukur, pangan seperti deret hitung
+~ Daya dukung lingkungan :: kemampuan lingkungan menopang kehidupan penduduknya
+~ Transisi demografi :: perubahan dari angka lahir dan mati tinggi menjadi rendah
+* Mutu penduduk dan solusi
++ Mutu diukur dari pendidikan, kesehatan, dan pendapatan. Solusinya KB, pemerataan pembangunan, sekolah dan pelatihan kerja, serta pembangunan yang menjaga lingkungan.
+~ Kualitas penduduk diukur dari :: pendidikan, kesehatan, dan pendapatan
+& 0-14: 30 juta, 65+: 10 juta, 15-64: 80 juta. Rasio ketergantungannya? :: 50
+& Penduduk 2 juta, luas 1.000 km². Kepadatannya? :: 2.000 jiwa/km²
+& 500 kelahiran di antara 25.000 penduduk. CBR-nya? :: 20
 - Pertumbuhan penduduk dipengaruhi kelahiran, kematian, dan migrasi.
 - Angka ketergantungan membandingkan penduduk usia nonproduktif dengan usia produktif (15 sampai 64 tahun).
 - Bonus demografi terjadi saat penduduk usia produktif jauh lebih banyak.
@@ -106,6 +412,36 @@
 > Rasionya 50. Setiap 100 orang produktif menanggung 50 orang.
 ! Pertumbuhan alami hanya kelahiran dikurangi kematian, tanpa migrasi.
 # ch-geografi-11-4
+* Bahaya belum tentu bencana
++ Gunung meletus di pulau kosong adalah bahaya, bukan bencana. Baru disebut bencana kalau menimbulkan korban dan kerugian. Risiko tergantung besarnya bahaya, kerentanan warganya, dan kemampuan mereka menghadapi. Makin siap, makin kecil risikonya.
+~ Bencana :: peristiwa yang mengancam kehidupan dan menimbulkan korban atau kerugian
+~ Bahaya (hazard) :: kejadian yang berpotensi merusak
+~ Risiko bencana :: $\frac{\text{bahaya} \times \text{kerentanan}}{\text{kapasitas}}$
+~ Kerentanan :: keadaan yang membuat masyarakat mudah terkena dampak, misalnya rumah rapuh
+* Jenis bencana
++ Bencana geologi: gempa, tsunami, letusan, longsor. Hidrometeorologi: banjir, kekeringan, puting beliung, kebakaran hutan. Bencana hidrometeorologi paling sering terjadi di Indonesia. Bencana nonalam misalnya wabah dan kegagalan teknologi, bencana sosial misalnya konflik.
+~ Bencana geologi :: gempa, tsunami, letusan gunung api, longsor
+~ Bencana hidrometeorologi :: banjir, kekeringan, angin kencang, kebakaran hutan
+~ Bencana nonalam dan sosial :: wabah dan kegagalan teknologi, dan konflik
+* Mitigasi dan adaptasi
++ Mitigasi struktural membangun sesuatu: tanggul, rumah tahan gempa, pemecah ombak. Nonstruktural mengatur dan melatih: peta rawan, simulasi, tata ruang. Adaptasi menyesuaikan diri: rumah panggung di daerah banjir, tanaman tahan kering.
+~ Mitigasi :: usaha mengurangi risiko dan dampak bencana sebelum terjadi
+~ Mitigasi struktural :: berupa bangunan fisik, misalnya tanggul
+~ Mitigasi nonstruktural :: berupa aturan, pelatihan, dan peta rawan
+~ Adaptasi :: menyesuaikan diri dengan bahaya atau perubahan
+* Siklus penanganan
++ Sebelum: pencegahan, mitigasi, kesiapsiagaan. Saat terjadi: tanggap darurat, menyelamatkan korban dan memenuhi kebutuhan pokok. Sesudah: rehabilitasi memulihkan layanan, rekonstruksi membangun kembali lebih baik.
+~ Tanggap darurat :: penyelamatan korban dan pemenuhan kebutuhan dasar saat bencana
+~ Rehabilitasi dan rekonstruksi :: memulihkan layanan, dan membangun kembali
+~ BMKG, PVMBG, BNPB :: memantau cuaca, gempa, tsunami, memantau gunung api, dan mengoordinasi penanganan
+* Yang harus kamu lakukan
++ Gempa: berlutut, lindungi kepala, berpegangan, lalu keluar setelah berhenti. Tsunami: lari ke tempat tinggi begitu gempa kuat terasa, jangan menunggu sirene. Letusan: pakai masker, jauhi lembah sungai. Siapkan tas siaga berisi air, makanan, obat, senter, dokumen, dan peluit. Kearifan lokal juga membantu, misalnya smong di Simeulue.
+~ Tas siaga bencana :: berisi air, makanan, obat, senter, dokumen, dan peluit
+~ Smong :: kearifan lokal Simeulue untuk menyelamatkan diri dari tsunami
+~ Status gunung api :: Normal, Waspada, Siaga, Awas
+& Status gunung api tertinggi? :: Awas (level IV)
+& Membuat peta rawan banjir termasuk mitigasi apa? :: nonstruktural
+& Tanda awal tsunami di pantai? :: gempa kuat dan air laut surut mendadak
 - Bencana bisa karena alam, nonalam (wabah), atau sosial.
 - Mitigasi adalah usaha mengurangi risiko sebelum bencana. Adaptasi adalah menyesuaikan diri dengan perubahan.
 - Mitigasi struktural berupa bangunan (tanggul, rumah tahan gempa), nonstruktural berupa aturan, peta rawan, dan pelatihan.
@@ -116,6 +452,34 @@
 > Segera ke tempat tinggi tanpa menunggu sirene, karena tsunami bisa datang.
 ! Bahaya dan risiko berbeda. Gempa adalah bahaya, risikonya bergantung pada kesiapan masyarakat.
 # ch-geografi-12-1
+* Wilayah
++ Wilayah adalah bagian permukaan bumi dengan ciri tertentu. Wilayah formal seragam, misalnya daerah pegunungan. Wilayah fungsional terdiri dari pusat dan daerah yang bergantung padanya, terikat oleh arus orang dan barang. Pewilayahan memudahkan perencanaan.
+~ Wilayah formal :: wilayah dengan ciri yang seragam, misalnya perkebunan teh
+~ Wilayah fungsional :: wilayah yang terikat pada satu pusat, misalnya Jabodetabek
+~ Pewilayahan (regionalisasi) :: membagi permukaan bumi menjadi wilayah berdasarkan ciri tertentu
+* Desa dan kota
++ Desa punya hubungan kekerabatan kuat dan kebanyakan bertani, kota padat dan pekerjaannya beragam. Keduanya saling butuh: desa memasok pangan dan tenaga kerja, kota menyediakan barang dan layanan. Struktur kota bisa berbentuk lingkaran (Burgess), sektor (Hoyt), atau inti ganda (Harris dan Ullman).
+~ Teori konsentris (Burgess) :: kota berkembang membentuk lingkaran dari pusat
+~ Teori sektoral (Hoyt) :: kota berkembang membentuk sektor mengikuti jalur jalan
+~ Teori inti ganda (Harris dan Ullman) :: kota punya beberapa pusat kegiatan
+~ Swadaya, swakarya, swasembada :: desa tradisional, desa peralihan, dan desa maju
+* Interaksi dan pusat pertumbuhan
++ Interaksi terjadi kalau ada saling melengkapi, tidak ada penghalang, dan mudah dijangkau. Kekuatannya mirip gravitasi: makin banyak penduduk makin kuat, makin jauh makin lemah. Titik henti membantu menentukan letak pasar. Pusat pertumbuhan memberi dampak menyebar (spread) atau menguras daerah sekitar (backwash).
+~ Teori Christaller :: pusat pelayanan tersebar membentuk segi enam (tempat sentral)
+~ Teori kutub pertumbuhan :: pertumbuhan muncul di pusat tertentu lalu menyebar, oleh Perroux
+~ Spread effect dan backwash effect :: dampak baik menyebar ke sekitar, dan pusat menguras sumber daya sekitar
+~ Titik henti dari kota kecil A :: $D_A = \frac{d_{AB}}{1 + \sqrt{P_B / P_A}}$
+* Tata ruang
++ Tata ruang mengatur mana untuk rumah, industri, hutan, dan sawah. Kota wajib punya ruang terbuka hijau minimal 30%. Tanpa aturan, bantaran sungai jadi permukiman dan banjir terjadi. RTRW disusun bertingkat: nasional 20 tahun, provinsi, dan kabupaten atau kota.
+~ RTRW :: rencana tata ruang wilayah, berjenjang nasional, provinsi, kabupaten atau kota
+~ Kawasan lindung dan budi daya :: untuk menjaga lingkungan, dan untuk kegiatan manusia
+~ Ruang terbuka hijau kota :: minimal 30% dari luas kota
+* Pembangunan dan kebahagiaan
++ Pendapatan naik tidak selalu membuat orang bahagia. BPS mengukur Indeks Kebahagiaan dari kepuasan hidup, perasaan, dan makna hidup. Bhutan bahkan memakai Kebahagiaan Nasional Bruto. Ruang publik, udara bersih, dan rasa aman ikut menentukan.
+~ Indeks Kebahagiaan :: ukuran BPS dari kepuasan hidup, perasaan, dan makna hidup
+& Kota A 1 juta, B 4 juta, jarak 60 km. Titik henti dari A? :: 20 km
+& Jabodetabek termasuk wilayah? :: fungsional
+& Kota yang penduduknya berpindah ke pinggiran sehingga pusatnya sepi malam hari disebut gejala? :: ulang-alik atau komuter
 - Wilayah formal punya ciri yang seragam (daerah pertanian). Wilayah fungsional terikat satu pusat (Jabodetabek).
 - Pusat pertumbuhan mendorong daerah di sekitarnya ikut berkembang.
 - Teori tempat sentral Christaller menjelaskan persebaran pusat pelayanan berbentuk segi enam.
@@ -127,6 +491,33 @@
 > $I = 6.000.000$.
 ! Interaksi mengecil dengan kuadrat jarak, bukan jarak biasa.
 # ch-geografi-12-2
+* Negara maju dan berkembang
++ Batasnya tidak selalu tegas, tetapi negara maju biasanya punya pendapatan per kapita tinggi, harapan hidup panjang, dan sebagian besar bekerja di industri serta jasa. Contohnya Jepang, Jerman, Amerika Serikat. Indonesia, India, dan Brasil termasuk berkembang. Jepang membuktikan negara miskin sumber daya pun bisa maju dengan mutu manusia.
+~ Ciri negara maju :: pendapatan tinggi, harapan hidup panjang, industri dan jasa kuat
+~ Ciri negara berkembang :: pendapatan sedang atau rendah, masih banyak bergantung pada pertanian dan bahan mentah
+~ PDB per kapita :: nilai produksi suatu negara dibagi jumlah penduduknya
+* Mengukur kesejahteraan
++ IPM dari PBB menilai umur, pendidikan, dan pengeluaran, nilainya 0 sampai 1 (atau 0 sampai 100 di BPS). Ketimpangan diukur dengan koefisien Gini, 0 berarti merata sempurna. Rostow menggambarkan lima tahap pembangunan dari masyarakat tradisional sampai konsumsi tinggi.
+~ IPM :: indeks dari umur harapan hidup, pendidikan, dan standar hidup layak
+~ Koefisien Gini :: ukuran ketimpangan, 0 merata dan 1 sangat timpang
+~ Teori Rostow :: lima tahap: tradisional, prasyarat lepas landas, lepas landas, menuju dewasa, konsumsi tinggi
+* Revolusi industri
++ Mesin uap (1.0, akhir abad 18) memindahkan orang dari sawah ke pabrik. Listrik dan ban berjalan (2.0) membuat produksi massal. Komputer dan otomatisasi (3.0) mengurangi kerja manual. Internet dan kecerdasan buatan (4.0) menghubungkan semuanya. Tiap revolusi mengubah kota, pekerjaan, dan lingkungan.
+~ Industri 1.0 dan 2.0 :: mesin uap, dan listrik serta produksi massal
+~ Industri 3.0 dan 4.0 :: komputer dan otomatisasi, dan internet untuk segala serta kecerdasan buatan
+~ Society 5.0 :: gagasan Jepang tentang teknologi yang berpusat pada kesejahteraan manusia
+* Menentukan lokasi industri
++ Pabrik gula dekat kebun tebu karena tebu berat dan cepat rusak. Pabrik roti dekat pembeli. Pabrik garmen dekat tenaga kerja. Weber mencari titik dengan ongkos angkut paling murah. Industri yang mengelompok (aglomerasi) berbagi jalan, listrik, dan pemasok.
+~ Teori lokasi Weber :: memilih lokasi dengan biaya angkut dan tenaga kerja termurah
+~ Orientasi bahan baku, pasar, tenaga kerja :: contohnya pabrik gula, pabrik roti, dan pabrik garmen
+~ Aglomerasi industri :: pengelompokan industri di satu kawasan
+~ Kawasan berikat :: kawasan industri dengan keringanan bea untuk barang ekspor
+* Dampaknya
++ Industri membuka lapangan kerja dan menambah pendapatan, tetapi bisa mencemari dan mengubah lahan pertanian. Pembangunan yang baik seimbang antara ekonomi, sosial, dan lingkungan.
+~ Tiga pilar pembangunan berkelanjutan :: ekonomi, sosial, dan lingkungan
+& Negara dengan Gini 0,25 dan 0,55. Mana lebih merata? :: 0,25
+& Pabrik semen di dekat gunung kapur. Orientasinya? :: bahan baku
+& Tiga hal yang dihitung dalam IPM? :: kesehatan (umur), pendidikan, dan standar hidup
 - Negara maju punya pendapatan tinggi, industri kuat, dan pendidikan baik. Negara berkembang masih meningkatkannya.
 - IPM (Indeks Pembangunan Manusia) dihitung dari umur harapan hidup, pendidikan, dan pengeluaran.
 - Revolusi industri 1.0 memakai mesin uap, 2.0 listrik, 3.0 komputer, dan 4.0 internet serta kecerdasan buatan.
@@ -137,6 +528,35 @@
 > Biaya angkut lebih murah kalau pabrik dekat bahan baku.
 ! PDB tinggi tidak otomatis berarti semua penduduk sejahtera. Lihat juga pemerataannya.
 # ch-geografi-12-3
+* Kenapa negara bekerja sama
++ Tidak ada negara yang punya segalanya. Indonesia punya batu bara dan sawit, Jepang punya teknologi. Selain ekonomi, masalah seperti iklim dan wabah tidak mengenal batas negara. Kerja sama bisa antara dua negara, satu kawasan, atau seluruh dunia.
+~ Kerja sama bilateral :: antara dua negara
+~ Kerja sama regional :: antarnegara dalam satu kawasan, misalnya ASEAN
+~ Kerja sama multilateral :: antara banyak negara tanpa batas kawasan, misalnya WTO
+~ Pendorong kerja sama :: perbedaan sumber daya, iklim, dan teknologi, serta masalah bersama
+* Organisasi penting
++ ASEAN lahir di Bangkok, 8 Agustus 1967, didirikan Indonesia, Malaysia, Singapura, Filipina, dan Thailand. APEC untuk ekonomi Asia Pasifik. G20 berisi ekonomi besar dunia, dan Indonesia menjadi ketuanya tahun 2022. PBB punya badan seperti WHO, UNESCO, FAO, dan UNICEF.
+~ Pendiri ASEAN :: Indonesia, Malaysia, Singapura, Filipina, Thailand
+~ Deklarasi Bangkok :: pembentukan ASEAN pada 8 Agustus 1967
+~ APEC dan AFTA :: kerja sama ekonomi Asia Pasifik, dan kawasan perdagangan bebas ASEAN
+~ WHO, FAO, UNESCO, UNICEF :: kesehatan, pangan, pendidikan dan budaya, dan anak-anak
+~ MEA :: Masyarakat Ekonomi ASEAN, arus bebas barang, jasa, modal, dan tenaga kerja terampil
+* Pasar bebas
++ Barang, modal, dan tenaga kerja makin mudah lintas negara. Pembeli dapat pilihan lebih banyak, UMKM bisa menjual ke luar negeri. Tetapi produk lokal harus bersaing dan pasar bisa dibanjiri barang murah. Kuncinya mutu dan keterampilan.
+~ Dampak positif kerja sama ekonomi :: pasar luas, investasi, dan alih teknologi
+~ Dampak negatif kerja sama ekonomi :: persaingan ketat dan ketergantungan pada negara lain
+* Ketahanan wilayah
++ Indonesia berbatasan darat dengan Malaysia, Papua Nugini, dan Timor Leste, serta punya batas laut dengan sepuluh negara. Ketahanan nasional memakai konsep astagatra: tiga aspek alam (letak, kekayaan alam, penduduk) dan lima aspek sosial (ideologi, politik, ekonomi, sosial budaya, pertahanan keamanan).
+~ Batas darat Indonesia :: Malaysia, Papua Nugini, Timor Leste
+~ Wawasan Nusantara :: cara pandang bangsa bahwa wilayah dan rakyat Indonesia satu kesatuan
+~ Astagatra :: trigatra (alam) dan pancagatra (sosial) dalam ketahanan nasional
+~ Daerah 3T :: tertinggal, terdepan, dan terluar
+* Menjaga batas
++ Pulau terluar seperti Miangas dan Rote harus dihuni dan dibangun. Sengketa diselesaikan lewat perundingan atau Mahkamah Internasional, seperti Sipadan dan Ligitan yang diputuskan untuk Malaysia tahun 2002. Pembangunan pos lintas batas dan jalan membuat warga perbatasan merasa diperhatikan.
+~ Sipadan dan Ligitan :: pulau yang diputuskan Mahkamah Internasional untuk Malaysia tahun 2002
+& Kerja sama Indonesia dengan Jepang saja termasuk? :: bilateral
+& Sekretariat ASEAN berada di? :: Jakarta
+& Indonesia menjadi ketua G20 tahun? :: 2022
 - Kerja sama internasional terjadi karena perbedaan sumber daya dan kebutuhan bersama.
 - Contoh: ASEAN (kawasan), APEC (ekonomi Asia Pasifik), G20 (ekonomi besar), dan PBB (dunia).
 - Dampak positifnya pasar lebih luas dan alih teknologi. Dampak negatifnya persaingan dengan barang impor.

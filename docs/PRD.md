@@ -91,13 +91,13 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | F-10 | Pengaman | Batas bulanan AI, tombol lapor kesalahan AI, foto terhapus otomatis setelah 7 hari, "Hapus semua dataku", halaman aturan pakai dan privasi, email orang tua | MVP |
 | F-20 | Bimbingan langkah demi langkah | Foto soal saja → AI memberi tugas per langkah, rumus bisa dibuka per langkah atau di awal, siswa mengerjakan sendiri sampai selesai | MVP |
 | F-19 | Efek suara, animasi & hiasan | Animasi pembuka dari logo, geser halaman yang halus, tombol yang bereaksi saat ditekan. Suara lembut di setiap tombol, dan suara khusus untuk jawaban benar/salah dan bab selesai; bisa dimatikan di Pengaturan. Hiasan coretan tangan yang tidak menutupi teks | MVP |
-| F-11 | Rangkum halaman buku | Foto satu halaman materi → AI menulis inti materi, rumus, dan kuis 3-5 soal dari halaman itu. Untuk sementara hanya admin (menunggu jawaban Cloudflare, T-34) | MVP |
-| F-22 | Tanya tutor AI | Siswa bertanya tentang satu bab; AI menjelaskan dan memberi langkah awal, bukan jawaban akhir. Untuk sementara hanya admin (menunggu jawaban Cloudflare, T-34) | MVP |
+| F-11 | Rangkum materi | Foto atau unggah materi (sampai 10 halaman, gambar atau PDF) → AI menulis rangkuman lengkap per bagian dan rumusnya. Setelah itu siswa bisa membuat 5, 10, atau 15 soal dari materi itu. Terbuka setelah orang tua diberi tahu (T-68) | MVP |
+| F-22 | Tanya tutor AI | Siswa bertanya tentang satu bab; AI menjelaskan dan memberi langkah awal, bukan jawaban akhir. Terbuka setelah orang tua diberi tahu (T-68) | MVP |
 | F-23 | Rangkuman & soal dari link YouTube | - | v2 |
 | F-12 | Ulangan Pintar | Soal bank yang pernah salah muncul lagi setelah 1, 3, 7, dan 14 hari, paling banyak 10 sekali duduk | MVP |
 | F-14 | Target harian & lencana "Detektif" | Target 5 soal per hari, hitungan hari beruntun, 8 lencana di Profil. Tanpa poin, level, atau papan peringkat | MVP |
 | F-15 | Simulasi Ujian | Pilih mapel, bab, dan 10/20/30 soal; ada batas waktu, nilai, bab yang masih lemah, dan pembahasan | MVP |
-| F-21 | Rangkuman Bab & kartu hafalan | Inti materi, rumus, satu contoh soal, dan kesalahan yang sering terjadi untuk setiap bab, lalu kartu untuk menguji ingatan | MVP |
+| F-21 | Rangkuman Bab & kartu hafalan | Penjelasan lengkap tiap bab dengan bahasa santai, rumus, satu contoh soal, dan kesalahan yang sering terjadi, lalu 15 sampai 30 kartu hafalan | MVP |
 | F-13 | Mode kelas untuk guru & kuis kelas | - | v2 |
 | F-16 | Upload file video sendiri | - | Nanti |
 | F-17 | Mode offline & aplikasi Android | - | Nanti |
@@ -228,23 +228,24 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Hasil: nilai 0 sampai 100, bab yang perlu dilatih (di bawah 70% benar), dan pembahasan semua soal. Soal yang dijawab masuk riwayat; yang kosong tidak.
 
 **F-21 Rangkuman Bab & kartu hafalan**
-- Semua 309 bab punya rangkuman, dan setiap rangkuman menulis bahwa isinya dibuat dengan bantuan AI dan belum diperiksa guru.
-- Kartu berasal dari rumus di rangkuman dan soal bank yang sudah disetujui. Siswa mencoba mengingat dulu, baru menekan "Lihat jawaban".
+- Semua 309 bab punya penjelasan lengkap: paling sedikit 4 bagian dan 250 kata, dengan bahasa santai, contoh sehari-hari, lalu "Ringkasnya". Setiap rangkuman menulis bahwa isinya dibuat dengan bantuan AI dan belum diperiksa guru.
+- Setiap bab punya 15 sampai 30 kartu yang berbeda (target 20, tergantung banyaknya hafalan di bab itu), diambil dari istilah, rumus, dan pertanyaan di rangkumannya. Siswa mencoba mengingat dulu, baru menekan "Lihat jawaban".
 - Kartu yang "Belum hafal" muncul lagi di akhir. Hasil kartu tidak disimpan.
 
-**F-11 Rangkum halaman buku**
-- Akun admin memotret satu halaman materi, memilih gambar dari galeri, atau mengunggah file (gambar atau PDF), lalu mendapat inti materi, rumus kalau ada, dan kuis. Hasilnya ditandai "Dibuat oleh AI" dan ada tombol lapor.
+**F-11 Rangkum materi**
+- Siswa memotret, memilih dari galeri, atau mengunggah file (gambar atau PDF), paling banyak 10 halaman sekali rangkum. Hasilnya penjelasan lengkap per bagian dan rumusnya, ditandai "Dibuat oleh AI" dan ada tombol lapor.
 - Foto yang bukan halaman materi, atau hanya berisi soal PR, ditolak dengan arahan ke Foto PR.
-- Dari PDF, siswa memilih satu halaman. PDF dibuka di HP; hanya gambar halaman itu yang dikirim. File lain (misalnya Word) dan PDF berkata sandi ditolak dengan penjelasan.
-- Kuis memberi dua kesempatan, baru menampilkan jawaban dan alasannya.
-- Foto dan hasilnya tidak disimpan.
+- Dari PDF, siswa memilih rentang halaman. PDF dibuka di HP; hanya gambar halaman yang dipilih yang dikirim. File lain (misalnya Word) dan PDF berkata sandi ditolak dengan penjelasan.
+- Halaman yang gagal dibaca ditandai dan bisa dicoba lagi tanpa mengulang halaman lain.
+- Setelah rangkuman jadi, siswa memilih 5, 10, atau 15 soal lalu "Buat soal". "Buat soal lain" memberi soal yang berbeda. Tiap soal punya dua kesempatan, baru menampilkan jawaban dan alasannya.
+- Foto dan hasilnya tidak disimpan di server. Rangkuman terakhir hanya tinggal di tab browser sampai ditutup.
 
 **F-22 Tanya tutor AI**
-- Dari halaman Rangkuman, akun admin bertanya tentang bab itu dan mendapat penjelasan beserta pertanyaan pancingan.
+- Dari halaman Rangkuman, siswa bertanya tentang bab itu dan mendapat penjelasan beserta pertanyaan pancingan.
 - Balasan yang memuat jawaban akhir soal dibuang oleh server sebelum sampai ke layar, kecuali siswa sudah menulis jawaban itu sendiri.
 - Percakapan tidak disimpan. Kalau dilaporkan, pertanyaan dan jawaban AI yang dilaporkan ikut terkirim, dan siswa diberi tahu.
 
-Untuk F-11 dan F-22: akun siswa tidak melihat tombolnya, dan server menolak permintaan dari akun siswa sampai fitur ini dibuka.
+Untuk F-11 dan F-22: siswa baru bisa memakainya setelah email ke orang tuanya terkirim. Siswa lama bisa memakainya setelah pemilik menekan "Kirim email dan buka fiturnya" di Admin → Kabar ortu. Sebelum itu server menolak permintaannya dan halamannya menjelaskan alasannya.
 
 ## 7. Halaman/layar
 
@@ -252,9 +253,10 @@ Untuk F-11 dan F-22: akun siswa tidak melihat tombolnya, dan server menolak perm
 | --- | --- |
 | Masuk | Logo dan nama "carikes" dengan nama lengkap "Cari Kesalahannya" di bawahnya, tombol Google, kolom email untuk link masuk, link Privasi, tulisan "Dibuat oleh alfadev" di bagian bawah |
 | Data awal | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), email orang tua, centang izin |
-| Beranda | Sapaan, target hari ini dan Ulangan Pintar, kotak mapel berwarna, tombol "Foto PR-ku" dan "Simulasi Ujian", kartu "Kesalahan yang sering kamu lewatkan" |
+| Beranda | Sapaan, target hari ini dan Ulangan Pintar, kotak mapel berwarna, tombol "Foto PR-ku", "Rangkum materi", dan "Simulasi Ujian", kartu "Kesalahan yang sering kamu lewatkan" |
 | Rangkuman | Tab "Rangkuman" dan "Kartu hafalan" untuk satu bab, tombol ke latihan bab itu |
-| Rangkum halaman buku | Pilih mapel, foto satu halaman atau unggah gambar/PDF dan pilih halamannya, lalu inti materi, rumus, dan kuis |
+| Rangkum materi | Pilih mapel, foto atau unggah sampai 10 halaman, lalu rangkuman per bagian, rumus, dan pilihan membuat soal |
+| Admin: Kabar ortu | Jumlah siswa yang orang tuanya belum diberi tahu, isi email, tombol "Kirim email dan buka fiturnya" |
 | Tanya tutor | Percakapan tentang satu bab, contoh pertanyaan, kolom tulis, tombol lapor |
 | Ulangan Pintar | Soal yang jatuh tempo hari ini, tampil seperti Latihan |
 | Simulasi Ujian | Pilihan mapel, bab, jumlah soal; lalu soal dengan sisa waktu; lalu hasil dan pembahasan |

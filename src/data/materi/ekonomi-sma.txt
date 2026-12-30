@@ -1,4 +1,35 @@
 # ch-ekonomi-10-1
+* Kenapa ada ilmu ekonomi
++ Uang jajanmu Rp20.000, tetapi kamu ingin bakso, pulsa, dan buku. Tidak semuanya bisa. Itulah inti ilmu ekonomi: kebutuhan tidak ada habisnya, sedangkan alat pemuasnya terbatas. Negara pun mengalami hal yang sama, hanya angkanya lebih besar. Ilmu ini membantu memilih dengan lebih masuk akal.
+~ Ilmu ekonomi :: ilmu tentang cara manusia memilih dan memakai sumber daya terbatas untuk memenuhi kebutuhannya
+~ Kelangkaan :: kebutuhan tidak terbatas sedangkan alat pemuasnya terbatas
+~ Asal kata ekonomi :: oikonomia (Yunani), artinya aturan rumah tangga
+~ Adam Smith :: bapak ilmu ekonomi, penulis The Wealth of Nations (1776)
+* Kebutuhan dan alat pemuasnya
++ Kebutuhan dibagi menurut pentingnya (primer, sekunder, tersier), waktunya (sekarang, nanti, mendadak), sifatnya (jasmani, rohani), dan pemakainya (pribadi, bersama). Alat pemuasnya berupa barang dan jasa. Udara gratis disebut barang bebas, sedangkan yang harus dibeli atau diusahakan disebut barang ekonomi.
+~ Barang bebas dan barang ekonomi :: melimpah tanpa pengorbanan, dan terbatas serta perlu pengorbanan
+~ Barang substitusi dan komplementer :: saling menggantikan, dan dipakai bersama
+~ Barang konsumsi dan barang produksi :: langsung dipakai, dan dipakai membuat barang lain
+~ Guna bentuk, tempat, waktu, milik :: kegunaan bertambah karena diubah, dipindah, disimpan, atau dimiliki
+* Biaya peluang
++ Setiap memilih, ada yang dilepas. Kalau kamu ikut lomba dan karena itu tidak bekerja dengan upah Rp200.000, biaya peluangnya Rp200.000. Kalau pilihan yang dilepas banyak, ambil yang nilainya paling tinggi saja, jangan dijumlahkan. Beda dengan biaya nyata, yaitu uang yang benar-benar keluar.
+~ Biaya peluang (arti) :: nilai satu pilihan terbaik yang dilepaskan
+~ Biaya eksplisit dan implisit :: uang yang benar-benar keluar, dan nilai kesempatan yang hilang
+~ Skala prioritas :: urutan kebutuhan dari yang paling penting
+* Prinsip dan motif
++ Prinsip ekonomi berarti hasil sebesar mungkin dengan pengorbanan tertentu. Tindakan ekonomi yang memakai prinsip ini disebut rasional. Motif adalah alasan orang bertindak: mencari untung, dihargai, berkuasa, atau membantu sesama.
+~ Prinsip ekonomi :: pengorbanan tertentu untuk hasil sebesar mungkin, atau hasil tertentu dengan pengorbanan sekecil mungkin
+~ Motif ekonomi :: alasan yang mendorong orang melakukan tindakan ekonomi
+~ Tindakan ekonomi rasional dan irasional :: dipikir untung ruginya, dan tidak dipikir untung ruginya
+* Pembagian ilmu ekonomi
++ Menurut Alfred Marshall ada ekonomi deskriptif, teori, dan terapan. Menurut ruang lingkupnya ada mikro dan makro. Harga cabai di pasar dibahas mikro, inflasi nasional dibahas makro. Pernyataan "inflasi 3%" itu positif (fakta), "pemerintah sebaiknya menaikkan upah" itu normatif (pendapat).
+~ Ekonomi mikro :: membahas perilaku rumah tangga, perusahaan, dan satu pasar
+~ Ekonomi makro :: membahas ekonomi negara secara keseluruhan, misalnya inflasi dan pengangguran
+~ Ekonomi positif dan normatif :: menyatakan fakta, dan menyatakan apa yang sebaiknya
+~ Ekonomi deskriptif, teori, terapan :: menggambarkan keadaan, menjelaskan hubungan, dan menerapkan pada kebijakan
+& Pilihan A untung 5 juta, B 7 juta, C 6 juta. Kamu memilih B. Biaya peluangnya? :: 6 juta (pilihan C)
+& Membahas pengangguran nasional termasuk mikro atau makro? :: makro
+& Kayu jadi meja menambah guna apa? :: guna bentuk
 - Ilmu ekonomi mempelajari cara manusia memenuhi kebutuhan yang tidak terbatas dengan sumber daya yang terbatas.
 - Kelangkaan membuat orang harus memilih.
 - Biaya peluang adalah nilai pilihan terbaik yang dilepaskan.
@@ -10,6 +41,38 @@
 > Biaya peluangnya Rp2 juta.
 ! Biaya peluang bukan jumlah semua pilihan yang dilepas, hanya yang terbaik.
 # ch-ekonomi-10-2
+* Tiga pertanyaan besar
++ Setiap negara harus menjawab: barang apa yang dibuat dan berapa banyak, bagaimana membuatnya, dan untuk siapa hasilnya. Membangun rumah sakit atau jalan tol? Memakai banyak pekerja atau mesin? Dijual ke yang mampu atau dibagikan? Jawabannya tergantung sistem ekonomi.
+~ What, how, for whom :: barang apa, bagaimana caranya, dan untuk siapa diproduksi
+~ Masalah ekonomi klasik :: produksi, distribusi, dan konsumsi
+~ Padat karya dan padat modal :: memakai banyak tenaga kerja, dan memakai banyak mesin
+* Kurva kemungkinan produksi
++ Bayangkan negara hanya membuat beras dan baju. Kalau tenaga dipindah ke baju, beras berkurang. Kurva KKP menggambarkan batas maksimalnya. Titik di dalam kurva berarti sumber daya belum terpakai penuh, di garis berarti efisien, di luar berarti belum mampu. Teknologi baru menggeser kurva ke luar.
+~ Kurva kemungkinan produksi (KKP) :: garis gabungan dua barang yang bisa dibuat dengan semua sumber daya
+~ Titik di dalam KKP :: sumber daya belum dipakai penuh, ada pengangguran
+~ Titik di luar KKP :: belum bisa dicapai dengan sumber daya sekarang
+~ KKP bergeser ke kanan :: karena teknologi, tenaga kerja, atau modal bertambah
+* Sistem tradisional dan komando
++ Di sistem tradisional orang bekerja mengikuti kebiasaan leluhur, hubungan antarwarganya erat, tetapi lambat berkembang. Di sistem komando, pemerintah mengatur semuanya. Pengangguran dan kesenjangan lebih kecil, tetapi rakyat sulit berkreasi. Contohnya Korea Utara.
+~ Sistem ekonomi tradisional :: berdasarkan kebiasaan dan tradisi, untuk kebutuhan sendiri
+~ Sistem ekonomi komando (terpusat) :: pemerintah mengatur produksi, distribusi, dan harga
+~ Kekurangan sistem komando :: inovasi rendah dan hak milik pribadi dibatasi
+* Sistem pasar dan campuran
++ Di sistem pasar, harga ditentukan pembeli dan penjual. Adam Smith menyebutnya tangan tak terlihat. Orang bersemangat berusaha, tetapi yang lemah bisa tertinggal dan bisa muncul monopoli. Sistem campuran mengambil jalan tengah: pasar bebas, tetapi pemerintah ikut mengatur. Hampir semua negara memakai ini.
+~ Sistem ekonomi pasar :: kegiatan ekonomi diserahkan kepada pasar dan swasta
+~ Invisible hand :: gagasan Adam Smith bahwa pasar mengatur dirinya lewat harga
+~ Kelebihan sistem pasar :: persaingan mendorong mutu, inovasi, dan efisiensi
+~ Kekurangan sistem pasar :: kesenjangan dan peluang monopoli
+~ Sistem ekonomi campuran :: gabungan peran pasar dan peran pemerintah
+* Sistem ekonomi Indonesia
++ Indonesia memakai demokrasi ekonomi berdasarkan Pancasila dan Pasal 33 UUD 1945. Cabang produksi penting dikuasai negara, kekayaan alam untuk kemakmuran rakyat, dan koperasi menjadi bentuk usaha yang sesuai asas kekeluargaan. Yang dihindari: free fight liberalism, etatisme, dan monopoli yang merugikan.
+~ Sistem ekonomi Pancasila :: demokrasi ekonomi berasas kekeluargaan sesuai Pasal 33 UUD 1945
+~ Free fight liberalism :: persaingan bebas yang saling mematikan, harus dihindari
+~ Etatisme :: negara terlalu dominan sehingga mematikan usaha rakyat
+~ Pelaku utama ekonomi Indonesia :: BUMN, swasta, dan koperasi
+& Memilih memakai mesin atau tenaga manusia menjawab pertanyaan? :: how (bagaimana)
+& Harga sembako dibatasi pemerintah tetapi swasta bebas berusaha. Sistem apa? :: campuran
+& Banyak pabrik menganggur. Posisi di KKP? :: di dalam kurva
 - Tiga masalah pokok ekonomi modern: barang apa (what), bagaimana (how), dan untuk siapa (for whom) diproduksi.
 - Sistem tradisional mengikuti kebiasaan, sistem komando diatur pemerintah, sistem pasar diserahkan ke pasar, sistem campuran menggabungkan keduanya.
 - Sistem ekonomi Indonesia adalah ekonomi Pancasila, berdasar Pasal 33 UUD 1945.
@@ -19,6 +82,38 @@
 > Jadi itu masalah "bagaimana" (how).
 ! Sistem campuran tetap punya peran pemerintah, jadi bukan pasar bebas penuh.
 # ch-ekonomi-10-3
+* Empat pelaku ekonomi
++ Rumah tangga konsumen membeli barang dan menawarkan tenaga kerja, tanah, modal. Perusahaan mengolahnya jadi barang. Pemerintah mengatur dan membangun. Masyarakat luar negeri membeli ekspor dan menjual impor. Kalau salah satu terganggu, yang lain ikut terasa.
+~ Rumah tangga konsumen :: pemakai barang jasa dan pemilik faktor produksi
+~ Rumah tangga produsen :: pembuat barang jasa dan pembeli faktor produksi
+~ Peran pemerintah :: pengatur, konsumen, dan produsen
+~ Peran masyarakat luar negeri :: perdagangan, investasi, dan tenaga kerja antarnegara
+* Aliran uang dan barang
++ Dalam circular flow, ada dua pasar. Di pasar faktor produksi, rumah tangga menjual tenaga dan menerima upah. Di pasar barang, rumah tangga membayar dan menerima barang. Tanah dibalas sewa, tenaga kerja upah, modal bunga, dan kewirausahaan laba.
+~ Circular flow :: diagram aliran barang, jasa, dan uang antarpelaku ekonomi
+~ Balas jasa faktor produksi :: sewa, upah, bunga, dan laba
+~ Faktor produksi asli dan turunan :: alam dan tenaga kerja, serta modal dan kewirausahaan
+~ Pasar output dan pasar input :: tempat barang dan jasa, dan tempat faktor produksi diperjualbelikan
+* Perilaku konsumen
++ Gelas es teh pertama nikmat sekali, gelas kelima bikin mual. Tambahan kepuasan makin kecil, itulah Hukum Gossen I. Hukum Gossen II: orang membagi uang ke berbagai kebutuhan sampai kepuasan tambahan per rupiahnya seimbang. Kepuasan bisa dianggap terukur (kardinal) atau hanya bisa diurutkan (ordinal) lewat kurva indiferen.
+~ Hukum Gossen I :: tambahan kepuasan makin berkurang kalau satu barang terus dikonsumsi
+~ Hukum Gossen II :: orang memenuhi berbagai kebutuhan sampai kepuasan tambahannya seimbang
+~ Utilitas marginal :: tambahan kepuasan dari menambah satu unit konsumsi
+~ Pendekatan kardinal dan ordinal :: kepuasan bisa diukur angka, dan kepuasan hanya bisa diurutkan
+~ Kurva indiferen :: gabungan dua barang yang memberi kepuasan sama
+* Perilaku produsen
++ Sepetak sawah dikerjakan 2 orang lalu 5 orang, hasilnya naik. Dengan 20 orang justru saling mengganggu. Ini hukum hasil yang makin berkurang. Laba terjadi kalau penerimaan lebih besar dari biaya. Biaya tetap tidak berubah walau produksi nol, misalnya sewa gedung. Biaya variabel ikut jumlah produksi, misalnya bahan baku.
+~ Hukum hasil yang makin berkurang :: menambah satu input terus-menerus membuat tambahan hasil makin kecil
+~ Biaya tetap dan biaya variabel :: tidak bergantung jumlah produksi, dan berubah mengikuti jumlah produksi
+~ Biaya total :: biaya tetap + biaya variabel
+~ Titik impas (BEP) :: saat penerimaan sama dengan biaya
+* Perluasan dan peran wirausaha
++ Produksi bisa diperbanyak (ekstensifikasi) atau diperbaiki caranya (intensifikasi). Wirausahawan menggabungkan semua faktor produksi. Konsumen yang bijak membeli sesuai kebutuhan, produsen yang bijak menjaga mutu dan lingkungan.
+~ Intensifikasi dan ekstensifikasi :: memperbaiki cara produksi, dan menambah faktor produksi
+~ Fungsi produksi :: hubungan antara input yang dipakai dan output yang dihasilkan
+& Total produksi 100 dengan 5 pekerja. Produk rata-ratanya? :: 20
+& Pekerja naik dari 5 ke 6, produksi dari 100 ke 115. Produk marginalnya? :: 15
+& Biaya tetap 2 juta, variabel 3 juta, penerimaan 6 juta. Labanya? :: 1 juta
 - Pelaku ekonomi: rumah tangga konsumen, rumah tangga produsen, pemerintah, dan masyarakat luar negeri.
 - Rumah tangga menyediakan faktor produksi dan menerima sewa, upah, bunga, serta laba.
 - Faktor produksi: alam, tenaga kerja, modal, dan kewirausahaan.
@@ -31,6 +126,38 @@
 > Produk marginalnya 8 kursi.
 ! Produk marginal yang turun tidak berarti produksi totalnya turun. Totalnya hanya naik lebih lambat.
 # ch-ekonomi-10-4
+* Permintaan
++ Permintaan bukan sekadar ingin, tetapi juga mampu membayar. Harga naik, orang mengurangi pembelian. Kurvanya turun dari kiri atas ke kanan bawah. Kalau pendapatan naik, selera berubah, atau harga barang pengganti naik, kurvanya bergeser.
+~ Permintaan :: jumlah barang yang ingin dan mampu dibeli pada berbagai tingkat harga
+~ Hukum permintaan :: harga naik, jumlah diminta turun, dengan syarat faktor lain tetap
+~ Ceteris paribus :: faktor lain dianggap tetap
+~ Faktor permintaan selain harga :: pendapatan, selera, harga barang lain, jumlah penduduk, dan perkiraan harga
+~ Permintaan efektif :: permintaan yang disertai daya beli dan benar-benar terjadi
+* Penawaran
++ Penjual makin semangat kalau harganya tinggi, jadi kurvanya naik ke kanan atas. Kurva bergeser kalau biaya produksi, teknologi, pajak, subsidi, atau jumlah penjual berubah. Panen gagal menggeser penawaran ke kiri sehingga harga naik.
+~ Hukum penawaran :: harga naik, jumlah ditawarkan naik
+~ Faktor penawaran selain harga :: biaya produksi, teknologi, pajak, subsidi, jumlah penjual
+~ Pengaruh pajak dan subsidi :: pajak menggeser penawaran ke kiri, subsidi ke kanan
+* Keseimbangan pasar
++ Titik temu kedua kurva adalah harga keseimbangan. Kalau harga di atasnya, barang berlebih dan harga turun. Kalau di bawahnya, barang kurang dan harga naik. Pemerintah bisa menetapkan harga tertinggi untuk melindungi pembeli atau harga terendah untuk melindungi petani. Contoh hitungan: $Q_d = 20 - P$ dan $Q_s = P - 4$ bertemu di $P = 12$, $Q = 8$.
+~ Harga keseimbangan :: harga saat jumlah diminta sama dengan jumlah ditawarkan
+~ Surplus dan shortage :: kelebihan penawaran, dan kelebihan permintaan
+~ Harga eceran tertinggi dan harga dasar :: melindungi konsumen, dan melindungi produsen
+~ Persamaan garis dari dua titik :: $\frac{P - P_1}{P_2 - P_1} = \frac{Q - Q_1}{Q_2 - Q_1}$
+* Elastisitas
++ Harga garam naik dua kali lipat, kamu tetap membeli jumlah sama. Harga baju naik sedikit, kamu menunda. Garam inelastis, baju elastis. Kebutuhan pokok cenderung inelastis, barang mewah dan yang banyak penggantinya elastis. Penjual barang inelastis bisa menaikkan harga tanpa banyak kehilangan pembeli.
+~ Elastis, inelastis, uniter :: E lebih dari 1, E kurang dari 1, dan E sama dengan 1
+~ Contoh barang inelastis dan elastis :: beras dan garam, serta barang mewah dan barang yang banyak penggantinya
+~ Elastis sempurna dan inelastis sempurna :: E tak hingga (garis mendatar), dan E nol (garis tegak)
+* Bentuk pasar
++ Persaingan sempurna: banyak penjual, barang sama, tidak ada yang bisa mengatur harga. Monopolistik: banyak penjual tetapi produknya dibedakan, misalnya sabun. Oligopoli: beberapa penjual besar, misalnya operator seluler. Monopoli: satu penjual, misalnya listrik oleh PLN. Monopsoni berarti satu pembeli.
+~ Pasar persaingan sempurna :: banyak penjual dan pembeli, barang seragam, penjual menerima harga pasar
+~ Pasar monopolistik :: banyak penjual dengan produk yang dibedakan, misalnya sampo
+~ Pasar monopsoni :: hanya ada satu pembeli
+~ KPPU :: lembaga yang mengawasi persaingan usaha di Indonesia
+& $Q_d = 30 - 2P$ dan $Q_s = P$. Harga keseimbangannya? :: 10
+& Harga naik 10%, permintaan turun 5%. Elastis atau inelastis? :: inelastis (E = 0,5)
+& Panen melimpah, permintaan tetap. Harga cenderung? :: turun
 - Hukum permintaan: harga naik, jumlah diminta turun. Hukum penawaran: harga naik, jumlah ditawarkan naik.
 - Keseimbangan pasar terjadi saat $Q_d = Q_s$.
 - Perubahan harga menggerakkan titik di sepanjang kurva. Faktor lain, seperti pendapatan, menggeser kurvanya.
@@ -43,6 +170,39 @@
 > $Q = 3 \times 20 = 60$.
 ! Kebutuhan pokok seperti beras cenderung inelastis. Harga naik pun orang tetap membeli.
 # ch-ekonomi-10-5
+* Kenapa butuh lembaga keuangan
++ Ada orang yang punya uang lebih dan ada yang butuh modal. Lembaga keuangan mempertemukan mereka. Uang yang disimpan di lemari hanya diam, uang di bank diputar untuk usaha orang lain. OJK mengawasi supaya semuanya aman.
+~ Lembaga jasa keuangan :: lembaga yang menghimpun dan menyalurkan dana masyarakat
+~ OJK :: Otoritas Jasa Keuangan, pengatur dan pengawas lembaga jasa keuangan
+~ Tujuan OJK :: kegiatan keuangan teratur, adil, terbuka, dan melindungi konsumen
+~ LPS :: menjamin simpanan nasabah bank
+* Bank
++ Bank umum menerima tabungan, giro, deposito, lalu memberi kredit dan melayani transfer. BPR lebih kecil dan tidak melayani giro. Bank syariah memakai bagi hasil, bukan bunga. Keuntungan bank datang dari selisih bunga pinjaman dan bunga simpanan.
+~ Tabungan, giro, deposito :: bisa diambil dengan syarat tertentu, diambil dengan cek atau giro, dan diambil pada jangka waktu tertentu
+~ Bank umum dan BPR :: melayani semua jasa termasuk giro, dan tidak melayani giro
+~ Bank syariah :: bank dengan prinsip bagi hasil tanpa bunga
+~ Kredit aktif dan pasif bank :: menyalurkan pinjaman, dan menghimpun dana masyarakat
+~ Prinsip 5C kredit :: character, capacity, capital, collateral, condition of economy
+* Lembaga nonbank
++ Asuransi menanggung risiko dengan imbalan premi. Pegadaian meminjamkan uang dengan jaminan barang. Dana pensiun mengelola uang untuk hari tua. Perusahaan pembiayaan (leasing) membantu membeli motor secara cicilan. Koperasi simpan pinjam melayani anggotanya.
+~ Asuransi, premi, polis :: penanggung risiko, uang yang dibayar peserta, dan surat perjanjiannya
+~ Pegadaian :: memberi pinjaman dengan jaminan barang bergerak
+~ Leasing :: pembiayaan barang dengan cara mencicil
+~ Dana pensiun :: mengelola dana untuk penghasilan setelah berhenti bekerja
+* Pasar modal
++ Perusahaan yang butuh modal bisa menjual saham atau obligasi di Bursa Efek Indonesia. Pemegang saham ikut memiliki dan bisa mendapat dividen atau untung dari kenaikan harga. Pemegang obligasi mendapat bunga tetap (kupon). Makin tinggi peluang untung, makin tinggi risikonya.
+~ Saham :: bukti kepemilikan perusahaan
+~ Obligasi :: surat utang dengan bunga tetap (kupon)
+~ Dividen dan capital gain :: pembagian laba, dan untung dari selisih harga jual saham
+~ Reksa dana :: kumpulan dana banyak orang yang dikelola manajer investasi
+~ Pasar perdana dan pasar sekunder :: penjualan pertama dari perusahaan, dan jual beli antarinvestor
+* Bijak mengelola uang
++ Sisihkan dulu untuk menabung dan dana darurat sebelum berbelanja. Sebelum investasi atau meminjam online, periksa izinnya di OJK. Janji untung besar tanpa risiko hampir pasti penipuan.
+~ Dana darurat :: tabungan untuk keadaan mendadak, biasanya 3 sampai 6 kali pengeluaran bulanan
+~ Ciri investasi bodong :: untung besar dijamin, tanpa izin OJK, dan minta merekrut orang
+& Nasabah menyimpan Rp1 miliar lalu banknya dicabut izinnya. Dijamin LPS? :: ya, batasnya Rp2 miliar
+& Mencicil motor lewat perusahaan pembiayaan disebut? :: leasing
+& Siapa yang mendapat dividen? :: pemegang saham
 - OJK mengatur dan mengawasi lembaga jasa keuangan.
 - Bank umum melayani tabungan, kredit, dan pembayaran. BPR tidak melayani giro.
 - Lembaga nonbank: asuransi, pegadaian, dana pensiun, dan pembiayaan.
@@ -53,6 +213,38 @@
 > Periksa izinnya di OJK sebelum menaruh uang.
 ! Saham memberi dividen, obligasi memberi bunga (kupon).
 # ch-ekonomi-10-6
+* Bank Indonesia
++ Bank Indonesia bukan tempat kita menabung. Ia adalah bank sentral, bank bagi bank lain. Tugasnya menjaga nilai rupiah, baik terhadap harga barang (inflasi) maupun terhadap mata uang lain (kurs). BI bekerja mandiri, tidak boleh dicampuri pihak lain.
+~ Bank sentral Indonesia :: Bank Indonesia
+~ Tujuan BI :: menjaga stabilitas nilai rupiah, sistem pembayaran, dan ikut menjaga stabilitas sistem keuangan
+~ Tugas BI :: kebijakan moneter, sistem pembayaran, dan stabilitas sistem keuangan
+~ Lender of last resort :: BI memberi pinjaman terakhir bagi bank yang kesulitan dana jangka pendek
+* Mengatur uang beredar
++ Kalau uang terlalu banyak, harga naik. BI bisa menaikkan suku bunga acuan (BI-Rate) supaya orang menabung. Kalau ekonomi lesu, suku bunga diturunkan supaya orang meminjam dan berusaha.
+~ BI-Rate :: suku bunga acuan yang ditetapkan Bank Indonesia
+~ Suku bunga dinaikkan :: uang beredar berkurang dan inflasi ditekan
+* Sistem pembayaran
++ Sistem pembayaran adalah aturan, lembaga, dan alat untuk memindahkan uang. Transfer besar lewat RTGS, transfer ritel lewat SKNBI atau BI-FAST. BI-FAST berjalan 24 jam dengan biaya murah.
+~ Sistem pembayaran :: aturan, lembaga, dan cara untuk memindahkan dana
+~ BI-RTGS :: transfer nilai besar yang diproses satu per satu saat itu juga
+~ SKNBI (kliring) :: transfer yang diproses berkelompok
+~ BI-FAST :: transfer ritel cepat yang tersedia 24 jam
+* Alat pembayaran
++ Uang berkembang dari barter, uang barang, uang logam, kertas, sampai digital. Syaratnya diterima umum, mudah dibawa, tahan lama, dan nilainya stabil. Nontunai punya beberapa bentuk: kartu debit langsung memotong saldo, kartu kredit berutang dulu, uang elektronik diisi dulu.
+~ Kartu debit dan kartu kredit :: memotong saldo rekening, dan berutang lalu dibayar kemudian
+~ Uang elektronik :: uang yang diisi dulu lalu dipakai lewat kartu atau aplikasi
+~ QRIS :: satu kode QR untuk semua aplikasi pembayaran
+~ Cek dan bilyet giro :: perintah membayar tunai, dan perintah memindahkan dana ke rekening
+~ Nilai nominal, intrinsik, riil :: angka yang tertulis, nilai bahan pembuatnya, dan daya belinya
+* Uang rupiah
++ Rupiah wajib dipakai untuk transaksi di Indonesia. BI merencanakan, mengeluarkan, mengedarkan, menarik, dan memusnahkan uang, sedangkan Peruri mencetaknya. Kenali keaslian dengan 3D, rawat dengan 5 jangan: dilipat, dicoret, distapler, diremas, dibasahi.
+~ Peruri :: perusahaan yang mencetak uang rupiah
+~ 3D :: dilihat, diraba, diterawang untuk mengenali uang asli
+~ 5 jangan merawat rupiah :: dilipat, dicoret, distapler, diremas, dibasahi
+~ GNNT :: Gerakan Nasional Non Tunai
+& Transfer Rp500 juta yang harus masuk saat itu juga lewat? :: BI-RTGS
+& Uang Rp100.000 hanya bisa membeli barang yang dulu Rp80.000. Nilai apa yang turun? :: nilai riil
+& Apakah masyarakat bisa menabung di Bank Indonesia? :: tidak
 - Bank Indonesia adalah bank sentral. Tujuannya menjaga stabilitas nilai rupiah.
 - BI adalah satu-satunya lembaga yang berhak mengeluarkan dan mengedarkan uang rupiah.
 - Alat pembayaran tunai: uang kertas dan logam. Nontunai: kartu, transfer, dan uang elektronik.
@@ -63,6 +255,38 @@
 > BI mengatur kebijakan moneter dan sistem pembayaran.
 ! Uang elektronik nilainya sudah disetor dulu, sedangkan kartu kredit adalah pinjaman.
 # ch-ekonomi-11-1
+* Badan usaha dan perusahaan
++ Badan usaha adalah kesatuan hukum yang mencari keuntungan, perusahaan adalah tempat produksinya. Satu badan usaha bisa punya banyak pabrik. Berdasarkan pemiliknya ada BUMN, BUMD, BUMS, dan koperasi. Berdasarkan bidangnya ada ekstraktif, agraris, industri, perdagangan, dan jasa.
+~ Badan usaha dan perusahaan :: kesatuan hukum yang mencari laba, dan tempat kegiatan produksi
+~ Badan usaha ekstraktif dan agraris :: mengambil langsung hasil alam, dan membudidayakan
+* BUMN
++ BUMN dimiliki negara dan mengelola bidang penting bagi orang banyak. Bentuknya Persero yang mencari laba (misalnya PT KAI) dan Perum yang mengutamakan layanan umum (misalnya Bulog). BUMD milik daerah, misalnya PDAM.
+~ BUMN Persero :: berbentuk PT, saham negara minimal 51%, mengejar laba
+~ Perum :: modal seluruhnya milik negara, mengutamakan layanan umum, misalnya Perum Bulog
+~ BUMD :: milik pemerintah daerah, misalnya PDAM dan bank daerah
+~ Peran BUMN :: menyediakan kebutuhan umum, menambah pendapatan negara, dan mencegah monopoli swasta
+* Badan usaha swasta
++ Usaha perseorangan mudah didirikan, tetapi semua risiko ditanggung sendiri. Firma dijalankan beberapa orang dengan nama bersama, semuanya bertanggung jawab penuh. CV punya sekutu aktif dan pasif. PT berbadan hukum, modalnya terbagi dalam saham, dan tanggung jawab pemiliknya terbatas.
+~ Usaha perseorangan :: milik satu orang, mudah didirikan, tanggung jawab tidak terbatas
+~ Firma :: beberapa orang dengan nama bersama, semua bertanggung jawab penuh
+~ CV :: sekutu aktif mengelola, sekutu pasif menanam modal
+~ PT :: badan hukum dengan modal saham dan tanggung jawab terbatas
+~ RUPS, direksi, komisaris :: kekuasaan tertinggi, pengelola, dan pengawas PT
+* Koperasi
++ Koperasi beranggotakan orang yang sepakat membantu satu sama lain. Dasarnya UU No. 25 Tahun 1992. Modal sendiri dari simpanan pokok, wajib, cadangan, dan hibah. Rapat anggota memegang kekuasaan tertinggi. SHU anggota dihitung dari jasa modal dan jasa belanja.
+~ Asas koperasi :: kekeluargaan
+~ Modal sendiri koperasi :: simpanan pokok, simpanan wajib, dana cadangan, dan hibah
+~ Perangkat koperasi :: rapat anggota, pengurus, pengawas
+~ Rumus SHU jasa modal :: $\frac{\text{simpanan anggota}}{\text{total simpanan}} \times \text{bagian SHU untuk modal}$
+~ Rumus SHU jasa anggota :: $\frac{\text{belanja anggota}}{\text{total penjualan}} \times \text{bagian SHU untuk anggota}$
+~ Jenis koperasi :: produksi, konsumsi, simpan pinjam, jasa, dan pemasaran
+* Memulai usaha
++ Manajemen usaha terdiri dari perencanaan, pengorganisasian, penggerakan, dan pengawasan (POAC). UMKM sekarang cukup mendaftar lewat OSS untuk mendapat NIB. Kenali pembeli, hitung biaya, dan mulai kecil dulu.
+~ POAC :: planning, organizing, actuating, controlling
+~ NIB :: Nomor Induk Berusaha, didaftarkan lewat OSS
+& Simpanan Ani 1 juta dari total 50 juta, bagian SHU modal 10 juta. Bagiannya? :: Rp200.000
+& PT bangkrut dengan utang besar. Apakah rumah pribadi pemegang saham disita? :: tidak, tanggung jawabnya sebatas saham
+& Tambang batu bara termasuk badan usaha? :: ekstraktif
 - BUMN dimiliki negara, BUMS dimiliki swasta, BUMD dimiliki daerah, dan koperasi dimiliki anggotanya.
 - Bentuk badan usaha swasta: perseorangan, firma, CV, dan PT.
 - PT terpisah dari pemiliknya. Pemegang saham hanya menanggung kerugian sebesar sahamnya.
@@ -73,6 +297,37 @@
 > Kerugian Budi paling banyak Rp10 juta.
 ! Dalam firma, harta pribadi sekutu bisa ikut dipakai membayar utang.
 # ch-ekonomi-11-2
+* Apa itu pendapatan nasional
++ Pendapatan nasional menunjukkan nilai barang dan jasa akhir suatu negara dalam satu tahun. Ibarat rapor ekonomi. Yang dihitung barang akhir, bukan bahan mentahnya, supaya tidak terhitung dua kali. Roti dihitung, tepungnya tidak lagi.
+~ Pendapatan nasional :: nilai seluruh barang dan jasa akhir yang dihasilkan suatu negara dalam setahun
+~ Penghitungan ganda :: nilai yang terhitung dua kali, dicegah dengan menghitung nilai tambah
+~ Nilai tambah :: nilai output dikurangi nilai bahan yang dipakai
+* Dari PDB sampai DI
++ PDB dihitung menurut wilayah, PNB menurut warga negara. Urutannya: PDB, PNB, PNN (dikurangi penyusutan), PN (dikurangi pajak tidak langsung, ditambah subsidi), PI (yang diterima perseorangan), dan DI (setelah pajak langsung). DI dipakai untuk belanja dan menabung.
+~ PDB :: hasil semua produksi di dalam wilayah negara, termasuk milik orang asing
+~ PNN :: PNB dikurangi penyusutan
+~ Pendapatan nasional bersih (NNI) :: PNN - pajak tidak langsung + subsidi
+~ Pendapatan perseorangan (PI) :: NNI - laba ditahan - iuran - pajak perseroan + transfer payment
+~ Pendapatan siap belanja (DI) :: PI - pajak langsung
+~ Transfer payment :: penerimaan tanpa balas jasa saat itu, misalnya pensiun dan bantuan sosial
+* Tiga cara menghitung
++ Pendekatan produksi menjumlahkan nilai tambah semua sektor. Pendekatan pendapatan menjumlahkan upah, sewa, bunga, dan laba. Pendekatan pengeluaran menjumlahkan konsumsi, investasi, belanja pemerintah, dan ekspor bersih. Secara teori hasilnya sama.
+~ Pendekatan produksi :: menjumlahkan nilai tambah semua lapangan usaha
+~ C, I, G, X, M :: konsumsi, investasi, belanja pemerintah, ekspor, impor
+~ r, w, i, p :: sewa, upah, bunga, laba
+* Per kapita dan harga
++ Pendapatan per kapita memudahkan membandingkan negara. PDB nominal memakai harga sekarang, PDB riil memakai harga tahun dasar. Kalau PDB nominal naik hanya karena harga naik, rakyat belum tentu lebih sejahtera.
+~ PDB nominal dan riil :: memakai harga berlaku, dan memakai harga tahun dasar
+~ Kegunaan pendapatan per kapita :: membandingkan kesejahteraan antarnegara dan antartahun
+~ Kelemahan pendapatan per kapita :: tidak menunjukkan pemerataan
+* Kesenjangan
++ Kurva Lorenz menggambarkan pembagian pendapatan. Garis lurus diagonal berarti merata sempurna. Makin melengkung menjauh, makin timpang. Rasio Gini mengubahnya jadi angka. Pemerintah mengurangi kesenjangan dengan pajak progresif, bantuan sosial, pendidikan, dan pembangunan daerah.
+~ Kurva Lorenz :: kurva pembagian pendapatan, makin jauh dari diagonal makin timpang
+~ Gini rendah, sedang, tinggi :: di bawah 0,3, antara 0,3 dan 0,5, dan di atas 0,5
+~ Cara mengurangi kesenjangan :: pajak progresif, bantuan sosial, pendidikan, dan pemerataan pembangunan
+& C 500, I 200, G 150, X 100, M 80. Pendapatan nasionalnya? :: 870
+& Gaji TKI di Malaysia masuk PDB atau PNB Indonesia? :: PNB
+& r 50, w 300, i 40, p 110. Pendapatan nasionalnya? :: 500
 - PDB menghitung semua barang dan jasa yang dihasilkan di dalam negeri, termasuk oleh orang asing.
 - PNB menghitung hasil warga negara, di dalam maupun luar negeri.
 - Tiga cara menghitung pendapatan nasional: produksi, pendapatan, dan pengeluaran.
@@ -87,6 +342,37 @@
 > $Y = 900$ triliun.
 ! Impor dikurangkan karena barangnya tidak dibuat di dalam negeri.
 # ch-ekonomi-11-3
+* Siapa saja tenaga kerja
++ Penduduk usia 15 tahun ke atas disebut usia kerja. Yang bekerja atau mencari kerja disebut angkatan kerja. Pelajar, ibu rumah tangga, dan pensiunan bukan angkatan kerja, tetapi bukan berarti pengangguran. Penganggur adalah yang ingin bekerja dan mencari, tetapi belum dapat.
+~ Tenaga kerja :: penduduk usia kerja yang mampu menghasilkan barang atau jasa
+~ Angkatan kerja :: penduduk usia kerja yang bekerja atau mencari pekerjaan
+~ Bukan angkatan kerja :: pelajar, pengurus rumah tangga, pensiunan
+~ Kesempatan kerja :: jumlah lapangan kerja yang tersedia
+* Jenis tenaga kerja
++ Ada tenaga terdidik (dokter), terlatih (montir), dan tidak terdidik (kuli angkut). Menurut hubungannya dengan produksi ada langsung (penjahit) dan tidak langsung (satpam pabrik).
+~ Terdidik, terlatih, tidak terdidik :: lewat pendidikan tinggi, lewat latihan, dan mengandalkan tenaga
+~ Tenaga kerja langsung dan tidak langsung :: terlibat di proses produksi, dan mendukung dari luar proses
+* Pengangguran
++ Dilihat dari lama kerja: terbuka (tidak bekerja sama sekali), setengah menganggur (kurang dari 35 jam seminggu), dan terselubung (bekerja tetapi tidak optimal). Dari sebabnya: friksional, struktural, siklikal, musiman, teknologi. Dampaknya daya beli turun, kemiskinan, dan masalah sosial.
+~ Pengangguran terbuka :: sama sekali tidak bekerja dan sedang mencari kerja
+~ Setengah menganggur dan terselubung :: jam kerja kurang dari 35 jam seminggu, dan bekerja tidak sesuai kemampuannya
+~ Pengangguran friksional dan struktural :: sedang berpindah kerja, dan keterampilan tidak cocok dengan perubahan ekonomi
+~ Pengangguran siklikal :: karena ekonomi sedang lesu
+~ Pengangguran teknologi :: karena pekerjaan digantikan mesin
+~ Rumus kesempatan kerja (persen) :: $\frac{\text{yang bekerja}}{\text{angkatan kerja}} \times 100\%$
+* Upah
++ Upah ditentukan oleh permintaan dan penawaran tenaga kerja, keterampilan, dan aturan. Ada upah waktu, upah satuan hasil, borongan, dan bonus. Pemerintah menetapkan upah minimum supaya pekerja hidup layak. Upah riil adalah upah yang sudah memperhitungkan harga.
+~ Upah minimum :: batas upah terendah yang ditetapkan pemerintah
+~ Upah nominal dan upah riil :: jumlah uang yang diterima, dan daya beli upah itu
+~ Sistem upah :: waktu, satuan hasil, borongan, premi atau bonus, dan bagi hasil
+~ Hukum besi upah (Lassalle) :: upah cenderung ditekan sampai batas kebutuhan hidup minimum
+* Meningkatkan mutu
++ Caranya pendidikan kejuruan, pelatihan di BLK, magang, kursus daring, dan jaminan kesehatan. Pengangguran dikurangi dengan padat karya, informasi lowongan, wirausaha, dan investasi. Pilih keterampilan yang dibutuhkan masa depan.
+~ BLK :: Balai Latihan Kerja, tempat pelatihan keterampilan
+~ Cara mengatasi pengangguran friksional dan siklikal :: informasi lowongan kerja, dan meningkatkan daya beli serta proyek pemerintah
+& Angkatan kerja 150 juta, menganggur 9 juta. Tingkat penganggurannya? :: 6%
+& Usia kerja 200 juta, angkatan kerja 140 juta. TPAK-nya? :: 70%
+& Petani menunggu musim tanam. Pengangguran apa? :: musiman
 - Tenaga kerja adalah penduduk usia 15 tahun ke atas yang bisa bekerja.
 - Angkatan kerja terdiri dari yang bekerja dan yang mencari kerja. Pelajar dan ibu rumah tangga termasuk bukan angkatan kerja.
 - Pengangguran friksional karena berpindah kerja, struktural karena keterampilan tidak cocok, siklikal karena ekonomi lesu, dan musiman karena pergantian musim.
@@ -99,6 +385,37 @@
 > $\frac{5}{100} \times 100\% = 5\%$.
 ! Pembaginya angkatan kerja, bukan jumlah penduduk.
 # ch-ekonomi-11-4
+* Uang
++ Sebelum ada uang, orang barter dan sering tidak cocok. Uang memudahkan. Uang kartal kertas dan logam, uang giral berupa saldo rekening. Jumlah uang beredar sempit (M1) berisi kartal dan giral, M2 ditambah tabungan dan deposito.
+~ Syarat uang :: diterima umum, mudah dibawa, tahan lama, mudah dibagi, dan nilainya stabil
+~ Fungsi turunan uang :: penyimpan nilai, alat pembayaran utang, dan pemindah kekayaan
+~ M1 dan M2 :: uang kartal dan giral, dan M1 ditambah uang kuasi (tabungan, deposito)
+~ Uang kuasi :: tabungan dan deposito yang tidak langsung bisa dipakai membayar
+* Permintaan dan nilai uang
++ Keynes menyebut tiga alasan orang memegang uang: transaksi, berjaga-jaga, dan spekulasi. Teori kuantitas uang menyatakan kalau uang beredar bertambah sementara barang tetap, harga naik. Dalam $MV = PT$, M uang beredar, V kecepatan berputar, P harga, T jumlah barang.
+~ Tiga motif memegang uang (Keynes) :: transaksi, berjaga-jaga, spekulasi
+~ M, V, P, T dalam teori Fisher :: jumlah uang, kecepatan beredar, harga, jumlah barang
+~ Nilai internal dan eksternal uang :: daya beli terhadap barang, dan nilainya terhadap mata uang asing
+* Indeks harga
++ Indeks harga membandingkan harga sekarang dengan tahun dasar yang nilainya 100. IHK 115 berarti harga naik 15% dari tahun dasar. Indeks tertimbang memperhatikan jumlah barang: Laspeyres memakai jumlah tahun dasar, Paasche memakai jumlah tahun sekarang.
+~ IHK :: Indeks Harga Konsumen, ukuran perubahan harga barang yang dibeli rumah tangga
+~ Indeks Laspeyres :: $\frac{\sum P_n Q_0}{\sum P_0 Q_0} \times 100$, memakai jumlah tahun dasar
+~ Indeks Paasche :: $\frac{\sum P_n Q_n}{\sum P_0 Q_n} \times 100$, memakai jumlah tahun berjalan
+~ Indeks tahun dasar :: selalu 100
+* Inflasi
++ Inflasi bukan satu harga yang naik, tetapi harga umum naik terus. Penyebabnya permintaan yang terlalu besar, biaya produksi naik, atau uang beredar berlebihan. Inflasi rendah yang stabil justru wajar, yang berbahaya adalah inflasi tinggi.
+~ Inflasi :: kenaikan harga barang umum yang berlangsung terus-menerus
+~ Demand pull dan cost push inflation :: karena permintaan berlebih, dan karena biaya produksi naik
+~ Imported inflation :: inflasi karena harga barang impor naik
+~ Inflasi ringan, sedang, berat, hiper :: di bawah 10%, 10-30%, 30-100%, dan di atas 100% setahun
+* Dampak dan cara mengatasi
++ Orang bergaji tetap merugi karena daya belinya turun. Peminjam untung karena nilai utangnya mengecil. Untuk mengatasinya, BI mengurangi uang beredar, pemerintah menaikkan pajak atau mengurangi belanja, dan pasokan barang ditambah.
+~ Yang dirugikan inflasi :: penerima gaji tetap, penabung, dan pemberi pinjaman
+~ Yang diuntungkan inflasi :: peminjam dan pemilik barang
+~ Cara mengatasi inflasi :: kurangi uang beredar, kurangi belanja negara, dan tambah pasokan barang
+& IHK tahun lalu 120, sekarang 126. Inflasinya? :: 5%
+& Harga total tahun dasar 200, sekarang 250. Indeksnya? :: 125
+& M naik, V dan T tetap. P bagaimana? :: naik
 - Uang punya fungsi asli (alat tukar, satuan hitung) dan fungsi turunan (penyimpan nilai, alat bayar utang).
 - Inflasi adalah kenaikan harga secara umum dan terus-menerus. Deflasi kebalikannya.
 - Penyebab inflasi: permintaan berlebih (demand pull) dan kenaikan biaya produksi (cost push).
@@ -112,6 +429,35 @@
 > Inflasinya 5%.
 ! Naiknya harga satu barang saja belum disebut inflasi.
 # ch-ekonomi-11-5
+* Dua tangan pengatur ekonomi
++ Ekonomi kadang terlalu panas (harga naik cepat), kadang lesu (banyak pengangguran). Ada dua alat penyeimbang: kebijakan moneter oleh Bank Indonesia lewat uang dan bunga, serta kebijakan fiskal oleh pemerintah lewat pajak dan belanja.
+~ Kebijakan moneter :: kebijakan Bank Indonesia mengatur uang beredar dan suku bunga
+~ Kebijakan fiskal :: kebijakan pemerintah mengatur pendapatan dan belanja negara
+~ Tujuan keduanya :: harga stabil, pertumbuhan, lapangan kerja, dan neraca pembayaran seimbang
+* Alat kebijakan moneter
++ Operasi pasar terbuka: menjual surat berharga untuk menyedot uang, membelinya untuk menambah uang. Politik diskonto: mengubah suku bunga. Giro wajib minimum: mengubah simpanan yang wajib ditahan bank. Kredit selektif dan imbauan moral melengkapi.
+~ Operasi pasar terbuka :: BI menjual atau membeli surat berharga
+~ BI menjual surat berharga :: uang beredar berkurang
+~ Politik diskonto :: mengatur uang beredar dengan mengubah suku bunga
+~ Giro wajib minimum (GWM) :: simpanan minimum yang wajib ditahan bank di BI
+~ Politik kredit selektif dan moral suasion :: memperketat syarat pinjaman, dan imbauan kepada bank
+* Ekspansif dan kontraktif
++ Uang ketat (kontraktif) dipakai saat inflasi: bunga naik, GWM naik, jual surat berharga. Uang longgar (ekspansif) dipakai saat lesu: bunga turun, GWM turun, beli surat berharga.
+~ Tight money policy :: mengurangi uang beredar untuk menekan inflasi
+~ Easy money policy :: menambah uang beredar untuk menggerakkan ekonomi
+~ GWM dinaikkan :: bank lebih sedikit meminjamkan, uang beredar turun
+* Alat kebijakan fiskal
++ Pemerintah mengubah tarif pajak, belanja, dan utang. Anggaran defisit memperbesar belanja saat ekonomi lesu, anggaran surplus dipakai saat terlalu panas, anggaran berimbang saat normal. Bantuan sosial dan subsidi juga termasuk fiskal.
+~ Anggaran defisit, surplus, berimbang :: belanja lebih besar, pendapatan lebih besar, dan keduanya sama
+~ Fiskal ekspansif :: belanja dinaikkan atau pajak diturunkan
+~ Fiskal kontraktif :: belanja dikurangi atau pajak dinaikkan
+~ Alat kebijakan fiskal :: pajak, belanja pemerintah, dan pembiayaan atau utang
+* Bekerja bersama
++ Kalau BI mengerem tetapi pemerintah menginjak gas, hasilnya kacau. Karena itu keduanya berkoordinasi. Contohnya saat pandemi 2020: bunga diturunkan dan bantuan sosial diperbesar bersamaan.
+~ Bauran kebijakan :: kebijakan moneter dan fiskal dijalankan serasi
+& Inflasi tinggi, sebaiknya suku bunga? :: dinaikkan
+& Pemerintah memberi diskon pajak saat ekonomi lesu. Kebijakan apa? :: fiskal ekspansif
+& BI membeli surat berharga. Uang beredar? :: bertambah
 - Kebijakan moneter dijalankan Bank Indonesia dengan mengatur jumlah uang beredar.
 - Alatnya: operasi pasar terbuka, suku bunga acuan, giro wajib minimum, dan imbauan.
 - Kebijakan fiskal dijalankan pemerintah lewat pajak dan belanja negara.
@@ -122,6 +468,37 @@
 > Pemerintah mengurangi belanja atau menaikkan pajak.
 ! BI menjual surat berharga untuk mengurangi uang beredar, membeli untuk menambahnya.
 # ch-ekonomi-11-6
+* Kenapa ada pajak
++ Jalan, sekolah negeri, tentara, dan puskesmas dibiayai pajak. Kita membayar sesuai aturan dan tidak mendapat imbalan langsung, tetapi hasilnya dinikmati bersama. Beda dengan retribusi seperti parkir, yang imbalannya langsung terasa.
+~ Pajak :: iuran wajib kepada negara berdasarkan undang-undang tanpa imbalan langsung
+~ Ciri pajak :: wajib, berdasarkan undang-undang, tanpa imbalan langsung, untuk keperluan negara
+~ Beda pajak dan retribusi :: retribusi mendapat imbalan langsung, misalnya parkir
+* Fungsi dan asas
++ Pajak mengisi kas negara (budgeter), mengatur perilaku (reguler, misalnya cukai rokok), meratakan pendapatan, dan menjaga kestabilan. Asas dari Adam Smith: adil, pasti, dipungut di saat yang tepat, dan hemat biayanya.
+~ Fungsi budgeter dan reguler :: sumber dana negara, dan alat mengatur ekonomi serta perilaku
+~ Fungsi distribusi dan stabilisasi :: meratakan pendapatan, dan menjaga ekonomi stabil
+~ Empat asas pajak Adam Smith :: equality, certainty, convenience, economy
+* Penggolongan
++ Pajak langsung seperti PPh ditanggung sendiri. Pajak tidak langsung seperti PPN dititipkan ke pembeli. Pajak pusat: PPh, PPN, PPnBM, bea meterai. Pajak daerah: kendaraan bermotor, restoran, hotel, PBB perdesaan dan perkotaan.
+~ Pajak langsung dan tidak langsung :: ditanggung sendiri (PPh), dan bisa dialihkan ke pembeli (PPN)
+~ Pajak pusat :: PPh, PPN, PPnBM, bea meterai
+~ Pajak daerah :: pajak kendaraan, hotel dan restoran, reklame, PBB perkotaan dan perdesaan
+~ PPN dan PPnBM :: pajak pertambahan nilai, dan pajak barang mewah
+~ Pajak subjektif dan objektif :: memperhatikan keadaan orangnya, dan memperhatikan objeknya
+* Tarif dan cara memungut
++ Tarif progresif makin naik, proporsional tetap persentasenya, regresif makin turun, tetap berarti jumlahnya sama. Pemungutan ada tiga: official (petugas menghitung), self assessment (wajib pajak menghitung sendiri), withholding (dipotong pihak lain, misalnya kantor).
+~ Tarif progresif, proporsional, degresif, tetap :: persentase naik, persentase sama, persentase turun, dan jumlah sama
+~ Self assessment :: wajib pajak menghitung, membayar, dan melaporkan sendiri
+~ Withholding system :: pajak dipotong pihak ketiga, misalnya perusahaan memotong gaji
+~ NPWP dan SPT :: nomor identitas wajib pajak, dan surat laporan pajak tahunan
+* Menghitung PPh
++ Kurangi penghasilan neto dengan PTKP untuk mendapat PKP, lalu kenakan tarif berlapis. PTKP Rp54 juta, ditambah Rp4,5 juta kalau menikah dan Rp4,5 juta per tanggungan, paling banyak tiga. Lapis tarifnya: 5% sampai Rp60 juta, 15% untuk di atas 60 sampai 250 juta, 25% sampai 500 juta, 30% sampai 5 miliar, 35% di atasnya. Aturan bisa berubah, jadi cek yang terbaru.
+~ PTKP orang lajang :: Rp54 juta setahun
+~ Tambahan PTKP menikah dan per tanggungan :: masing-masing Rp4,5 juta, tanggungan paling banyak tiga
+~ Lapis tarif PPh orang pribadi :: 5%, 15%, 25%, 30%, 35%
+& Lajang, penghasilan neto Rp84 juta setahun. PPh-nya? :: PKP 30 juta × 5% = Rp1,5 juta
+& Cukai rokok dinaikkan supaya perokok berkurang. Fungsi apa? :: mengatur (reguler)
+& Pajak restoran termasuk pajak pusat atau daerah? :: daerah
 - Pajak adalah iuran wajib kepada negara, bersifat memaksa, dan tanpa imbalan langsung.
 - Fungsi pajak: anggaran, mengatur, pemerataan, dan stabilisasi.
 - Pajak langsung ditanggung sendiri (PPh), pajak tidak langsung bisa dialihkan ke pembeli (PPN).
@@ -134,6 +511,36 @@
 > PPh $5\% \times 30 = 1,5$ juta, yaitu Rp1.500.000.
 ! Tarif 5% dikenakan pada PKP, bukan pada seluruh penghasilan.
 # ch-ekonomi-12-1
+* Tumbuh dan membangun
++ Pertumbuhan ibarat tinggi badan bertambah, pembangunan ibarat jadi dewasa: lebih sehat, pintar, dan mandiri. Pertumbuhan hanya melihat kenaikan produksi. Pembangunan juga melihat pendidikan, kesehatan, pemerataan, dan perubahan struktur dari pertanian ke industri serta jasa.
+~ Pertumbuhan ekonomi :: kenaikan kapasitas produksi, diukur dengan PDB riil, bersifat kuantitatif
+~ Pembangunan ekonomi :: kenaikan pendapatan disertai perbaikan mutu hidup dan struktur ekonomi, bersifat kualitatif
+~ Pertumbuhan tanpa pembangunan :: produksi naik tetapi rakyat banyak tetap miskin
+* Teori pertumbuhan
++ Adam Smith menekankan pembagian kerja dan jumlah penduduk. Schumpeter menekankan inovasi pengusaha. Harrod-Domar menekankan tabungan dan investasi. Solow menekankan teknologi. Rostow dan List melihat tahap-tahap yang dilalui.
+~ Teori Schumpeter :: pertumbuhan didorong inovasi para pengusaha
+~ Teori Harrod-Domar :: pertumbuhan membutuhkan tabungan dan investasi
+~ Teori Solow (neoklasik) :: pertumbuhan dari modal, tenaga kerja, dan kemajuan teknologi
+~ Lima tahap Rostow :: tradisional, prasyarat, lepas landas, menuju kedewasaan, konsumsi massa tinggi
+~ Tahap Friedrich List :: berburu, beternak, bertani, kerajinan, industri dan perdagangan
+* Mengukur
++ Laju pertumbuhan dihitung dari PDB riil, supaya kenaikan harga tidak ikut dihitung. Keberhasilan pembangunan dilihat dari pendapatan per kapita, IPM, angka kemiskinan, dan rasio Gini.
+~ PDB riil :: PDB yang dihitung dengan harga tahun dasar
+~ Indikator pembangunan :: pendapatan per kapita, IPM, kemiskinan, dan pemerataan
+~ Komponen IPM :: umur harapan hidup, pendidikan, dan pengeluaran
+* Masalah negara berkembang
++ Masalahnya kemiskinan, pengangguran, utang, kurang modal, dan teknologi rendah. Nurkse menyebut lingkaran setan: miskin, tabungan kecil, investasi kecil, produktivitas rendah, lalu miskin lagi. Cara memutusnya investasi, pendidikan, dan kesehatan.
+~ Lingkaran setan kemiskinan (Nurkse) :: pendapatan rendah, tabungan rendah, investasi rendah, produktivitas rendah, kembali miskin
+~ Faktor pendorong pertumbuhan :: sumber daya alam, manusia, modal, teknologi, dan budaya
+~ Strategi substitusi impor dan promosi ekspor :: membuat sendiri barang yang dulu diimpor, dan mendorong produk untuk dijual ke luar negeri
+* Arah pembangunan
++ Indonesia menyusun RPJP untuk 20 tahun, RPJM 5 tahun, dan RKP tiap tahun. Visi besarnya Indonesia Emas 2045. Pembangunan juga harus berkelanjutan, artinya tidak menghabiskan jatah anak cucu.
+~ RPJP, RPJM, RKP :: rencana 20 tahun, 5 tahun, dan 1 tahun
+~ Pembangunan inklusif :: hasil pembangunan dirasakan semua lapisan masyarakat
+~ Trilogi pembangunan :: stabilitas, pertumbuhan, dan pemerataan
+& PDB riil naik dari 10.000 ke 10.500 triliun. Pertumbuhannya? :: 5%
+& PDB nominal naik 8%, harga naik 8%. PDB riilnya? :: kira-kira tidak naik
+& Pengusaha menciptakan produk baru sehingga ekonomi maju. Teori siapa? :: Schumpeter
 - Pertumbuhan ekonomi adalah kenaikan produksi (PDB riil). Pembangunan ekonomi juga mencakup perbaikan mutu hidup.
 - Faktor pertumbuhan: sumber daya alam, manusia, modal, dan teknologi.
 - Teori Rostow punya lima tahap, dari masyarakat tradisional sampai konsumsi tinggi.
@@ -145,6 +552,37 @@
 > Pertumbuhannya 5%.
 ! Pakai PDB riil, bukan PDB nominal, supaya kenaikan harga tidak dihitung sebagai pertumbuhan.
 # ch-ekonomi-12-2
+* Kenapa berdagang antarnegara
++ Kita tidak bisa menanam gandum dengan baik, tetapi punya sawit. Berdagang membuat setiap negara fokus pada yang paling dikuasainya. Hasilnya barang lebih banyak, murah, dan beragam. Kekurangannya kita bisa tergantung, dan industri lokal harus bersaing.
+~ Perdagangan internasional :: pertukaran barang dan jasa antarnegara
+~ Manfaat perdagangan internasional :: spesialisasi, pasar luas, devisa, dan alih teknologi
+~ Faktor pendorong perdagangan internasional :: perbedaan sumber daya, iklim, teknologi, dan selera
+* Teori keunggulan
++ Adam Smith: buatlah yang biayanya paling murah secara mutlak. Ricardo: walaupun suatu negara lebih unggul di semua barang, tetap untung kalau masing-masing membuat yang biaya peluangnya paling kecil. Mirip dokter yang jago mengetik, tetap lebih baik ia memeriksa pasien.
+~ Keunggulan mutlak (Adam Smith) :: mampu membuat barang dengan biaya lebih murah daripada negara lain
+~ Keunggulan komparatif (David Ricardo) :: biaya peluang membuat suatu barang lebih kecil daripada negara lain
+~ Teori Heckscher-Ohlin :: negara mengekspor barang yang memakai faktor produksi yang melimpah di negaranya
+* Kebijakan perdagangan
++ Untuk melindungi industri muda, pemerintah memasang tarif, kuota, subsidi, atau larangan. Terlalu banyak proteksi membuat barang mahal dan industri malas maju. Dumping, menjual lebih murah di luar negeri, dianggap curang.
+~ Tarif dan kuota :: pajak atas barang impor, dan batas jumlah impor
+~ Dumping :: menjual ke luar negeri lebih murah daripada di dalam negeri
+~ Politik proteksi :: melindungi industri dalam negeri dari barang impor
+~ Embargo :: larangan berdagang dengan negara tertentu
+* Kurs dan devisa
++ Bank membeli dolar dengan harga kurs beli dan menjual dengan kurs jual yang lebih tinggi. Lihat dari sisi bank. Kalau kamu butuh dolar, pakai kurs jual. Rupiah melemah disebut depresiasi, menguat disebut apresiasi. Kalau pemerintah sengaja menurunkannya disebut devaluasi. Devisa datang dari ekspor, wisatawan, TKI, dan pinjaman.
+~ Depresiasi dan apresiasi :: melemahnya dan menguatnya mata uang karena pasar
+~ Devaluasi dan revaluasi :: nilai mata uang sengaja diturunkan, dan sengaja dinaikkan pemerintah
+~ Sistem kurs tetap dan mengambang :: ditetapkan pemerintah, dan ditentukan pasar
+~ Sumber devisa :: ekspor, pariwisata, kiriman TKI, investasi, dan pinjaman
+* Neraca pembayaran dan kerja sama
++ Neraca pembayaran punya transaksi berjalan (barang, jasa, pendapatan) dan transaksi modal serta finansial. Debit berarti uang keluar, kredit uang masuk. Kerja sama ekonomi ada bilateral, regional, dan multilateral, misalnya ASEAN, APEC, WTO, IMF, dan Bank Dunia.
+~ Neraca pembayaran :: catatan semua transaksi suatu negara dengan luar negeri dalam setahun
+~ Transaksi berjalan :: ekspor impor barang, jasa, dan pendapatan
+~ IMF, World Bank, WTO :: membantu masalah moneter, memberi pinjaman pembangunan, dan mengatur perdagangan dunia
+~ Free trade area dan custom union :: tarif dihapus antaranggota, dan ditambah tarif sama untuk negara luar
+& Kurs beli Rp15.000, jual Rp15.500. Tukar 100 dolar ke rupiah dapat? :: Rp1.500.000
+& Kamu butuh 200 dolar dengan kurs jual Rp15.500. Bayar berapa? :: Rp3.100.000
+& Rupiah melemah menguntungkan eksportir atau importir? :: eksportir
 - Keunggulan mutlak: membuat barang dengan biaya lebih murah. Keunggulan komparatif: biaya peluangnya lebih kecil.
 - Kebijakan perdagangan: tarif (pajak impor), kuota (batas jumlah), subsidi, dan larangan.
 - Kurs adalah harga mata uang asing dalam mata uang sendiri.
@@ -157,6 +595,38 @@
 > $100 \times 16.000 = 1.600.000$, yaitu Rp1.600.000.
 ! Nama kurs dilihat dari sisi bank. Bank menjual berarti kita membeli.
 # ch-ekonomi-12-3
+* Anggaran negara
++ Seperti keluarga yang mencatat gaji dan belanja, negara menyusun APBN. Pemerintah mengajukan rancangannya, DPR membahas dan menyetujui, lalu ditetapkan dengan undang-undang. Berlaku 1 Januari sampai 31 Desember. Pelaksanaannya diperiksa BPK.
+~ APBN :: rencana keuangan tahunan pemerintah yang disetujui DPR
+~ APBD :: rencana keuangan tahunan daerah yang disetujui DPRD
+~ Dasar hukum APBN :: Pasal 23 UUD 1945
+~ BPK :: lembaga yang memeriksa pengelolaan keuangan negara
+* Fungsi
++ Alokasi berarti menentukan uang dipakai untuk apa. Distribusi berarti meratakan. Stabilisasi berarti menjaga ekonomi tetap seimbang. Ada juga fungsi otorisasi (dasar pelaksanaan), perencanaan, dan pengawasan.
+~ Fungsi alokasi :: mengarahkan dana untuk kebutuhan umum dan mengurangi pengangguran
+~ Fungsi distribusi :: meratakan pendapatan dan pembangunan
+~ Fungsi stabilisasi :: menjaga keseimbangan ekonomi
+~ Fungsi otorisasi dan pengawasan :: dasar melaksanakan anggaran, dan pedoman menilai pelaksanaannya
+* Pendapatan dan belanja negara
++ Penerimaan terbesar berasal dari pajak, sekitar delapan dari sepuluh rupiah. Sisanya PNBP seperti hasil tambang dan laba BUMN, serta hibah. Belanjanya untuk pegawai, barang, modal, bunga utang, subsidi, bantuan sosial, dan transfer ke daerah. Anggaran pendidikan minimal 20%.
+~ Sumber pendapatan negara :: pajak, PNBP, dan hibah
+~ PNBP :: penerimaan bukan pajak, misalnya hasil sumber daya alam dan laba BUMN
+~ Belanja modal dan belanja barang :: untuk aset jangka panjang seperti jalan, dan untuk keperluan operasional
+~ Anggaran pendidikan :: minimal 20% dari APBN
+* APBD
++ Daerah punya pendapatan asli daerah (PAD) dari pajak dan retribusi daerah, ditambah transfer dari pusat: DAU untuk pemerataan, DAK untuk keperluan khusus, dan DBH dari bagi hasil. Daerah penghasil tambang biasanya DBH-nya besar.
+~ PAD :: pendapatan asli daerah dari pajak daerah, retribusi, dan hasil BUMD
+~ DAU dan DAK :: dana umum untuk pemerataan antardaerah, dan dana untuk kegiatan khusus
+~ DBH :: dana bagi hasil dari pajak dan sumber daya alam
+* Defisit dan pengaruhnya
++ Kalau belanja lebih besar dari pendapatan, terjadi defisit, ditutup dengan pinjaman atau surat berharga negara. Undang-undang membatasi defisit 3% dari PDB. Defisit yang dipakai membangun bisa menggerakkan ekonomi, tetapi utang yang berlebihan membebani masa depan.
+~ Defisit anggaran :: belanja lebih besar daripada pendapatan
+~ Batas defisit APBN :: 3% dari PDB
+~ Pembiayaan anggaran :: cara menutup defisit, misalnya surat berharga negara dan pinjaman
+~ SBN :: surat berharga negara, surat utang yang diterbitkan pemerintah
+& Pendapatan 2.800, belanja 3.300 triliun. Keadaannya? :: defisit 500 triliun
+& Laba Pertamina yang disetor ke negara termasuk? :: PNBP
+& Dana membangun puskesmas di daerah terpencil dari pusat untuk tujuan khusus? :: DAK
 - APBN adalah rencana pendapatan dan belanja negara selama satu tahun. APBD untuk daerah.
 - Pendapatan negara: pajak, penerimaan negara bukan pajak (PNBP), dan hibah.
 - Belanja negara terdiri dari belanja pemerintah pusat dan transfer ke daerah.
@@ -168,6 +638,38 @@
 > Defisit 500 triliun yang harus ditutup dengan pembiayaan.
 ! APBN disusun pemerintah dan disetujui DPR. APBD disetujui DPRD.
 # ch-ekonomi-12-4
+* Untuk apa akuntansi
++ Akuntansi adalah mencatat, menggolongkan, meringkas, dan melaporkan transaksi keuangan. Tanpa catatan, pemilik warung tidak tahu ia untung atau rugi. Pemakainya di dalam (pemilik, manajer) dan di luar (bank, investor, pemerintah).
+~ Akuntansi :: proses mencatat, menggolongkan, meringkas, dan melaporkan transaksi keuangan
+~ Pemakai informasi akuntansi :: internal (pemilik, manajer) dan eksternal (bank, investor, pemerintah)
+~ Bidang akuntansi :: keuangan, manajemen, biaya, perpajakan, pemeriksaan
+* Persamaan dasar
++ Semua harta pasti berasal dari utang atau modal. Itu sebabnya selalu seimbang. Membeli meja tunai: kas turun, peralatan naik, totalnya tetap. Meminjam di bank: kas naik, utang naik. Menerima pendapatan jasa: kas naik, modal naik. Membayar gaji: kas turun, modal turun.
+~ Harta (aset) :: kekayaan yang dimiliki usaha, misalnya kas, piutang, peralatan
+~ Utang (kewajiban) :: yang harus dibayar kepada pihak lain
+~ Modal (ekuitas) :: hak pemilik atas harta usaha
+~ Membeli peralatan secara kredit :: peralatan bertambah dan utang bertambah
+~ Prive :: pengambilan harta usaha oleh pemilik untuk pribadi, mengurangi modal
+* Debit, kredit, dan akun
++ Debit dan kredit hanya sisi kiri dan kanan, bukan plus dan minus. Harta, beban, dan prive bertambah di debit. Utang, modal, dan pendapatan bertambah di kredit. Setiap transaksi jumlah debitnya sama dengan kreditnya. Akun riil masuk neraca, akun nominal masuk laba rugi.
+~ Bertambah di debit :: harta, beban, prive
+~ Bertambah di kredit :: utang, modal, pendapatan
+~ Akun riil dan nominal :: harta, utang, modal, dan pendapatan, beban
+~ Sistem berpasangan (double entry) :: setiap transaksi dicatat di debit dan kredit dengan jumlah sama
+* Siklus akuntansi
++ Dari bukti transaksi dibuat jurnal, lalu dipindah (posting) ke buku besar, dirangkum di neraca saldo. Di akhir periode dibuat jurnal penyesuaian, kertas kerja, laporan keuangan, jurnal penutup, dan neraca saldo setelah penutupan.
+~ Jurnal umum :: catatan pertama transaksi secara urut waktu
+~ Posting :: memindahkan data jurnal ke buku besar
+~ Buku besar :: kumpulan akun yang mencatat perubahan tiap jenis
+~ Neraca saldo :: daftar saldo semua akun untuk mengecek keseimbangan
+~ Bukti transaksi faktur, kuitansi, nota :: jual beli kredit, penerimaan uang, dan pembelian tunai
+* Penyesuaian
++ Beberapa akun perlu disesuaikan supaya sesuai keadaan sebenarnya: perlengkapan yang terpakai, penyusutan peralatan, beban dibayar di muka, dan gaji yang belum dibayar. Kalau perlengkapan Rp500.000 tersisa Rp200.000, bebannya Rp300.000.
+~ Jurnal penyesuaian :: menyesuaikan saldo akun dengan keadaan sebenarnya di akhir periode
+~ Jurnal penutup :: menolkan akun pendapatan, beban, dan prive
+& Harta 50 juta, utang 20 juta. Modalnya? :: 30 juta
+& Membayar listrik Rp200.000 tunai. Jurnalnya? :: beban listrik (debit), kas (kredit)
+& Pemilik menyetor modal tunai 10 juta. Jurnalnya? :: kas (debit), modal (kredit)
 - Setiap transaksi memengaruhi paling sedikit dua akun, dan persamaan akuntansi harus tetap seimbang.
 - Harta dan beban bertambah di debit. Utang, modal, dan pendapatan bertambah di kredit.
 - Siklus akuntansi: bukti transaksi, jurnal, buku besar, neraca saldo, jurnal penyesuaian, laporan keuangan, lalu jurnal penutup.
@@ -180,6 +682,35 @@
 > Persamaan tetap seimbang.
 ! Debit bukan berarti bertambah untuk semua akun. Utang justru berkurang di debit.
 # ch-ekonomi-12-5
+* Rapor sebuah usaha
++ Laporan keuangan menunjukkan apakah usaha untung, apa saja hartanya, dan dari mana uangnya. Bank melihatnya sebelum memberi pinjaman. Sifatnya harus bisa dipahami, relevan, andal, dan bisa dibandingkan.
+~ Tujuan laporan keuangan :: memberi informasi keadaan dan kinerja keuangan untuk mengambil keputusan
+~ Sifat laporan keuangan yang baik :: mudah dipahami, relevan, andal, dapat dibandingkan
+* Laba rugi dan perubahan modal
++ Laba rugi: pendapatan dikurangi beban. Kalau pendapatan 20 juta dan beban 12 juta, laba 8 juta. Laba masuk ke laporan perubahan modal: modal awal ditambah laba, dikurangi prive. Kalau modal awal 50 juta dan prive 2 juta, modal akhirnya 56 juta.
+~ Laporan laba rugi :: pendapatan dan beban selama satu periode
+~ Rugi :: terjadi kalau beban lebih besar daripada pendapatan
+~ Laporan perubahan modal :: menunjukkan perubahan modal selama satu periode
+~ Laba kotor perusahaan dagang :: penjualan bersih - harga pokok penjualan
+* Perusahaan dagang
++ Perusahaan dagang membeli barang lalu menjualnya lagi, jadi ada persediaan dan harga pokok penjualan (HPP). HPP adalah persediaan awal ditambah pembelian bersih dikurangi persediaan akhir. Perusahaan jasa tidak punya HPP.
+~ HPP :: persediaan awal + pembelian bersih - persediaan akhir
+~ Pembelian bersih :: pembelian + ongkos angkut - retur - potongan pembelian
+~ Penjualan bersih :: penjualan - retur penjualan - potongan penjualan
+~ Beda perusahaan jasa dan dagang :: perusahaan dagang punya persediaan dan HPP
+* Neraca
++ Neraca memotret keadaan pada satu tanggal. Harta lancar bisa cepat jadi uang, harta tetap dipakai lama. Utang lancar dibayar dalam setahun. Totalnya harus sama kiri dan kanan. Bentuknya bisa skontro (kiri kanan) atau stafel (ke bawah).
+~ Neraca :: laporan harta, utang, dan modal pada tanggal tertentu
+~ Harta lancar dan harta tetap :: cepat menjadi uang (kas, piutang), dan dipakai lama (gedung, kendaraan)
+~ Utang lancar dan jangka panjang :: dibayar dalam setahun, dan lebih dari setahun
+~ Bentuk skontro dan stafel :: dua sisi kiri kanan, dan berurutan ke bawah
+* Arus kas dan membaca laporan
++ Usaha bisa untung tetapi kehabisan uang tunai, karena pembelinya masih berutang. Arus kas menunjukkan uang nyata yang masuk dan keluar dari operasi, investasi, dan pendanaan. Rasio lancar membandingkan harta lancar dan utang lancar, di atas 1 berarti mampu membayar.
+~ Arus kas operasi, investasi, pendanaan :: kegiatan sehari-hari, jual beli aset, dan pinjaman atau modal
+~ Rasio lancar :: harta lancar dibagi utang lancar
+& Persediaan awal 10, pembelian bersih 40, persediaan akhir 15 (juta). HPP-nya? :: 35 juta
+& Penjualan bersih 60 juta, HPP 35 juta. Laba kotornya? :: 25 juta
+& Membeli mobil untuk usaha masuk arus kas? :: investasi
 - Laporan laba rugi memuat pendapatan dan beban selama satu periode.
 - Laporan perubahan modal memuat perubahan modal pemilik.
 - Neraca memuat harta, utang, dan modal pada satu tanggal.

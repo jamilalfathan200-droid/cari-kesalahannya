@@ -52,7 +52,7 @@ test('Rangkuman, kartu hafalan, simulasi ujian, ulangan, lencana', async ({
   await page
     .getByRole('link', { name: /^Baca rangkuman: Persamaan Garis/ })
     .click()
-  await page.getByRole('heading', { name: 'Inti materi' }).waitFor()
+  await page.getByRole('heading', { name: 'Ringkasnya' }).waitFor()
   await expect(page.locator('.katex-error')).toHaveCount(0)
   await audit(page, 'Rangkuman')
   await shot('materi')

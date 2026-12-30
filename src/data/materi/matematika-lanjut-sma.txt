@@ -1,4 +1,33 @@
 # ch-matematika-lanjut-11-1
+* Kenapa butuh bilangan baru
++ Persamaan $x^2 = -1$ tidak punya jawaban di bilangan real, karena kuadrat selalu tidak negatif. Matematikawan lalu membuat bilangan baru, i, dengan $i^2 = -1$. Awalnya dianggap khayalan, tetapi ternyata sangat berguna dalam listrik arus bolak-balik, pengolahan sinyal, dan fisika.
+~ Bilangan imajiner i :: bilangan yang kuadratnya -1
+~ Bilangan kompleks :: bilangan berbentuk $a + bi$ dengan a dan b real
+~ Bagian real dan imajiner :: pada $3 - 4i$, bagian realnya 3 dan imajinernya -4
+~ Pola pangkat i :: $i, -1, -i, 1$, lalu berulang setiap 4
+* Operasi hitung
++ Penjumlahan dan pengurangan seperti suku sejenis: real dengan real, imajiner dengan imajiner. Perkalian dijabarkan biasa, lalu ganti $i^2$ dengan -1. Contohnya $(2 + i)(3 - i) = 6 - 2i + 3i - i^2 = 7 + i$.
++ Untuk pembagian, kalikan atas dan bawah dengan konjugat penyebut supaya penyebutnya real. Caranya mirip merasionalkan akar.
+~ Konjugat :: tanda bagian imajinernya dibalik. Konjugat $a + bi$ adalah $a - bi$
+~ Cara membagi bilangan kompleks :: kalikan pembilang dan penyebut dengan konjugat penyebut
+~ Dua bilangan kompleks sama :: bagian realnya sama dan bagian imajinernya sama
+* Bidang kompleks
++ Bilangan $a + bi$ digambar sebagai titik (a, b). Sumbu mendatar untuk bagian real, sumbu tegak untuk bagian imajiner. Jaraknya ke titik asal disebut modulus, dan sudutnya terhadap sumbu real positif disebut argumen.
+~ Bidang kompleks (Argand) :: bidang dengan sumbu real mendatar dan sumbu imajiner tegak
+~ Argumen :: sudut dari sumbu real positif ke garis titiknya, $\tan \theta = \frac{b}{a}$
+* Bentuk polar
++ Selain dengan (a, b), bilangan kompleks bisa ditulis dengan jarak r dan sudut θ. Bentuk ini membuat perkalian jadi gampang: modulusnya dikali, sudutnya dijumlah. Jadi mengalikan dengan i sama saja memutar 90°. Saat mencari sudut, perhatikan kuadrannya, karena nilai tan yang sama bisa berasal dari dua sudut.
+~ Perkalian bentuk polar :: modulus dikali, argumen dijumlah
+~ Pembagian bentuk polar :: modulus dibagi, argumen dikurangi
+~ Arti mengalikan dengan i :: memutar 90° berlawanan arah jarum jam
+* Pangkat, akar, dan persamaan kuadrat
++ Teorema De Moivre mempercepat pemangkatan besar. $(1 + i)^8$ punya modulus $\sqrt{2}$ dan sudut 45°, jadi hasilnya modulus 16 dan sudut 360°, yaitu 16. Sekarang persamaan kuadrat dengan diskriminan negatif juga punya akar, dan kedua akarnya saling konjugat.
+~ Akar persamaan kuadrat real dengan D < 0 :: dua bilangan kompleks yang saling konjugat
+& Berapa $i^{10}$? :: -1
+& Hitung $(2 + i)(3 - i)$. :: $7 + i$
+& Modulus dari $3 + 4i$? :: 5
+& Akar dari $x^2 + 4 = 0$? :: $2i$ dan $-2i$
+& Berapa $(1 + i)^8$? :: 16
 - Bilangan kompleks ditulis $z = a + bi$ dengan $i^2 = -1$. a disebut bagian real, b bagian imajiner.
 - Penjumlahan dilakukan per bagian: real dengan real, imajiner dengan imajiner.
 - Konjugat dari $a + bi$ adalah $a - bi$. Konjugat dipakai untuk membagi.
@@ -13,6 +42,34 @@
 > Hasilnya $5 + i$.
 ! $-3i^2$ menjadi $+3$, bukan $-3$.
 # ch-matematika-lanjut-11-2
+* Mengenal polinomial
++ Polinomial atau suku banyak adalah penjumlahan suku-suku berpangkat bilangan cacah, misalnya $2x^3 - 5x + 1$. Pangkat tertingginya disebut derajat. Kalau ada pangkat negatif, pecahan, atau variabel di penyebut, itu bukan polinomial.
+~ Polinomial :: jumlah suku $a_n x^n$ dengan pangkat bilangan cacah
+~ Derajat :: pangkat tertinggi pada polinomial
+~ Koefisien utama :: angka di depan suku berpangkat tertinggi
+~ Suku tetap :: suku tanpa variabel, sama dengan $P(0)$
+* Operasi pada polinomial
++ Penjumlahan dan pengurangan menggabungkan suku sejenis. Perkalian mengalikan setiap suku dengan setiap suku, lalu derajatnya dijumlah. Dua polinomial dikatakan sama kalau semua koefisien suku sejenisnya sama. Ini dipakai untuk mencari koefisien yang belum diketahui.
+~ Derajat hasil kali :: jumlah derajat kedua polinomial
+~ Kesamaan polinomial :: semua koefisien suku sejenisnya sama
+* Pembagian
++ Pembagian polinomial mirip pembagian bersusun: ada hasil bagi dan sisa. Kalau pembaginya $x - a$, pakai cara Horner yang lebih cepat. Tulis koefisien berurutan, turunkan yang pertama, kalikan dengan a, jumlahkan ke kolom berikutnya, begitu terus. Kalau ada suku yang hilang, isi dengan 0, karena kelupaan ini paling sering bikin salah.
+~ Cara Horner :: pembagian cepat oleh $x - a$ memakai koefisiennya saja
+~ Koefisien suku yang tidak ada :: ditulis 0
+~ Derajat sisa :: selalu lebih kecil dari derajat pembagi
+* Teorema sisa dan teorema faktor
++ Mau tahu sisa pembagian oleh $x - 2$? Tidak perlu membagi, hitung saja $P(2)$. Kalau hasilnya 0, berarti $x - 2$ adalah faktornya. Untuk pembagi berderajat 2, sisanya berbentuk $px + q$, lalu cari p dan q dari dua nilai.
+~ Teorema faktor :: $x - a$ faktor dari $P(x)$ kalau dan hanya kalau $P(a) = 0$
+~ Sisa pembagian oleh $ax + b$ :: $P\left(-\frac{b}{a}\right)$
+~ Bentuk sisa kalau pembaginya berderajat 2 :: $px + q$
+* Mencari akar
++ Untuk pangkat tiga dan seterusnya, tebak dulu satu akar bulat dari faktor suku tetapnya. Contoh $x^3 - 6x^2 + 11x - 6$: coba faktor dari 6. $P(1) = 0$, jadi 1 adalah akar. Bagi dengan Horner, sisanya $x^2 - 5x + 6$, dan akar lainnya 2 dan 3. Jumlah dan hasil kali akar mengikuti rumus Vieta.
+~ Kandidat akar bulat :: faktor dari suku tetap, kalau koefisien utamanya 1
+~ Jumlah hasil kali dua-dua akar pangkat tiga :: $x_1x_2 + x_1x_3 + x_2x_3 = \frac{c}{a}$
+& Derajat $2x^3 - 5x + 1$? :: 3
+& Sisa $x^2 + 3x + 1$ dibagi $x - 2$? :: 11
+& Akar-akar $x^3 - 6x^2 + 11x - 6 = 0$? :: 1, 2, dan 3
+& Apakah $x + \frac{1}{x}$ polinomial? :: bukan, ada pangkat negatif
 - Derajat polinomial adalah pangkat tertingginya.
 - Pembagian polinomial bisa dengan cara bersusun atau metode Horner.
 - Teorema sisa: sisa pembagian $P(x)$ oleh $x - a$ adalah $P(a)$.
@@ -27,6 +84,35 @@
 > Sisanya 9.
 ! Untuk pembagi $x + 2$, yang dihitung adalah $P(-2)$.
 # ch-matematika-lanjut-11-3
+* Apa itu matriks
++ Matriks adalah susunan angka dalam baris dan kolom, seperti tabel tanpa judul. Ukurannya disebut ordo, ditulis baris × kolom. Matriks 2 × 3 punya 2 baris dan 3 kolom. Dalam kehidupan nyata, matriks menyimpan data penjualan, gambar digital, dan jaringan.
+~ Ordo :: ukuran matriks, banyak baris × banyak kolom
+~ Elemen $a_{23}$ :: angka di baris 2 kolom 3
+~ Matriks persegi :: matriks yang banyak baris dan kolomnya sama
+~ Matriks identitas :: matriks persegi dengan diagonal utama 1 dan lainnya 0
+~ Transpos :: baris dan kolomnya ditukar
+* Menjumlah dan mengalikan dengan bilangan
++ Dua matriks bisa dijumlah atau dikurangi kalau ordonya sama, caranya elemen dengan elemen di posisi yang sama. Mengalikan dengan bilangan berarti mengalikan semua elemennya.
+~ Syarat menjumlah matriks :: ordonya sama
+* Perkalian dua matriks
++ Aturannya baris kali kolom: elemen baris matriks pertama dikali elemen kolom matriks kedua, lalu dijumlah. Syaratnya banyak kolom matriks pertama sama dengan banyak baris matriks kedua. Ordo 2 × 3 dikali 3 × 4 menghasilkan 2 × 4, angka tengahnya hilang.
++ Urutannya tidak boleh ditukar. AB umumnya tidak sama dengan BA, bahkan bisa jadi BA tidak bisa dihitung.
+~ Syarat mengalikan matriks :: kolom matriks pertama = baris matriks kedua
+~ Apakah AB = BA? :: umumnya tidak
+* Determinan
++ Determinan adalah satu angka dari matriks persegi. Untuk 2 × 2, kalikan diagonal utama lalu kurangi hasil kali diagonal lainnya. Untuk 3 × 3 bisa memakai cara Sarrus: tulis ulang dua kolom pertama di kanan, jumlahkan tiga diagonal ke kanan bawah, kurangi tiga diagonal ke kiri bawah. Kalau determinannya 0, matriks itu disebut singular dan tidak punya invers.
+~ Cara Sarrus :: menghitung determinan 3 × 3 dengan enam diagonal
+~ Matriks singular :: determinannya 0, tidak punya invers
+~ Determinan hasil kali :: $\det(AB) = \det A \times \det B$
+* Invers dan sistem persamaan
++ Invers matriks berperan seperti kebalikan bilangan: $A \times A^{-1} = I$. Untuk 2 × 2, tukar elemen diagonal utama, balik tanda dua lainnya, lalu bagi determinan. Sistem persamaan bisa ditulis $AX = B$, dan jawabannya $X = A^{-1}B$. Perhatikan posisinya, $A^{-1}$ harus di kiri.
+~ Matriks invers :: matriks yang kalau dikali A menghasilkan identitas
+~ Penyelesaian XA = B :: $X = B A^{-1}$
+~ Invers dari AB :: $B^{-1} A^{-1}$
+& Bisakah matriks 2 × 3 dikali 3 × 4? Ordonya? :: bisa, hasilnya 2 × 4
+& Determinan $\begin{pmatrix} 3 & 1 \\ 4 & 2 \end{pmatrix}$? :: 2
+& Kapan matriks tidak punya invers? :: kalau determinannya 0
+& Berapa banyak elemen matriks 3 × 4? :: 12
 - Matriks berordo m × n punya m baris dan n kolom.
 - Penjumlahan hanya bisa kalau ordonya sama.
 - Perkalian AB bisa kalau banyak kolom A sama dengan banyak baris B. Umumnya AB ≠ BA.
@@ -39,6 +125,33 @@
 > Determinannya $12 - 2 = 10$.
 ! Perkalian matriks adalah baris kali kolom, bukan mengalikan angka yang posisinya sama.
 # ch-matematika-lanjut-11-4
+* Transformasi sebagai matriks
++ Di SMP kamu menghafal aturan (x, y) untuk tiap transformasi. Sekarang aturan itu ditulis sebagai matriks 2 × 2. Kalikan matriksnya dengan koordinat titik yang ditulis tegak, hasilnya koordinat bayangan. Cara ini dipakai komputer saat memutar dan memperbesar gambar di game.
+~ Matriks transformasi :: matriks yang kalau dikali koordinat titik menghasilkan bayangannya
+~ Cara menulis titik (x, y) :: matriks kolom $\begin{pmatrix} x \\ y \end{pmatrix}$, di sebelah kanan matriks transformasi
+~ Trik mencari matriksnya :: kolom pertama adalah bayangan (1, 0), kolom kedua bayangan (0, 1)
+* Refleksi dan rotasi
++ Daripada menghafal semuanya, pakai trik kolom. Cermin sumbu X: (1, 0) tetap, (0, 1) jadi (0, -1), jadi matriksnya bisa langsung ditulis. Untuk rotasi, masukkan nilai sin dan cos. Sudut positif berarti berlawanan arah jarum jam.
+~ Refleksi terhadap sumbu X :: $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$
+~ Refleksi terhadap sumbu Y :: $\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}$
+~ Refleksi terhadap y = -x :: $\begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix}$
+~ Rotasi 90° :: $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$
+~ Rotasi 180° :: $\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}$
+* Dilatasi, translasi, dan pusat selain O
++ Dilatasi mengalikan jarak dari pusat dengan k. Translasi tidak memakai perkalian, tetapi penjumlahan matriks kolom. Kalau pusat rotasi atau dilatasinya (a, b), geser dulu supaya pusatnya jadi O, lakukan transformasinya, lalu geser kembali.
+~ Translasi oleh (a, b) :: ditulis sebagai penjumlahan $\begin{pmatrix} x \\ y \end{pmatrix} + \begin{pmatrix} a \\ b \end{pmatrix}$
+~ Pusat (a, b) :: kurangi dulu dengan (a, b), kalikan matriksnya, lalu tambahkan (a, b) lagi
+* Komposisi transformasi
++ Kalau ada dua transformasi berturut-turut, matriksnya dikalikan. Yang dikerjakan lebih dulu ditulis paling kanan, dekat dengan titiknya. Dua refleksi berturut-turut terhadap garis yang berpotongan hasilnya sama dengan satu rotasi sebesar dua kali sudut antara kedua garisnya.
+~ Transformasi M1 lalu M2 :: matriksnya $M_2 \times M_1$
+~ Dua rotasi berpusat sama :: sama dengan satu rotasi dengan sudut dijumlahkan
+* Bayangan garis dan luas
++ Untuk mencari bayangan garis atau kurva, nyatakan x dan y lama dalam x' dan y', lalu masukkan ke persamaan awal. Untuk luas, cukup kalikan luas awal dengan nilai mutlak determinan matriksnya. Refleksi dan rotasi determinannya -1 atau 1, jadi luasnya tetap.
+~ Determinan matriks rotasi dan refleksi :: 1 dan -1
+& Bayangan (3, 1) oleh rotasi 90° berpusat O? :: (-1, 3)
+& Matriks dengan $|\det| = 6$, luas awal 5. Luas bayangannya? :: 30
+& Bayangan (2, 5) oleh refleksi terhadap $y = x$? :: (5, 2)
+& Rotasi 30° lalu 60° berpusat sama. Hasilnya? :: rotasi 90°
 - Setiap transformasi linear punya matriks. Bayangan titik dicari dengan mengalikan matriks dan vektor kolom titiknya.
 - Translasi tidak memakai perkalian matriks 2 × 2, tetapi penjumlahan vektor.
 - Komposisi: transformasi yang dikerjakan lebih dulu ditulis di sebelah kanan.
@@ -52,6 +165,35 @@
 > Bayangannya (5, 2).
 ! Untuk "A lalu B", matriksnya $BA$, bukan $AB$.
 # ch-matematika-lanjut-11-5
+* Memodelkan dunia nyata
++ Memodelkan berarti menerjemahkan keadaan nyata ke fungsi supaya bisa dihitung dan diperkirakan. Langkahnya: kenali variabelnya, pilih jenis fungsi yang bentuknya cocok, cari angkanya dari data, lalu cek apakah hasilnya masuk akal.
+~ Pemodelan matematika :: menyatakan keadaan nyata dengan fungsi atau persamaan
+* Fungsi rasional
++ Fungsi rasional adalah pecahan dua polinomial, misalnya $\frac{x + 1}{x - 2}$. Penyebut tidak boleh nol, jadi di $x = 2$ grafiknya terputus dan ada garis tegak yang didekati terus tanpa tersentuh. Rata-rata biaya produksi dan kadar obat dalam darah sering memakai bentuk ini.
+~ Fungsi rasional :: hasil bagi dua polinomial
+~ Asimtot tegak :: garis $x$ yang membuat penyebut nol dan pembilang tidak nol
+~ Asimtot datar :: garis $y$ yang didekati grafik saat x sangat besar
+~ Asimtot datar kalau derajat penyebut lebih besar :: $y = 0$
+* Fungsi akar
++ Pada $\sqrt{x}$, isi akar tidak boleh negatif. Grafiknya mulai dari satu titik lalu naik melandai. Contohnya hubungan jarak pandang ke cakrawala dengan ketinggian: naik ke tempat dua kali lebih tinggi tidak membuat jarak pandang jadi dua kali.
+~ Syarat domain fungsi akar :: isi akar pangkat dua $\geq 0$
+~ Titik awal grafik $y = \sqrt{x - 3} + 1$ :: (3, 1)
+* Fungsi logaritma dan eksponen
++ Fungsi logaritma adalah kebalikan fungsi eksponen, jadi grafiknya bercermin pada garis $y = x$. Grafiknya selalu lewat (1, 0), naik makin lambat, dan punya asimtot tegak di sumbu Y. Logaritma cocok untuk skala gempa, bunyi, dan pH.
+~ Domain fungsi logaritma :: $x > 0$
+~ Titik yang selalu dilalui $y = \log_a x$ :: (1, 0)
+~ Hubungan grafik $a^x$ dan $\log_a x$ :: saling bercermin terhadap garis $y = x$
+* Fungsi nilai mutlak, tangga, dan sepenggal
++ Nilai mutlak mengukur jarak, jadi grafik $y = |x|$ berbentuk huruf V. Fungsi tangga nilainya tetap lalu melompat, seperti tarif parkir per jam. Fungsi sepenggal memakai rumus berbeda di selang berbeda, seperti tarif pajak atau listrik. Saat menghitung, cek dulu x termasuk selang yang mana.
++ Persamaan $|x - 2| = 5$ punya dua kemungkinan: $x - 2 = 5$ atau $x - 2 = -5$, jadi $x = 7$ atau $x = -3$. Pertidaksamaan $|x| < a$ berarti di antara -a dan a.
+~ Fungsi tangga :: nilainya tetap di tiap selang lalu melompat, contohnya tarif parkir
+~ Fungsi sepenggal :: rumusnya berbeda untuk selang yang berbeda
+~ $|x| < a$ :: $-a < x < a$
+~ $|x| > a$ :: $x < -a$ atau $x > a$
+& Asimtot tegak $\frac{x + 1}{x - 2}$? :: $x = 2$
+& Asimtot datar $\frac{3x + 1}{x - 2}$? :: $y = 3$
+& Selesaikan $|x - 2| = 5$. :: $x = 7$ atau $x = -3$
+& Bentuk grafik $y = |x|$? :: huruf V
 - Fungsi rasional punya asimtot tegak saat penyebutnya nol dan pembilangnya bukan nol.
 - Fungsi akar $\sqrt{f(x)}$ terdefinisi kalau $f(x) \geq 0$.
 - Fungsi logaritma adalah invers fungsi eksponen dan terdefinisi kalau numerusnya positif.
@@ -65,6 +207,33 @@
 > Asimtot datar $y = \frac{2}{1} = 2$.
 ! $|x| = 5$ punya dua jawaban, yaitu 5 dan -5.
 # ch-matematika-lanjut-11-6
+* Sudut di semua kuadran
++ Trigonometri tidak cuma untuk segitiga siku-siku. Dengan lingkaran berjari-jari 1, sudut apa pun punya nilai: cos adalah koordinat x, sin adalah koordinat y. Karena itu tandanya tergantung kuadran. Hafalkan "semua, sin, tan, cos" untuk yang positif di kuadran 1 sampai 4.
+~ Lingkaran satuan :: lingkaran berjari-jari 1, titiknya $(\cos \theta, \sin \theta)$
+~ Yang positif di kuadran I, II, III, IV :: semua, sin, tan, cos
+~ $\sin(180° - \alpha)$ :: $\sin \alpha$
+~ $\cos(180° - \alpha)$ :: $-\cos \alpha$
+* Identitas trigonometri
++ Identitas adalah kesamaan yang benar untuk semua sudut. Yang paling penting $\sin^2 \alpha + \cos^2 \alpha = 1$, berasal dari Pythagoras. Kalau dibagi $\cos^2 \alpha$, muncul identitas dengan tan dan sec. Saat membuktikan identitas, mulai dari sisi yang lebih rumit dan ubah semuanya ke sin dan cos.
+~ Identitas Pythagoras :: $\sin^2 \alpha + \cos^2 \alpha = 1$
+~ Identitas dengan tan :: $1 + \tan^2 \alpha = \sec^2 \alpha$
+~ sec, csc, cot :: kebalikan dari cos, sin, dan tan
+* Aturan sinus
++ Untuk segitiga yang bukan siku-siku, sisi dibagi sin sudut di depannya selalu sama nilainya. Pakai aturan ini kalau ada pasangan sisi dan sudut depannya yang sudah diketahui. Hati-hati saat mencari sudut: sin 30° dan sin 150° sama, jadi kadang ada dua kemungkinan segitiga.
+~ Kapan memakai aturan sinus :: diketahui satu sisi dan sudut di depannya, ditambah satu unsur lain
+* Aturan cosinus
++ Kalau yang diketahui dua sisi dan sudut di antaranya, atau ketiga sisinya, pakai aturan cosinus. Bentuknya seperti Pythagoras dengan tambahan koreksi. Kalau sudutnya 90°, cos-nya 0 dan rumusnya kembali jadi Pythagoras. Kalau hasil cos sudut negatif, sudutnya tumpul.
+~ Kapan memakai aturan cosinus :: diketahui dua sisi dan sudut apitnya, atau ketiga sisi
+~ Mencari sudut dari tiga sisi :: $\cos A = \frac{b^2 + c^2 - a^2}{2bc}$
+* Luas segitiga dan rumus jumlah sudut
++ Luas bisa dihitung tanpa tinggi, cukup dua sisi dan sudut apitnya. Kalau yang diketahui tiga sisi, pakai rumus Heron. Rumus jumlah sudut membantu menghitung nilai seperti sin 75° dari 45° dan 30°.
+~ Rumus Heron :: $\sqrt{s(s - a)(s - b)(s - c)}$ dengan s setengah keliling
+~ Cosinus jumlah sudut :: $\cos(A + B) = \cos A \cos B - \sin A \sin B$
+& Berapa $\sin 150°$? :: $\frac{1}{2}$
+& Berapa $\cos 120°$? :: $-\frac{1}{2}$
+& Dua sisi 5 dan 8, sudut apit 60°. Sisi ketiganya? :: 7
+& Dua sisi 6 dan 8, sudut apit 30°. Luasnya? :: 12
+& Diketahui tiga sisi, dicari sudut. Pakai aturan apa? :: aturan cosinus
 - Aturan sinus dipakai kalau diketahui dua sudut dan satu sisi, atau dua sisi dan sudut di depan salah satunya.
 - Aturan cosinus dipakai kalau diketahui dua sisi dan sudut yang diapit, atau ketiga sisinya.
 - Membuktikan identitas: ubah satu ruas sampai sama dengan ruas lain.
@@ -80,6 +249,34 @@
 > $a = 7$.
 ! $\sin(A + B)$ tidak sama dengan $\sin A + \sin B$.
 # ch-matematika-lanjut-11-7
+* Mengulang vektor
++ Vektor punya besar dan arah, ditulis dengan komponen atau dengan $\vec{i}$ dan $\vec{j}$. $3\vec{i} + 4\vec{j}$ sama dengan (3, 4). Penjumlahan dilakukan per komponen, dan panjangnya dicari dengan Pythagoras.
+~ $\vec{i}$ dan $\vec{j}$ :: vektor satuan searah sumbu X dan sumbu Y
+~ Panjang vektor (x, y) :: $\sqrt{x^2 + y^2}$
+~ Vektor AB :: vektor posisi B dikurangi vektor posisi A
+~ Vektor satuan searah $\vec{a}$ :: $\frac{\vec{a}}{|\vec{a}|}$
+* Perbandingan ruas garis
++ Kalau titik P membagi ruas AB dengan perbandingan m : n, posisinya adalah rata-rata berbobot dari A dan B. Kalau P di tengah, tinggal dirata-ratakan. Perhatikan pengalinya menyilang: m dikalikan dengan B, n dikalikan dengan A. Tiga titik segaris (kolinear) kalau vektor antartitiknya saling kelipatan.
+~ Titik P membagi AB dengan m : n :: $\vec{p} = \frac{m\vec{b} + n\vec{a}}{m + n}$
+~ Titik tengah AB :: $\frac{\vec{a} + \vec{b}}{2}$
+~ Tiga titik kolinear :: $\vec{AB} = k \, \vec{AC}$
+* Hasil kali titik
++ Hasil kali titik (dot product) mengalikan dua vektor dan hasilnya bilangan, bukan vektor. Ada dua cara menghitung: lewat komponen, atau lewat panjang dan sudut. Tandanya memberi tahu sudutnya: positif berarti lancip, nol berarti tegak lurus, negatif berarti tumpul.
+~ Hasil kali titik dengan sudut :: $|\vec{a}| |\vec{b}| \cos \theta$
+~ Dua vektor tegak lurus :: hasil kali titiknya 0
+~ Hasil kali titik negatif :: sudutnya tumpul
+~ Hasil kali titik positif :: sudutnya lancip, atau searah
+* Proyeksi
++ Bayangkan matahari tepat di atas garis. Bayangan vektor $\vec{a}$ pada garis $\vec{b}$ itulah proyeksinya. Proyeksi skalar adalah panjang bayangannya, bisa negatif kalau arahnya berlawanan. Proyeksi vektor adalah bayangannya sebagai vektor, jadi punya arah seperti $\vec{b}$.
+~ Proyeksi vektor a pada b :: $\frac{\vec{a} \cdot \vec{b}}{|\vec{b}|^2} \vec{b}$
+* Pemakaian
++ Dalam fisika, usaha adalah hasil kali titik gaya dan perpindahan. Kalau kamu menarik koper miring, hanya bagian gaya yang searah gerak yang berguna, dan itu persis proyeksi. Kecepatan perahu di sungai berarus dihitung dengan menjumlahkan vektor perahu dan vektor arus.
++ Contoh: gaya 10 N dengan sudut 60 derajat dan perpindahan 4 m menghasilkan usaha 10 kali 4 kali 0,5, yaitu 20 joule.
+& Hitung (2, 3) · (4, -1). :: 5
+& Apakah (2, 3) dan (3, -2) tegak lurus? :: ya, hasil kali titiknya 0
+& Titik tengah A(2, 4) dan B(6, 8)? :: (4, 6)
+& Hasil dot product berupa vektor atau bilangan? :: bilangan
+& Panjang $3\vec{i} + 4\vec{j}$? :: 5
 - Hasil kali titik dua vektor adalah bilangan, bukan vektor.
 - Dua vektor tegak lurus kalau hasil kali titiknya 0.
 - Proyeksi vektor a pada b adalah bayangan a di sepanjang b.
@@ -92,6 +289,35 @@
 > Hasilnya 0, jadi keduanya tegak lurus.
 ! Hasil kali titik menghasilkan skalar. Jangan menulis jawabannya sebagai pasangan angka.
 # ch-matematika-lanjut-12-1
+* Irisan kerucut
++ Potong kerucut dengan pisau dari arah berbeda, kamu akan dapat bentuk berbeda. Potong mendatar jadi lingkaran, miring sedikit jadi elips, sejajar sisi kerucut jadi parabola, dan hampir tegak jadi hiperbola. Semua kurva ini punya persamaan berderajat dua di x dan y.
+~ Irisan kerucut :: kurva dari perpotongan bidang dengan kerucut: lingkaran, elips, parabola, hiperbola
+* Lingkaran
++ Semua titiknya berjarak sama dari pusat, jadi persamaannya cuma rumus jarak yang dikuadratkan. Kalau bentuknya belum rapi, misalnya $x^2 + y^2 - 4x + 6y - 3 = 0$, lengkapkan kuadratnya: $(x - 2)^2 + (y + 3)^2 = 16$, jadi pusatnya (2, -3) dan jari-jarinya 4.
++ Untuk melihat posisi garis terhadap lingkaran, bandingkan jarak pusat ke garis dengan jari-jari. Lebih kecil berarti memotong, sama berarti menyinggung, lebih besar berarti tidak bertemu.
+~ Lingkaran berpusat O :: $x^2 + y^2 = r^2$
+~ Jari-jari dari bentuk umum :: $\sqrt{\frac{A^2}{4} + \frac{B^2}{4} - C}$
+~ Garis menyinggung lingkaran :: jarak pusat ke garis sama dengan jari-jari
+~ Garis singgung $x^2 + y^2 = r^2$ di $(x_1, y_1)$ :: $x_1 x + y_1 y = r^2$
+~ Jarak titik ke garis $ax + by + c = 0$ :: $\frac{|ax_1 + by_1 + c|}{\sqrt{a^2 + b^2}}$
+* Parabola
++ Setiap titik parabola berjarak sama ke satu titik (fokus) dan satu garis (direktriks). Sifatnya istimewa: sinar yang datang sejajar sumbu akan dipantulkan ke fokus. Karena itu antena parabola dan lampu senter memakai bentuk ini.
+~ Fokus parabola :: titik tetap di dalam parabola, tempat sinar sejajar berkumpul
+~ Direktriks :: garis tetap yang jaraknya ke setiap titik sama dengan jarak ke fokus
+~ Parabola $x^2 = 4py$ :: terbuka ke atas kalau $p > 0$, fokusnya (0, p)
+* Elips
++ Ikat tali ke dua paku, tarik dengan pensil, lalu putar. Gambarnya elips. Artinya jumlah jarak ke dua fokus selalu tetap. Orbit planet berbentuk elips dengan matahari di salah satu fokusnya. Sumbu panjang disebut mayor, sumbu pendek disebut minor.
+~ Elips :: kumpulan titik yang jumlah jaraknya ke dua fokus tetap
+~ Fokus elips dengan a > b :: $(\pm c, 0)$ dengan $c^2 = a^2 - b^2$
+~ Panjang sumbu mayor dan minor :: $2a$ dan $2b$
+* Hiperbola
++ Hiperbola punya dua cabang yang terpisah. Yang tetap adalah selisih jarak ke dua fokusnya. Ada dua garis asimtot yang didekati cabangnya. Prinsip ini dipakai untuk menentukan posisi dari selisih waktu sinyal.
+~ Hiperbola :: kumpulan titik yang selisih jaraknya ke dua fokus tetap, $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$
+~ Asimtot hiperbola $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ :: $y = \pm \frac{b}{a} x$
+& Pusat dan jari-jari $(x - 2)^2 + (y + 3)^2 = 16$? :: (2, -3) dan 4
+& Fokus $y^2 = 12x$? :: (3, 0)
+& Fokus elips $\frac{x^2}{25} + \frac{y^2}{9} = 1$? :: $(\pm 4, 0)$
+& Kurva apa yang jadi bentuk orbit planet? :: elips
 - Lingkaran, parabola, elips, dan hiperbola adalah irisan kerucut.
 - Persamaan lingkaran bisa diubah ke bentuk pusat dengan melengkapkan kuadrat.
 - Kedudukan garis dan lingkaran dilihat dari diskriminan: D > 0 memotong, D = 0 menyinggung, D < 0 terpisah.
@@ -105,6 +331,33 @@
 > $r = \sqrt{3^2 + (-2)^2 + 12} = \sqrt{25} = 5$.
 ! Dari $(x - 3)^2$ didapat pusat x = 3, bukan -3.
 # ch-matematika-lanjut-12-2
+* Ide limit
++ Limit menjawab pertanyaan "nilainya mendekati berapa?", bukan "nilainya berapa?". Fungsi $\frac{x^2 - 4}{x - 2}$ tidak punya nilai di $x = 2$, tetapi kalau x didekatkan ke 2, hasilnya makin dekat ke 4. Jadi limitnya 4. Limit ada kalau pendekatan dari kiri dan kanan menuju nilai yang sama.
+~ Limit :: nilai yang didekati fungsi saat x mendekati suatu bilangan
+~ Limit kiri dan limit kanan :: pendekatan dari nilai yang lebih kecil dan dari yang lebih besar
+~ Syarat limit ada :: limit kiri sama dengan limit kanan
+* Menghitung limit
++ Langkah pertama selalu masukkan langsung. Kalau hasilnya angka biasa, selesai. Kalau hasilnya $\frac{0}{0}$, itu tanda ada faktor yang sama di atas dan bawah. Faktorkan lalu coret. Kalau ada akar, kalikan sekawannya dulu.
+~ Langkah pertama menghitung limit :: substitusi langsung
+~ Bentuk $\frac{0}{0}$ :: bentuk tak tentu, harus disederhanakan dulu
+~ Cara untuk bentuk pecahan polinomial :: faktorkan lalu coret faktor yang sama
+~ Cara untuk bentuk akar :: kalikan dengan sekawan
+* Limit di tak hingga
++ Saat x sangat besar, suku berpangkat tertinggi menguasai yang lain. Jadi bandingkan pangkat tertinggi atas dan bawah. Kalau sama, limitnya perbandingan koefisiennya. Kalau yang bawah lebih besar, limitnya 0. Kalau yang atas lebih besar, nilainya membesar tanpa batas.
+~ Pangkat bawah lebih besar (x menuju tak hingga) :: limitnya 0
+~ Pangkat atas lebih besar (x menuju tak hingga) :: tidak menuju satu bilangan, menuju tak hingga
+~ $\lim_{x \to \infty} \frac{1}{x}$ :: 0
+* Limit trigonometri
++ Untuk x kecil dalam radian, $\sin x$ hampir sama dengan x. Karena itu $\frac{\sin x}{x}$ menuju 1. Untuk bentuk seperti $\frac{\sin 3x}{5x}$, hasilnya tinggal perbandingan angkanya, $\frac{3}{5}$. Kalau ada $1 - \cos x$, ubah jadi $2 \sin^2 \frac{x}{2}$.
+~ $\lim_{x \to 0} \frac{\sin ax}{bx}$ :: $\frac{a}{b}$
+~ $1 - \cos x$ :: $2 \sin^2 \frac{x}{2}$
+* Kontinu
++ Fungsi dikatakan kontinu di suatu titik kalau grafiknya tidak terputus di sana, bisa digambar tanpa mengangkat pensil. Syaratnya tiga: nilainya ada, limitnya ada, dan keduanya sama. Limit juga jadi dasar turunan: kecepatan sesaat didapat dari kecepatan rata-rata yang selang waktunya dibuat mendekati nol.
+~ Kontinu di x = a :: $f(a)$ ada, limitnya ada, dan $\lim_{x \to a} f(x) = f(a)$
+& $\lim_{x \to 3} (2x + 1)$? :: 7
+& $\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$? :: 4
+& $\lim_{x \to 0} \frac{\sin 3x}{5x}$? :: $\frac{3}{5}$
+& $\lim_{x \to \infty} \frac{6x^2 + 1}{2x^2 - x}$? :: 3
 - Limit adalah nilai yang didekati fungsi saat x mendekati suatu bilangan.
 - Kalau substitusi langsung menghasilkan $\frac{0}{0}$, faktorkan atau kalikan dengan sekawan.
 - Limit ada kalau limit kiri sama dengan limit kanan.
@@ -117,6 +370,35 @@
 > Sisa $x + 2$, jadi limitnya $2 + 2 = 4$.
 ! $\frac{0}{0}$ bukan berarti limitnya 0 atau tidak ada. Bentuk itu harus diolah dulu.
 # ch-matematika-lanjut-12-3
+* Arti turunan
++ Turunan mengukur seberapa cepat sesuatu berubah pada satu saat. Spidometer motor menunjukkan turunan dari jarak terhadap waktu. Di grafik, turunan adalah kemiringan garis singgung. Secara resmi, turunan adalah limit dari kemiringan garis yang dua titiknya didekatkan.
+~ Turunan :: laju perubahan sesaat, sama dengan gradien garis singgung
+~ Definisi turunan :: $f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}$
+~ Turunan konstanta :: 0
+* Aturan menurunkan
++ Untuk pangkat, turunkan pangkatnya ke depan lalu kurangi satu. $5x^3$ jadi $15x^2$. Akar dan pecahan diubah dulu ke bentuk pangkat: $\sqrt{x} = x^{\frac{1}{2}}$. Kalau fungsi di dalam fungsi, pakai aturan rantai: turunkan yang luar, lalu kalikan turunan yang dalam. $(2x + 1)^5$ jadi $5(2x + 1)^4 \times 2$.
+~ Turunan $\sqrt{x}$ :: $\frac{1}{2\sqrt{x}}$
+~ Turunan $\tan x$ :: $\sec^2 x$
+~ Turunan $(ax + b)^n$ :: $n \cdot a (ax + b)^{n-1}$
+* Garis singgung
++ Untuk mencari persamaan garis singgung di suatu titik, hitung gradiennya dari turunan, lalu pakai rumus garis lewat satu titik. Contoh $y = x^2$ di (3, 9): $y' = 2x = 6$, jadi $y - 9 = 6(x - 3)$ atau $y = 6x - 9$.
+~ Gradien garis singgung di x = a :: $f'(a)$
+~ Garis normal :: garis yang tegak lurus garis singgung di titik singgungnya
+* Naik, turun, dan titik balik
++ Kalau turunannya positif, grafiknya naik. Kalau negatif, turun. Kalau nol, grafiknya mendatar sesaat, disebut titik stasioner. Di situ bisa ada puncak (maksimum), lembah (minimum), atau titik belok. Cek tanda turunan di kiri dan kanannya, atau pakai turunan kedua.
+~ Fungsi naik :: $f'(x) > 0$
+~ Fungsi turun :: $f'(x) < 0$
+~ Titik stasioner :: titik dengan $f'(x) = 0$
+~ Maksimum lewat turunan kedua :: $f'(a) = 0$ dan $f''(a) < 0$
+~ Minimum lewat turunan kedua :: $f'(a) = 0$ dan $f''(a) > 0$
+* Mencari yang terbaik
++ Soal seperti "luas terbesar" atau "biaya terkecil" diselesaikan dengan turunan. Tulis yang dicari sebagai fungsi satu variabel, turunkan, samakan dengan nol, lalu periksa. Dalam gerak, turunan posisi adalah kecepatan, dan turunan kecepatan adalah percepatan. Kalau intervalnya terbatas, periksa juga nilai di ujungnya.
+~ Turunan posisi dan turunan kecepatan :: kecepatan dan percepatan
+& Turunan $5x^3$? :: $15x^2$
+& Turunan $(2x + 1)^5$? :: $10(2x + 1)^4$
+& Gradien garis singgung $y = x^2$ di $x = 3$? :: 6
+& Titik stasioner $f(x) = x^2 - 6x$? :: di $x = 3$
+& $s = t^2 + 4t$. Kecepatan saat $t = 3$? :: 10
 - Turunan menunjukkan laju perubahan sesaat, yaitu gradien garis singgung.
 - Fungsi naik kalau $f'(x) > 0$ dan turun kalau $f'(x) < 0$.
 - Titik stasioner terjadi saat $f'(x) = 0$. Titik ini bisa maksimum, minimum, atau titik belok.
@@ -131,6 +413,34 @@
 > $f'(1) = 6 - 5 = 1$.
 ! Turunan perkalian bukan $u' \times v'$.
 # ch-matematika-lanjut-12-4
+* Kebalikan turunan
++ Kalau turunan mengubah posisi jadi kecepatan, integral mengubah kecepatan kembali jadi posisi. Karena turunan $x^2$, $x^2 + 5$, dan $x^2 - 9$ sama-sama $2x$, saat dibalik kita tidak tahu konstantanya. Makanya selalu ditulis + C.
+~ Integral tak tentu :: kebalikan turunan, hasilnya fungsi ditambah C
+~ Konstanta C :: bilangan yang hilang saat diturunkan, bisa dicari kalau diketahui satu titik
+* Aturan integral
++ Untuk pangkat, naikkan pangkatnya satu lalu bagi dengan pangkat baru itu. $\int 6x^2 \, dx = 2x^3 + C$. Penjumlahan bisa diintegralkan satu per satu. Untuk trigonometri, ingat turunannya lalu balik: $\int \cos x \, dx = \sin x + C$ dan $\int \sin x \, dx = -\cos x + C$. Cek jawabanmu dengan menurunkannya lagi.
+~ $\int \cos x \, dx$ :: $\sin x + C$
+~ $\int \sin x \, dx$ :: $-\cos x + C$
+~ $\int k \, dx$ :: $kx + C$
+~ Cara mengecek hasil integral :: turunkan lagi, harus kembali ke fungsi awal
+* Teknik substitusi
++ Kalau ada fungsi di dalam fungsi, dan turunannya ikut muncul, misalkan yang di dalam sebagai u. Contohnya $\int 2x(x^2 + 1)^3 \, dx$: misalkan $u = x^2 + 1$, maka $du = 2x \, dx$, jadi hasilnya $\frac{1}{4}(x^2 + 1)^4 + C$.
+~ Substitusi u :: memisalkan bagian dalam fungsi sebagai u supaya integralnya jadi sederhana
+~ Kapan memakai substitusi :: kalau turunan bagian dalam juga muncul sebagai pengali
+* Integral tentu
++ Integral tentu punya batas bawah dan atas, hasilnya bilangan. Hitung integralnya, masukkan batas atas, kurangi dengan batas bawah. C-nya saling menghilangkan. Kalau batasnya ditukar, tandanya berubah.
+~ Integral tentu (arti) :: jumlah luas potongan tipis di antara grafik dan sumbu X, dengan tanda
+~ Menukar batas :: $\int_a^b f \, dx = -\int_b^a f \, dx$
+~ Menyambung batas :: $\int_a^b f \, dx + \int_b^c f \, dx = \int_a^c f \, dx$
+* Luas dan pemakaiannya
++ Luas daerah didapat dari jumlah persegi panjang yang sangat tipis, dan itulah arti integral. Daerah di bawah sumbu X menghasilkan nilai negatif, jadi untuk luas ambil nilai mutlaknya dan pisahkan bagian atas dan bawah. Untuk dua kurva, cari dulu titik potongnya sebagai batas, lalu integralkan kurva atas dikurangi kurva bawah. Integral juga dipakai menghitung jarak dari kecepatan.
+~ Daerah di bawah sumbu X :: integralnya negatif, luasnya diambil mutlak
+~ Batas luas antara dua kurva :: titik potong kedua kurva
+~ Integral kecepatan terhadap waktu :: perpindahan
+& $\int 6x^2 \, dx$? :: $2x^3 + C$
+& $\int_0^3 2x \, dx$? :: 9
+& $f'(x) = 2x$ dan $f(1) = 4$. Berapa $f(x)$? :: $x^2 + 3$
+& Luas di antara $y = x$ dan $y = x^2$? :: $\frac{1}{6}$
 - Integral adalah kebalikan turunan.
 - Integral tak tentu selalu diberi konstanta C.
 - Integral tentu menghitung luas daerah bertanda di antara kurva dan sumbu X.
@@ -143,6 +453,34 @@
 > $2^3 - 0^3 = 8$.
 ! Jangan lupa menulis $+ C$ pada integral tak tentu.
 # ch-matematika-lanjut-12-5
+* Variabel acak
++ Lempar tiga koin, lalu hitung banyak angka yang muncul. Hasilnya bisa 0, 1, 2, atau 3, tidak bisa dipastikan. Nilai seperti ini disebut variabel acak. Kalau nilainya bisa dihitung satu per satu, namanya diskret. Kalau hasil mengukur seperti tinggi badan, namanya kontinu.
+~ Variabel acak :: nilai angka yang ditentukan oleh hasil percobaan acak
+~ Variabel acak diskret :: nilainya bisa dihitung satu per satu, misalnya banyak anak
+~ Variabel acak kontinu :: nilainya hasil pengukuran dalam suatu selang, misalnya tinggi badan
+* Distribusi peluang
++ Distribusi peluang adalah daftar semua nilai beserta peluangnya. Jumlah seluruh peluang harus 1. Rata-rata jangka panjangnya disebut nilai harapan, dihitung dengan mengalikan tiap nilai dengan peluangnya lalu dijumlah. Nilai harapan satu dadu adalah 3,5, walaupun angka itu tidak pernah muncul.
+~ Distribusi peluang :: daftar semua nilai variabel acak beserta peluangnya, jumlahnya 1
+~ Nilai harapan :: $E(X) = \sum x \cdot P(x)$, rata-rata jangka panjang
+* Distribusi binomial
++ Dipakai kalau percobaan yang sama diulang beberapa kali, hasilnya cuma dua (berhasil atau gagal), peluangnya tetap, dan tiap percobaan saling bebas. Contohnya menebak 10 soal pilihan ganda. Rumusnya terdiri dari tiga bagian: banyak cara, peluang berhasil, dan peluang gagal.
+~ Syarat binomial :: n percobaan tetap, dua hasil, peluang tetap, saling bebas
+~ Arti n, p, x pada binomial :: banyak percobaan, peluang berhasil, banyak yang berhasil
+~ Simpangan baku binomial :: $\sqrt{np(1 - p)}$
+* Distribusi normal
++ Tinggi badan, nilai ujian, dan berat produk sering berkumpul di sekitar rata-rata dan makin jarang di ujung. Grafiknya berbentuk lonceng yang simetris, puncaknya di rata-rata. Simpangan baku menentukan lebarnya. Sekitar 68% data berada dalam jarak satu simpangan baku, 95% dalam dua, dan 99,7% dalam tiga.
+~ Distribusi normal :: distribusi berbentuk lonceng, simetris terhadap rata-rata
+~ Aturan 68, 95, 99,7 :: persentase data dalam jarak 1, 2, dan 3 simpangan baku dari rata-rata
+~ Luas seluruh kurva normal :: 1
+~ Normal baku :: distribusi normal dengan rata-rata 0 dan simpangan baku 1
+* Nilai z
++ Nilai z memberi tahu berapa simpangan baku jaraknya dari rata-rata. Nilai 80 pada kelas dengan rata-rata 70 dan simpangan baku 5 punya z = 2, jadi sangat tinggi. Nilai 85 pada kelas dengan rata-rata 75 dan simpangan baku 10 hanya z = 1. Dengan z, dua ujian yang berbeda bisa dibandingkan, dan peluangnya dilihat di tabel.
+~ Arti z negatif :: nilainya di bawah rata-rata
+& Nilai harapan satu dadu? :: 3,5
+& $n = 20$, $p = 0{,}5$. Rata-rata binomialnya? :: 10
+& Koin dilempar 3 kali. Peluang tepat 2 angka? :: $\frac{3}{8}$
+& Nilai 80, rata-rata 70, simpangan baku 5. Berapa z? :: 2
+& Berapa persen data normal di atas rata-rata? :: 50%
 - Variabel acak memberi angka pada setiap hasil percobaan.
 - Jumlah semua peluang dalam distribusi selalu 1.
 - Distribusi binomial dipakai kalau percobaan diulang n kali, saling bebas, dan hanya punya dua hasil.

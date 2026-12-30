@@ -5,7 +5,7 @@ import { OptionCards } from '@/components/player/OptionCards'
 import { shuffle } from '@/components/player/shuffle'
 import { FieldError } from '@/components/patterns/form'
 import { Button } from '@/components/ui/button'
-import type { BookPage } from '@/lib/ai'
+import type { QuizItem } from '@/lib/ai'
 
 const TRIES = 2
 
@@ -15,7 +15,7 @@ export function QuizQuestion({
   question,
 }: {
   n: number
-  question: BookPage['quiz'][number]
+  question: QuizItem
 }) {
   const id = useId()
   const [options] = useState(() =>
@@ -79,7 +79,7 @@ export function QuizQuestion({
                   </p>
                 </>
               ) : (
-                `Bukan "${options[wrong[0]]}". Baca lagi inti materinya, lalu coba sekali lagi.`
+                `Bukan "${options[wrong[0]]}". Baca lagi rangkumannya, lalu coba sekali lagi.`
               )}
             </ResultNote>
           </div>

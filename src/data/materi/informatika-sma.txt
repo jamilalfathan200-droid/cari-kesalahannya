@@ -1,4 +1,34 @@
 # ch-informatika-10-1
+* Informatika itu ilmu
++ Informatika mempelajari apa yang bisa dihitung, bagaimana caranya, dan seberapa cepat. Bahasa pemrograman boleh berganti, dasarnya tetap: data, algoritma, dan sistem. Ilmunya dipakai di kedokteran, pertanian, musik, sampai olahraga.
+~ Informatika :: ilmu tentang komputasi, yaitu mengolah informasi dengan langkah yang jelas
+~ Komputasi :: proses mengolah masukan menjadi keluaran dengan aturan
+~ Program dan algoritma :: algoritma adalah idenya, program adalah tulisannya dalam bahasa komputer
+* Bidang yang dipelajari
++ Delapan elemennya sama seperti SMP tetapi lebih dalam. Kamu akan menulis Python, menganalisis data nyata, dan membahas dampak AI. Komputasi awan membuat kita memakai komputer orang lain lewat internet, jadi laptop biasa pun bisa menjalankan pekerjaan besar.
+~ Komputasi awan :: memakai penyimpanan dan pemrosesan komputer lain lewat internet
+~ SaaS :: aplikasi yang dipakai langsung lewat internet, misalnya Google Docs
+~ Contoh informatika di bidang lain :: membaca rontgen, memprediksi panen, dan menentukan rute kurir
+* Profesi
++ Programmer menulis kode, desainer UI/UX merancang tampilan dan pengalaman, analis data mencari makna dari angka, administrator sistem menjaga server, dan penguji (QA) mencari kesalahan. Satu aplikasi biasanya dibuat banyak profesi bersama.
+~ Programmer :: orang yang menulis dan merawat program
+~ UI dan UX :: tampilan aplikasi, dan pengalaman orang saat memakainya
+~ Analis data :: orang yang mencari makna dari data
+~ QA (penguji) :: orang yang mencari kesalahan sebelum aplikasi dirilis
+~ Administrator sistem :: orang yang menjaga server dan jaringan tetap berjalan
+* Keterampilan generik
++ Kemampuan teknis saja tidak cukup. Kamu perlu menjelaskan ide teknis kepada orang awam, bekerja dengan orang yang berbeda pendapat, dan mengatur waktu. Konflik tim diselesaikan dengan membicarakan masalahnya, bukan menyalahkan orangnya.
+~ Keterampilan generik (soft skill) :: kemampuan umum seperti komunikasi, kerja tim, dan berpikir kritis
+~ Kolaborasi asinkron :: bekerja bersama tanpa harus di waktu yang sama, lewat dokumen atau pesan
+~ Pembagian peran :: setiap anggota punya tugas dan tanggung jawab yang jelas
+~ Berpikir kritis :: menilai pernyataan berdasarkan bukti
+* Menyampaikan hasil
++ Sampaikan inti dulu, lalu alasan, lalu contoh. Hindari istilah yang tidak dikenal pendengar. Laporan proyek memuat latar belakang, cara kerja, hasil, dan pelajaran. Cantumkan sumber dan peran tiap anggota.
+~ Susunan penjelasan yang jelas :: inti, alasan, lalu contoh
+~ README :: berkas berisi penjelasan dan cara memakai suatu proyek
+& Merancang letak tombol supaya mudah dipakai adalah tugas? :: desainer UI/UX
+& Google Docs termasuk layanan awan jenis? :: SaaS
+& Satu algoritma ditulis dalam Python dan Java. Apakah algoritmanya berbeda? :: tidak, hanya penulisannya
 - Informatika mempelajari komputasi, yaitu mengolah informasi dengan langkah yang jelas.
 - Satu algoritma bisa ditulis dalam banyak bahasa pemrograman.
 - Komputasi awan berarti memakai komputer lain lewat internet.
@@ -9,6 +39,36 @@
 > Aksesnya lewat internet, jadi itu komputasi awan.
 ! Algoritma bukan kode program. Algoritma bisa ditulis dengan kalimat biasa.
 # ch-informatika-10-2
+* Kenapa mencari dan mengurutkan
++ Setiap kali kamu mencari kontak atau mengurutkan harga di toko daring, ada algoritma yang bekerja. Untuk 10 data, cara apa pun terasa cepat. Untuk 10 juta data, cara yang salah bisa memakan waktu berjam-jam.
+~ Algoritma :: urutan langkah yang jelas dan berakhir untuk menyelesaikan masalah
+~ Efisiensi algoritma :: seberapa hemat waktu dan memori yang dibutuhkan
+* Pencarian
++ Sekuensial memeriksa dari awal sampai ketemu, bisa untuk data acak. Biner melihat tengah, lalu membuang separuh yang tidak mungkin, tetapi datanya harus terurut. Dari 1.000 data, sekuensial bisa 1.000 langkah, biner paling banyak sekitar 10.
+~ Pencarian sekuensial :: memeriksa satu per satu dari awal, bisa untuk data acak
+~ Pencarian biner :: membagi dua data terurut berulang kali
+~ Syarat pencarian biner :: data harus sudah terurut
+~ Kasus terburuk sekuensial untuk n data :: n langkah
+* Pengurutan
++ Bubble sort menukar dua data bersebelahan, yang terbesar "menggelembung" ke belakang. Selection sort mencari yang terkecil lalu menaruhnya di depan. Insertion sort seperti menata kartu di tangan, menyisipkan ke posisi yang pas. Quick sort memilih patokan (pivot) lalu memisahkan yang lebih kecil dan lebih besar.
+~ Bubble sort :: menukar data bersebelahan yang urutannya salah, berulang-ulang
+~ Selection sort :: mencari data terkecil lalu menaruhnya di posisi depan
+~ Insertion sort :: menyisipkan data ke posisi yang tepat di bagian yang sudah terurut
+~ Quick sort :: memilih pivot lalu membagi data menjadi lebih kecil dan lebih besar
+~ Pass :: satu putaran melewati data saat mengurutkan
+* Tumpukan dan antrean
++ Stack seperti tumpukan piring: push menaruh di atas, pop mengambil dari atas. Dipakai tombol undo dan tombol kembali di browser. Queue seperti antrean loket: masuk di belakang (enqueue), keluar di depan (dequeue). Dipakai antrean printer.
+~ Stack :: struktur LIFO, contohnya tombol undo
+~ Queue :: struktur FIFO, contohnya antrean cetak printer
+~ Push dan pop :: menaruh di atas tumpukan, dan mengambil dari atas tumpukan
+~ Enqueue dan dequeue :: masuk di belakang antrean, dan keluar dari depan antrean
+~ Notasi postfix :: operator ditulis setelah angkanya, misalnya 3 4 +, dihitung dengan stack
+* Memilih strategi
++ Lihat dulu sifat datanya: terurut atau acak, banyak atau sedikit, sering berubah atau tidak. Mengurutkan dulu lalu mencari biner hanya menguntungkan kalau pencarian dilakukan berkali-kali.
+~ Kapan data layak diurutkan dulu :: kalau akan dicari berkali-kali
+& Stack: push A, push B, pop, push C. Isi dari bawah? :: A, C
+& Data 5, 2, 4, 1. Setelah satu pass bubble sort? :: 2, 4, 1, 5
+& Data 64 yang terurut, langkah pencarian biner paling banyak sekitar? :: 6 sampai 7
 - Pencarian sekuensial memeriksa satu per satu. Pencarian biner membagi dua data yang sudah terurut.
 - Bubble sort menukar data bersebelahan, selection sort memilih yang terkecil, dan insertion sort menyisipkan ke tempatnya.
 - Tumpukan (stack) memakai aturan LIFO, antrean (queue) memakai FIFO.
@@ -19,6 +79,36 @@
 > Ambil 7. Ketemu setelah 2 langkah.
 ! Pencarian biner salah hasilnya kalau datanya belum diurutkan.
 # ch-informatika-10-3
+* Isi yang bisa dipakai ulang
++ Data penjualan di lembar kerja bisa muncul di laporan dan presentasi. Kalau ditautkan, sekali diubah semuanya ikut. Kalau disematkan, isinya ikut tersimpan di dokumen, aman walau sumbernya hilang, tetapi ukurannya membesar.
+~ Objek ditautkan (linked) :: ikut berubah dengan sumbernya, tetapi rusak kalau sumbernya hilang
+~ Objek disematkan (embedded) :: tersimpan di dokumen dan tidak ikut berubah
+~ OLE :: teknologi menghubungkan atau menyematkan objek antaraplikasi
+* Laporan otomatis
++ Pengolah kata bisa membuat daftar isi, daftar gambar, nomor halaman, dan daftar pustaka otomatis kalau kamu memakai gaya dan keterangan gambar dengan benar. Pivot table dan grafik meringkas data. Mail merge membuat surat massal.
+~ Style (gaya) :: pengaturan tampilan yang diberi nama sehingga seragam dan bisa dibuatkan daftar isi
+~ Caption :: keterangan gambar atau tabel yang bernomor otomatis
+~ Mail merge :: menggabungkan surat utama dengan daftar data menjadi banyak dokumen
+~ Makro :: rekaman langkah yang bisa dijalankan ulang otomatis
+* Halaman web dengan HTML
++ HTML memakai tag berpasangan seperti <p> dan </p>. Bagian head memuat judul dan pengaturan, body memuat isi. Tautan ditulis <a href="alamat">teks</a>. Daftar memakai ul dan li, tabel memakai table, tr, td.
+~ HTML :: bahasa penanda untuk menyusun struktur halaman web
+~ Tag h1, p, a, img :: judul utama, paragraf, tautan, gambar
+~ ul, ol, li :: daftar berpoin, daftar bernomor, dan butir daftar
+~ Atribut href dan src :: alamat tautan, dan alamat gambar
+~ Atribut alt :: teks pengganti gambar, dibaca oleh pembaca layar
+* Tampilan dengan CSS
++ CSS mengatur warna, huruf, jarak, dan letak. Penulisannya selektor { sifat: nilai; }, misalnya p { color: blue; }. Pemilih id memakai tanda pagar, class memakai titik. JavaScript menambah perilaku, misalnya tombol yang bereaksi.
+~ CSS :: bahasa pengatur tampilan halaman web
+~ Selektor id dan class :: diawali tanda pagar, dan diawali titik
+~ HTML, CSS, JavaScript :: struktur, tampilan, dan perilaku
+~ Margin dan padding :: jarak di luar kotak, dan jarak di dalam kotak
+* Menyebarkan
++ Supaya bisa dibuka orang, halaman web ditaruh di server (hosting) dan diberi nama (domain). Markdown adalah cara sederhana menulis teks berformat, dipakai di banyak platform.
+~ Hosting dan domain :: tempat menyimpan situs, dan nama alamatnya
+& Tag untuk menampilkan gambar? :: <img src="...">
+& p { color: red; } membuat apa? :: tulisan semua paragraf menjadi merah
+& Laporan akan dikirim tanpa berkas sumbernya. Tautkan atau sematkan? :: sematkan
 - Isi yang ditautkan (linked) ikut berubah dengan sumbernya, yang disematkan (embedded) tidak.
 - HTML menyusun struktur halaman web, CSS mengatur tampilannya.
 - Tag dasar: h1 untuk judul, p paragraf, a tautan, dan img gambar.
@@ -29,6 +119,36 @@
 > Pilih ditautkan (linked).
 ! Tag HTML harus ditutup, misalnya p dibuka lalu ditutup dengan /p.
 # ch-informatika-10-4
+* Komponen dan alurnya
++ Data masuk dari alat input, disimpan sementara di RAM, diproses CPU, lalu keluar. Jalur penghubungnya disebut bus: bus data membawa isi, bus alamat menunjukkan tempat, bus kontrol membawa perintah.
+~ Bus data, alamat, kontrol :: membawa isi data, menunjukkan lokasi, dan membawa perintah
+~ CPU, RAM, penyimpanan :: pengolah, memori sementara, dan tempat menyimpan tetap
+~ BIOS/UEFI :: program pertama yang berjalan saat komputer dinyalakan
+* Sistem operasi
++ Sistem operasi mengatur proses (menjadwalkan giliran CPU), memori, berkas, perangkat, dan keamanan pengguna. Ia juga jadi jembatan antara kita dan mesin. Tanpanya setiap aplikasi harus tahu cara berbicara dengan semua jenis printer.
+~ Penjadwalan proses :: pembagian giliran CPU ke banyak program
+~ Manajemen memori :: membagi RAM ke program yang berjalan
+~ Sistem berkas :: cara menyusun berkas di penyimpanan, misalnya NTFS dan ext4
+~ Interaksi manusia dan komputer :: cara pengguna memberi perintah dan menerima tanggapan, misalnya GUI dan suara
+* Sistem bilangan
++ Biner untuk mesin, heksadesimal untuk meringkas biner. Dari desimal ke biner, bagi 2 dan baca sisanya dari bawah. Dari biner ke heksa, kelompokkan 4 bit dari kanan: 1010 1111 menjadi AF. Oktal memakai kelompok 3 bit.
+~ Desimal ke heksadesimal :: bagi 16 berulang, sisa 10 sampai 15 ditulis A sampai F
+~ Oktal :: basis 8, satu angkanya 3 bit
+~ $FF_{16}$ :: 255
+~ $10000_2$ :: 16
+* Bilangan negatif dan karakter
++ Komputer menyimpan bilangan negatif dengan komplemen dua: balik semua bit lalu tambah 1. Dengan 8 bit bisa menyimpan -128 sampai 127. Huruf disimpan dengan kode ASCII atau Unicode.
+~ Komplemen dua :: menyimpan bilangan negatif dengan membalik bit lalu menambah 1
+~ Rentang 8 bit bertanda :: -128 sampai 127
+~ ASCII huruf A dan a :: 65 dan 97
+* Gambar dan suara
++ Ukuran gambar tanpa kompresi = lebar × tinggi × bit warna. Gambar 1000 × 1000 piksel dengan 24 bit butuh 24 juta bit atau 3 juta byte. Suara direkam dengan mengambil sampel puluhan ribu kali per detik.
+~ Ukuran gambar mentah :: lebar × tinggi × kedalaman warna (bit)
+~ Kedalaman warna 24 bit :: 8 bit untuk merah, hijau, dan biru
+~ Sampling suara 44,1 kHz :: mengambil 44.100 sampel per detik
+& $1011_2$ dalam desimal? :: 11
+& $2C_{16}$ dalam desimal? :: 44
+& Biner 11010110 dalam heksadesimal? :: D6
 - Sistem operasi mengatur proses, memori, berkas, dan perangkat.
 - Sistem bilangan: biner (2), oktal (8), desimal (10), dan heksadesimal (16).
 - Satu angka heksadesimal sama dengan 4 bit, satu angka oktal 3 bit.
@@ -41,6 +161,37 @@
 > Hasilnya D6.
 ! Kelompokkan bit dari kanan. Kalau kurang, tambahkan 0 di depan.
 # ch-informatika-10-5
+* Lapisan jaringan
++ Mengirim data lewat internet rumit, jadi dibagi menjadi lapisan. Model OSI punya tujuh, tiap lapisan punya tugas sendiri dan tidak perlu tahu isi lapisan lain. Mirip mengirim paket: kamu menulis surat, kurir mengurus jalannya.
+~ Tujuh lapisan OSI dari bawah :: fisik, data link, network, transport, session, presentation, application
+~ Lapisan network :: mengurus alamat IP dan jalur (router)
+~ Lapisan transport :: mengurus pengiriman utuh antar program, misalnya TCP dan UDP
+~ Lapisan data link :: mengurus pengiriman dalam satu jaringan memakai alamat MAC (switch)
+~ Lapisan application :: layanan yang dipakai pengguna, misalnya HTTP dan email
+* Alamat
++ IP adalah alamat yang bisa berubah saat pindah jaringan, MAC menempel pada kartu jaringan. DHCP membagikan IP otomatis. DNS menerjemahkan nama. IP privat seperti 192.168.x.x hanya berlaku di dalam jaringan rumah.
+~ Alamat IP dan MAC :: alamat jaringan yang bisa berubah, dan alamat fisik kartu jaringan
+~ DHCP :: membagikan alamat IP secara otomatis
+~ IP privat dan publik :: hanya berlaku di jaringan lokal, dan dikenal di internet
+~ NAT :: banyak perangkat memakai satu IP publik lewat router
+* TCP dan UDP
++ TCP seperti telepon: memastikan tersambung, mengurutkan, dan mengirim ulang yang hilang. Cocok untuk web dan berkas. UDP seperti siaran radio: kirim saja, cepat, cocok untuk gim dan panggilan video. Port menunjukkan program tujuannya, misalnya 443 untuk HTTPS.
+~ TCP :: andal, berurutan, dan mengirim ulang data yang hilang
+~ UDP :: cepat tanpa memeriksa, untuk gim dan panggilan video
+~ Port :: nomor yang menunjukkan layanan tujuan, misalnya 80 dan 443
+* Ponsel dan internet
++ Jaringan seluler berkembang dari 2G (SMS), 3G, 4G (video lancar), sampai 5G. Tethering membagi internet ponsel. Jaringan sekolah biasanya punya router, switch, dan beberapa access point.
+~ Tethering (hotspot) :: membagi koneksi internet ponsel ke perangkat lain
+~ 4G dan 5G :: generasi jaringan seluler, 5G lebih cepat dengan latensi lebih kecil
+* Melindungi data
++ Enkripsi mengacak isi. Sandi kuat dan autentikasi dua faktor menjaga pintu. Perbarui aplikasi, hati-hati tautan, dan jangan memakai sandi yang sama di banyak akun. VPN membuat terowongan terenkripsi saat memakai Wi-Fi umum.
+~ Enkripsi :: mengacak data sehingga hanya penerima yang berhak bisa membacanya
+~ VPN :: jalur terenkripsi lewat jaringan umum
+~ WPA3 dan WPA2 :: pengaman jaringan Wi-Fi
+~ Serangan brute force sandi :: mencoba semua kemungkinan kata sandi
+& Router bekerja di lapisan OSI apa? :: network (lapisan 3)
+& Panggilan video lebih cocok TCP atau UDP? :: UDP
+& Laptop otomatis dapat IP saat masuk Wi-Fi karena? :: DHCP
 - Model OSI punya 7 lapisan: fisik, data link, network, transport, session, presentation, application.
 - TCP memastikan data lengkap dan berurutan. UDP lebih cepat, tetapi tidak memeriksa.
 - DHCP memberi alamat IP otomatis, DNS menerjemahkan nama situs.
@@ -51,6 +202,35 @@
 > UDP lebih cocok.
 ! DNS dan DHCP sering tertukar. DNS untuk nama, DHCP untuk pembagian alamat IP.
 # ch-informatika-10-6
+* Dari mana data berasal
++ Data ada di mana-mana: sensor, survei, media sosial, laporan pemerintah. Yang terstruktur tersusun di tabel. Yang tidak terstruktur seperti foto, video, dan ulasan butuh diolah dulu. Big data punya ciri 3V: sangat banyak, sangat cepat, dan sangat beragam.
+~ Data terstruktur dan tidak terstruktur :: tersusun di tabel, dan bebas seperti foto atau ulasan
+~ Big data (3V) :: volume besar, velocity cepat, variety beragam
+~ Format CSV dan JSON :: tabel dipisah koma, dan data berpasangan kunci dan nilai
+* Mengambil data
++ API adalah pintu resmi yang disediakan layanan, misalnya data cuaca BMKG. Web scraping mengambil isi halaman dengan program. Sebelum scraping, baca aturan situs (robots.txt dan syarat layanan), jangan mengambil data pribadi, dan jangan membebani server.
+~ API :: cara resmi program meminta data dari suatu layanan
+~ Web scraping :: mengambil data dari halaman web dengan program
+~ robots.txt :: berkas aturan situs tentang bagian yang boleh diambil program
+~ Pustaka scraping Python :: requests dan BeautifulSoup
+* Jenis data
++ Nominal hanya nama, seperti golongan darah. Ordinal punya urutan, seperti tingkat kepuasan. Interval dan rasio berupa angka, bedanya rasio punya nol mutlak seperti berat. Jenis data menentukan cara menghitungnya. Tidak ada rata-rata golongan darah.
+~ Data nominal :: nama kelompok tanpa urutan, misalnya golongan darah
+~ Data ordinal :: punya urutan, misalnya puas, cukup, kurang
+~ Data interval dan rasio :: angka tanpa nol mutlak (suhu °C), dan dengan nol mutlak (berat)
+~ Diskrit dan kontinu :: hasil menghitung, dan hasil mengukur
+* Membersihkan dan mengolah
++ Buang yang ganda, isi atau hapus yang kosong, seragamkan satuan dan tulisan. Lalu hitung ringkasan: rata-rata, median, modus, sebaran. Analis bisa menghabiskan sebagian besar waktunya di tahap bersih-bersih ini.
+~ Membersihkan data :: menghapus yang ganda, menangani yang kosong, dan menyeragamkan format
+~ Tahap analisis data :: kumpulkan, bersihkan, olah, tampilkan, simpulkan
+~ Median lebih baik dari rata-rata :: saat ada nilai yang sangat ekstrem
+* Menampilkan dan menyimpulkan
++ Histogram menunjukkan sebaran, batang membandingkan kategori, garis menunjukkan waktu, pencar menunjukkan hubungan. Hindari grafik tiga dimensi yang menipu mata. Tulis satu kalimat kesimpulan di judulnya.
+~ Histogram :: diagram sebaran data angka dalam kelompok rentang
+~ Grafik menyesatkan :: sumbu tidak mulai dari nol, skala tidak rata, atau efek 3D
+& Nomor punggung pemain termasuk data? :: nominal
+& Penghasilan 5 orang: 3, 3, 4, 4, 100 juta. Ukuran pusat yang mewakili? :: median (4 juta)
+& Tingkat pendidikan SD, SMP, SMA termasuk data? :: ordinal
 - Data terstruktur tersusun dalam tabel. Data tidak terstruktur contohnya foto dan ulasan.
 - API adalah cara resmi mengambil data dari suatu layanan. Web scraping mengambil dari halaman web.
 - Periksa izin dan aturan situs sebelum mengambil datanya.
@@ -61,6 +241,37 @@
 > Selisihnya tidak bisa dihitung, jadi data ordinal.
 ! Kode pos berupa angka, tetapi termasuk data nominal karena tidak untuk dihitung.
 # ch-informatika-10-7
+* Menulis program Python
++ Program membaca masukan, memprosesnya, dan menampilkan hasil. Beri nama variabel yang bermakna: nilai_ujian lebih baik daripada x. f-string memudahkan menyisipkan nilai: print(f"Halo {nama}").
+~ f-string :: teks yang bisa memuat nilai variabel, misalnya f"Halo {nama}"
+~ Nama variabel yang baik :: menjelaskan isinya, misalnya nilai_ujian
+~ int(input()) :: membaca masukan lalu mengubahnya menjadi bilangan bulat
+* Percabangan dan perulangan
++ Gabungkan syarat dengan and, or, not. Urutan elif penting karena Python berhenti di syarat pertama yang benar. for cocok untuk jumlah yang diketahui, while untuk yang belum. break menghentikan, continue melompat ke putaran berikutnya.
+~ and, or, not :: semua benar, salah satu benar, membalik
+~ break dan continue :: menghentikan perulangan, dan melompat ke putaran berikutnya
+~ for item in data :: mengulang untuk setiap isi list
+~ Perulangan bersarang :: perulangan di dalam perulangan, misalnya untuk tabel perkalian
+* List
++ List menyimpan banyak nilai berurutan: nilai = [80, 75, 90]. Indeks mulai dari 0, jadi nilai[0] adalah 80. nilai[1:3] mengambil indeks 1 dan 2. Kesalahan umum adalah IndexError karena meminta indeks yang tidak ada.
+~ nilai[0] :: elemen pertama list
+~ data[1:3] :: elemen indeks 1 dan 2
+~ append(), insert(), remove() :: menambah di belakang, menyisipkan, dan menghapus nilai
+~ sum(), max(), min() :: jumlah, nilai terbesar, dan terkecil dari list
+~ IndexError :: indeks yang diminta di luar isi list
+* Fungsi
++ Fungsi membungkus langkah supaya bisa dipakai ulang. def luas(p, l): return p * l. print hanya menampilkan, sedangkan return mengembalikan nilai untuk dipakai lagi. Variabel di dalam fungsi tidak dikenal di luar.
+~ def dan return :: membuat fungsi, dan mengembalikan hasilnya
+~ Beda print dan return :: print menampilkan, return mengembalikan nilai untuk dipakai lagi
+~ Variabel lokal :: hanya dikenal di dalam fungsinya
+~ Parameter dan argumen :: nama di definisi fungsi, dan nilai yang dikirim saat memanggil
+* Menguji
++ Coba masukan biasa, batas, dan aneh: 0, negatif, kosong. Untuk syarat nilai >= 75, uji 74, 75, dan 76. Pakai try dan except supaya program tidak berhenti saat pengguna mengetik huruf.
+~ Uji nilai batas :: mencoba nilai tepat di batas syarat, misalnya 74, 75, 76
+~ try dan except :: menangani kesalahan supaya program tidak berhenti
+& a = [3, 5, 7]; a.append(9); print(len(a)). Hasilnya? :: 4
+& for i in range(2, 10, 3) nilainya? :: 2, 5, 8
+& def f(x): return x * 2. Nilai f(f(3))? :: 12
 - List menyimpan banyak nilai. Indeksnya mulai dari 0, dan indeks -1 berarti elemen terakhir.
 - Fungsi dibuat dengan def dan mengembalikan nilai dengan return.
 - len() menghitung banyak elemen, append() menambah di belakang.
@@ -72,6 +283,36 @@
 > len(data) adalah 3.
 ! data[3] pada list berisi 3 elemen menghasilkan error, karena indeks terakhirnya 2.
 # ch-informatika-10-8
+* Hukum dan karya
++ UU Hak Cipta (No. 28 Tahun 2014) melindungi karya sejak diwujudkan, tanpa harus mendaftar. Ada hak moral, nama pencipta tetap disebut, dan hak ekonomi, yaitu keuntungan. Perlindungan umumnya sampai 70 tahun setelah pencipta meninggal, untuk program komputer 50 tahun sejak diumumkan.
+~ Hak cipta :: hak pencipta yang muncul otomatis saat karya diwujudkan
+~ Hak moral dan hak ekonomi :: nama pencipta tetap diakui, dan hak mendapat keuntungan
+~ Lama perlindungan hak cipta umumnya :: seumur hidup pencipta ditambah 70 tahun
+~ Lisensi perangkat lunak :: berpemilik (proprietary), gratis (freeware), terbuka (open source)
+~ Lisensi MIT dan GPL :: sangat bebas, dan turunannya harus tetap terbuka
+* Keamanan informasi
++ Tujuan keamanan disingkat CIA: kerahasiaan, keutuhan, ketersediaan. Kebocoran data melanggar yang pertama, data diubah melanggar yang kedua, situs lumpuh melanggar yang ketiga.
+~ Confidentiality, integrity, availability :: rahasia, utuh, dan tersedia saat dibutuhkan
+~ Serangan DDoS :: membanjiri server supaya tidak bisa diakses
+~ Data pribadi :: data yang mengenali seseorang, dilindungi UU PDP
+* AI dan keadilan
++ AI belajar dari data masa lalu. Kalau datanya kebanyakan orang tertentu, hasilnya merugikan yang lain. Karena itu harus ada manusia yang memeriksa, data yang seimbang, dan alasan yang bisa dijelaskan.
+~ Bias AI :: hasil tidak adil karena data latih tidak seimbang
+~ Transparansi AI :: keputusan AI bisa dijelaskan alasannya
+~ Pengaruh AI pada pekerjaan :: tugas berulang berkurang, pekerjaan baru muncul
+* Lingkungan
++ Ponsel lama mengandung timbal dan merkuri, tetapi juga emas dan tembaga yang bisa diambil lagi. Perbaiki dulu, wariskan, atau bawa ke tempat daur ulang. Pusat data juga memakai listrik dan air yang banyak.
+~ Sampah elektronik (e-waste) :: barang elektronik bekas yang mengandung bahan beracun
+~ Cara menangani e-waste :: perbaiki, pakai ulang, atau serahkan ke tempat daur ulang resmi
+* Bermasyarakat di dunia digital
++ UU ITE mengatur transaksi dan ucapan. Etika lebih luas daripada hukum: hal yang legal belum tentu baik. Hormati privasi, verifikasi sebelum berbagi, dan pikirkan orang yang tidak punya akses.
+~ Etika digital :: sopan, jujur, dan menghormati hak orang lain di dunia digital
+~ Kesenjangan digital :: perbedaan akses dan kemampuan memakai teknologi
+~ Beda hukum dan etika :: hukum punya sanksi negara, etika berdasarkan kesadaran baik buruk
+~ Aksesibilitas digital :: teknologi bisa dipakai semua orang, termasuk penyandang disabilitas
+& Memakai foto CC BY di blog wajib? :: menyebut pembuatnya
+& Data nilai diubah tanpa izin. Prinsip apa yang dilanggar? :: integrity (keutuhan)
+& Mengambil program berlisensi GPL lalu menjual versi tertutup? :: melanggar lisensi
 - UU Hak Cipta melindungi karya, termasuk program komputer.
 - CC BY: boleh dipakai asal menyebut pembuat. CC BY-NC: tidak untuk komersial.
 - Keamanan data punya tiga tujuan: rahasia, utuh, dan tersedia.
@@ -82,6 +323,35 @@
 > Iklan jualan bersifat komersial, jadi tidak boleh tanpa izin.
 ! Mencantumkan sumber tidak otomatis memberi izin memakai karya berhak cipta.
 # ch-informatika-10-9
+* Mengerjakan proyek seperti profesional
++ Aplikasi besar tidak langsung ditulis kodenya. Ada siklus: rencana, analisis kebutuhan, desain, pembuatan, pengujian, dan pemeliharaan. Memperbaiki kesalahan di awal jauh lebih murah daripada setelah dipakai orang.
+~ SDLC :: siklus pengembangan perangkat lunak dari perencanaan sampai pemeliharaan
+~ Urutan SDLC :: perencanaan, analisis, desain, implementasi, pengujian, pemeliharaan
+~ Pemeliharaan :: memperbaiki dan mengembangkan aplikasi setelah dipakai
+* Memahami kebutuhan
++ Wawancarai calon pengguna. Kebutuhan fungsional: "bisa mencari buku". Nonfungsional: "hasil muncul kurang dari 2 detik". Tulis sebagai user story: "Sebagai siswa, saya ingin mencari buku supaya tidak perlu ke rak."
+~ Kebutuhan fungsional :: hal yang bisa dilakukan sistem, misalnya mencari buku
+~ Kebutuhan nonfungsional :: mutu sistem, misalnya cepat, aman, dan mudah dipakai
+~ User story :: "Sebagai ..., saya ingin ..., supaya ..."
+* Model pengembangan
++ Waterfall cocok kalau kebutuhannya sudah jelas dan tetap. Agile cocok kalau masih berubah: bekerja dalam sprint pendek, menunjukkan hasil, lalu menyesuaikan. Untuk proyek sekolah, agile biasanya lebih aman.
+~ Model waterfall :: tahap berurutan, cocok untuk kebutuhan yang sudah pasti
+~ Model agile :: putaran pendek berulang, cocok untuk kebutuhan yang masih berubah
+~ Sprint :: satu putaran kerja singkat, biasanya 1 sampai 4 minggu
+* Merancang dan membuat
++ Buat wireframe untuk tampilan dan diagram alir untuk logika. Bagi pekerjaan, pakai alat pencatat versi seperti Git supaya tidak saling menimpa. Tulis kode yang mudah dibaca.
+~ Wireframe :: rancangan kasar tata letak tampilan
+~ Git :: pencatat versi kode supaya perubahan bisa dilacak dan digabung
+~ Commit :: satu simpanan perubahan di Git dengan keterangan
+~ Repositori :: tempat menyimpan kode beserta riwayatnya
+* Menguji dan mendokumentasikan
++ Uji per bagian (unit), gabungan (integrasi), lalu oleh pengguna (UAT). Catat kasus uji: masukan, hasil yang diharapkan, hasil nyata. Dokumentasi membuat adik kelasmu bisa melanjutkan.
+~ Uji unit, integrasi, UAT :: per bagian, gabungan bagian, dan oleh pengguna
+~ Kasus uji (test case) :: masukan, hasil yang diharapkan, dan hasil nyata
+~ Dokumentasi :: penjelasan cara kerja dan cara memakai untuk orang lain
+& "Aplikasi harus tetap jalan untuk 500 orang bersamaan" termasuk kebutuhan? :: nonfungsional
+& Kebutuhan pengguna sering berubah. Pilih model? :: agile
+& Menggambar letak tombol di kertas menghasilkan? :: wireframe
 - SDLC: perencanaan, analisis, desain, implementasi, pengujian, dan pemeliharaan.
 - Kebutuhan fungsional menjelaskan apa yang bisa dilakukan aplikasi.
 - Kebutuhan nonfungsional menjelaskan mutunya, misalnya cepat dan aman.
@@ -92,6 +362,37 @@
 > Jadi kebutuhan fungsional.
 ! Pengujian bukan tahap terakhir. Setelah peluncuran masih ada pemeliharaan.
 # ch-informatika-11-1
+* Komputer dari masa ke masa
++ Manusia sudah lama membuat alat hitung, dari sempoa sampai mesin analitik Babbage. Ada Lovelace menulis program untuk mesin itu sebelum mesinnya jadi. Generasi komputer berubah menurut komponennya: tabung hampa, transistor, sirkuit terpadu, mikroprosesor, lalu era AI.
+~ Generasi komputer :: tabung hampa, transistor, IC, mikroprosesor, lalu kecerdasan buatan
+~ Charles Babbage :: perancang mesin analitik, cikal bakal komputer
+~ Ada Lovelace :: penulis program komputer pertama
+~ ENIAC :: komputer elektronik awal tahun 1945 yang memakai tabung hampa
+* Tokoh penting
++ Alan Turing merumuskan apa artinya "menghitung" lewat mesin Turing dan memecahkan sandi Enigma. Von Neumann merancang susunan komputer yang masih kita pakai. Tim Berners-Lee membuat World Wide Web tahun 1989. Grace Hopper membuat kompilator awal.
+~ Alan Turing :: bapak ilmu komputer, pencetus mesin Turing dan uji Turing
+~ Tim Berners-Lee :: penemu World Wide Web (1989)
+~ Uji Turing :: menilai apakah mesin bisa menjawab sehingga tidak bisa dibedakan dari manusia
+~ Grace Hopper :: pelopor kompilator
+* Cabang ilmu
++ Ilmu komputer menekankan teori dan algoritma. Rekayasa perangkat lunak menekankan membuat sistem besar yang andal. Sistem informasi menghubungkan teknologi dengan bisnis. Teknologi informasi mengurus penerapan. Rekayasa komputer menggabungkan perangkat keras.
+~ Ilmu komputer :: menekankan teori komputasi dan algoritma
+~ Rekayasa perangkat lunak :: cara membuat perangkat lunak besar yang andal
+~ Sistem informasi :: menghubungkan teknologi dengan kebutuhan organisasi
+~ Ilmu data :: menggali pengetahuan dari data dengan statistik dan komputasi
+~ Keamanan siber :: melindungi sistem dan data dari serangan
+* Kecerdasan artifisial
++ Program biasa memakai aturan yang ditulis manusia. Machine learning menemukan aturan sendiri dari contoh. Deep learning memakai jaringan saraf berlapis, dasar pengenalan wajah dan AI yang bisa menulis.
+~ Machine learning :: komputer belajar pola dari data
+~ Deep learning :: machine learning dengan jaringan saraf tiruan berlapis banyak
+~ Beda program biasa dan machine learning :: aturan ditulis manusia, dan aturan dipelajari dari data
+* Informatika dan bidang lain
++ Bioinformatika membaca DNA, fintech mengubah cara membayar, pertanian memakai drone. Kalau kamu suka biologi, musik, atau hukum, informatika tetap bisa jadi teman, bukan pengganti.
+~ Bioinformatika :: memakai komputasi untuk biologi, misalnya membaca DNA
+~ Jalur belajar setelah SMA :: ilmu komputer, sistem informasi, teknik komputer, ilmu data, dan vokasi
+& Komputer dengan transistor termasuk generasi? :: kedua
+& Aplikasi yang belajar menebak surel spam dari contoh memakai? :: machine learning
+& Merancang sistem kasir untuk sebuah toko besar cocok untuk jurusan? :: sistem informasi atau rekayasa perangkat lunak
 - Informatika menekankan ilmu komputasi, teknologi informasi menekankan penerapannya.
 - Alan Turing dikenal sebagai bapak ilmu komputer, Ada Lovelace programmer pertama, dan Tim Berners-Lee penemu World Wide Web.
 - Cabangnya antara lain rekayasa perangkat lunak, keamanan siber, ilmu data, dan kecerdasan buatan.
@@ -101,6 +402,36 @@
 > Itu machine learning, bagian dari kecerdasan buatan.
 ! World Wide Web bukan internet. Web adalah salah satu layanan di atas internet.
 # ch-informatika-11-2
+* Mengukur kecepatan algoritma
++ Kita tidak mengukur dengan detik karena komputernya berbeda-beda. Kita melihat pertumbuhannya: kalau data jadi 10 kali lipat, langkahnya jadi berapa? Big O menulis itu. O(n) naik 10 kali, O(n²) naik 100 kali, O(log n) hampir tidak terasa.
+~ Big O :: ukuran pertumbuhan jumlah langkah terhadap banyak data
+~ Urutan Big O dari tercepat :: O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ)
+~ O(1) :: jumlah langkah tetap, misalnya mengambil data[5]
+~ Dua perulangan bersarang :: biasanya O(n²)
+~ Big O pencarian biner :: O(log n)
+* Brute force dan greedy
++ Brute force mencoba semua, pasti ketemu tetapi lambat. Greedy mengambil yang terbaik saat ini. Untuk kembalian Rp17.000 dengan 10, 5, 2 ribu, greedy tepat: 10 + 5 + 2. Tetapi dengan pecahan 1, 3, 4 untuk jumlah 6, greedy memberi 4+1+1 padahal 3+3 lebih sedikit.
+~ Brute force :: mencoba semua kemungkinan, pasti benar tetapi lambat
+~ Greedy :: memilih yang terbaik di tiap langkah, cepat tetapi tidak selalu optimal
+~ Masalah penukaran uang :: contoh greedy, mengambil pecahan terbesar dulu
+* Rekursi
++ Fungsi rekursif memanggil dirinya dengan masalah yang lebih kecil. Faktorial: f(n) = n × f(n - 1), berhenti di f(0) = 1. Tanpa syarat berhenti (kasus dasar), program akan kehabisan memori.
+~ Rekursi :: fungsi yang memanggil dirinya sendiri dengan masalah lebih kecil
+~ Kasus dasar :: syarat berhenti pada rekursi
+~ Stack overflow :: kesalahan karena rekursi terlalu dalam atau tidak berhenti
+~ Faktorial rekursif :: f(n) = n × f(n - 1), dengan f(0) = 1
+* Divide and conquer
++ Bagi masalah jadi dua, selesaikan masing-masing, lalu gabungkan. Merge sort memecah data sampai satu-satu, lalu menggabung sambil mengurutkan. Hasilnya O(n log n), jauh lebih cepat dari bubble sort untuk data banyak.
+~ Divide and conquer :: bagi masalah, selesaikan bagiannya, lalu gabungkan
+~ Merge sort :: membagi dua lalu menggabungkan sambil mengurutkan, O(n log n)
+* Dynamic programming
++ Menghitung Fibonacci dengan rekursi biasa mengulang hitungan yang sama berkali-kali. Simpan hasilnya di tabel, jadi setiap nilai cukup dihitung sekali. Cocok kalau submasalahnya berulang, misalnya masalah tas (knapsack).
+~ Dynamic programming :: menyimpan hasil submasalah supaya tidak dihitung ulang
+~ Memoization :: menyimpan hasil pemanggilan fungsi untuk dipakai lagi
+~ Masalah knapsack :: memilih barang bernilai terbesar dengan batas berat
+& f(4) kalau f(n) = n × f(n-1), f(0) = 1? :: 24
+& Data 100 menjadi 200 pada O(n²). Langkahnya kira-kira jadi? :: 4 kali lipat
+& Mencoba semua kode PIN 0000 sampai 9999 termasuk strategi? :: brute force
 - Brute force mencoba semua kemungkinan. Greedy memilih yang terbaik saat ini.
 - Divide and conquer membagi masalah lalu menggabungkan hasilnya, contohnya merge sort.
 - Dynamic programming menyimpan hasil submasalah supaya tidak dihitung ulang.
@@ -111,6 +442,36 @@
 > Ambil 200, sisa 0. Total 2 koin.
 ! Greedy tidak selalu memberi hasil terbaik. Dengan koin 4, 3, 1, uang 6 lebih baik 3 + 3 daripada 4 + 1 + 1.
 # ch-informatika-11-3
+* Otak kita suka jalan pintas
++ Kita cenderung percaya yang cocok dengan keinginan kita, yang sering diulang, dan yang dibagikan teman. Berpikir kritis berarti berhenti sebentar dan bertanya: apa klaimnya, apa buktinya, siapa yang diuntungkan?
+~ Berpikir kritis :: memeriksa klaim, bukti, dan alasan sebelum percaya
+~ Klaim, bukti, penalaran :: pernyataan, pendukungnya, dan alasan yang menghubungkan
+~ Bias konfirmasi :: mencari hanya yang mendukung pendapat sendiri
+~ Efek ikut-ikutan (bandwagon) :: percaya karena banyak orang percaya
+* Kesesatan berpikir
++ Ad hominem menyerang orangnya. Generalisasi terburu-buru menyimpulkan dari sedikit contoh. Post hoc menganggap yang terjadi lebih dulu pasti penyebab. Dilema palsu seolah hanya ada dua pilihan. Mengenalinya membuatmu tidak gampang dibujuk iklan atau debat.
+~ Ad hominem :: menyerang orangnya, bukan pendapatnya
+~ Generalisasi terburu-buru :: menyimpulkan semua dari sedikit contoh
+~ Post hoc :: menganggap kejadian sebelumnya pasti penyebabnya
+~ Dilema palsu :: seolah hanya ada dua pilihan
+~ Straw man :: memelintir pendapat lawan supaya mudah diserang
+* Memeriksa informasi
++ Buka tab baru dan cari tahu siapa di balik situsnya (lateral reading). Cek tanggal, cari foto aslinya dengan pencarian gambar, lihat situs pemeriksa fakta seperti cekfakta.com. Misinformasi keliru tanpa niat, disinformasi sengaja, malinformasi benar tetapi dipakai merugikan.
+~ Lateral reading :: memeriksa situs dengan mencari pendapat sumber lain tentangnya
+~ Misinformasi, disinformasi, malinformasi :: salah tanpa niat, sengaja salah, dan benar tetapi dipakai merugikan
+~ Pencarian gambar terbalik :: mencari asal sebuah foto
+* Data pribadi
++ UU No. 27 Tahun 2022 memberi kita hak tahu untuk apa data dipakai, hak memperbaiki, dan hak meminta dihapus. Data kesehatan, biometrik, dan data anak termasuk data khusus yang lebih dilindungi. Baca dulu izin sebelum menekan "setuju".
+~ UU PDP :: UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi
+~ Data pribadi umum dan spesifik :: nama dan agama, serta data kesehatan, biometrik, keuangan, dan anak
+~ Hak pemilik data :: tahu tujuan pemakaian, memperbaiki, menarik izin, dan meminta dihapus
+* Dampak yang perlu dipertimbangkan
++ Setiap teknologi punya yang diuntungkan dan dirugikan. Sebelum mendukung atau menolak, daftar siapa saja yang terkena dampak, lalu cari jalan yang paling adil.
+~ Analisis pemangku kepentingan :: melihat siapa yang diuntungkan dan dirugikan oleh teknologi
+~ Kecanduan gawai :: sulit berhenti sampai mengganggu tidur, belajar, dan hubungan
+& "Jangan dengarkan dia, nilainya saja jelek." Kesesatan apa? :: ad hominem
+& "Setelah pakai gelang ini saya menang, jadi gelang ini pembawa untung." Kesesatan? :: post hoc
+& Foto banjir lama disebar seolah baru dengan sengaja termasuk? :: disinformasi
 - Berpikir kritis berarti memeriksa bukti sebelum percaya.
 - Bias konfirmasi membuat kita hanya mencari yang mendukung pendapat sendiri.
 - Ad hominem menyerang orangnya, bukan pendapatnya. Generalisasi terburu-buru menyimpulkan dari sedikit contoh.
@@ -121,6 +482,37 @@
 > Itu ad hominem.
 ! Orang pintar pun bisa termakan hoaks. Tetap periksa sumbernya.
 # ch-informatika-11-4
+* Topologi
++ Topologi adalah susunan hubungan antarperangkat. Star paling umum: semua ke switch, kalau satu kabel rusak yang lain aman, tetapi kalau switch mati semuanya mati. Mesh paling tahan gangguan, tetapi mahal. Tree gabungan beberapa star.
+~ Topologi star :: semua perangkat terhubung ke switch pusat
+~ Topologi bus dan ring :: satu kabel utama bersama, dan melingkar
+~ Topologi mesh :: setiap perangkat saling terhubung, tahan gangguan tetapi mahal
+~ Kelemahan topologi star :: semua mati kalau switch pusat rusak
+* Pengalamatan IP
++ IPv4 32 bit ditulis sebagai empat angka. Karena hampir habis, dibuat IPv6 128 bit. Subnet mask membagi alamat menjadi bagian jaringan dan host. /24 berarti 24 bit jaringan, sisa 8 bit host, jadi 256 alamat dan 254 bisa dipakai, karena satu untuk alamat jaringan dan satu untuk broadcast.
+~ Subnet mask :: penanda bagian jaringan dan bagian host pada alamat IP
+~ /24 :: 255.255.255.0, bisa dipakai 254 host
+~ Alamat jaringan dan broadcast :: alamat pertama dan alamat terakhir dalam subnet, tidak dipakai perangkat
+~ IPv4 dan IPv6 :: 32 bit, dan 128 bit
+~ Subnetting :: membagi satu jaringan menjadi beberapa jaringan kecil
+* Perutean
++ Router melihat alamat tujuan lalu memilih jalur dari tabel perutean. Gateway adalah pintu keluar dari jaringanmu. Perintah ping memeriksa sambungan, tracert (traceroute) menunjukkan titik yang dilewati.
+~ Default gateway :: router yang menjadi pintu keluar jaringan
+~ ping dan traceroute :: memeriksa sambungan, dan melihat jalur yang dilewati
+~ Tabel perutean :: daftar jalur yang dipakai router untuk meneruskan paket
+* Model TCP/IP
++ Internet memakai model TCP/IP yang lebih ringkas dari OSI. Saat dikirim, data dibungkus lapis demi lapis (enkapsulasi), di tujuan dibuka kembali. Contoh perjalanan membuka situs: DNS, sambungan TCP, permintaan HTTPS, lalu server membalas.
+~ Enkapsulasi :: data dibungkus informasi tambahan di tiap lapisan
+~ Three-way handshake :: SYN, SYN-ACK, ACK untuk memulai sambungan TCP
+~ HTTP 200, 404, 500 :: berhasil, halaman tidak ditemukan, dan kesalahan server
+* Keamanan jaringan
++ Firewall menyaring, IDS mendeteksi hal aneh, VPN mengamankan jalur, dan segmentasi memisahkan jaringan tamu. Ganti sandi bawaan router dan matikan layanan yang tidak dipakai.
+~ Firewall dan IDS :: menyaring lalu lintas, dan mendeteksi kegiatan mencurigakan
+~ Serangan man in the middle :: penyerang menyadap di tengah komunikasi
+~ DMZ :: area jaringan untuk server yang boleh diakses dari luar
+& Subnet dengan 5 bit host, berapa host yang bisa dipakai? :: 30
+& Halaman tidak ditemukan, kodenya? :: 404
+& Satu kantor ingin tetap jalan walau beberapa kabel putus. Topologi? :: mesh
 - Topologi: bus (satu kabel utama), ring (melingkar), star (terpusat di switch), dan mesh (saling terhubung).
 - IPv4 terdiri dari 32 bit, IPv6 128 bit.
 - Subnet mask menentukan bagian jaringan dan bagian host.
@@ -132,6 +524,38 @@
 > $2^8 - 2 = 254$ host.
 ! Dikurangi 2 karena alamat jaringan dan alamat broadcast tidak bisa dipakai perangkat.
 # ch-informatika-11-5
+* Membuat aplikasi ponsel
++ Aplikasi Android dibuat dengan Android Studio dan Kotlin. Aplikasi iOS dengan Swift. Kerangka seperti Flutter membuat satu kode untuk keduanya. Untuk pemula, MIT App Inventor memakai balok. Aplikasi native lebih cepat, aplikasi web lebih mudah disebarkan.
+~ Kotlin dan Swift :: bahasa untuk aplikasi Android, dan aplikasi iOS
+~ Android Studio :: perangkat lunak untuk membuat aplikasi Android
+~ Aplikasi native dan hybrid :: khusus satu sistem, dan satu kode untuk banyak sistem
+~ MIT App Inventor :: membuat aplikasi Android dengan menyusun balok
+~ APK :: berkas pemasang aplikasi Android
+* Bagian aplikasi
++ Layar disebut activity, tampilannya disusun dengan layout, dan kode menanggapi kejadian seperti tombol ditekan. Uji di emulator dan di ponsel asli, karena ukuran layar dan kecepatannya berbeda.
+~ Activity :: satu layar dalam aplikasi Android
+~ Event :: kejadian yang ditanggapi aplikasi, misalnya tombol ditekan
+~ Emulator :: ponsel tiruan di komputer untuk mencoba aplikasi
+~ Library :: kumpulan kode siap pakai buatan orang lain
+* Belajar dari data
++ Model dilatih dengan contoh berlabel, misalnya foto "sampah plastik" dan "sampah organik". Data dibagi: sebagian besar untuk latihan, sisanya untuk menguji. Teachable Machine membuatnya tanpa kode. Model lalu dipasang di aplikasi lewat TensorFlow Lite.
+~ Supervised learning :: belajar dari data yang sudah diberi label
+~ Unsupervised learning :: mencari kelompok atau pola tanpa label
+~ Data latih dan data uji :: untuk mengajari model, dan untuk menilainya
+~ Klasifikasi dan regresi :: menebak kelompok, dan menebak angka
+~ TensorFlow Lite :: library untuk menjalankan model AI di ponsel
+* Menilai model
++ Akurasi 95% terdengar hebat, tetapi kalau 95% datanya memang satu jenis, model yang selalu menebak itu pun dapat 95%. Lihat juga kesalahannya di mana. Overfitting berarti hafal, underfitting berarti belum paham.
+~ Overfitting :: model hafal data latih tetapi buruk pada data baru
+~ Underfitting :: model terlalu sederhana sehingga buruk di semua data
+~ Confusion matrix :: tabel tebakan benar dan salah untuk tiap kelas
+* Tanggung jawab
++ Minta izin kamera hanya saat dibutuhkan dan jelaskan alasannya. Beri tahu pengguna bahwa hasil AI bisa salah, terutama soal kesehatan. Proses di ponsel lebih menjaga privasi daripada mengirim semua foto ke server.
+~ On-device AI :: AI berjalan di ponsel tanpa mengirim data ke server, lebih menjaga privasi
+~ Izin aplikasi (permission) :: diminta seperlunya dan dijelaskan alasannya
+& 80 dari 100 tebakan benar. Akurasinya? :: 80%
+& Akurasi data latih 99%, data uji 60%. Gejala? :: overfitting
+& Menebak harga rumah termasuk klasifikasi atau regresi? :: regresi
 - Kotlin adalah bahasa yang disarankan untuk aplikasi Android.
 - Library AI, seperti TensorFlow Lite, menjalankan model di ponsel.
 - Data latih untuk mengajari model, data uji untuk menilainya.
@@ -143,6 +567,37 @@
 > Akurasinya 90%.
 ! Jangan menguji model dengan data latihnya sendiri, karena hasilnya terlihat terlalu bagus.
 # ch-informatika-11-6
+* Merencanakan proyek
++ Mulai dari pertanyaan yang bisa dijawab data: "Hari apa kantin paling ramai?" bukan "Bagaimana kantin?". Tentukan data apa yang dibutuhkan, dari mana, dan siapa yang memakai hasilnya.
+~ Pertanyaan analisis yang baik :: jelas, terukur, dan bisa dijawab dengan data
+~ Tahap proyek data :: pertanyaan, kumpulkan, bersihkan, jelajahi, analisis, sampaikan
+~ Jupyter Notebook dan Google Colab :: tempat menulis kode, hasil, dan catatan dalam satu halaman
+* Alat Python
++ pandas membaca CSV menjadi DataFrame, yaitu tabel yang bisa diprogram. df.head() melihat beberapa baris awal, df.describe() ringkasan angka, df["nilai"].mean() rata-rata. numpy untuk hitungan cepat, matplotlib untuk grafik.
+~ pandas dan DataFrame :: pustaka pengolah data, dan bentuk tabelnya
+~ pd.read_csv() :: membaca berkas CSV menjadi tabel
+~ df.head() dan df.describe() :: melihat 5 baris awal, dan ringkasan statistik
+~ df.groupby() :: mengelompokkan data lalu menghitung tiap kelompok
+~ matplotlib :: pustaka untuk membuat grafik
+* Membersihkan
++ dropna() membuang baris kosong, fillna() mengisinya, drop_duplicates() membuang yang ganda. Jangan asal membuang: kalau separuh data kosong, mungkin ada masalah saat pengumpulan. Catat setiap perubahan yang kamu buat.
+~ dropna() dan fillna() :: membuang data kosong, dan mengisinya
+~ drop_duplicates() :: membuang baris yang ganda
+~ Pencilan (outlier) :: nilai yang jauh dari yang lain, periksa dulu sebelum dibuang
+* Statistik deskriptif
++ Mean, median, modus menunjukkan pusat. Rentang, kuartil, dan simpangan baku menunjukkan sebaran. Dua kelas bisa sama-sama rata-rata 80, tetapi yang satu merata dan yang satu ada yang 100 dan 60. Korelasi bernilai -1 sampai 1.
+~ Mean, median, modus :: rata-rata, nilai tengah, nilai paling sering
+~ Simpangan baku :: ukuran seberapa jauh data dari rata-ratanya
+~ Korelasi :: kekuatan hubungan dua data, dari -1 sampai 1
+~ Kuartil :: nilai yang membagi data terurut menjadi empat bagian
+~ Boxplot :: diagram kotak yang menunjukkan median, kuartil, dan pencilan
+* Menyampaikan
++ Ceritakan jawabannya dulu, tunjukkan satu grafik yang paling membuktikan, lalu beri saran. Sebut keterbatasan, misalnya data hanya dua minggu. Jangan memilih data yang cocok saja.
+~ Storytelling data :: menyampaikan temuan sebagai cerita yang mudah dipahami
+~ Cherry picking :: hanya menampilkan data yang mendukung, tidak jujur
+& Data 4, 6, 6, 8, 11. Median dan modusnya? :: 6 dan 6
+& Korelasi 0,9 antara jam belajar dan nilai artinya? :: hubungan positif yang kuat
+& df["harga"].mean() menghasilkan? :: rata-rata kolom harga
 - pandas mengolah tabel (DataFrame), matplotlib membuat grafik.
 - Data kosong dan ganda dibersihkan dulu.
 - Mean mudah terpengaruh nilai ekstrem, median lebih tahan.
@@ -153,6 +608,36 @@
 > Median 12 lebih mewakili karena ada nilai ekstrem 100.
 ! Jangan membuang data ekstrem begitu saja. Periksa dulu apakah salah ketik atau memang benar.
 # ch-informatika-12-1
+* Teknologi yang sedang tumbuh
++ Sebagian besar teknologi baru lahir dari gabungan: komputer makin cepat, data makin banyak, jaringan makin luas. Tidak semua yang viral akan bertahan. Pelajari dasarnya supaya kamu bisa menilai sendiri mana yang berguna.
+~ Teknologi disruptif :: teknologi yang mengubah cara kerja lama secara besar-besaran
+~ Siklus hype :: teknologi baru dilebih-lebihkan, lalu mengecewakan, baru kemudian benar-benar berguna
+* AI dan machine learning
++ AI lemah pandai di satu tugas, seperti bermain catur. Model bahasa besar (LLM) memprediksi kata berikutnya dari teks yang sangat banyak. Berguna, tetapi bisa salah. Reinforcement learning belajar dari hadiah dan hukuman, seperti melatih anjing.
+~ AI lemah dan AI umum :: pandai pada tugas tertentu, dan setara manusia di semua hal (belum ada)
+~ LLM :: model bahasa besar yang memprediksi kata berikutnya dari pola teks
+~ Reinforcement learning :: belajar dari hadiah dan hukuman
+~ Jaringan saraf tiruan :: model berlapis yang terinspirasi otak
+* Benda dan ruang digital
++ IoT menghubungkan benda. Edge computing memproses di dekat sumbernya supaya cepat, penting untuk mobil otonom. AR menambahkan benda digital ke kamera, VR membawa ke dunia buatan, MR menggabungkan keduanya. Digital twin adalah kembaran digital sebuah mesin untuk simulasi.
+~ AR, VR, MR :: benda digital di dunia nyata, dunia digital sepenuhnya, dan campuran keduanya
+~ Edge computing :: memproses data dekat sumbernya supaya cepat
+~ Digital twin :: kembaran digital benda nyata untuk simulasi
+~ Mobil otonom :: mobil yang mengemudi dengan sensor dan AI
+* Blockchain dan kuantum
++ Blockchain adalah buku catatan bersama yang sulit diubah karena tiap blok memuat jejak (hash) blok sebelumnya. Komputer kuantum memakai qubit yang bisa berada di gabungan 0 dan 1, berpotensi cepat untuk masalah tertentu seperti simulasi molekul.
+~ Blockchain :: catatan transaksi berantai yang disimpan banyak komputer dan sulit diubah
+~ Hash :: sidik jari digital dari data
+~ Smart contract :: perjanjian yang dijalankan otomatis oleh program di blockchain
+~ Qubit :: satuan data komputer kuantum yang bisa berada pada gabungan 0 dan 1
+* Menyiapkan diri
++ Pekerjaan berubah cepat. Yang bertahan adalah kemampuan belajar, memecahkan masalah, dan bekerja dengan orang. Buat proyek kecil, ikut komunitas, dan simpan portofolio. Pilih jalur kuliah, vokasi, bootcamp, atau belajar mandiri sesuai keadaanmu.
+~ Belajar sepanjang hayat :: terus memperbarui kemampuan karena teknologi berubah
+~ Portofolio :: kumpulan karya yang membuktikan kemampuan
+~ Keterampilan yang sulit digantikan AI :: kreativitas, empati, dan penilaian etis
+& Filter wajah di kamera termasuk? :: AR
+& Kamera pabrik mendeteksi cacat langsung di tempat tanpa mengirim ke server memakai? :: edge computing
+& Mengubah satu blok blockchain sulit karena? :: hash blok berikutnya ikut tidak cocok
 - Machine learning belajar dari data tanpa diprogram langkah demi langkah.
 - Blockchain mencatat transaksi dalam blok yang saling terhubung.
 - Augmented reality menambah benda digital ke dunia nyata, virtual reality membawa pengguna ke dunia digital.
@@ -163,6 +648,38 @@
 > Itu augmented reality (AR).
 ! Kecerdasan buatan tidak "mengerti" seperti manusia. AI mengenali pola dari data.
 # ch-informatika-12-2
+* Rancangan komputer
++ Arsitektur von Neumann menyimpan program dan data di memori yang sama, jadi harus bergantian lewat satu jalur (bottleneck). Arsitektur Harvard memisahkan keduanya, dipakai di mikrokontroler. Perintah dijalankan lewat siklus fetch, decode, execute.
+~ Arsitektur von Neumann :: program dan data di memori yang sama
+~ Arsitektur Harvard :: memori program dan data terpisah
+~ Von Neumann bottleneck :: CPU menunggu karena program dan data lewat jalur yang sama
+~ Program counter :: register yang menyimpan alamat instruksi berikutnya
+* CPU dan GPU
++ CPU punya sedikit inti yang pintar, cocok untuk tugas berurutan. GPU punya ribuan inti sederhana, cocok untuk hitungan sama yang dilakukan serentak: gambar dan AI. Pipelining membuat CPU mengerjakan beberapa tahap instruksi sekaligus, seperti ban berjalan.
+~ CPU dan GPU :: sedikit inti serbaguna, dan ribuan inti untuk hitungan paralel
+~ Pipelining :: beberapa tahap instruksi dikerjakan bertumpuk seperti ban berjalan
+~ Paralel dan konkuren :: benar-benar bersamaan, dan bergantian cepat seolah bersamaan
+~ RISC dan CISC :: instruksi sederhana (ARM), dan instruksi kompleks (x86)
+* Hierarki memori
++ Dari cepat dan kecil ke lambat dan besar: register, cache L1 sampai L3, RAM, SSD, hard disk. Cache berguna karena program sering memakai data yang sama berulang-ulang. Memori virtual menolong saat RAM penuh dengan harga kecepatan.
+~ Cache hit dan cache miss :: data ditemukan di cache, dan tidak ditemukan sehingga mengambil dari RAM
+~ Memori virtual :: sebagian penyimpanan dipakai seolah RAM
+~ ROM :: memori yang isinya tetap, berisi program awal
+* Aljabar Boolean
++ Aturannya mirip aljabar biasa: A + 0 = A, A · 1 = A, A + A = A, A · A' = 0, A + A' = 1. Dengan menyederhanakan, jumlah gerbang berkurang sehingga chip lebih murah. Peta Karnaugh membantu menyederhanakan lewat gambar.
+~ A + A' dan A · A' :: 1 dan 0
+~ A + A · B :: A (hukum penyerapan)
+~ Peta Karnaugh :: tabel untuk menyederhanakan fungsi logika
+~ Gerbang universal :: NAND dan NOR, bisa membentuk semua gerbang lain
+* Rangkaian dan sistem operasi
++ Half adder menjumlah dua bit: hasil = XOR, simpanan = AND. Full adder menerima simpanan sebelumnya. Flip-flop menyimpan satu bit. Di atas semuanya sistem operasi mengatur proses, memakai penjadwalan seperti round robin supaya semua dapat giliran.
+~ Half adder dan full adder :: menjumlah dua bit, dan menjumlah dua bit ditambah simpanan
+~ Flip-flop :: rangkaian yang menyimpan satu bit
+~ Round robin :: tiap proses dapat jatah waktu bergiliran
+~ Deadlock :: proses saling menunggu sehingga semuanya berhenti
+& Sederhanakan A · (A + B) :: A
+& NOT (1 AND 0) hasilnya? :: 1
+& Melatih model AI lebih cepat memakai CPU atau GPU? :: GPU
 - Arsitektur von Neumann menyimpan program dan data di memori yang sama.
 - Register adalah memori tercepat di dalam CPU. ROM isinya tetap.
 - CPU cocok untuk tugas umum, GPU untuk perhitungan paralel.
@@ -175,6 +692,36 @@
 > NOT 1 = 0.
 ! Saat memakai De Morgan, AND berubah menjadi OR dan sebaliknya.
 # ch-informatika-12-3
+* Pemrograman berorientasi objek
++ Class adalah cetakan kue, objek adalah kuenya. Class Siswa punya atribut nama dan nilai, serta metode lulus(). Dari satu class bisa dibuat banyak objek. Di Python, __init__ dijalankan saat objek dibuat dan self menunjuk objek itu sendiri.
+~ Class dan objek :: cetakan, dan hasil nyata dari cetakan
+~ Atribut dan metode :: data milik objek, dan fungsi milik objek
+~ __init__ dan self :: dijalankan saat objek dibuat, dan menunjuk objek itu sendiri
+* Empat pilar
++ Enkapsulasi menyembunyikan bagian dalam. Pewarisan memakai ulang class lama. Polimorfisme membuat metode bernama sama berperilaku berbeda: kucing.suara() dan anjing.suara(). Abstraksi menampilkan yang perlu saja.
+~ Enkapsulasi :: menyembunyikan data di dalam objek dan membuka lewat metode
+~ Pewarisan (inheritance) :: class baru memakai isi class induk
+~ Polimorfisme :: metode bernama sama berperilaku berbeda di tiap class
+~ Abstraksi dalam OOP :: hanya menampilkan bagian yang perlu dipakai
+* Struktur data
++ Array cepat diambil per indeks. Linked list mudah disisipkan. Dictionary mencari lewat kunci dengan sangat cepat. Pohon biner pencarian menaruh yang kecil di kiri, yang besar di kanan.
+~ Dictionary (hash table) :: menyimpan pasangan kunci dan nilai, pencariannya cepat
+~ Linked list :: data yang saling menunjuk ke data berikutnya
+~ Binary search tree :: anak kiri lebih kecil, anak kanan lebih besar
+~ Root dan leaf :: simpul paling atas, dan simpul tanpa anak
+* Graf
++ Graf cocok untuk peta, pertemanan, dan jaringan. BFS menyebar per tingkat, menemukan jalur dengan langkah paling sedikit. DFS menyusuri sampai mentok lalu kembali, cocok untuk labirin. Dijkstra mencari jalur terpendek pada graf berbobot.
+~ Graf :: kumpulan simpul dan sisi yang menghubungkannya
+~ BFS :: mengunjungi semua tetangga dulu, memakai antrean
+~ DFS :: menyusuri sedalam mungkin lalu kembali, memakai tumpukan atau rekursi
+~ Algoritma Dijkstra :: mencari jalur terpendek pada graf berbobot tidak negatif
+~ Graf berarah dan berbobot :: sisi punya arah, dan sisi punya nilai seperti jarak
+* Memilih dan menguji
++ Pertimbangkan operasi apa yang paling sering: mencari, menambah, atau mengurutkan. Tulis uji otomatis untuk tiap fungsi supaya perubahan tidak merusak yang lama.
+~ Uji unit :: pengujian otomatis untuk satu fungsi atau metode
+& class Kucing(Hewan) artinya? :: Kucing mewarisi Hewan
+& Saran teman dari teman di media sosial memakai struktur? :: graf
+& BST dengan masukan 5, 3, 8. Di mana letak 3? :: anak kiri dari 5
 - Pada pemrograman berorientasi objek, class adalah cetakan dan objek hasilnya.
 - Atribut adalah data milik objek, metode adalah fungsinya.
 - Pewarisan membuat class baru memakai isi class lama.
@@ -185,6 +732,38 @@
 > Jadi bisa.
 ! Class bukan objek. Dari satu class bisa dibuat banyak objek.
 # ch-informatika-12-4
+* Internet dari dalam
++ Internet adalah ribuan jaringan yang sepakat memakai TCP/IP. Antar jaringan besar (AS) jalurnya diatur BGP. Kabel serat optik bawah laut membawa hampir semua lalu lintas antarbenua. Satu klik bisa melewati belasan router dalam sekejap.
+~ Empat lapisan TCP/IP :: network access, internet, transport, application
+~ Kabel laut serat optik :: pembawa utama lalu lintas internet antarbenua
+~ BGP :: protokol yang mengatur jalur antarjaringan besar di internet
+* Perutean
++ Rute statis ditulis manual, cocok untuk jaringan kecil. Rute dinamis dipelajari router otomatis lewat OSPF atau RIP. TTL mencegah paket berputar selamanya: berkurang satu di tiap router dan dibuang saat nol.
+~ Rute statis dan dinamis :: ditulis manual, dan dipelajari otomatis oleh router
+~ OSPF :: protokol perutean yang memilih jalur dengan biaya terkecil
+~ TTL :: batas jumlah router yang boleh dilewati paket
+~ QoS :: mendahulukan lalu lintas penting, misalnya panggilan suara
+* Kriptografi
++ Simetris memakai satu kunci yang sama, cepat, contohnya AES. Masalahnya bagaimana mengirim kuncinya. Asimetris memakai sepasang: dikunci dengan kunci publik, dibuka dengan kunci privat, contohnya RSA. HTTPS memakai keduanya: asimetris untuk bertukar kunci, simetris untuk datanya.
+~ Enkripsi simetris :: satu kunci untuk mengunci dan membuka, misalnya AES
+~ Enkripsi asimetris :: kunci publik mengunci, kunci privat membuka, misalnya RSA
+~ Fungsi hash :: sidik jari data satu arah, misalnya SHA-256
+~ Kata sandi disimpan sebagai :: hash dengan salt, bukan teks asli
+* Percaya di internet
++ Tanda tangan digital dibuat dengan kunci privat dan diperiksa dengan kunci publik. Sertifikat dari CA membuktikan situs itu benar pemiliknya. Di Indonesia, tanda tangan elektronik bersertifikat diakui hukum.
+~ Tanda tangan digital :: bukti pengirim dan keutuhan pesan, dibuat dengan kunci privat
+~ Sertifikat digital dan CA :: bukti identitas situs, dan lembaga penerbitnya
+~ TLS :: protokol pengaman di balik HTTPS
+* Serangan dan pertahanan
++ DDoS membanjiri server, SQL injection menyisipkan perintah lewat formulir, XSS menyisipkan skrip ke halaman, zero-day memanfaatkan celah yang belum diketahui. Pertahanannya berlapis: perbarui, batasi hak akses, cadangkan, pantau. IPv6 memberi alamat yang hampir tak terbatas.
+~ SQL injection :: menyisipkan perintah basis data lewat kolom isian
+~ XSS :: menyisipkan skrip jahat ke halaman web
+~ Zero-day :: celah keamanan yang belum diketahui pembuatnya
+~ Prinsip hak akses minimum :: setiap orang hanya diberi akses yang dibutuhkan
+~ Alamat IPv6 :: 128 bit, ditulis dalam heksadesimal
+& Budi mengirim rahasia ke Ani dengan enkripsi asimetris. Pakai kunci siapa? :: kunci publik Ani
+& Memastikan berkas unduhan tidak berubah memakai? :: hash
+& Paket dibuang karena melewati terlalu banyak router. Nilai apa yang habis? :: TTL
 - Model TCP/IP punya 4 lapisan: network access, internet, transport, dan application.
 - Router memilih jalur memakai tabel perutean.
 - Enkripsi simetris memakai satu kunci, asimetris memakai kunci publik dan kunci privat.
@@ -195,6 +774,37 @@
 > Hanya kunci privat Budi yang bisa membukanya.
 ! Kunci privat tidak boleh dibagikan kepada siapa pun.
 # ch-informatika-12-5
+* Ekonomi yang berubah
++ Aplikasi mempertemukan pekerja lepas dan pelanggan: pengemudi, desainer, penulis. Fleksibel, tetapi penghasilannya tidak tetap dan perlindungannya kurang. Ekonomi berbagi, langganan, dan kreator juga tumbuh. Data menjadi barang berharga.
+~ Ekonomi gig :: kerja lepas per tugas lewat aplikasi, misalnya pengemudi daring
+~ Kelebihan dan kekurangan kerja gig :: waktu bebas, tetapi penghasilan dan perlindungan tidak tetap
+~ Model freemium :: gratis untuk fitur dasar, berbayar untuk fitur tambahan
+~ Ekonomi kreator :: penghasilan dari membuat konten digital
+* Kekayaan intelektual
++ Paten untuk penemuan (20 tahun), merek untuk nama dan logo (10 tahun, bisa diperpanjang), hak cipta untuk karya, rahasia dagang untuk resep. Paten dan merek harus didaftarkan ke DJKI, hak cipta tidak wajib. Karya buatan AI masih jadi perdebatan.
+~ Paten :: hak atas penemuan, harus didaftarkan, berlaku 20 tahun
+~ Hak merek :: hak atas nama dan logo, 10 tahun dan bisa diperpanjang
+~ Rahasia dagang :: informasi bisnis yang dijaga, misalnya resep
+~ DJKI :: lembaga pendaftaran kekayaan intelektual di Indonesia
+* Uang digital
++ Di Indonesia aset kripto boleh diperdagangkan sebagai aset, tetapi tidak boleh menjadi alat pembayaran. Harganya bisa turun setengah dalam seminggu. Fintech lending yang legal terdaftar di OJK. Judi online dilarang dan dirancang supaya pemain rugi.
+~ Aset kripto di Indonesia :: boleh diperdagangkan, tidak boleh jadi alat pembayaran
+~ Fintech :: layanan keuangan memakai teknologi
+~ Rupiah digital :: uang digital bank sentral yang dikembangkan Bank Indonesia
+* Privasi dan pengawasan
++ Kamera dengan pengenal wajah bisa menangkap penjahat, tetapi juga bisa memantau semua orang. Pertanyaannya: siapa yang memegang data, berapa lama disimpan, apakah ada izin. Hak untuk dilupakan membolehkan orang meminta datanya dihapus.
+~ Pengenal wajah :: teknologi mencocokkan wajah, berguna tetapi berisiko bagi privasi
+~ Hak untuk dilupakan :: hak meminta data pribadi dihapus
+~ Kapitalisme pengawasan :: perusahaan mendapat untung dari mengumpulkan data perilaku orang
+~ Privacy by design :: privasi dipikirkan sejak awal pembuatan produk
+* Etika profesi
++ Pembuat teknologi ikut bertanggung jawab atas akibatnya. Kode etik ACM mengutamakan kepentingan umum, tidak merugikan, jujur, dan menghormati privasi. Kalau menemukan celah, laporkan ke pemiliknya, jangan disebar.
+~ Kode etik profesi :: pedoman bertindak, misalnya mengutamakan kepentingan umum dan kejujuran
+~ Responsible disclosure :: melaporkan celah keamanan ke pemiliknya sebelum diumumkan
+~ Greenwashing dan jejak karbon digital :: mengaku ramah lingkungan tanpa bukti, dan emisi dari pemakaian teknologi
+& Menemukan alat baru penyaring air. Dilindungi dengan? :: paten
+& Aplikasi senter meminta akses kontak. Sebaiknya? :: tolak, karena tidak dibutuhkan
+& Kamu melihat celah di situs sekolah. Langkah yang etis? :: lapor ke pengelolanya dan tidak menyebarkan
 - Ekonomi gig bertumpu pada pekerja lepas lewat aplikasi.
 - Hak paten melindungi penemuan, hak merek melindungi nama dan logo, dan hak cipta melindungi karya.
 - Aset kripto harganya naik turun tajam, jadi berisiko.

@@ -1,5 +1,6 @@
 import {
   ChatCircleTextIcon,
+  FileArrowUpIcon,
   MagnifyingGlassIcon,
   WarningIcon,
 } from '@phosphor-icons/react'
@@ -7,7 +8,7 @@ import { useMemo } from 'react'
 import { Link, useParams } from 'react-router'
 import { DetailLayout } from '@/components/layout/DetailLayout'
 import { CardDeck } from '@/components/materi/CardDeck'
-import { Formulas, KeyPoints } from '@/components/materi/Notes'
+import { Formulas, KeyPoints, Sections } from '@/components/materi/Notes'
 import { NextButton } from '@/components/patterns/NextButton'
 import {
   EmptyState,
@@ -21,7 +22,7 @@ import { chapters } from '@/data/chapters'
 import { loadSummary, type Summary } from '@/data/materi'
 import { subjects } from '@/data/subjects'
 import { cardsFor } from '@/lib/cards'
-import { useChapterItems, useQuery } from '@/lib/queries'
+import { useQuery } from '@/lib/queries'
 import { useStudyAi } from '@/lib/session'
 import type { Chapter } from '@/types/domain'
 
@@ -51,10 +52,8 @@ export default function Materi() {
 
 function ChapterSummary({ chapter }: { chapter: Chapter }) {
   const summary = useQuery(`materi:${chapter.id}`, () => loadSummary(chapter))
-  const items = useChapterItems(chapter.id)
-  const list = items.state === 'ready' ? items.data : null
   const text = summary.state === 'ready' ? summary.data : null
-  const cards = useMemo(() => cardsFor(text, list ?? []), [text, list])
+  const cards = useMemo(() => (text ? cardsFor(text) : []), [text])
 
   const subject = subjects.find((s) => s.id === chapter.subject_id)!
   const back = `/mapel/${
@@ -99,13 +98,7 @@ function ChapterSummary({ chapter }: { chapter: Chapter }) {
           <Reading summary={text} chapter={chapter} />
         </TabsContent>
         <TabsContent value="kartu" className="pt-2">
-          {items.state === 'loading' ? (
-            <LoadingState />
-          ) : items.state === 'error' ? (
-            <LoadFailed title="Kartu belum bisa dimuat" onRetry={items.retry} />
-          ) : (
-            <CardDeck cards={cards} />
-          )}
+          <CardDeck cards={cards} />
         </TabsContent>
       </Tabs>
     </DetailLayout>
@@ -116,7 +109,7 @@ function Reading({ summary, chapter }: { summary: Summary; chapter: Chapter }) {
   const mayAsk = useStudyAi()
   return (
     <div className="flex flex-col gap-7 pt-2 break-words">
-      <KeyPoints points={summary.points} />
+      <Sections sections={summary.sections} />
       <Formulas formulas={summary.formulas} />
 
       <section aria-labelledby="contoh">
@@ -157,13 +150,23 @@ function Reading({ summary, chapter }: { summary: Summary; chapter: Chapter }) {
         </div>
       </section>
 
+      <KeyPoints points={summary.points} />
+
       {mayAsk && (
-        <Button asChild variant="outline">
-          <Link to={`/tanya/${chapter.id}`}>
-            <ChatCircleTextIcon aria-hidden="true" />
-            Tanya tutor AI
-          </Link>
-        </Button>
+        <div className="flex flex-col gap-3">
+          <Button asChild variant="outline">
+            <Link to={`/tanya/${chapter.id}`}>
+              <ChatCircleTextIcon aria-hidden="true" />
+              Tanya tutor AI
+            </Link>
+          </Button>
+          <Button asChild variant="outline">
+            <Link to={`/halaman?mapel=${chapter.subject_id.slice(4)}`}>
+              <FileArrowUpIcon aria-hidden="true" />
+              Rangkum dari buku atau filemu
+            </Link>
+          </Button>
+        </div>
       )}
 
       <p className="text-muted-foreground text-sm">

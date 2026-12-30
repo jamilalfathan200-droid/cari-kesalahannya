@@ -1,4 +1,35 @@
 # ch-sosiologi-10-1
+* Ilmu tentang hidup bersama
++ Kenapa orang antre di bank tetapi berebut di bus? Kenapa mode baju cepat menyebar? Sosiologi mencari jawabannya dengan melihat hubungan antarmanusia, bukan sifat satu orang saja. Kata ini dari socius (teman) dan logos (ilmu).
+~ Sosiologi :: ilmu tentang masyarakat dan hubungan antarmanusia di dalamnya
+~ Asal kata sosiologi :: socius (teman) dan logos (ilmu)
+~ Objek kajian sosiologi :: masyarakat dilihat dari hubungan antarmanusia dan prosesnya
+* Lahirnya sosiologi
++ Di Eropa abad ke-18 dan ke-19 terjadi Revolusi Prancis dan Revolusi Industri. Orang pindah ke kota, muncul buruh, kemiskinan, dan kerusuhan. Comte merasa perlu ilmu khusus untuk memahami perubahan itu. Ia menyebut masyarakat berkembang dari tahap teologis, metafisik, ke positif.
+~ Auguste Comte :: bapak sosiologi, pertama memakai istilah sosiologi
+~ Pemicu lahirnya sosiologi :: Revolusi Prancis dan Revolusi Industri
+~ Hukum tiga tahap Comte :: teologis, metafisik, positif
+* Sifat dan cirinya
++ Sosiologi empiris, artinya berdasarkan pengamatan. Teoretis, menyusun kesimpulan umum. Kumulatif, memperbaiki teori lama. Nonetis, tidak menilai baik buruk. Peneliti yang mempelajari geng motor bertanya kenapa itu terjadi, bukan menghakimi.
+~ Empiris :: berdasarkan pengamatan dan akal sehat, tidak spekulatif
+~ Teoretis dan kumulatif :: menyusun teori dari pengamatan, dan memperbaiki teori sebelumnya
+~ Nonetis :: tidak menilai baik atau buruk, tetapi menjelaskan
+* Tokoh dan gagasannya
++ Durkheim: masyarakat punya aturan yang memaksa kita dari luar, disebut fakta sosial. Ia meneliti bunuh diri dan menemukan pengaruh ikatan sosial. Weber: pahami makna di balik tindakan orang (verstehen). Marx: masyarakat dibentuk pertentangan kelas pemilik modal dan buruh. Di Indonesia ada Selo Soemardjan.
+~ Fakta sosial (Durkheim) :: cara bertindak dan berpikir di luar individu yang bersifat memaksa
+~ Verstehen (Weber) :: memahami makna di balik tindakan seseorang
+~ Teori kelas (Karl Marx) :: pertentangan antara pemilik modal (borjuis) dan buruh (proletar)
+~ Bapak sosiologi Indonesia :: Selo Soemardjan
+~ Sudut pandang struktural fungsional :: masyarakat seperti tubuh, tiap bagian punya fungsi
+~ Sudut pandang konflik :: masyarakat selalu diwarnai perebutan kepentingan
+~ Interaksionisme simbolik :: orang bertindak berdasarkan makna yang ia berikan pada sesuatu
+* Kegunaannya
++ Sosiologi dipakai merencanakan program, memecahkan masalah, dan meneliti. Konsep imajinasi sosiologis dari C. Wright Mills mengajak melihat masalah pribadi, seperti menganggur, sebagai bagian dari masalah masyarakat.
+~ Imajinasi sosiologis :: melihat hubungan masalah pribadi dengan keadaan masyarakat, dari C. Wright Mills
+~ Peran sosiolog :: peneliti, konsultan kebijakan, pendidik, dan pemecah masalah
+& "Peneliti tidak boleh menghakimi pelaku tawuran." Sifat apa? :: nonetis
+& Memakai seragam karena aturan sekolah termasuk? :: fakta sosial
+& Kota penuh buruh setelah pabrik berdiri. Akibat peristiwa apa? :: Revolusi Industri
 - Sosiologi mempelajari masyarakat dan hubungan antarmanusia di dalamnya.
 - Auguste Comte dikenal sebagai bapak sosiologi.
 - Sifat sosiologi: empiris (berdasar pengamatan), teoretis, kumulatif, dan nonetis (tidak menilai baik buruk).
@@ -9,6 +40,36 @@
 > Itu sifat nonetis.
 ! Nonetis bukan berarti tidak sopan, tetapi tidak menghakimi.
 # ch-sosiologi-10-2
+* Meneliti masyarakat
++ Penelitian sosial mencari jawaban secara teratur, bukan sekadar pendapat. Misalnya "kenapa siswa sering terlambat". Mulai dari topik yang dekat, menarik, dan bisa dijangkau waktu serta biayamu. Persempit topiknya sampai jelas siapa dan di mana.
+~ Penelitian sosial :: kegiatan ilmiah untuk menjawab pertanyaan tentang masyarakat
+~ Ciri topik yang baik :: menarik, bermanfaat, datanya terjangkau, dan sesuai kemampuan
+~ Penelitian murni dan terapan :: mengembangkan ilmu, dan menyelesaikan masalah nyata
+* Pendekatan
++ Pendekatan kuantitatif menjawab "berapa banyak" dengan angket dan statistik. Pendekatan kualitatif menjawab "bagaimana dan mengapa" dengan wawancara dan tinggal bersama. Ada juga gabungan. Pilih sesuai pertanyaan, bukan sesuai selera.
+~ Kuantitatif :: memakai angka, angket, dan statistik, sampelnya banyak
+~ Kualitatif :: memakai uraian mendalam lewat wawancara dan observasi
+~ Etnografi :: peneliti tinggal dan mengamati kehidupan suatu kelompok
+~ Studi kasus :: meneliti satu kasus secara mendalam
+* Menyusun rancangan
++ Buat latar belakang, rumusan masalah, tujuan, dan kajian pustaka. Pada penelitian kuantitatif, tentukan variabel dan hipotesis. Variabel bebas memengaruhi, variabel terikat dipengaruhi. Contoh: pengaruh lama main gim (bebas) terhadap nilai (terikat).
+~ Variabel bebas dan terikat :: yang memengaruhi dan yang dipengaruhi
+~ Hipotesis nol dan alternatif :: tidak ada pengaruh, dan ada pengaruh
+~ Populasi dan sampel :: seluruh subjek, dan sebagian yang mewakili
+~ Sampel acak sederhana :: setiap anggota punya peluang sama untuk terpilih
+~ Snowball sampling :: responden pertama menunjukkan responden berikutnya
+* Mengumpulkan dan mengolah data
++ Caranya angket, wawancara, observasi, dokumentasi, dan diskusi kelompok terarah (FGD). Data kuantitatif ditabelkan dan dihitung. Data kualitatif dipilah (reduksi), disajikan, lalu disimpulkan. Triangulasi berarti mengecek dengan sumber atau cara berbeda.
+~ Observasi partisipan :: peneliti ikut dalam kegiatan yang diamati
+~ Wawancara terstruktur :: pertanyaannya sudah disusun lebih dulu
+~ Triangulasi :: mengecek data dengan sumber atau cara yang berbeda
+~ Valid dan reliabel :: mengukur hal yang tepat, dan hasilnya tetap saat diulang
+* Etika dan laporan
++ Minta izin, jelaskan tujuan, rahasiakan identitas, dan jangan memaksa. Jangan memalsukan data atau menyalin tanpa sumber. Laporan dibuat jujur dan mudah dipahami, lalu dipresentasikan.
+~ Informed consent :: persetujuan responden setelah diberi penjelasan
+& Meneliti "berapa persen siswa sarapan" cocok dengan? :: kuantitatif
+& Pengaruh media sosial terhadap prestasi. Variabel terikatnya? :: prestasi
+& Meneliti kehidupan anak jalanan secara mendalam cocok dengan? :: kualitatif
 - Penelitian sosial mengikuti langkah: menentukan masalah, menyusun pertanyaan, memilih metode, mengumpulkan data, menganalisis, dan melaporkan.
 - Kuantitatif memakai angka dan angket. Kualitatif memakai wawancara mendalam dan pengamatan.
 - Populasi adalah semua yang diteliti, sampel sebagian yang mewakili.
@@ -19,6 +80,38 @@
 > Metode kualitatif dengan wawancara lebih cocok.
 ! Sampel yang hanya berisi teman dekat tidak mewakili seluruh siswa.
 # ch-sosiologi-10-3
+* Siapa aku
++ Kamu seorang anak, siswa, pemain futsal, dan orang Minang sekaligus. Itulah identitas, dan bisa lebih dari satu. Identitas terbentuk lewat pengalaman dan cara orang memandang kita. Cooley menyebutnya cermin diri: kita menilai diri dari bayangan tanggapan orang lain.
+~ Identitas diri :: gambaran tentang siapa diri kita
+~ Identitas sosial :: identitas karena menjadi bagian kelompok, misalnya suku atau sekolah
+~ Looking glass self (Cooley) :: menilai diri dari bayangan tanggapan orang lain
+~ Tahap diri menurut Mead :: persiapan, meniru, siap bertindak, dan menerima norma umum
+* Sosialisasi
++ Kita belajar menjadi anggota masyarakat lewat sosialisasi. Sosialisasi primer di keluarga, sekunder di sekolah, teman, media, dan tempat kerja. Bisa dengan teladan dan diskusi (partisipatif) atau perintah dan hukuman (represif).
+~ Sosialisasi primer dan sekunder :: di keluarga, dan di luar keluarga
+~ Sosialisasi represif dan partisipatif :: menekankan hukuman, dan menekankan ajakan serta diskusi
+~ Internalisasi :: nilai yang dipelajari menjadi bagian dari diri
+* Tindakan sosial
++ Tidak semua tindakan adalah tindakan sosial. Payung yang dibuka saat hujan bukan, tetapi memayungi teman iya, karena memperhatikan orang lain. Weber membaginya empat. Belajar demi nilai itu instrumental, berpuasa karena keyakinan itu rasional nilai, menangis karena sedih itu afektif, mudik tiap Lebaran itu tradisional.
+~ Tindakan sosial :: tindakan yang punya makna dan memperhatikan orang lain
+~ Rasional instrumental :: tindakan dengan memperhitungkan cara dan tujuan
+~ Rasional berorientasi nilai :: tindakan karena keyakinan atau nilai
+~ Afektif :: tindakan karena perasaan
+~ Tradisional :: tindakan karena kebiasaan
+* Hubungan dan interaksi sosial
++ Interaksi butuh kontak dan komunikasi. Pendorongnya imitasi (meniru), sugesti (terpengaruh), identifikasi (ingin menjadi sama), simpati, dan empati. Proses yang mendekatkan: kerja sama, akomodasi, asimilasi, akulturasi. Yang menjauhkan: persaingan, kontravensi, konflik.
+~ Imitasi dan identifikasi :: meniru, dan ingin menjadi sama dengan orang lain
+~ Sugesti :: menerima pengaruh orang lain tanpa berpikir panjang
+~ Simpati dan empati :: tertarik dan ikut merasa, dan seolah merasakan sendiri
+~ Kontravensi :: sikap tidak suka yang tersembunyi, misalnya menyebar gosip
+* Status, peran, dan aturan
++ Status bisa bawaan lahir (ascribed), didapat dengan usaha (achieved), atau diberikan (assigned). Tiap status punya peran. Kalau dua peran bertabrakan, misalnya ibu yang juga pekerja, terjadi konflik peran. Masyarakat menjaga aturan lewat pengendalian sosial.
+~ Ascribed, achieved, assigned status :: sejak lahir, karena usaha, dan karena pemberian
+~ Konflik peran :: dua peran yang bertentangan pada satu orang
+~ Pengendalian sosial preventif dan represif :: sebelum pelanggaran, dan sesudah pelanggaran
+& Menjadi dokter setelah kuliah termasuk status? :: achieved
+& Berjabat tangan tiap bertemu guru karena kebiasaan. Tindakan apa? :: tradisional
+& Membuang sampah saat sepi tanpa ada orang termasuk tindakan sosial? :: bukan, kecuali diarahkan ke orang lain
 - Identitas diri terbentuk dari pengalaman dan hubungan dengan orang lain.
 - Empat tindakan sosial Weber: rasional instrumental (demi tujuan), rasional nilai (demi keyakinan), afektif (karena perasaan), dan tradisional (karena kebiasaan).
 - Interaksi sosial butuh kontak sosial dan komunikasi.
@@ -29,6 +122,36 @@
 > Itu tindakan rasional instrumental.
 ! Bertemu tanpa saling menanggapi belum disebut interaksi sosial.
 # ch-sosiologi-10-4
+* Lembaga bukan gedung
++ Saat mendengar "lembaga pendidikan", yang dimaksud dalam sosiologi adalah aturan dan kebiasaan tentang cara mendidik. Gedung sekolahnya disebut asosiasi. Lembaga muncul karena manusia punya kebutuhan yang sama dan perlu cara teratur untuk memenuhinya.
+~ Lembaga sosial :: sistem nilai dan norma yang mengatur pemenuhan kebutuhan tertentu
+~ Asosiasi :: organisasi nyata yang menjalankan lembaga, misalnya SMA Negeri 1
+~ Pelembagaan (institusionalisasi) :: proses norma menjadi lembaga yang diterima
+* Terbentuknya norma
++ Aturan punya kekuatan berbeda. Cara (usage) paling lemah, misalnya makan bersuara. Kebiasaan (folkways) lebih kuat, misalnya memberi salam. Tata kelakuan (mores) menyangkut moral, misalnya larangan mencuri. Adat (custom) paling kuat, pelanggarnya bisa dikucilkan.
+~ Usage :: cara, sanksinya sangat ringan
+~ Folkways :: kebiasaan yang diulang karena dianggap baik
+~ Mores :: tata kelakuan yang dianggap menyangkut moral
+~ Custom :: adat istiadat, sanksinya kuat
+* Ciri dan jenis
++ Lembaga punya tujuan, aturan, lambang, dan bertahan lama. Berdasarkan perkembangannya ada yang tumbuh sendiri (crescive), seperti perkawinan, dan ada yang sengaja dibuat (enacted), seperti perbankan.
+~ Ciri lembaga sosial :: punya tujuan, aturan, simbol, alat, dan bertahan lama
+~ Crescive dan enacted :: tumbuh sendiri dari adat, dan sengaja dibentuk
+~ Fungsi manifes :: fungsi yang disengaja dan disadari
+~ Fungsi laten :: fungsi yang tidak disengaja, misalnya sekolah menunda usia menikah
+* Lembaga keluarga dan agama
++ Keluarga berfungsi melahirkan, mendidik, memberi kasih sayang, dan ekonomi. Ada keluarga inti (ayah, ibu, anak) dan keluarga luas. Agama memberi pedoman hidup, ketenangan, dan mempersatukan pengikutnya.
+~ Fungsi keluarga :: reproduksi, sosialisasi, afeksi, ekonomi, dan perlindungan
+~ Keluarga inti dan keluarga luas :: orang tua dan anak, dan ditambah kerabat lain
+~ Fungsi lembaga agama :: pedoman hidup, pengendalian sosial, dan pemersatu
+* Lembaga pendidikan, ekonomi, politik
++ Pendidikan meneruskan ilmu dan budaya. Ekonomi mengatur produksi, distribusi, konsumsi. Politik mengatur kekuasaan dan menjaga ketertiban. Semuanya saling terkait: kalau ekonomi keluarga terganggu, pendidikan anak ikut terganggu.
+~ Fungsi lembaga ekonomi :: mengatur produksi, distribusi, dan konsumsi
+~ Fungsi lembaga politik :: mengatur kekuasaan, membuat hukum, dan menjaga ketertiban
+~ Pendidikan formal, nonformal, informal :: sekolah, kursus, dan keluarga
+& "Sekolah menambah teman" termasuk fungsi? :: laten
+& Pasar tradisional sebagai aturan jual beli termasuk lembaga? :: ekonomi
+& Pelanggaran adat bisa berakibat? :: dikucilkan atau sanksi adat
 - Lembaga sosial adalah aturan dan kebiasaan yang mengatur pemenuhan kebutuhan masyarakat.
 - Contohnya lembaga keluarga, pendidikan, agama, ekonomi, dan politik.
 - Fungsi manifes adalah fungsi yang disengaja, fungsi laten tidak disengaja.
@@ -39,6 +162,36 @@
 > Laten: menambah teman dan menunda usia bekerja.
 ! Lembaga sosial tidak selalu punya gedung. Yang utama adalah aturannya.
 # ch-sosiologi-10-5
+* Apa itu gejala sosial
++ Gejala sosial adalah peristiwa di masyarakat yang bisa diamati, misalnya tren kopi susu, mudik, atau tawuran. Gejalanya saling berkaitan dan punya sebab. Ada yang wajar, ada yang jadi masalah. Penyebabnya bisa faktor budaya (kultural) atau keadaan masyarakat (struktural).
+~ Gejala sosial :: peristiwa dalam masyarakat yang bisa diamati dan dijelaskan sebabnya
+~ Faktor kultural dan struktural :: nilai dan kebiasaan, dan susunan serta keadaan masyarakat
+~ Realitas sosial :: kenyataan hidup bermasyarakat
+* Masalah sosial
++ Masalah sosial muncul kalau kenyataan jauh dari harapan banyak orang, misalnya kemiskinan, pengangguran, kenakalan remaja, dan korupsi. Suatu hal disebut masalah sosial kalau dirasakan banyak orang dan butuh tindakan bersama, bukan masalah satu orang.
+~ Masalah sosial :: ketidaksesuaian antara harapan dan kenyataan yang dirasakan banyak orang
+~ Sumber masalah sosial :: ekonomi, biologis, psikologis, dan kebudayaan
+~ Kenakalan remaja :: perilaku remaja yang melanggar aturan masyarakat
+* Masyarakat multikultural
++ Majemuk berarti ada banyak kelompok. Multikultural lebih jauh: kelompok-kelompok itu diakui setara dan saling menghargai. Indonesia berusaha ke sana dengan semboyan Bhinneka Tunggal Ika.
+~ Multikulturalisme :: pandangan yang mengakui kesetaraan semua budaya
+~ Beda majemuk dan multikultural :: majemuk berarti beragam, multikultural berarti beragam dan setara
+~ Pluralitas :: keadaan masyarakat yang beragam
+* Sikap yang merusak
++ Stereotip adalah cap umum terhadap kelompok. Prasangka adalah penilaian sebelum mengenal. Diskriminasi adalah perlakuan berbeda yang merugikan. Etnosentrisme menganggap budayanya paling baik. Primordialisme berlebihan memegang ikatan kelompok sendiri. Urutannya sering dari pikiran, perasaan, lalu tindakan.
+~ Stereotip :: cap atau anggapan umum tentang suatu kelompok
+~ Prasangka :: sikap negatif sebelum mengenal dengan benar
+~ Diskriminasi :: perlakuan berbeda yang merugikan karena kelompoknya
+~ Etnosentrisme :: menganggap budaya sendiri paling baik
+~ Primordialisme :: ikatan kuat pada kelompok asal, seperti suku atau daerah
+* Membangun kebersamaan
++ Mulai dengan mengenal: bertanya, berteman, dan mencicipi makanan daerah lain. Relativisme budaya berarti menilai budaya lain dari sudut pandang pemiliknya. Kelompok yang silang-menyilang, misalnya tim futsal dari berbagai suku, mengurangi konflik.
+~ Relativisme budaya :: menilai suatu budaya dari sudut pandang budaya itu sendiri
+~ Toleransi :: menghargai perbedaan tanpa harus setuju
+~ Interseksi :: keanggotaan silang, satu kelompok diisi orang dari berbagai latar belakang
+& Menolak pelamar kerja karena sukunya termasuk? :: diskriminasi
+& "Semua orang daerah X pasti galak" termasuk? :: stereotip
+& Satu orang malas bekerja, apakah masalah sosial? :: bukan, baru jadi masalah sosial kalau dialami banyak orang
 - Masyarakat multikultural terdiri dari banyak kelompok budaya yang hidup setara.
 - Gejala sosial adalah peristiwa dalam masyarakat yang saling berkaitan.
 - Sikap yang merusak: prasangka, stereotip, diskriminasi, dan etnosentrisme.
@@ -49,6 +202,36 @@
 > Itu diskriminasi.
 ! Prasangka adalah sikap di dalam pikiran, diskriminasi adalah tindakannya.
 # ch-sosiologi-11-1
+* Kapan disebut kelompok
++ Penumpang satu bus belum tentu kelompok sosial, karena tidak ada ikatan. Tim futsal iya. Syaratnya ada kesadaran sebagai anggota, hubungan timbal balik, kesamaan, dan aturan. Manusia berkelompok karena tidak bisa hidup sendiri.
+~ Kelompok sosial :: kumpulan orang yang sadar sebagai anggota dan saling berinteraksi
+~ Syarat kelompok sosial :: kesadaran anggota, hubungan timbal balik, kesamaan, struktur, dan aturan
+~ Kerumunan (crowd) :: orang berkumpul sementara tanpa ikatan, misalnya penonton konser
+~ Publik dan massa :: disatukan perhatian pada satu isu, dan orang banyak yang tidak saling kenal
+* Kelompok primer dan sekunder
++ Kelompok primer kecil, akrab, dan saling kenal, seperti keluarga dan sahabat. Kelompok sekunder besar, formal, dan berdasarkan kepentingan, seperti perusahaan. Pembagian ini berasal dari Cooley.
+~ Kelompok primer (Cooley) :: kecil, akrab, dan tatap muka, misalnya keluarga
+~ Kelompok sekunder :: besar, formal, dan berdasarkan kepentingan, misalnya perusahaan
+* Paguyuban dan patembayan
++ Ferdinand Tönnies membedakan gemeinschaft yang terikat batin dan kekal, dengan gesellschaft yang terikat kontrak dan sementara. Paguyuban bisa karena darah, tempat, atau pikiran yang sama.
+~ Gemeinschaft (paguyuban) :: ikatan batin yang kuat dan alami, misalnya keluarga dan warga desa
+~ Gesellschaft (patembayan) :: ikatan karena kepentingan dan bersifat sementara, misalnya hubungan kerja
+~ Tiga jenis paguyuban :: karena darah, karena tempat, karena jiwa atau pikiran
+* Jenis lain
++ In-group adalah kelompok yang kita sebut "kami", out-group adalah "mereka". Kelompok acuan (reference) kita jadikan patokan meski bukan anggotanya, misalnya meniru gaya artis. Kelompok formal punya aturan tertulis, informal tidak.
+~ In-group dan out-group :: kelompok sendiri, dan kelompok luar
+~ Kelompok formal dan informal :: punya aturan tertulis, dan tanpa aturan tertulis
+~ Reference group :: kelompok yang dijadikan acuan perilaku
+~ Membership group :: kelompok tempat seseorang menjadi anggota
+~ Solidaritas mekanik (Durkheim) :: bersatu karena kesamaan, umum di desa
+~ Solidaritas organik (Durkheim) :: bersatu karena saling butuh dan berbagi pekerjaan, umum di kota
+* Dinamika kelompok
++ Kelompok berubah: anggota datang dan pergi, pemimpin berganti, tujuan bergeser. Konflik dengan kelompok lain sering membuat anggotanya makin kompak. Kelompok yang sehat punya komunikasi, tujuan jelas, dan pembagian tugas.
+~ Dinamika kelompok :: perubahan dan perkembangan dalam kelompok sosial
+~ Groupthink :: anggota mengikuti pendapat kelompok tanpa berpikir kritis
+& Warga desa yang saling membantu saat hajatan termasuk solidaritas? :: mekanik
+& Penggemar yang meniru gaya idolanya. Idolanya termasuk kelompok? :: acuan (reference)
+& Hubungan penjual dan pembeli termasuk? :: gesellschaft
 - Kelompok sosial adalah kumpulan orang yang punya kesadaran bersama dan saling berinteraksi.
 - Kelompok primer akrab dan kecil (keluarga), kelompok sekunder lebih formal (perusahaan).
 - Paguyuban (gemeinschaft) terikat batin, patembayan (gesellschaft) terikat kepentingan.
@@ -59,6 +242,35 @@
 > Jadi itu kerumunan, bukan kelompok sosial.
 ! Kelompok acuan (reference group) adalah kelompok yang ditiru, walaupun kita bukan anggotanya.
 # ch-sosiologi-11-2
+* Ketika kelompok jadi sekat
++ Berkelompok itu wajar, tetapi bisa berubah jadi sekat: "yang bukan kelompok kami tidak boleh ikut". Dari situ lahir ejekan, diskriminasi, sampai kekerasan. Bab ini membahas kenapa itu terjadi dan bagaimana mencegahnya.
+~ Eksklusivisme :: sikap memisahkan diri dan menganggap kelompoknya paling benar
+~ Partikularisme :: mengutamakan kepentingan kelompok sendiri di atas kepentingan umum
+* Diferensiasi dan stratifikasi
++ Diferensiasi mendatar: suku, agama, jenis kelamin, profesi. Stratifikasi bertingkat: kekayaan, kekuasaan, kehormatan, ilmu. Stratifikasi bisa tertutup (kasta), terbuka (semua bisa naik dengan usaha), atau campuran. Masalah muncul saat perbedaan mendatar diperlakukan seolah bertingkat.
+~ Diferensiasi sosial :: pembedaan mendatar tanpa tinggi rendah, misalnya suku dan agama
+~ Stratifikasi sosial :: pembedaan bertingkat, misalnya kaya dan miskin
+~ Stratifikasi terbuka dan tertutup :: bisa berpindah lapisan, dan tidak bisa berpindah
+~ Dasar stratifikasi sosial :: kekayaan, kekuasaan, kehormatan, ilmu pengetahuan
+* Bentuk masalahnya
++ Kemiskinan membuat orang sulit mendapat layanan. Diskriminasi menutup kesempatan. Ketidakadilan gender membatasi perempuan atau laki-laki, misalnya beban ganda. Eksklusi sosial menyingkirkan kelompok seperti penyandang disabilitas. Intoleransi dan konflik muncul kalau dibiarkan.
+~ Eksklusi sosial :: kelompok disingkirkan dari kesempatan dan layanan yang sama
+~ Kemiskinan struktural dan kultural :: karena sistem yang tidak adil, dan karena kebiasaan atau sikap
+~ Beban ganda :: seseorang menanggung pekerjaan rumah dan pekerjaan luar sekaligus
+~ Marginalisasi :: peminggiran suatu kelompok
+~ Subordinasi :: menganggap satu kelompok lebih rendah dari yang lain
+* Mobilitas sebagai jalan keluar
++ Mobilitas sosial memberi harapan orang bisa berubah nasib. Sekolah, usaha, dan organisasi adalah salurannya. Beasiswa dan kuota untuk daerah tertinggal termasuk afirmasi, yaitu perlakuan khusus supaya yang tertinggal bisa mengejar.
+~ Mobilitas vertikal :: berpindah ke lapisan lebih tinggi atau lebih rendah
+~ Kebijakan afirmatif :: perlakuan khusus bagi kelompok tertinggal agar kesempatannya setara
+~ Beda kesetaraan dan keadilan :: setara memberi sama, adil memberi sesuai kebutuhan
+* Inklusi
++ Masyarakat inklusif membuka pintu untuk semua. Contohnya trotoar ramah kursi roda, sekolah inklusif, dan tidak mengejek logat teman. Mulai dari lingkungan kelas: bergaul tanpa pilih-pilih.
+~ Inklusi sosial :: memastikan semua orang bisa ikut serta tanpa dibedakan
+~ Sekolah inklusif :: menerima semua siswa termasuk berkebutuhan khusus
+& Sistem kasta termasuk stratifikasi? :: tertutup
+& Beasiswa khusus anak daerah 3T termasuk? :: kebijakan afirmatif
+& Perbedaan profesi dokter dan guru sebagai jenis pekerjaan termasuk? :: diferensiasi
 - Pengelompokan sosial bisa menimbulkan sikap eksklusif, diskriminasi, dan konflik.
 - Stratifikasi sosial adalah pembedaan bertingkat (kekayaan, kekuasaan, pendidikan).
 - Diferensiasi sosial adalah pembedaan mendatar tanpa tingkatan (suku, agama, jenis kelamin).
@@ -69,6 +281,36 @@
 > Jadi termasuk diferensiasi sosial.
 ! Stratifikasi terbuka memungkinkan orang naik atau turun, stratifikasi tertutup tidak (kasta).
 # ch-sosiologi-11-3
+* Memahami konflik
++ Konflik adalah pertentangan karena kepentingan, nilai, atau tujuan yang berbeda. Ada di mana-mana, dari berebut remote sampai perang. Konflik tidak sama dengan kekerasan. Kekerasan adalah konflik yang sudah melukai fisik, mental, atau hak orang.
+~ Konflik sosial :: pertentangan antara pihak yang berbeda kepentingan, nilai, atau tujuan
+~ Beda konflik dan kekerasan :: konflik adalah pertentangan, kekerasan sudah melukai atau merugikan
+~ Kekerasan langsung, struktural, kultural (Galtung) :: melukai langsung, lewat sistem tak adil, dan dibenarkan budaya
+* Penyebab dan jenis
++ Penyebabnya perbedaan individu, budaya, kepentingan, dan perubahan yang terlalu cepat. Jenisnya bisa dilihat dari pelakunya: antarpribadi, antarkelompok, antarkelas, antarnegara. Dari arahnya: vertikal dan horizontal. Konflik peran terjadi di dalam diri sendiri.
+~ Penyebab konflik :: perbedaan individu, budaya, kepentingan, dan perubahan sosial cepat
+~ Konflik vertikal dan horizontal :: antara pihak berbeda kedudukan, dan antara pihak setara
+~ Konflik laten dan manifes :: belum tampak, dan sudah tampak terbuka
+~ Konflik realistis dan nonrealistis (Coser) :: karena tuntutan nyata, dan karena melepas ketegangan
+* Teori konflik
++ Karl Marx melihat konflik antara pemilik modal dan buruh sebagai penggerak sejarah. Dahrendorf menekankan soal wewenang: yang berkuasa dan yang diatur. Coser menunjukkan konflik bisa berguna, misalnya memperkuat ikatan kelompok.
+~ Dahrendorf :: konflik bersumber dari perbedaan wewenang atau kekuasaan
+~ Lewis Coser :: konflik juga bisa memperkuat kelompok
+* Dampak
++ Dampak buruknya korban, kerusakan, dan retaknya hubungan. Dampak baiknya kelompok makin kompak, masalah tersembunyi terungkap, dan muncul aturan baru yang lebih adil. Yang penting cara mengelolanya.
+~ Dampak positif konflik :: memperkuat solidaritas dalam kelompok dan mendorong perubahan
+~ Dampak negatif konflik :: korban, kerusakan, dan putusnya hubungan
+* Menyelesaikan konflik
++ Pilihannya: kompromi (sama-sama mengalah), mediasi (penengah memberi saran), konsiliasi (mempertemukan lewat lembaga), arbitrase (penengah memutuskan), ajudikasi (pengadilan), koersi (paksaan), stalemate (berhenti karena seimbang). Usahakan solusi yang menguntungkan semua, disebut win-win.
+~ Mediasi :: pihak ketiga netral memberi saran, keputusan di tangan yang berkonflik
+~ Arbitrase :: pihak ketiga memberi keputusan yang mengikat
+~ Konsiliasi :: mempertemukan pihak yang berselisih lewat lembaga
+~ Ajudikasi :: penyelesaian lewat pengadilan
+~ Koersi dan stalemate :: penyelesaian dengan paksaan, dan berhenti karena kekuatan seimbang
+~ Resolusi konflik :: menyelesaikan akar masalah sehingga konflik tidak terulang
+& Demo buruh menuntut upah termasuk konflik? :: vertikal
+& Kepala desa menengahi dan memberi saran. Cara apa? :: mediasi
+& Tawuran dua sekolah termasuk konflik? :: horizontal
 - Konflik adalah pertentangan antara dua pihak atau lebih yang punya kepentingan berbeda.
 - Penyebabnya: perbedaan pendapat, budaya, kepentingan, dan perubahan sosial yang cepat.
 - Konflik vertikal terjadi antar tingkatan (buruh dan majikan), horizontal antar pihak setara.
@@ -79,6 +321,36 @@
 > Arbiter memberi keputusan yang harus dipatuhi.
 ! Kekerasan bukan sama dengan konflik. Konflik bisa terjadi tanpa kekerasan.
 # ch-sosiologi-11-4
+* Hidup rukun walau berbeda
++ Harmoni bukan berarti tidak ada perbedaan atau perselisihan. Harmoni berarti perbedaan bisa dikelola sehingga semua merasa aman dan dihargai. Seperti orkestra: alatnya berbeda, tetapi enak didengar bersama.
+~ Harmoni sosial :: keadaan masyarakat yang rukun dan selaras walaupun berbeda
+~ Kohesi sosial :: kekuatan ikatan yang membuat anggota masyarakat tetap bersatu
+* Prinsip-prinsipnya
++ Prinsipnya kesetaraan, inklusi, dan pengakuan terhadap yang berbeda. Hak dasar semua orang harus sama. Orang yang berbeda kemampuan mendapat dukungan yang sesuai. Keputusan diambil bersama.
+~ Kesetaraan :: semua orang punya hak dan martabat yang sama
+~ Inklusi :: semua orang dilibatkan tanpa dibedakan
+~ Rekognisi :: pengakuan dan penghormatan terhadap identitas kelompok lain
+* Integrasi sosial
++ Integrasi menyatukan unsur yang berbeda. Bisa karena aturan dan nilai bersama (normatif), saling membutuhkan (fungsional), atau paksaan (koersif). Yang paling kuat adalah normatif karena datang dari kesadaran. Tahapnya akomodasi, kerja sama, koordinasi, sampai asimilasi.
+~ Integrasi sosial :: penyesuaian unsur yang berbeda menjadi satu kesatuan
+~ Integrasi normatif :: bersatu karena nilai dan norma bersama, misalnya Bhinneka Tunggal Ika
+~ Integrasi fungsional :: bersatu karena saling membutuhkan
+~ Integrasi koersif :: bersatu karena paksaan kekuasaan
+~ Tahap integrasi :: akomodasi, kerja sama, koordinasi, asimilasi
+* Membangun perdamaian
++ Galtung membedakan tiga langkah. Peacekeeping menghentikan kekerasan dulu, misalnya dengan aparat. Peacemaking mempertemukan pihak untuk berunding. Peacebuilding membangun kembali hubungan dan menghapus penyebabnya. Kalau hanya berhenti di langkah pertama, konflik mudah muncul lagi.
+~ Peacekeeping :: menghentikan atau mencegah kekerasan
+~ Peacemaking :: mempertemukan pihak yang berkonflik untuk berunding
+~ Peacebuilding :: membangun perdamaian jangka panjang dengan mengatasi akar masalah
+~ Damai negatif dan damai positif :: tidak ada kekerasan langsung, dan ada keadilan serta kerja sama
+* Kearifan lokal dan peran kita
++ Pela gandong di Maluku mengikat persaudaraan antardesa beda agama. Di Bali ada ngejot, saling mengantar makanan. Di Papua ada bakar batu untuk perdamaian. Sebagai siswa kamu bisa jadi penengah, tidak menyebar kebencian, dan mengajak kegiatan bersama.
+~ Pela gandong :: ikatan persaudaraan antardesa di Maluku
+~ Bakar batu :: tradisi Papua untuk syukur dan perdamaian
+~ Literasi damai :: kemampuan menyaring informasi supaya tidak memicu kebencian
+& Orang kota saling butuh karena pekerjaannya berbeda. Integrasi apa? :: fungsional
+& Aparat memisahkan dua kelompok yang bentrok termasuk? :: peacekeeping
+& Merayakan hari besar tanpa mengganggu yang lain mencerminkan? :: toleransi
 - Harmoni sosial adalah keadaan masyarakat yang hidup rukun walaupun berbeda.
 - Integrasi sosial menyatukan unsur yang berbeda menjadi satu kesatuan.
 - Bentuk integrasi: normatif (aturan bersama), fungsional (saling membutuhkan), dan koersif (paksaan kekuasaan).
@@ -89,6 +361,36 @@
 > Kerja sama menumbuhkan rasa percaya dan mengurangi prasangka.
 ! Integrasi bukan menyeragamkan. Perbedaan tetap ada dan dihargai.
 # ch-sosiologi-12-1
+* Masyarakat selalu berubah
++ Kakekmu mungkin menulis surat, ayahmu memakai SMS, kamu memakai chat. Perubahan sosial menyangkut cara hidup, nilai, lembaga, dan hubungan. Tidak semua perubahan berarti maju. Ada juga kemunduran (regres).
+~ Perubahan sosial :: perubahan pada struktur, lembaga, nilai, dan pola perilaku masyarakat
+~ Progres dan regres :: perubahan ke arah maju, dan perubahan ke arah mundur
+* Bentuknya
++ Dari kecepatan ada evolusi dan revolusi. Dari pengaruhnya ada kecil (mode pakaian) dan besar (industrialisasi). Dari rencananya ada yang dikehendaki (program KB) dan yang tidak (kemacetan akibat pabrik).
+~ Evolusi :: perubahan lambat dan bertahap
+~ Revolusi :: perubahan cepat yang menyentuh dasar kehidupan masyarakat
+~ Perubahan dikehendaki dan tidak dikehendaki :: direncanakan, dan di luar rencana
+~ Agen perubahan :: orang atau kelompok yang memimpin perubahan
+* Teori
++ Teori evolusi melihat masyarakat bergerak dari sederhana ke rumit. Teori siklus melihat perubahan berputar, bangkit lalu runtuh, seperti kerajaan. Teori konflik melihat perubahan datang dari pertentangan kelas. Teori fungsional melihat perubahan sebagai usaha kembali seimbang.
+~ Teori siklus :: masyarakat berputar dari lahir, berkembang, lalu runtuh
+~ Teori fungsional :: perubahan adalah penyesuaian menuju keseimbangan baru
+~ Teori konflik :: perubahan terjadi karena pertentangan antarkelompok
+* Penyebab, pendorong, penghambat
++ Penyebab dari dalam: penduduk, penemuan (discovery dan invention), konflik, revolusi. Dari luar: bencana, perang, budaya lain. Pendorongnya pendidikan, sikap terbuka, dan ketidakpuasan. Penghambatnya adat kaku, terisolasi, dan kepentingan yang sudah mapan.
+~ Discovery, invention, inovasi :: penemuan baru, penemuan yang diterima dan dipakai, dan pembaruan
+~ Difusi, akulturasi, asimilasi :: penyebaran budaya, percampuran tanpa hilang ciri asli, dan percampuran menjadi budaya baru
+~ Pendorong perubahan :: pendidikan maju, sikap terbuka, dan menghargai karya
+~ Penghambat perubahan :: masyarakat terisolasi, adat kaku, dan prasangka pada hal baru
+~ Vested interest :: kepentingan kelompok yang sudah nyaman sehingga menolak perubahan
+* Dampak
++ Dampak baiknya kemajuan ilmu dan kerja lebih mudah. Dampak buruknya bisa pengangguran, kenakalan, dan kegoncangan budaya. Disorganisasi adalah saat aturan lama melemah, reorganisasi adalah saat aturan baru terbentuk.
+~ Disorganisasi dan reorganisasi :: melemahnya aturan lama, dan terbentuknya aturan baru
+~ Modernisasi :: perubahan terencana menuju masyarakat yang rasional dan maju
+~ Culture shock :: kaget karena bertemu budaya baru yang sangat berbeda
+& Program listrik masuk desa termasuk perubahan? :: dikehendaki atau direncanakan
+& Bencana tsunami termasuk faktor perubahan dari? :: luar
+& Proklamasi 1945 termasuk evolusi atau revolusi? :: revolusi
 - Perubahan sosial adalah perubahan pada lembaga, nilai, dan pola perilaku masyarakat.
 - Evolusi berjalan lambat, revolusi berjalan cepat dan menyentuh dasar kehidupan.
 - Penyebab dari dalam: penemuan baru, jumlah penduduk, dan konflik. Dari luar: bencana, perang, dan budaya lain.
@@ -99,6 +401,35 @@
 > Akibatnya cara kerja dan hubungan antarpetani ikut berubah.
 ! Modernisasi tidak sama dengan westernisasi, yaitu meniru gaya hidup Barat.
 # ch-sosiologi-12-2
+* Dunia yang makin dekat
++ Kamu bisa menonton konser di Korea secara langsung dan memakan burger dengan resep yang sama di Tokyo dan Jakarta. Globalisasi membuat jarak dan waktu terasa makin kecil. Pendorongnya teknologi, transportasi, perdagangan bebas, dan perusahaan multinasional.
+~ Globalisasi :: makin terhubung dan saling bergantungnya masyarakat dunia
+~ Pendorong globalisasi :: teknologi informasi, transportasi, dan perdagangan bebas
+~ Perusahaan multinasional :: perusahaan yang beroperasi di banyak negara
+* Bentuk di berbagai bidang
++ Di ekonomi ada pasar bebas dan merek dunia. Di budaya ada musik dan film dari mana-mana. Di politik ada kerja sama dan isu HAM. Di pendidikan ada kursus daring dari kampus luar negeri. Budaya lokal pun bisa mendunia, seperti batik dan rendang.
+~ McDonaldisasi (Ritzer) :: cara kerja restoran cepat saji (efisien, terukur, seragam) menyebar ke banyak bidang
+~ Glokalisasi :: memadukan unsur global dan lokal, misalnya burger rasa rendang
+~ Homogenisasi budaya :: budaya di dunia menjadi makin seragam
+~ Lokalisasi :: penguatan identitas lokal sebagai tanggapan terhadap globalisasi
+* Teori tentang globalisasi
++ Teori modernisasi berpendapat negara berkembang bisa maju mengikuti jalan negara maju. Teori ketergantungan berpendapat justru hubungan itu membuat negara miskin tergantung. Teori sistem dunia Wallerstein membagi negara menjadi inti, semi-pinggiran, dan pinggiran. Ada kelompok yang mendukung, menolak, dan yang di tengah.
+~ Teori ketergantungan :: negara berkembang sulit maju karena bergantung pada negara maju
+~ Teori sistem dunia (Wallerstein) :: negara inti, semi-pinggiran, dan pinggiran
+~ Hiperglobalis, skeptis, transformasionalis :: percaya penuh, meragukan, dan melihat dampaknya campuran
+* Masyarakat digital
++ Masyarakat digital hidup dengan data dan jaringan. Komunikasi, belanja, sekolah, dan kerja berpindah ke layar. Orang bisa punya komunitas lintas kota tanpa bertemu. Manuel Castells menyebutnya masyarakat jejaring. Identitas di dunia maya pun bisa berbeda dari aslinya.
+~ Masyarakat digital :: masyarakat yang kegiatan utamanya memakai teknologi digital
+~ Masyarakat jejaring (Castells) :: masyarakat yang tersusun dari jaringan informasi digital
+~ Digital native dan digital immigrant :: lahir di era digital, dan mengenal teknologi setelah dewasa
+~ Jejak digital :: rekaman kegiatan kita di internet yang sulit dihapus
+~ Netizen (warganet) :: warga pengguna internet
+* Bersikap
++ Ambil manfaatnya: ilmu, peluang usaha, dan jaringan. Waspadai budaya konsumtif dan hilangnya kebiasaan bertemu langsung. Jadikan budaya lokal sebagai kekuatan, misalnya membuat konten tentang makanan daerahmu.
+~ Filter bubble :: algoritma hanya menampilkan hal yang sesuai kesukaan kita
+& Pizza dengan rasa sambal matah termasuk? :: glokalisasi
+& Negara penghasil bahan mentah murah dalam teori sistem dunia disebut? :: pinggiran
+& Kenapa harus hati-hati memposting? :: jejak digital sulit dihapus
 - Globalisasi membuat hubungan antarnegara semakin erat karena teknologi dan transportasi.
 - Saluran globalisasi: internet, media, perdagangan, wisata, dan migrasi.
 - Masyarakat digital bekerja, belajar, dan berinteraksi lewat internet.
@@ -109,6 +440,36 @@
 > Itu disebut glokalisasi.
 ! Globalisasi bukan hanya soal ekonomi. Budaya, politik, dan ilmu pengetahuan juga ikut.
 # ch-sosiologi-12-3
+* Kemajuan yang membawa masalah
++ Teknologi memudahkan, tetapi juga menimbulkan masalah baru. Ada yang tertinggal karena tidak punya internet, ada yang jadi korban penipuan, ada yang kecanduan. Masalahnya bukan alatnya, melainkan akses, cara memakai, dan aturannya.
+~ Kesenjangan digital :: perbedaan akses dan kemampuan memakai teknologi
+~ Tiga tingkat kesenjangan digital :: akses, keterampilan, dan manfaat yang didapat
+* Ketimpangan
++ Kota punya internet cepat, desa terpencil belum tentu. Orang yang melek teknologi dapat pekerjaan bagus, yang lain tersingkir oleh mesin. Ketimpangan diukur dengan koefisien Gini. Globalisasi bisa memperbesar jarak ini kalau tidak diatur.
+~ Ketimpangan sosial :: pembagian kesempatan dan sumber daya yang tidak merata
+~ Koefisien Gini mendekati 1 :: sangat timpang
+~ Otomatisasi :: pekerjaan manusia digantikan mesin atau program
+* Masalah di dunia maya
++ Hoaks menyebar lebih cepat daripada kebenaran karena memancing emosi. Perundungan siber bisa membekas lama. Ada juga ujaran kebencian, pencurian data, dan judi online yang merugikan. Kecanduan gawai mengganggu tidur dan belajar. Jangan diam, simpan bukti dan laporkan.
+~ Hoaks :: informasi bohong yang dibuat seolah benar
+~ Cyberbullying :: perundungan lewat media digital
+~ Ujaran kebencian :: ucapan yang menghasut permusuhan terhadap suatu kelompok
+~ UU ITE dan UU PDP :: aturan tentang informasi elektronik, dan tentang pelindungan data pribadi
+~ FOMO :: takut ketinggalan sehingga terus melihat media sosial
+* Goyahnya nilai
++ Teknologi berubah cepat, aturan dan kebiasaan tertinggal. Ogburn menyebutnya cultural lag. Contohnya orang punya motor tetapi belum tertib berlalu lintas. Kalau orang kehilangan pegangan, muncul anomie. Budaya konsumtif membuat orang membeli demi gaya.
+~ Cultural lag (Ogburn) :: unsur kebudayaan berubah tidak sama cepat, teknologi mendahului nilai
+~ Anomie (Durkheim) :: keadaan tanpa pegangan norma yang jelas
+~ Konsumerisme :: gaya hidup membeli barang berlebihan demi gengsi
+~ Hedonisme :: menganggap kesenangan sebagai tujuan utama hidup
+~ Alienasi :: merasa terasing dari lingkungan atau pekerjaannya
+* Mengatasinya
++ Tingkatkan literasi digital: periksa sumber, bandingkan berita, pikir sebelum berbagi. Pemerintah membangun jaringan dan membuat aturan. Masyarakat memberi pelatihan. Keluarga membuat kesepakatan waktu layar.
+~ Literasi digital :: kemampuan memakai, memahami, dan menilai informasi digital
+~ Cara mengecek hoaks :: lihat sumber asli, bandingkan media lain, dan cek situs pemeriksa fakta
+& Punya ponsel mahal tetapi memakainya sembarangan di jalan termasuk gejala? :: cultural lag
+& Menerima berita mengejutkan di grup. Langkah pertama? :: periksa sumbernya sebelum membagikan
+& Gini 0,2 atau 0,6, mana lebih timpang? :: 0,6
 - Masalah yang bisa muncul: kesenjangan digital, konsumerisme, hoaks, dan perundungan siber.
 - Kesenjangan digital adalah perbedaan akses dan kemampuan memakai teknologi.
 - Cultural lag terjadi saat teknologi berubah cepat, sedangkan nilai dan aturan tertinggal.
@@ -119,6 +480,37 @@
 > Itu kesenjangan digital.
 ! Orang yang punya ponsel pun bisa mengalami kesenjangan digital kalau belum mampu memakainya dengan baik.
 # ch-sosiologi-12-4
+* Dari warga, oleh warga
++ Komunitas adalah sekelompok orang yang punya ikatan tempat atau minat. Pemberdayaan membuat mereka mampu menentukan nasibnya sendiri. Pihak luar tidak datang membawa jawaban, tetapi membantu warga menemukannya. Ukurannya bukan berapa bantuan yang turun, tetapi apakah warga jadi mandiri.
+~ Komunitas :: kelompok orang yang terikat tempat atau kepentingan yang sama
+~ Pemberdayaan komunitas :: meningkatkan kemampuan warga untuk mengatasi masalah dan mengembangkan potensinya
+~ Peran pihak luar :: fasilitator atau pendamping, bukan penentu
+* Kearifan lokal
++ Nenek moyang kita punya cara menjaga alam dan kerukunan. Subak mengatur air sawah di Bali dengan adil. Sasi di Maluku melarang mengambil hasil alam pada waktu tertentu supaya pulih. Awig-awig adalah aturan desa di Bali dan Lombok. Hutan larangan suku Baduy tidak boleh dirusak.
+~ Kearifan lokal :: pengetahuan dan kebiasaan baik yang diwariskan suatu masyarakat
+~ Subak :: sistem pengairan sawah bersama di Bali
+~ Sasi :: larangan mengambil hasil alam pada masa tertentu di Maluku dan Papua
+~ Awig-awig :: aturan adat desa di Bali dan Lombok
+~ Fungsi kearifan lokal :: menjaga alam, mengatur hidup bersama, dan identitas
+* Prinsip pemberdayaan
++ Prinsipnya partisipasi (semua terlibat), kesetaraan (laki-laki, perempuan, kaya, miskin sama suaranya), kemandirian (bertumpu pada kekuatan sendiri), dan keberlanjutan (tetap jalan setelah pendamping pergi).
+~ Partisipasi :: warga ikut merencanakan, melaksanakan, dan menilai
+~ Keswadayaan :: mengutamakan kemampuan sendiri daripada bantuan
+~ Keberlanjutan :: program tetap berjalan setelah pendampingan selesai
+* Tahapan
++ Mulai dari penyadaran, lalu memetakan potensi dan masalah. Setelah itu rencanakan bersama, laksanakan, pantau, dan evaluasi. Alat sederhananya analisis SWOT: kekuatan, kelemahan, peluang, ancaman. Pemetaan juga bisa memakai diagram yang digambar warga sendiri.
+~ Tahap pemberdayaan :: penyadaran, pemetaan, perencanaan, pelaksanaan, evaluasi
+~ Analisis SWOT :: kekuatan, kelemahan, peluang, dan ancaman
+~ Pemetaan sosial :: mengumpulkan data tentang potensi, masalah, dan hubungan warga
+~ Modal sosial :: kepercayaan, jaringan, dan norma yang memudahkan kerja sama
+* Contoh dan tantangan
++ Desa wisata Nglanggeran di Gunungkidul mengubah bukit gersang jadi tujuan wisata lewat karang taruna. Bank sampah mengubah sampah jadi tabungan. Tantangannya warga terbiasa menunggu bantuan, konflik kepentingan, dan elite yang menguasai program.
+~ Tantangan pemberdayaan :: ketergantungan pada bantuan, konflik kepentingan, dan kurangnya partisipasi
+~ Kewirausahaan sosial :: usaha yang bertujuan mengatasi masalah masyarakat
+~ CSR :: tanggung jawab sosial perusahaan kepada masyarakat sekitar
+& Program berhenti begitu pendamping pergi. Prinsip apa yang gagal? :: keberlanjutan
+& Warga hanya disuruh hadir dan tanda tangan. Apa yang kurang? :: partisipasi yang sungguh-sungguh
+& Gotong royong dan saling percaya termasuk modal apa? :: modal sosial
 - Pemberdayaan komunitas membuat warga mampu mengenali dan menyelesaikan masalahnya sendiri.
 - Kearifan lokal adalah pengetahuan dan kebiasaan baik yang diwariskan, contohnya subak di Bali dan sasi di Maluku.
 - Prinsipnya: partisipasi, kemandirian, kesetaraan, dan keberlanjutan.

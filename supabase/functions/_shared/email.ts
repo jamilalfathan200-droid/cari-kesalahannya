@@ -13,21 +13,13 @@ const escape = (s: string) =>
       ]!,
   )
 
-/** PRD F-02: tells the parent who signed up, what is stored, and how to delete it. */
-export function parentNotice(p: {
-  nickname: string
-  siteUrl: string
-  token: string
-}): Email {
+type Child = { nickname: string; siteUrl: string; token: string }
+
+/** The lines, then the privacy and delete links every parent email ends with. */
+function parentEmail(subject: string, lines: string[], p: Child): Email {
   const site = p.siteUrl.replace(/\/+$/, '')
   const privacy = `${site}/privasi`
   const remove = `${site}/hapus-data?token=${encodeURIComponent(p.token)}`
-  const lines = [
-    `Halo, Bapak/Ibu.`,
-    `Anak Anda mendaftar di carikes dengan nama panggilan "${p.nickname}" dan menulis alamat email ini sebagai email orang tua atau wali.`,
-    `carikes adalah aplikasi latihan untuk siswa SMP dan SMA: siswa mencari dan membetulkan kesalahan dalam jawaban, dan bisa memotret PR untuk mendapat petunjuk dari AI.`,
-    `Data yang kami simpan: nama panggilan, jenjang dan kelas, email anak untuk masuk, email ini, riwayat latihan, dan foto PR (foto dihapus otomatis 7 hari setelah dikirim).`,
-  ]
   const text = [
     ...lines,
     `Kebijakan privasi: ${privacy}`,
@@ -40,8 +32,34 @@ export function parentNotice(p: {
     `<p>Kalau Anda tidak setuju, <a href="${escape(remove)}">hapus semua data anak Anda</a>.</p>`,
     `<p>Salam,<br>carikes</p>`,
   ].join('\n')
-  return { subject: 'Anak Anda mendaftar di carikes', html, text }
+  return { subject, html, text }
 }
+
+/** PRD F-02: tells the parent who signed up, what is stored, and how to delete it. */
+export const parentNotice = (p: Child) =>
+  parentEmail(
+    'Anak Anda mendaftar di carikes',
+    [
+      `Halo, Bapak/Ibu.`,
+      `Anak Anda mendaftar di carikes dengan nama panggilan "${p.nickname}" dan menulis alamat email ini sebagai email orang tua atau wali.`,
+      `carikes adalah aplikasi belajar untuk siswa SMP dan SMA: siswa mencari dan membetulkan kesalahan dalam jawaban, membaca rangkuman bab, dan mengerjakan simulasi ujian. Dengan bantuan AI, siswa bisa memotret PR untuk mendapat petunjuk, merangkum materi dari foto atau file, dan bertanya tentang pelajaran.`,
+      `Data yang kami simpan: nama panggilan, jenjang dan kelas, email anak untuk masuk, email ini, riwayat latihan, dan foto PR (foto dihapus otomatis 7 hari setelah dikirim). Materi yang dirangkum dan percakapan dengan tutor AI tidak kami simpan.`,
+    ],
+    p,
+  )
+
+/** T-68: the notice Privasi promises before a change applies. */
+export const studyAiNotice = (p: Child) =>
+  parentEmail(
+    'Fitur AI baru di carikes',
+    [
+      `Halo, Bapak/Ibu.`,
+      `Anak Anda dengan nama panggilan "${p.nickname}" memakai carikes, aplikasi belajar untuk siswa SMP dan SMA. Ada dua fitur AI baru, dan kebijakan privasi kami ikut diperbarui.`,
+      `Rangkum materi: anak memotret atau mengunggah halaman buku, lalu AI membuat rangkuman dan soal latihan. Tanya tutor: anak mengetik pertanyaan pelajaran, lalu AI menjelaskan tanpa langsung memberi jawaban.`,
+      `Halaman buku dan pertanyaan itu diproses oleh layanan AI Cloudflare, tanpa nama atau email anak. Kami tidak menyimpannya, kecuali bagian yang anak laporkan karena jawabannya keliru.`,
+    ],
+    p,
+  )
 
 export const emailOff = () =>
   new HttpError(503, 'email_off', 'Email belum bisa dikirim. Coba lagi nanti.')

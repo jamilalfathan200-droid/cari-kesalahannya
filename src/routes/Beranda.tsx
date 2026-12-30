@@ -1,5 +1,6 @@
 import {
   CameraIcon,
+  BookOpenTextIcon,
   ChartBarIcon,
   EnvelopeSimpleIcon,
   ExamIcon,
@@ -23,13 +24,14 @@ import { subjects } from '@/data/subjects'
 import { greeting } from '@/lib/greeting'
 import { gradeLabel } from '@/lib/labels'
 import { useApprovedCounts, useHistory } from '@/lib/queries'
-import { notifyParent, useProfile, useSession } from '@/lib/session'
+import { notifyParent, useProfile, useSession, useStudyAi } from '@/lib/session'
 import { mistakeProfile, summarizeAttempts } from '@/lib/stats'
 import { live } from '@/lib/supabase'
 import { visibleSubjectTiles } from '@/lib/visibility'
 
 export default function Beranda() {
   const profile = useProfile()
+  const maySummarize = useStudyAi()
   const history = useHistory()
   const counts = useApprovedCounts()
   const attempts = history.state === 'ready' ? history.data : []
@@ -55,10 +57,32 @@ export default function Beranda() {
       />
 
       {live && !profile.parent_notified_at && <ParentEmailRetry />}
+      {!maySummarize && profile.parent_notified_at && (
+        <p className="bg-card mt-6 rounded-[20px] border p-4">
+          Rangkum materi dan Tanya tutor AI segera dibuka untukmu.{' '}
+          <Link
+            to="/privasi"
+            className="text-primary focus-visible:ring-ring rounded-sm font-semibold underline underline-offset-4 outline-none focus-visible:ring-[3px]"
+          >
+            Baca aturan pakai dan privasi yang baru
+          </Link>
+        </p>
+      )}
 
       <section aria-label="Menu cepat" className="mt-4">
         <SwipeCards
           cards={[
+            ...(maySummarize
+              ? [
+                  {
+                    to: '/halaman',
+                    title: 'Rangkum materi',
+                    text: 'Foto buku atau unggah PDF, dapat rangkuman lengkap, lalu buat soalnya.',
+                    icon: BookOpenTextIcon,
+                    tone: 'pen' as const,
+                  },
+                ]
+              : []),
             {
               to: '/foto',
               title: 'Foto PR-ku',

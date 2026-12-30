@@ -1,4 +1,31 @@
 # ch-fisika-10-1
+* Kenapa harus mengukur
++ Fisika berbicara dengan angka. "Mobilnya cepat" itu pendapat, "80 km/jam" itu hasil pengukuran yang bisa dicek siapa saja. Mengukur berarti membandingkan sesuatu dengan satuan yang sudah disepakati. Besaran yang satuannya ditetapkan lebih dulu disebut besaran pokok, yang dihitung dari besaran pokok disebut besaran turunan.
+~ Besaran pokok SI :: panjang, massa, waktu, suhu, kuat arus, jumlah zat, dan intensitas cahaya
+~ Besaran turunan :: besaran dari gabungan besaran pokok, misalnya kecepatan dan gaya
+~ Dimensi :: cara menulis besaran dengan huruf M, L, T, dan lainnya, berguna untuk mengecek rumus
+* Memilih dan membaca alat ukur
++ Tiap alat punya skala terkecil. Mistar 1 mm, jangka sorong 0,1 mm atau 0,05 mm, mikrometer sekrup 0,01 mm. Untuk jangka sorong, baca skala utama dulu, lalu tambahkan garis nonius yang paling berimpit. Periksa juga apakah alatnya mulai dari nol, kalau tidak hasilnya harus dikoreksi.
+~ Skala terkecil (NST) :: jarak dua garis skala terdekat pada alat ukur
+~ Jangka sorong :: ketelitian 0,1 mm atau lebih kecil, untuk diameter luar, diameter dalam, dan kedalaman
+~ Mikrometer sekrup :: ketelitian 0,01 mm, untuk benda sangat tipis
+* Tidak ada pengukuran yang sempurna
++ Setiap hasil ukur punya ketidakpastian. Untuk sekali ukur, ketidakpastiannya biasanya setengah skala terkecil. Kalau diukur berulang, ambil rata-ratanya. Ketidakpastian relatif menunjukkan seberapa besar kesalahannya dibanding hasilnya, makin kecil makin teliti.
+~ Ketidakpastian mutlak sekali ukur :: setengah dari skala terkecil alat
+~ Kesalahan sistematis :: kesalahan yang selalu ke arah yang sama, misalnya alat tidak mulai dari nol
+~ Kesalahan acak :: kesalahan yang berubah-ubah, dikurangi dengan mengukur berulang
+~ Presisi dan akurasi :: presisi berarti hasilnya saling berdekatan, akurasi berarti dekat dengan nilai sebenarnya
+* Angka penting
++ Angka penting adalah angka yang didapat dari pengukuran, termasuk satu angka taksiran. Semua angka bukan nol dihitung. Nol di antara angka bukan nol dihitung. Nol di depan tidak dihitung. Jadi 0,0305 punya tiga angka penting. Hasil kali dan bagi mengikuti angka penting paling sedikit, sedangkan tambah dan kurang mengikuti desimal paling sedikit.
+~ Aturan nol di depan :: tidak dihitung sebagai angka penting
+~ Aturan kali dan bagi :: hasilnya sebanyak angka penting yang paling sedikit
+~ Notasi ilmiah :: $a \times 10^n$ dengan $1 \leq a < 10$
+* Bekerja secara ilmiah
++ Setelah data terkumpul, sajikan dalam tabel dan grafik. Grafik lurus menandakan dua besaran berbanding lurus. Tulis kesimpulan sesuai data, sebutkan sumber kesalahan, dan jaga keselamatan kerja di laboratorium.
+& Berapa angka penting pada 0,0305? :: tiga
+& Hasil $2{,}5 \times 3{,}42$ dengan aturan angka penting? :: 8,6 (dua angka penting)
+& Mistar berskala 1 mm. Ketidakpastian sekali ukurnya? :: 0,5 mm
+& Dimensi kecepatan? :: $[L][T]^{-1}$
 - Besaran pokok berdiri sendiri, besaran turunan disusun dari besaran pokok. Kecepatan (m/s) adalah besaran turunan.
 - Pengukuran selalu punya ketidakpastian. Untuk pengukuran tunggal, nilainya setengah skala terkecil.
 - Jangka sorong teliti sampai 0,1 mm (ada yang 0,05 mm), mikrometer sekrup sampai 0,01 mm.
@@ -11,6 +38,34 @@
 > $2,3 + 0,06 = 2,36$ cm.
 ! Nol di depan angka bukan angka penting. 0,0025 hanya punya dua angka penting.
 # ch-fisika-10-2
+* Energi di sekitar kita
++ Bangun tidur sampai tidur lagi kita memakai energi: listrik, bensin, gas, dan makanan. Energi tidak hilang, tetapi berubah ke bentuk yang makin susah dipakai, biasanya panas. Karena itu kita perlu sumber energi yang tidak habis dan alat yang tidak boros.
+~ Energi terbarukan :: energi dari sumber yang cepat pulih, misalnya matahari, angin, air, dan panas bumi
+~ Energi tak terbarukan :: energi dari sumber yang bisa habis, misalnya batu bara, minyak, gas, dan uranium
+~ Hukum kekekalan energi :: energi tidak bisa diciptakan atau dimusnahkan, hanya berubah bentuk
+* Masalah bahan bakar fosil
++ Batu bara dan minyak terbentuk dari sisa makhluk hidup selama jutaan tahun, tetapi kita menghabiskannya dalam ratusan tahun. Pembakarannya melepas karbon dioksida yang memanaskan bumi dan polusi yang mengganggu paru-paru. Kelebihannya murah dan bisa dipakai kapan saja, makanya masih banyak dipakai.
+~ Bahan bakar fosil :: batu bara, minyak bumi, dan gas alam dari sisa makhluk hidup purba
+* Jenis energi terbarukan
++ Panel surya mengubah cahaya langsung jadi listrik. Turbin angin dan PLTA memutar generator dengan angin dan air. Panas bumi memakai uap dari dalam tanah, dan Indonesia punya potensi yang sangat besar. Biomassa memakai sampah organik dan kotoran ternak.
++ Semua ada kekurangannya. Matahari tidak bersinar malam hari, angin tidak selalu bertiup, bendungan mengubah lingkungan. Karena itu biasanya digabung dan dibantu baterai.
+~ PLTS :: mengubah cahaya matahari menjadi listrik dengan sel surya
+~ PLTB (bayu) :: mengubah energi gerak angin menjadi listrik dengan turbin
+~ PLTA :: mengubah energi potensial air menjadi listrik
+~ PLTP :: memakai uap panas bumi untuk memutar turbin
+~ Biogas :: gas metana dari pembusukan bahan organik tanpa oksigen
+~ OTEC :: listrik dari beda suhu air laut permukaan dan air laut dalam
+* Menghitung daya dan efisiensi
++ Tidak semua energi yang masuk jadi energi berguna. Lampu pijar boros karena sebagian besar listriknya jadi panas, sedangkan LED jauh lebih hemat. Perbandingan energi keluar dan masuk disebut efisiensi, dan nilainya tidak pernah 100%. Untuk PLTA, dayanya bergantung pada debit air dan tinggi jatuhnya.
+~ Efisiensi (arti) :: persentase energi masuk yang menjadi energi berguna
+~ Daya :: energi yang dipakai atau dihasilkan tiap detik, satuannya watt
+~ Fungsi generator :: mengubah energi gerak menjadi listrik
+* Menghemat mulai dari rumah
++ Matikan alat yang tidak dipakai, pakai lampu LED, atur suhu AC sekitar 25°C, dan naik angkutan umum. Hemat energi sama artinya dengan mengurangi emisi dan tagihan.
+& Alat menerima 200 J dan menghasilkan 150 J. Efisiensinya? :: 75%
+& Air 10 m³/s jatuh 20 m, efisiensi 50%, g = 10. Dayanya? :: 1.000.000 W atau 1 MW
+& Kenapa PLTS perlu baterai? :: supaya listrik tersedia saat malam atau mendung
+& Apakah uranium termasuk energi terbarukan? :: tidak, jumlahnya terbatas
 - Energi terbarukan tidak habis dipakai karena terus tersedia di alam, misalnya matahari, angin, air, dan panas bumi.
 - Energi tak terbarukan, seperti minyak, batu bara, dan gas, butuh jutaan tahun untuk terbentuk.
 - PLTA mengubah energi potensial air menjadi energi kinetik turbin, lalu menjadi energi listrik.
@@ -24,6 +79,36 @@
 > Efisiensinya 80%.
 ! Efisiensi alat tidak pernah lebih dari 100%, karena energi tidak bisa diciptakan.
 # ch-fisika-10-3
+* Bumi yang makin panas
++ Pemanasan global adalah naiknya suhu rata-rata permukaan bumi. Dibanding masa sebelum revolusi industri, kenaikannya sudah lebih dari 1°C. Kelihatannya kecil, tetapi itu rata-rata seluruh bumi, dan dampaknya besar. Bedakan cuaca (hari ini hujan) dengan iklim (pola puluhan tahun).
+~ Pemanasan global :: kenaikan suhu rata-rata permukaan bumi dalam jangka panjang
+~ Perubahan iklim :: perubahan pola suhu, hujan, dan angin dalam jangka panjang
+~ Cuaca dan iklim :: cuaca keadaan udara sesaat, iklim rata-rata cuaca puluhan tahun
+* Efek rumah kaca
++ Sinar matahari masuk dan menghangatkan permukaan bumi. Bumi memancarkan kembali panas sebagai inframerah. Sebagian ditahan gas rumah kaca sehingga bumi tetap hangat. Tanpa itu suhu bumi sekitar -18°C dan kita tidak bisa hidup. Jadi efek rumah kaca itu alami dan perlu. Masalahnya, gasnya sekarang terlalu banyak.
+~ Efek rumah kaca :: panas dari permukaan bumi tertahan oleh gas di atmosfer
+~ Gas rumah kaca :: karbon dioksida, metana, dinitrogen oksida, uap air, dan CFC
+~ Sinar yang ditahan gas rumah kaca :: inframerah yang dipancarkan bumi
+* Dari mana gasnya
++ Karbon dioksida terutama dari membakar batu bara, minyak, dan gas, juga dari penebangan dan kebakaran hutan. Metana berasal dari sawah, ternak, dan tempat sampah. Dinitrogen oksida dari pupuk. Metana jumlahnya lebih sedikit, tetapi per molekulnya menahan panas jauh lebih kuat.
+~ Sumber utama CO2 buatan manusia :: pembakaran bahan bakar fosil dan penggundulan hutan
+~ Sumber metana :: sawah, ternak, dan tempat pembuangan sampah
+~ Jejak karbon :: jumlah gas rumah kaca yang dihasilkan seseorang, kegiatan, atau barang
+* Dampaknya
++ Es kutub mencair dan air laut memuai, sehingga permukaan laut naik dan mengancam kota pesisir seperti Jakarta dan Semarang. Cuaca ekstrem makin sering, terumbu karang memutih, panen terganggu, dan penyakit seperti demam berdarah meluas. Sebagian CO2 larut di laut dan membuatnya lebih asam.
+~ Dua penyebab naiknya permukaan laut :: es daratan mencair dan air laut memuai
+~ Pemutihan karang :: karang kehilangan alga karena air terlalu hangat, bisa mati
+~ Pengasaman laut :: air laut makin asam karena menyerap CO2
+* Solusi
++ Ada dua jalan yang harus dilakukan bersama. Mitigasi mengurangi penyebabnya: energi terbarukan, menanam pohon, mengurangi sampah. Adaptasi menyesuaikan diri dengan dampaknya: tanggul laut, bibit tahan kering. Negara-negara sepakat dalam Perjanjian Paris 2015 untuk menahan kenaikan suhu di bawah 2°C dan mengusahakan 1,5°C.
+~ Mitigasi :: mengurangi penyebab pemanasan global
+~ Adaptasi :: menyesuaikan diri dengan dampak yang sudah terjadi
+~ Perjanjian Paris :: kesepakatan 2015 untuk menahan kenaikan suhu di bawah 2°C, diusahakan 1,5°C
+~ Protokol Montreal :: kesepakatan mengurangi zat perusak ozon seperti CFC
+~ Netral karbon (net zero) :: emisi yang dilepas seimbang dengan yang diserap
+& Apakah lubang ozon sama dengan pemanasan global? :: tidak, lubang ozon membuat sinar ultraviolet lebih banyak masuk
+& Apa jadinya bumi tanpa efek rumah kaca? :: terlalu dingin, sekitar -18°C
+& Menanam bakau di pantai termasuk apa? :: adaptasi sekaligus mitigasi
 - Efek rumah kaca alami menjaga bumi tetap hangat. Masalahnya muncul saat gas rumah kaca bertambah terlalu banyak.
 - Gas rumah kaca utama: karbon dioksida (CO₂), metana (CH₄), dinitrogen oksida (N₂O), dan uap air.
 - Penyebab utama pemanasan global adalah pembakaran bahan bakar fosil dan penebangan hutan.
@@ -35,6 +120,34 @@
 > Gas rumah kaca menyerap panas itu dan memancarkan sebagian kembali ke bumi.
 ! Lubang ozon dan pemanasan global adalah dua masalah berbeda. Ozon menahan sinar ultraviolet.
 # ch-fisika-10-4
+* Gerak ke dua arah sekaligus
++ Bola yang ditendang melambung bergerak ke depan dan ke atas pada saat yang sama. Triknya, pisahkan jadi dua gerak yang tidak saling mengganggu: mendatar dan tegak. Keduanya hanya berbagi waktu yang sama.
+~ Vektor kecepatan :: punya komponen mendatar $v_x$ dan tegak $v_y$, besarnya $\sqrt{v_x^2 + v_y^2}$
+~ Gerak relatif :: kecepatan benda dilihat dari benda lain, dihitung dengan penjumlahan vektor
+* Gerak parabola
++ Arah mendatar tidak punya gaya (udara diabaikan), jadi kecepatannya tetap, GLB. Arah tegak ditarik gravitasi, jadi GLBB: melambat saat naik, nol di puncak, lalu makin cepat turun. Di puncak benda tidak berhenti, karena masih punya kecepatan mendatar.
++ Jarak terjauh didapat pada sudut 45°. Dua sudut yang jumlahnya 90°, misalnya 30° dan 60°, jatuh di jarak yang sama. Peluru yang ditembakkan mendatar dan peluru yang dijatuhkan dari ketinggian sama akan sampai ke tanah bersamaan.
+~ Gerak mendatar pada parabola :: GLB, kecepatannya tetap
+~ Gerak tegak pada parabola :: GLBB dengan percepatan gravitasi
+~ Kecepatan di titik puncak :: $v_y = 0$, tinggal $v_x$
+~ Sudut untuk jarak terjauh :: 45°
+~ Waktu di udara :: $\frac{2 v_0 \sin \alpha}{g}$, dua kali waktu ke puncak
+* Gerak melingkar
++ Benda yang berputar dengan laju tetap ternyata punya percepatan, karena arah kecepatannya terus berubah. Percepatannya selalu ke pusat, disebut sentripetal. Kalau talinya putus, benda melesat lurus menyinggung lingkaran, bukan menjauhi pusat.
+~ Kecepatan sudut :: sudut yang ditempuh tiap detik, $\omega = \frac{2\pi}{T} = 2\pi f$
+~ Kecepatan linear :: $v = \omega r$
+~ Arah percepatan sentripetal :: ke pusat lingkaran
+~ Gerak melingkar beraturan :: gerak melingkar dengan laju tetap
+* Roda yang berhubungan
++ Dua roda dengan satu poros punya kecepatan sudut sama. Dua roda yang dihubungkan rantai, tali, atau bersinggungan punya kecepatan linear di tepi yang sama. Karena itu gir belakang yang kecil membuat roda sepeda berputar lebih cepat.
+~ Roda sepusat :: kecepatan sudutnya sama
+~ Roda dihubungkan tali atau rantai :: kecepatan linear tepinya sama
+* Contoh nyata
++ Mobil di tikungan butuh gaya ke pusat dari gesekan ban, jadi jalan tikungan sering dibuat miring. Satelit terus jatuh ke bumi tetapi juga bergerak ke samping, sehingga tetap mengorbit.
+& $v_0 = 20$ m/s, sudut 30°, g = 10. Waktu sampai puncak? :: 1 s
+& Bola dilempar 30° dan 60° dengan laju sama. Mana yang lebih jauh? :: sama jauh
+& Roda berputar 5 kali per detik. Kecepatan sudutnya? :: $10\pi$ rad/s
+& Kenapa gerak melingkar beraturan punya percepatan? :: arah kecepatannya terus berubah
 - Gerak parabola adalah gabungan gerak lurus beraturan (mendatar) dan gerak lurus berubah beraturan (tegak).
 - Di titik tertinggi, kecepatan tegaknya nol, tetapi kecepatan mendatarnya tetap ada.
 - Pada gerak melingkar beraturan, kelajuannya tetap, tetapi arahnya terus berubah.
@@ -49,6 +162,34 @@
 > $t = \frac{10}{10} = 1$ s.
 ! Di titik tertinggi percepatannya tetap g ke bawah, bukan nol.
 # ch-fisika-11-1
+* Besaran yang punya arah
++ Mendorong meja dengan 50 N ke kanan dan ke kiri hasilnya berbeda, walaupun besarnya sama. Gaya, kecepatan, dan perpindahan perlu arah, jadi disebut vektor. Massa, waktu, suhu, dan energi cukup dengan angka, disebut skalar.
+~ Vektor :: besaran dengan nilai dan arah, misalnya gaya, kecepatan, percepatan, momentum
+~ Skalar :: besaran dengan nilai saja, misalnya massa, waktu, suhu, energi
+~ Gambar vektor :: anak panah, panjangnya menunjukkan besar dan ujungnya menunjukkan arah
+~ Vektor negatif :: vektor yang sama besar tetapi arahnya berlawanan
+* Menjumlahkan dengan gambar
++ Gabungan beberapa vektor disebut resultan. Pada cara segitiga, vektor kedua digambar mulai dari ujung vektor pertama. Kalau vektornya banyak, sambung terus, namanya cara poligon. Pada cara jajar genjang, pangkal keduanya disatukan dan resultannya diagonal.
+~ Resultan :: satu vektor yang menggantikan beberapa vektor
+~ Cara poligon :: vektor disambung ujung ke pangkal, resultannya dari pangkal pertama ke ujung terakhir
+~ Cara jajar genjang :: dua vektor dengan pangkal sama, resultannya diagonal
+* Menguraikan vektor
++ Vektor miring lebih mudah dihitung kalau dipecah jadi komponen mendatar dan tegak. Kalau sudutnya diukur dari sumbu x, komponen x memakai cos dan komponen y memakai sin. Kalau sudutnya dari sumbu y, terbalik. Jangan menghafal buta, lihat dulu sudutnya di mana.
++ Untuk banyak vektor: uraikan semua, jumlahkan semua komponen x dan semua komponen y dengan tandanya, lalu gabungkan dengan Pythagoras. Arahnya dicari dengan tan.
+~ Komponen vektor :: pecahan vektor ke arah x dan y
+~ Arah resultan :: $\tan \theta = \frac{R_y}{R_x}$
+* Resultan khusus
++ Dua vektor searah tinggal dijumlah, itu nilai terbesar. Berlawanan arah dikurangkan, itu nilai terkecil. Tegak lurus pakai Pythagoras. Jadi resultan gaya 3 N dan 4 N pasti di antara 1 N dan 7 N.
+~ Dua vektor searah :: $R = A + B$, resultan terbesar
+~ Dua vektor berlawanan :: $R = |A - B|$, resultan terkecil
+~ Dua vektor tegak lurus :: $R = \sqrt{A^2 + B^2}$
+* Vektor dalam kehidupan
++ Perahu yang menyeberang sungai berarus akan terbawa ke hilir, jadi harus diarahkan agak ke hulu. Pilot melakukan hal serupa saat ada angin samping. Benda yang digantung dua tali diam karena resultan semua gayanya nol.
+~ Syarat benda diam :: resultan semua gaya sama dengan nol
+& Gaya 3 N dan 4 N saling tegak lurus. Resultannya? :: 5 N
+& Gaya 10 N bersudut 60° dari sumbu x. Komponen x-nya? :: 5 N
+& Dua gaya 5 N bersudut 120°. Resultannya? :: 5 N
+& Resultan terkecil dari 6 N dan 10 N? :: 4 N
 - Vektor punya besar dan arah, contohnya gaya, kecepatan, dan perpindahan. Skalar hanya punya besar, contohnya massa dan waktu.
 - Vektor bisa diuraikan menjadi komponen x dan y.
 - Resultan terbesar terjadi kalau dua vektor searah, terkecil kalau berlawanan arah.
@@ -62,6 +203,35 @@
 > $R = \sqrt{100} = 10$ N.
 ! Vektor tidak boleh langsung dijumlahkan angkanya kalau arahnya berbeda.
 # ch-fisika-11-2
+* Menggambarkan gerak
++ Kinematika membahas gerak tanpa menanyakan penyebabnya. Yang dicatat adalah posisi, waktu, kecepatan, dan percepatan. Kecepatan rata-rata melihat seluruh perjalanan, sedangkan kecepatan sesaat adalah yang terbaca di spidometer pada satu saat.
+~ Posisi :: letak benda terhadap titik acuan
+~ Perpindahan :: posisi akhir dikurangi posisi awal, bisa negatif
+~ Kecepatan rata-rata :: perpindahan dibagi waktu
+~ Kelajuan rata-rata :: jarak total dibagi waktu total
+~ Percepatan :: perubahan kecepatan tiap detik, $a = \frac{\Delta v}{\Delta t}$
+* GLB dan GLBB
++ Pada GLB kecepatannya tetap, jadi jarak tinggal kecepatan kali waktu. Pada GLBB kecepatannya berubah teratur. Ada tiga rumus GLBB. Pilih berdasarkan apa yang tidak diketahui: kalau waktunya tidak ada, pakai rumus yang tidak memuat t.
+~ GLB (arti) :: gerak lurus dengan kecepatan tetap
+~ GLBB :: gerak lurus dengan percepatan tetap
+~ Jarak dari kecepatan rata-rata GLBB :: $s = \frac{v_0 + v}{2} t$
+* Jatuh bebas dan gerak vertikal
++ Tanpa gesekan udara, batu dan bulu jatuh bersamaan. Percepatannya $g$ sekitar 9,8 m/s², biasanya dibulatkan 10. Benda yang dilempar ke atas melambat, berhenti sesaat di puncak, lalu jatuh. Waktu naik sama dengan waktu turun ke titik semula, dan kecepatannya saat kembali sama besar dengan saat dilempar.
+~ Jatuh bebas :: gerak turun tanpa kecepatan awal karena gravitasi, $h = \frac{1}{2} g t^2$
+~ Kecepatan sampai di tanah :: $v = \sqrt{2gh}$
+~ Tinggi maksimum lempar ke atas :: $\frac{v_0^2}{2g}$
+~ Percepatan di titik puncak :: tetap g ke bawah, bukan nol
+* Membaca grafik
++ Grafik adalah cara cepat memahami gerak. Pada grafik posisi terhadap waktu, kemiringannya adalah kecepatan. Pada grafik kecepatan terhadap waktu, kemiringannya percepatan dan luas di bawahnya perpindahan. Garis mendatar pada grafik v-t berarti kecepatan tetap, bukan diam.
+~ Kemiringan grafik s-t :: kecepatan
+~ Kemiringan grafik v-t :: percepatan
+~ Luas di bawah grafik v-t :: perpindahan
+* Bertemu dan menyusul
++ Untuk soal dua kendaraan, tulis posisi masing-masing sebagai fungsi waktu, lalu samakan. Kalau berhadapan, jumlah jarak keduanya sama dengan jarak awal. Kalau menyusul, jarak yang di belakang sama dengan jarak yang di depan ditambah selisih awal. Jarak pengereman naik empat kali kalau kecepatan dua kali, jadi jangan ngebut.
+& Mobil dari 0 ke 20 m/s dalam 5 s. Percepatannya? :: 4 m/s²
+& Benda jatuh dari 20 m (g = 10). Waktunya? :: 2 s
+& Benda jatuh dari 45 m (g = 10). Kecepatan sampai tanah? :: 30 m/s
+& Dua mobil berjarak 100 km saling mendekat 40 dan 60 km/jam. Kapan bertemu? :: 1 jam
 - GLB punya kecepatan tetap. GLBB punya percepatan tetap.
 - Luas di bawah grafik v-t menunjukkan perpindahan, dan kemiringannya menunjukkan percepatan.
 - Gerak jatuh bebas adalah GLBB dengan kecepatan awal nol dan percepatan g.
@@ -75,6 +245,32 @@
 > $s = 25$ m.
 ! Perlambatan berarti nilai a berlawanan tanda dengan kecepatan.
 # ch-fisika-11-3
+* Gaya menyebabkan perubahan gerak
++ Dinamika menjelaskan kenapa benda bergerak seperti itu. Gaya tidak dibutuhkan supaya benda terus bergerak, tetapi supaya geraknya berubah. Sepeda berhenti saat tidak dikayuh bukan karena kehabisan gaya, melainkan karena ada gesekan yang melawannya.
+~ Hukum I Newton :: kalau resultan gaya nol, benda diam atau bergerak lurus beraturan
+~ Hukum II Newton (arti) :: percepatan sebanding dengan resultan gaya dan berbanding terbalik dengan massa
+~ Hukum III Newton :: gaya aksi dan reaksi sama besar, berlawanan arah, bekerja pada dua benda berbeda
+* Menggambar gaya
++ Langkah paling penting adalah menggambar semua gaya pada benda, disebut diagram benda bebas. Biasanya ada berat ke bawah, normal tegak lurus bidang, tegangan tali, dan gesekan. Normal tidak selalu sama dengan berat. Di bidang miring nilainya $w \cos \theta$, dan di lift yang naik dipercepat nilainya lebih besar.
+~ Diagram benda bebas :: gambar satu benda dengan semua gaya yang bekerja padanya
+~ Gaya normal :: gaya dari permukaan, arahnya tegak lurus permukaan
+~ Gaya tegangan tali :: gaya tarik sepanjang tali, sama besar di tali ringan yang sama
+~ Berat tegak lurus bidang miring :: $w \cos \theta$
+* Gesekan
++ Lemari berat susah digeser di awal, tetapi setelah bergerak lebih ringan. Itu karena gesekan statis maksimum lebih besar daripada gesekan kinetis. Selama belum bergerak, gesekan statis menyesuaikan dorongan kita. Jadi jangan langsung memakai $\mu_s N$, cek dulu apakah bendanya bergerak.
+~ Gesek statis :: gesekan saat benda belum bergerak, besarnya mengikuti dorongan sampai batas maksimum
+~ Gesek kinetis (arti) :: gesekan saat benda sudah bergerak, lebih kecil dari statis maksimum
+* Sistem beberapa benda
++ Dua benda yang dihubungkan tali bergerak dengan percepatan sama. Cara cepatnya, anggap satu sistem: percepatan sama dengan gaya total yang menggerakkan dibagi massa total. Setelah itu lihat satu benda saja untuk mencari tegangan tali. Di lift yang naik dipercepat, kamu merasa lebih berat. Kalau talinya putus, kamu merasa melayang.
+~ Lift naik dipercepat :: $N = m(g + a)$
+~ Lift turun dipercepat :: $N = m(g - a)$
+* Gaya sentripetal
++ Gaya sentripetal bukan jenis gaya baru, tetapi sebutan untuk resultan gaya yang mengarah ke pusat. Sumbernya bisa tali, gesekan ban, normal, atau gravitasi. Di puncak lintasan roda halilintar, gravitasi dan normal sama-sama ke pusat.
+~ Laju maksimum di tikungan datar :: $v = \sqrt{\mu g r}$
+~ Laju minimum di puncak lintasan melingkar :: $v = \sqrt{g r}$
+& Gaya 30 N pada benda 5 kg di lantai licin. Percepatannya? :: 6 m/s²
+& Orang 60 kg di lift naik 2 m/s² (g = 10). Gaya normalnya? :: 720 N
+& Benda didorong 10 N, gesek statis maksimum 15 N. Gaya geseknya? :: 10 N, karena benda masih diam
 - Gaya normal tegak lurus bidang sentuh. Nilainya tidak selalu sama dengan berat.
 - Gaya gesek statis mencegah benda bergerak, gaya gesek kinetis bekerja saat benda sudah bergerak.
 - Gambar dulu semua gaya pada benda (diagram benda bebas) sebelum menghitung.
@@ -89,6 +285,33 @@
 > $a = \frac{30 - 10}{5} = 4$ m/s².
 ! Gaya sentripetal bukan gaya tambahan. Gaya itu berasal dari tali, gesekan, atau gravitasi.
 # ch-fisika-11-4
+* Fluida diam
++ Fluida adalah zat yang bisa mengalir: cair dan gas. Dalam keadaan diam, tekanannya makin besar kalau makin dalam. Kalau permukaannya terkena udara, tekanan totalnya ditambah tekanan udara. Penyelam di 10 m merasakan sekitar 2 kali tekanan di permukaan.
+~ Fluida :: zat yang bisa mengalir, yaitu zat cair dan gas
+~ Tekanan mutlak :: $P = P_0 + \rho g h$
+~ Hukum Pascal :: tekanan pada fluida tertutup diteruskan sama besar ke segala arah
+~ Gaya apung :: $F_A = \rho_f \, g \, V_{tercelup}$
+~ Bagian yang tercelup saat terapung :: $\frac{V_{tercelup}}{V} = \frac{\rho_{benda}}{\rho_{fluida}}$
+* Permukaan dan kekentalan
++ Serangga bisa berjalan di air karena permukaan air seperti selaput yang tegang, disebut tegangan permukaan. Sabun menurunkannya sehingga air mudah masuk ke serat kain. Air naik di pipa sempit (kapilaritas), sedangkan raksa malah turun. Fluida kental seperti madu punya gesekan dalam yang besar, disebut viskositas.
+~ Tegangan permukaan :: kecenderungan permukaan zat cair menegang seperti selaput, $\gamma = \frac{F}{L}$
+~ Kapilaritas :: naik atau turunnya zat cair di pipa sempit
+~ Viskositas :: ukuran kekentalan fluida
+~ Kecepatan terminal :: kecepatan tetap benda yang jatuh dalam fluida saat gayanya sudah seimbang
+* Fluida mengalir
++ Jempol yang menutup sebagian ujung selang membuat air memancar kencang. Itu karena jumlah air yang lewat tiap detik harus sama, jadi di tempat sempit alirannya lebih cepat. Inilah kontinuitas.
+~ Fluida ideal :: tidak kental, tidak termampatkan, dan alirannya tunak
+~ Debit (arti) :: volume fluida yang mengalir tiap detik
+* Asas Bernoulli
++ Di tempat fluida mengalir cepat, tekanannya lebih kecil. Kelihatannya terbalik, tetapi coba tiup di antara dua kertas: kertasnya malah merapat. Asas ini dipakai di penyemprot parfum, venturimeter, dan membantu menjelaskan gaya angkat sayap pesawat, karena tekanan di atas sayap lebih kecil daripada di bawahnya.
+~ Asas Bernoulli :: pada ketinggian sama, makin cepat aliran makin kecil tekanannya
+~ Gaya angkat sayap :: $\frac{1}{2} \rho A (v_{atas}^2 - v_{bawah}^2)$
+~ Teorema Torricelli :: laju air dari lubang sama dengan laju benda jatuh bebas dari ketinggian yang sama
+* Menyelesaikan soal
++ Tulis dulu data di dua titik. Pakai kontinuitas untuk mencari kecepatan, lalu Bernoulli untuk mencari tekanan. Kalau pipanya mendatar, suku $\rho g h$ hilang. Jangan lupa mengubah cm² ke m².
+& Air di pipa 4 cm² lajunya 2 m/s. Di pipa 2 cm²? :: 4 m/s
+& Lubang 5 m di bawah permukaan (g = 10). Laju airnya? :: 10 m/s
+& Balok terapung dengan 0,8 bagian tercelup di air. Massa jenisnya? :: 800 kg/m³
 - Fluida adalah zat yang bisa mengalir, yaitu zat cair dan gas.
 - Tekanan total di dalam zat cair adalah tekanan udara luar ditambah tekanan hidrostatis.
 - Debit fluida ideal sama di setiap penampang. Pipa sempit membuat aliran lebih cepat.
@@ -103,6 +326,37 @@
 > $v_2 = 5$ m/s.
 ! Pada soal lubang tangki, h diukur dari permukaan air ke lubang, bukan dari tanah.
 # ch-fisika-11-5
+* Gelombang secara umum
++ Gelombang membawa energi tanpa membawa zatnya. Gelombang mekanik seperti bunyi butuh zat perantara, sedangkan gelombang elektromagnetik seperti cahaya tidak. Saat gelombang pindah ke medium lain, frekuensinya tetap, yang berubah kecepatan dan panjang gelombangnya.
+~ Gelombang mekanik :: gelombang yang butuh medium, misalnya bunyi dan gelombang tali
+~ Yang tetap saat pindah medium :: frekuensi
+~ Persamaan gelombang berjalan :: $y = A \sin(\omega t \mp kx)$, minus untuk rambatan ke kanan
+~ Bilangan gelombang :: $k = \frac{2\pi}{\lambda}$
+* Gelombang berdiri dan sumber bunyi
++ Dua gelombang sama yang berlawanan arah menghasilkan gelombang berdiri, dengan titik yang diam (simpul) dan titik yang bergetar paling besar (perut). Senar gitar dan kolom udara suling bekerja begini. Senar yang dipendekkan atau dikencangkan menghasilkan nada lebih tinggi.
+~ Simpul dan perut :: titik yang selalu diam dan titik dengan simpangan terbesar
+~ Laju gelombang pada dawai :: $v = \sqrt{\frac{F}{\mu}}$
+~ Nada dasar pipa terbuka dan tertutup :: $\frac{v}{2L}$ dan $\frac{v}{4L}$
+~ Resonansi :: ikut bergetarnya benda karena frekuensinya sama dengan sumber
+* Efek Doppler dan taraf bunyi
++ Sirene ambulans terdengar lebih tinggi saat mendekat dan lebih rendah saat menjauh. Pada rumusnya, pembilang untuk pendengar dan penyebut untuk sumber. Mendekat selalu membuat frekuensi terdengar naik. Kekerasan bunyi diukur dalam desibel. Sepuluh sumber yang sama hanya menambah 10 dB, bukan sepuluh kali.
+~ Efek Doppler (arti) :: perubahan frekuensi yang terdengar karena sumber atau pendengar bergerak
+~ Intensitas bunyi :: daya tiap satuan luas, $I = \frac{P}{4\pi r^2}$
+~ Taraf dari n sumber sama :: $TI_n = TI_1 + 10 \log n$
+~ Layangan bunyi :: keras lemah bergantian dari dua frekuensi yang hampir sama, $f = |f_1 - f_2|$
+* Cahaya sebagai gelombang
++ Cahaya bisa berinterferensi: di beberapa tempat saling menguatkan (terang), di tempat lain saling melemahkan (gelap). Warna pelangi pada gelembung sabun adalah hasil interferensi. Cahaya juga bisa melebar saat lewat celah sempit (difraksi) dan disaring arah getarnya (polarisasi), seperti kacamata hitam polaroid.
+~ Interferensi :: perpaduan dua gelombang yang saling menguatkan atau melemahkan
+~ Difraksi :: penyebaran gelombang saat melewati celah sempit
+~ Polarisasi :: penyaringan arah getar, hanya terjadi pada gelombang transversal
+~ Syarat celah ganda gelap :: $d \sin \theta = (n - \frac{1}{2}) \lambda$
+* Cahaya dan alat optik
++ Saat masuk ke medium lain cahaya membias mengikuti hukum Snellius. Lup, mikroskop, dan teropong memanfaatkan lensa untuk membuat bayangan yang tampak lebih besar.
+~ Hukum Snellius :: $n_1 \sin \theta_1 = n_2 \sin \theta_2$
+~ Pemantulan sempurna :: terjadi dari medium rapat ke renggang saat sudut datang melebihi sudut kritis
+& Sumber bunyi mendekat, frekuensi terdengar naik atau turun? :: naik
+& Satu mesin 60 dB. Sepuluh mesin yang sama? :: 70 dB
+& Dua garpu tala 440 Hz dan 443 Hz. Layangannya? :: 3 per detik
 - Gelombang mekanik butuh medium, gelombang elektromagnetik tidak.
 - Tinggi rendah bunyi ditentukan frekuensi, kuat lemahnya ditentukan amplitudo.
 - Efek Doppler: bunyi terdengar lebih tinggi saat sumber mendekat dan lebih rendah saat menjauh.
@@ -117,6 +371,34 @@
 > $v = 200$ m/s.
 ! Pada rumus Doppler, $v_p$ positif kalau pendengar mendekat, sedangkan $v_s$ negatif kalau sumber mendekat.
 # ch-fisika-11-6
+* Suhu dan kalor itu beda
++ Segelas air mendidih suhunya lebih tinggi daripada air kolam, tetapi air kolam menyimpan energi panas jauh lebih banyak karena jumlahnya besar. Suhu menunjukkan energi gerak rata-rata partikel, sedangkan kalor adalah energi yang berpindah karena beda suhu.
+~ Suhu :: ukuran energi gerak rata-rata partikel
+~ Kalor (arti) :: energi yang berpindah dari suhu tinggi ke suhu rendah
+~ Kesetimbangan termal :: keadaan saat tidak ada lagi kalor yang berpindah karena suhunya sama
+~ Celsius ke kelvin :: $T_K = T_C + 273$
+* Pemuaian
++ Hampir semua benda memuai saat dipanaskan. Koefisien muai luas kira-kira dua kali koefisien muai panjang, dan muai volume tiga kali. Lubang di pelat logam juga ikut membesar, bukan mengecil. Karena itu tutup toples yang macet bisa dibuka setelah disiram air hangat.
+~ Muai panjang :: $\Delta L = L_0 \alpha \Delta T$
+~ Hubungan koefisien muai :: $\beta = 2\alpha$ dan $\gamma = 3\alpha$
+~ Lubang pada logam yang dipanaskan :: ikut membesar
+* Kalor dan perubahan wujud
++ Memanaskan es jadi uap punya lima tahap: es naik suhu, es mencair, air naik suhu, air mendidih, uap naik suhu. Hitung satu per satu. Saat mencair dan mendidih, suhunya tetap. Kalor uap jauh lebih besar dari kalor lebur, jadi luka bakar oleh uap lebih parah daripada oleh air mendidih.
+~ Kalor jenis (c) :: kalor untuk menaikkan 1 kg zat sebesar 1°C
+~ Kapasitas kalor (C) :: kalor untuk menaikkan suhu suatu benda sebesar 1°C, $C = m c$
+~ Kalor laten :: kalor untuk mengubah wujud tanpa mengubah suhu
+~ Kalor uap :: $Q = m U$
+* Asas Black
++ Saat air panas dan air dingin dicampur, kalor yang dilepas sama dengan yang diterima, asalkan tidak ada yang hilang. Tulis persamaannya dengan suhu akhir T: yang panas pakai (T awal - T), yang dingin pakai (T - T awal). Kalau ada es, cek dulu apakah kalornya cukup untuk mencairkan semuanya.
+~ Kalorimeter :: alat untuk mengukur kalor
+* Perpindahan kalor
++ Konduksi lewat zat padat, makin tebal dindingnya makin lambat. Konveksi ikut aliran fluida. Radiasi tanpa medium, dan sangat bergantung pada suhu karena sebanding dengan suhu mutlak pangkat empat. Benda hitam kusam menyerap dan memancarkan radiasi paling baik, benda putih mengilap paling buruk.
+~ Laju konveksi :: $\frac{Q}{t} = h A \Delta T$
+~ Laju radiasi :: $\frac{Q}{t} = e \sigma A T^4$, T dalam kelvin
+~ Emisivitas :: kemampuan memancarkan radiasi, dari 0 sampai 1 (benda hitam sempurna)
+& 1 kg air 80°C dicampur 1 kg air 20°C. Suhu akhirnya? :: 50°C
+& Suhu mutlak benda jadi 2 kali. Laju radiasinya jadi? :: 16 kali
+& Kenapa baju hitam terasa lebih panas? :: menyerap radiasi lebih banyak
 - Kalor jenis adalah kalor untuk menaikkan suhu 1 kg zat sebesar 1°C.
 - Asas Black: kalor yang dilepas sama dengan kalor yang diterima.
 - Saat melebur atau menguap, kalor dipakai untuk mengubah wujud, bukan menaikkan suhu.
@@ -131,6 +413,36 @@
 > $T = 50$°C.
 ! Kalau es ikut dicampur, hitung dulu kalor untuk melebur sebelum suhunya naik.
 # ch-fisika-11-7
+* Gas ideal
++ Gas terdiri dari partikel kecil yang bergerak acak dan saling bertumbukan. Tekanan gas muncul karena partikel menabrak dinding. Supaya mudah dihitung, dibuat model gas ideal: ukuran partikelnya diabaikan dan tidak ada tarik-menarik. Tekanan, volume, suhu, dan jumlah zatnya saling terkait. Suhu wajib dalam kelvin.
+~ Gas ideal :: model gas yang partikelnya sangat kecil dan tidak saling tarik-menarik
+~ Hukum Boyle :: suhu tetap, $P_1 V_1 = P_2 V_2$
+~ Hukum Charles :: tekanan tetap, $\frac{V_1}{T_1} = \frac{V_2}{T_2}$
+~ Hukum Gay-Lussac :: volume tetap, $\frac{P_1}{T_1} = \frac{P_2}{T_2}$
+~ Energi kinetik rata-rata partikel gas :: $\frac{3}{2} k T$, hanya bergantung pada suhu
+* Hukum I termodinamika
++ Ini kekekalan energi untuk panas: kalor yang masuk dipakai untuk menaikkan energi dalam dan melakukan usaha. Perhatikan tandanya. Q positif kalau menerima kalor. W positif kalau gas memuai, yaitu mendorong ke luar.
+~ Sistem dan lingkungan :: bagian yang diamati dan segala sesuatu di luarnya
+~ Energi dalam (U) :: jumlah energi partikel gas, naik kalau suhunya naik
+~ Tanda W :: positif kalau gas melakukan usaha (memuai), negatif kalau dimampatkan
+* Empat proses
++ Isobarik tekanannya tetap, isokhorik volumenya tetap sehingga usahanya nol, isotermal suhunya tetap sehingga energi dalamnya tidak berubah, dan adiabatik tidak ada kalor yang masuk atau keluar. Contoh adiabatik adalah pompa sepeda yang panas saat dipompa cepat. Pada grafik P-V, usaha adalah luas di bawah kurva.
+~ Isobarik :: tekanan tetap
+~ Isokhorik :: volume tetap, $W = 0$
+~ Isotermal :: suhu tetap, $\Delta U = 0$
+~ Adiabatik :: tidak ada kalor yang masuk atau keluar, $Q = 0$
+~ Usaha pada grafik P-V :: luas di bawah kurva
+* Mesin kalor dan hukum II
++ Kalor tidak pernah mengalir sendiri dari dingin ke panas. Mesin kalor mengambil panas dari suhu tinggi, mengubah sebagian jadi usaha, dan membuang sisanya. Tidak ada mesin yang mengubah semua kalor jadi usaha. Yang paling efisien secara teori adalah mesin Carnot. Kulkas bekerja terbalik, dan perlu listrik.
+~ Hukum II termodinamika :: kalor tidak mengalir sendiri dari dingin ke panas, dan tidak ada mesin berefisiensi 100%
+~ Efisiensi mesin kalor :: $\eta = \frac{W}{Q_1} \times 100\%$
+~ Entropi :: ukuran ketidakteraturan, dalam sistem terisolasi tidak pernah berkurang
+* Tips soal
++ Tulis prosesnya apa, lalu coret besaran yang nol. Untuk siklus tertutup, perubahan energi dalam totalnya nol, jadi usaha total sama dengan luas di dalam lintasan siklus.
+~ Satu siklus penuh :: $\Delta U = 0$, jadi $W = Q$
+& Gas menerima 500 J dan melakukan usaha 200 J. Perubahan energi dalamnya? :: naik 300 J
+& Carnot bekerja antara 600 K dan 300 K. Efisiensinya? :: 50%
+& Tekanan tetap 2 × 10⁵ Pa, volume bertambah 0,01 m³. Usahanya? :: 2.000 J
 - Hukum I Termodinamika: kalor yang masuk dipakai untuk menambah energi dalam dan melakukan usaha.
 - Isotermal: suhu tetap. Isobarik: tekanan tetap. Isokhorik: volume tetap. Adiabatik: tidak ada kalor masuk atau keluar.
 - Pada proses isokhorik, usahanya nol.
@@ -144,6 +456,36 @@
 > $\eta = 0,5$, yaitu 50%.
 ! Suhu di rumus gas dan Carnot wajib dalam kelvin.
 # ch-fisika-11-8
+* Usaha dan energi
++ Usaha adalah gaya kali perpindahan searah gaya. Kalau gayanya miring, ambil komponen yang searah dengan cos. Total usaha sama dengan perubahan energi kinetik. Jadi untuk mengerem mobil yang kecepatannya dua kali, usahanya empat kali.
+~ Usaha oleh gaya miring :: $W = F s \cos \theta$
+~ Energi kinetik :: $\frac{1}{2} m v^2$
+~ Energi potensial gravitasi :: $m g h$
+~ Energi potensial pegas :: $\frac{1}{2} k x^2$
+~ Hukum Hooke :: $F = k x$, pertambahan panjang pegas sebanding dengan gayanya
+~ Daya :: $P = \frac{W}{t} = F v$
+* Kekekalan energi mekanik
++ Kalau hanya gravitasi dan pegas yang bekerja, jumlah energi kinetik dan potensial selalu tetap. Roda halilintar yang turun dari puncak kehilangan ketinggian tetapi mendapat kecepatan. Kalau ada gesekan, sebagian berubah jadi panas, jadi energi mekaniknya berkurang sebesar usaha gesekan.
+~ Gaya konservatif :: gaya yang usahanya tidak bergantung lintasan, misalnya gravitasi dan pegas
+~ Gaya nonkonservatif :: gaya yang mengubah energi mekanik, misalnya gesekan
+* Momentum dan impuls
++ Momentum menunjukkan seberapa susah benda dihentikan, tergantung massa dan kecepatannya. Untuk mengubah momentum butuh impuls, yaitu gaya dikali waktu. Kalau waktunya diperpanjang, gayanya mengecil. Itulah gunanya matras, helm, airbag, dan menekuk lutut saat mendarat.
+~ Momentum (arti) :: hasil kali massa dan kecepatan, termasuk vektor
+~ Impuls (arti) :: gaya dikali selang waktu, sama dengan perubahan momentum
+~ Cara airbag mengurangi cedera :: memperlama waktu tumbukan sehingga gayanya lebih kecil
+* Tumbukan
++ Dalam tumbukan, momentum total selalu kekal selama tidak ada gaya luar. Yang membedakan adalah energinya. Pada lenting sempurna energi kinetiknya kekal, seperti bola biliar. Pada tidak lenting sama sekali kedua benda menempel. Beri tanda minus untuk arah kiri, ini sering terlupa.
+~ Lenting sempurna :: momentum dan energi kinetik kekal, $e = 1$
+~ Lenting sebagian :: energi kinetik berkurang sebagian, $0 < e < 1$
+~ Tidak lenting sama sekali :: kedua benda menyatu, $e = 0$
+~ Koefisien restitusi :: $e = -\frac{v_1' - v_2'}{v_1 - v_2}$
+~ Koefisien restitusi bola memantul :: $e = \sqrt{\frac{h_2}{h_1}}$
+* Ledakan dan roket
++ Kekekalan momentum juga berlaku saat benda berpisah. Senapan terdorong ke belakang saat peluru melesat ke depan. Roket naik karena menyemburkan gas ke bawah, bukan karena menekan tanah, jadi bisa jalan di ruang hampa.
+& Bola 2 kg bergerak 6 m/s. Momentumnya? :: 12 kg m/s
+& Gaya 50 N bekerja 0,2 s. Impulsnya? :: 10 N s
+& Bola jatuh dari 100 cm, memantul 25 cm. e-nya? :: 0,5
+& Benda jatuh dari 5 m tanpa gesekan (g = 10). Lajunya di bawah? :: 10 m/s
 - Usaha total sama dengan perubahan energi kinetik.
 - Energi mekanik tetap kalau hanya gaya gravitasi atau pegas yang bekerja.
 - Impuls adalah perubahan momentum.
@@ -159,6 +501,35 @@
 > $v = \frac{12}{6} = 2$ m/s.
 ! Momentum adalah vektor. Kecepatan ke arah berlawanan harus diberi tanda negatif.
 # ch-fisika-11-9
+* Memutar benda
++ Membuka pintu lebih gampang kalau didorong di dekat gagang daripada di dekat engsel. Kemampuan gaya untuk memutar disebut momen gaya atau torsi, tergantung besar gaya dan jaraknya dari poros. Gaya yang tepat melewati poros tidak membuat putaran sama sekali.
+~ Momen gaya (arti) :: kemampuan gaya memutar benda, satuannya N m
+~ Lengan momen :: jarak tegak lurus dari poros ke garis kerja gaya
+~ Kopel :: dua gaya sama besar, sejajar, berlawanan arah, menghasilkan putaran saja
+* Momen inersia
++ Kalau massa membuat benda susah dipercepat lurus, momen inersia membuat benda susah diputar. Yang berpengaruh bukan cuma massanya, tetapi juga sebarannya. Makin jauh massa dari poros, makin besar momen inersianya. Karena itu cincin menggelinding lebih lambat dari bola pejal di bidang miring yang sama.
+~ Momen inersia :: ukuran kelembaman benda saat berputar, untuk partikel $I = m r^2$
+~ Momen inersia silinder pejal :: $\frac{1}{2} m r^2$
+~ Momen inersia bola pejal :: $\frac{2}{5} m r^2$
+~ Momen inersia cincin tipis :: $m r^2$
+~ Momen inersia batang, poros di tengah :: $\frac{1}{12} m L^2$
+* Energi dan momentum sudut
++ Benda yang menggelinding punya dua energi kinetik: gerak lurus dan gerak putar. Momentum sudut kekal kalau tidak ada torsi luar. Penari balet yang merapatkan tangan memperkecil momen inersianya, jadi putarannya makin cepat.
+~ Energi kinetik rotasi :: $\frac{1}{2} I \omega^2$
+~ Kekekalan momentum sudut :: $I_1 \omega_1 = I_2 \omega_2$
+~ Menggelinding tanpa selip :: $v = \omega r$
+* Kesetimbangan
++ Benda tegar setimbang kalau tidak bergeser dan tidak berputar. Jadi ada dua syarat: jumlah gaya nol dan jumlah torsi nol. Saat menghitung torsi, pilih poros di titik yang gayanya belum diketahui, supaya gaya itu hilang dari persamaan. Ini berlaku untuk jembatan, tangga yang bersandar, dan papan jungkit.
+~ Benda tegar :: benda yang bentuknya dianggap tidak berubah saat diberi gaya
+~ Tips memilih poros :: ambil titik yang dilalui gaya yang tidak diketahui
+* Titik berat
++ Titik berat adalah tempat seolah-olah seluruh berat benda terkumpul. Benda makin stabil kalau titik beratnya rendah dan alasnya lebar, seperti mobil balap. Benda terguling kalau garis dari titik beratnya jatuh di luar alas.
+~ Titik berat :: titik tempat berat benda seolah terpusat
+~ Titik berat segitiga :: sepertiga tinggi dari alas
+~ Kesetimbangan stabil, labil, netral :: kembali ke posisi semula, makin jauh, dan tetap di posisi baru
+& Gaya 10 N tegak lurus, 0,5 m dari poros. Torsinya? :: 5 N m
+& Anak 30 kg duduk 2 m dari poros jungkit. Anak 40 kg harus duduk di mana? :: 1,5 m dari poros
+& Kenapa penari berputar lebih cepat saat tangan dirapatkan? :: momen inersianya mengecil, momentum sudutnya tetap
 - Momen gaya (torsi) membuat benda berputar. Besarnya bergantung pada gaya dan lengannya.
 - Momen inersia adalah ukuran sulitnya benda diputar. Makin jauh massanya dari poros, makin besar.
 - Benda tegar setimbang kalau jumlah gaya nol dan jumlah momen gaya nol.
@@ -172,6 +543,35 @@
 > $r = 1,5$ m dari poros.
 ! Lengan gaya adalah jarak tegak lurus dari poros ke garis kerja gaya.
 # ch-fisika-12-1
+* Muatan listrik
++ Semua benda tersusun dari atom yang punya proton (positif) dan elektron (negatif). Biasanya jumlahnya sama sehingga netral. Kalau elektron pindah karena gosokan, sentuhan, atau induksi, benda jadi bermuatan. Muatan tidak bisa diciptakan, hanya berpindah.
+~ Muatan elementer :: $e = 1{,}6 \times 10^{-19}$ C, besar muatan satu elektron atau proton
+~ Kekekalan muatan :: jumlah muatan total tetap, muatan hanya berpindah
+~ Induksi listrik :: pemisahan muatan pada benda karena didekati benda bermuatan, tanpa sentuhan
+* Gaya Coulomb
++ Dua muatan saling menarik atau menolak. Gayanya sebanding dengan hasil kali muatan dan berbanding terbalik dengan kuadrat jarak. Jarak jadi dua kali, gayanya tinggal seperempat. Kalau ada tiga muatan, hitung gaya dari tiap muatan lalu jumlahkan sebagai vektor. Arahnya dilihat dari gambar, jangan memasukkan tanda minus ke rumus besar gaya.
+~ Tetapan Coulomb :: $k = 9 \times 10^9$ N m²/C²
+~ Jarak dua muatan jadi 2 kali :: gayanya jadi $\frac{1}{4}$ kali
+* Medan listrik
++ Muatan mengubah ruang di sekitarnya. Muatan lain yang masuk ke situ akan merasakan gaya. Garis medan keluar dari muatan positif dan masuk ke negatif, makin rapat makin kuat. Di dalam konduktor yang diam, medannya nol. Karena itu berada di dalam mobil saat ada petir relatif aman.
+~ Medan listrik :: daerah di sekitar muatan tempat muatan lain merasakan gaya
+~ Arah garis medan :: keluar dari muatan positif, masuk ke muatan negatif
+~ Medan di dalam bola konduktor bermuatan :: nol
+~ Hukum Gauss :: $\Phi = \frac{Q}{\varepsilon_0}$, fluks sebanding dengan muatan di dalam permukaan tertutup
+~ Medan di antara dua keping sejajar :: $E = \frac{\sigma}{\varepsilon_0} = \frac{V}{d}$
+* Potensial dan energi
++ Potensial listrik mirip ketinggian untuk muatan. Muatan positif cenderung bergerak dari potensial tinggi ke rendah. Berbeda dengan medan, potensial adalah skalar, jadi tinggal dijumlah dengan tanda muatannya. Usaha untuk memindahkan muatan sama dengan muatan kali beda potensial.
+~ Energi potensial dua muatan :: $E_p = k \frac{q_1 q_2}{r}$
+~ Usaha memindahkan muatan :: $W = q \Delta V$
+~ Beda medan dan potensial :: medan adalah vektor, potensial adalah skalar
+* Kapasitor
++ Kapasitor menyimpan muatan dan energi, lalu bisa melepasnya dengan cepat, seperti pada lampu kilat kamera. Kapasitasnya naik kalau keping diperluas, didekatkan, atau diberi bahan dielektrik. Cara menggabungkannya kebalikan dari hambatan: paralel dijumlah, seri dijumlah kebalikannya.
+~ Kapasitas keping sejajar :: $C = \frac{K \varepsilon_0 A}{d}$
+~ Kapasitor paralel :: $C = C_1 + C_2$, tegangannya sama
+~ Kapasitor seri :: $\frac{1}{C} = \frac{1}{C_1} + \frac{1}{C_2}$, muatannya sama
+& Kapasitor 3 F dan 6 F dipasang seri. Penggantinya? :: 2 F
+& Kapasitor 2 μF diberi 10 V. Muatannya? :: 20 μC
+& Keping kapasitor dijauhkan jadi 2 kali. Kapasitasnya? :: jadi setengah
 - Muatan sejenis tolak-menolak, muatan tidak sejenis tarik-menarik.
 - Gaya Coulomb mengecil dengan kuadrat jarak. Jarak dua kali membuat gaya menjadi seperempatnya.
 - Medan listrik keluar dari muatan positif dan masuk ke muatan negatif.
@@ -186,6 +586,35 @@
 > $F = \frac{36}{9} = 4$ N.
 ! Potensial adalah skalar, medan listrik adalah vektor. Cara menjumlahkannya berbeda.
 # ch-fisika-12-2
+* Arus, tegangan, hambatan
++ Arus mengalir kalau ada beda potensial dan rangkaiannya tertutup. Arah arus disepakati dari positif ke negatif, walaupun elektronnya bergerak sebaliknya. Hambatan kawat makin besar kalau kawatnya panjang, tipis, atau bahannya kurang menghantar. Pada logam, hambatan naik kalau suhunya naik.
+~ Kuat arus :: $I = \frac{q}{t}$, muatan yang lewat tiap detik
+~ Hambat jenis (ρ) :: sifat bahan yang menentukan seberapa besar hambatannya
+~ Arah arus dan arah elektron :: arus dari positif ke negatif, elektron sebaliknya
+~ Konduktor, semikonduktor, isolator :: mudah, agak bisa, dan sulit menghantarkan listrik
+* Seri dan paralel
++ Pada susunan seri arusnya sama dan hambatannya dijumlah, tegangan terbagi sesuai besar hambatan. Pada susunan paralel tegangannya sama dan arus terbagi, cabang dengan hambatan kecil dapat arus lebih besar. Untuk rangkaian campuran, sederhanakan sedikit demi sedikit dari bagian paling dalam.
+~ Hambatan seri :: $R = R_1 + R_2 + ...$
+~ Hambatan paralel :: $\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} + ...$
+~ Dua hambatan paralel :: $\frac{R_1 R_2}{R_1 + R_2}$
+* Hukum Kirchhoff
++ Hukum pertama: arus yang masuk titik cabang sama dengan yang keluar, karena muatan tidak hilang. Hukum kedua: dalam satu lintasan tertutup, jumlah beda potensial nol. Untuk soal dua loop, tentukan arah putaran, tulis satu persamaan tiap loop, lalu selesaikan. Kalau arusnya negatif, artinya arah sebenarnya berlawanan dengan dugaanmu.
+~ Hukum I Kirchhoff :: $\sum I_{masuk} = \sum I_{keluar}$
+~ Hukum II Kirchhoff :: $\sum E + \sum I R = 0$ dalam satu lintasan tertutup
+* Sumber tegangan
++ Baterai punya hambatan di dalamnya. Karena itu tegangan yang sampai ke lampu (tegangan jepit) sedikit lebih kecil daripada GGL-nya. Baterai tua terasa lemah karena hambatan dalamnya membesar. Baterai dipasang seri untuk menaikkan tegangan, paralel supaya tahan lama.
+~ GGL :: tegangan sumber saat belum dialiri arus
+~ Tegangan jepit :: $V = E - I r$
+~ n baterai seri :: $I = \frac{nE}{R + nr}$
+* Energi, daya, dan alat ukur
++ Daya listrik bisa dihitung dengan tiga rumus, pilih yang datanya ada. Alat 220 V 100 W yang dipasang di 110 V dayanya tinggal seperempat, yaitu 25 W, karena daya sebanding dengan kuadrat tegangan. Ohmmeter dipakai saat rangkaian mati.
+~ Energi listrik :: $W = V I t$
+~ Daya kalau tegangannya berubah :: $P_2 = \left(\frac{V_2}{V_1}\right)^2 P_1$
+~ Pemasangan amperemeter dan voltmeter :: amperemeter seri, voltmeter paralel
+& Hambatan 6 Ω dan 3 Ω paralel. Penggantinya? :: 2 Ω
+& Baterai 12 V, r = 1 Ω, R = 5 Ω. Arusnya? :: 2 A
+& Lampu 220 V 100 W dipasang di 110 V. Dayanya? :: 25 W
+& Kawat ditarik jadi lebih panjang dan tipis. Hambatannya? :: naik
 - Arus listrik adalah banyaknya muatan yang mengalir tiap sekon.
 - Hambatan kawat bertambah kalau kawat lebih panjang dan berkurang kalau penampangnya lebih besar.
 - Hukum I Kirchhoff: jumlah arus masuk titik cabang sama dengan jumlah arus keluar.
@@ -199,6 +628,36 @@
 > $I = 2$ A.
 ! Amperemeter dipasang seri, voltmeter dipasang paralel.
 # ch-fisika-12-3
+* Medan magnet
++ Magnet punya dua kutub yang selalu berpasangan. Garis medannya keluar dari utara dan masuk ke selatan. Tahun 1820 Oersted menemukan jarum kompas bergerak di dekat kawat berarus. Artinya listrik dan magnet berhubungan erat.
+~ Percobaan Oersted :: arus listrik menimbulkan medan magnet di sekitarnya
+~ Satuan medan magnet dan fluks :: tesla (T) dan weber (Wb)
+~ Bahan feromagnetik :: ditarik kuat oleh magnet, misalnya besi, nikel, kobalt
+* Medan dari kawat berarus
++ Pakai tangan kanan: ibu jari menunjuk arah arus, jari yang menggenggam menunjukkan arah medan. Medan di sekitar kawat lurus berbentuk lingkaran dan melemah kalau menjauh. Kumparan panjang (solenoida) punya medan yang hampir seragam di dalamnya, mirip magnet batang.
+~ Kaidah tangan kanan (menggenggam) :: ibu jari arah arus, lipatan jari arah medan
+~ Medan di pusat kawat melingkar :: $B = \frac{\mu_0 I N}{2a}$
+~ Medan di tengah solenoida :: $B = \mu_0 n I$ dengan $n = \frac{N}{L}$
+~ Permeabilitas ruang hampa :: $\mu_0 = 4\pi \times 10^{-7}$ Wb/A m
+* Gaya Lorentz
++ Kawat berarus atau muatan yang bergerak di medan magnet akan didorong. Arahnya tegak lurus terhadap arus dan medan. Muatan yang masuk tegak lurus medan akan bergerak melingkar. Motor listrik, pengeras suara, dan bel memakai gaya ini. Dua kawat sejajar tarik-menarik kalau arusnya searah.
+~ Arah gaya Lorentz :: ibu jari arah arus, jari lain arah medan, telapak arah gaya
+~ Jari-jari lintasan muatan :: $R = \frac{m v}{B q}$
+~ Gaya dua kawat sejajar :: $\frac{F}{L} = \frac{\mu_0 I_1 I_2}{2\pi a}$, tarik-menarik kalau arusnya searah
+* Induksi elektromagnetik
++ Faraday menemukan kebalikannya: medan magnet yang berubah menimbulkan listrik. Yang penting perubahannya. Magnet yang diam di dalam kumparan tidak menghasilkan apa-apa. Hukum Lenz memberi arahnya: arus induksi selalu melawan perubahan yang menyebabkannya.
+~ Fluks magnetik :: $\Phi = B A \cos \theta$
+~ Hukum Lenz :: arus induksi melawan perubahan fluks penyebabnya
+~ GGL pada batang yang digerakkan :: $\varepsilon = B L v$
+~ GGL induksi diri :: $\varepsilon = -L \frac{\Delta I}{\Delta t}$
+~ Energi dalam induktor :: $W = \frac{1}{2} L I^2$
+* Generator dan transformator
++ Generator memutar kumparan di medan magnet sehingga fluksnya berubah terus. Transformator mengubah tegangan dengan dua kumparan, dan hanya bekerja dengan arus bolak-balik. Listrik jarak jauh dinaikkan tegangannya supaya arusnya kecil dan energi yang hilang di kabel sedikit.
+~ GGL maksimum generator :: $\varepsilon_{maks} = N B A \omega$
+& Kawat 2 m, arus 5 A, medan 0,1 T, tegak lurus. Gayanya? :: 1 N
+& Fluks 100 lilitan berubah 0,02 Wb dalam 0,1 s. GGL-nya? :: 20 V
+& Bisakah transformator dipakai dengan arus DC? :: tidak, fluksnya tidak berubah
+& Dua kawat sejajar arusnya berlawanan. Gayanya? :: tolak-menolak
 - Arus listrik menghasilkan medan magnet di sekitarnya. Arahnya memakai kaidah tangan kanan.
 - Gaya Lorentz bekerja pada kawat berarus atau muatan bergerak di dalam medan magnet.
 - Induksi elektromagnetik terjadi kalau fluks magnet berubah.
@@ -212,6 +671,37 @@
 > $F = 0,4$ N.
 ! Fluks yang besar tetapi tetap tidak menimbulkan arus induksi. Yang penting perubahannya.
 # ch-fisika-12-4
+* Arus yang bolak-balik
++ Listrik PLN arahnya berganti 50 kali bolak-balik tiap detik. Grafiknya berbentuk sinus. Angka 220 V yang kita kenal adalah nilai efektif, sedangkan puncaknya sekitar 311 V. Nilai efektif berarti setara dengan tegangan DC yang menghasilkan panas sama besar.
+~ Arus bolak-balik (AC) :: arus yang besar dan arahnya berubah secara teratur
+~ Nilai efektif :: nilai setara DC yang menghasilkan daya sama, yang terbaca di voltmeter
+~ Nilai maksimum :: puncak gelombang, terbaca di osiloskop
+~ Persamaan tegangan AC :: $V = V_{maks} \sin \omega t$ dengan $\omega = 2\pi f$
+* Resistor, induktor, kapasitor
++ Tiap komponen bereaksi berbeda. Pada resistor, arus dan tegangan naik turun bersamaan. Pada induktor, tegangan mendahului arus 90°. Pada kapasitor, arus mendahului tegangan 90°. Induktor makin menghambat pada frekuensi tinggi, kapasitor justru sebaliknya.
+~ Fase pada resistor :: arus dan tegangan sefase
+~ Fase pada induktor :: tegangan mendahului arus 90°
+~ Fase pada kapasitor :: arus mendahului tegangan 90°
+~ Frekuensi naik :: $X_L$ naik, $X_C$ turun
+* Rangkaian RLC seri
++ Hambatan total rangkaian AC disebut impedansi. R, XL, dan XC tidak boleh dijumlah biasa karena fasenya berbeda. Gambarkan sebagai segitiga siku-siku: R mendatar, selisih XL dan XC tegak, Z sisi miringnya. Tegangan totalnya juga dihitung seperti itu.
+~ Impedansi (Z) :: hambatan total rangkaian AC, satuannya ohm
+~ Sudut fase :: $\tan \varphi = \frac{X_L - X_C}{R}$
+~ Tegangan total RLC :: $V = \sqrt{V_R^2 + (V_L - V_C)^2}$
+~ Sifat rangkaian :: induktif kalau $X_L > X_C$, kapasitif kalau $X_L < X_C$
+* Resonansi dan daya
++ Kalau XL sama dengan XC, keduanya saling menghilangkan. Impedansi jadi paling kecil dan arus paling besar. Inilah resonansi, dipakai radio untuk memilih satu stasiun. Daya yang benar-benar dipakai bergantung pada faktor daya, yaitu cos sudut fase.
+~ Resonansi :: terjadi saat $X_L = X_C$, impedansinya sama dengan R dan arusnya terbesar
+~ Frekuensi resonansi :: $f = \frac{1}{2\pi \sqrt{LC}}$
+~ Daya rata-rata AC :: $P = V_{ef} I_{ef} \cos \varphi$
+~ Faktor daya :: $\cos \varphi = \frac{R}{Z}$
+* Penggunaan
++ Transformator menaikkan atau menurunkan tegangan AC. Pada trafo ideal dayanya sama, jadi kalau tegangan naik, arusnya turun. Charger HP mengubah AC jadi DC dengan dioda, disebut penyearah.
+~ Efisiensi transformator :: $\eta = \frac{P_s}{P_p} \times 100\%$
+& R = 3 Ω, X_L = 8 Ω, X_C = 4 Ω. Impedansinya? :: 5 Ω
+& Tegangan maksimum $220\sqrt{2}$ V. Nilai efektifnya? :: 220 V
+& Frekuensi listrik PLN? :: 50 Hz
+& Saat resonansi R = 10 Ω. Impedansinya? :: 10 Ω
 - Tegangan dan arus bolak-balik (AC) berubah arah secara berkala.
 - Alat ukur AC menunjukkan nilai efektif, bukan nilai maksimum.
 - Pada induktor, tegangan mendahului arus 90°. Pada kapasitor, arus mendahului tegangan 90°.
@@ -226,6 +716,36 @@
 > $Z = \sqrt{900 + 1600} = 50$ ohm.
 ! R, $X_L$, dan $X_C$ tidak boleh langsung dijumlahkan karena fasenya berbeda.
 # ch-fisika-12-5
+* Cahaya itu gelombang apa
++ Maxwell memperkirakan bahwa medan listrik yang berubah menimbulkan medan magnet, dan sebaliknya, sehingga keduanya merambat bersama. Kecepatannya ternyata sama dengan kecepatan cahaya. Hertz kemudian membuktikannya lewat percobaan. Jadi cahaya, radio, dan sinar-X itu satu keluarga.
+~ Gelombang elektromagnetik :: medan listrik dan medan magnet yang merambat bersama, tidak butuh medium
+~ Cepat rambat di ruang hampa :: $3 \times 10^8$ m/s
+~ Jenis gelombangnya :: transversal, medan listrik dan medan magnet saling tegak lurus dan tegak lurus arah rambat
+~ Rumus Maxwell :: $c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}$
+* Urutan spektrum
++ Dari panjang gelombang terpanjang: radio, gelombang mikro, inframerah, cahaya tampak, ultraviolet, sinar-X, sinar gamma. Kecepatannya sama di ruang hampa, jadi kalau panjang gelombangnya kecil, frekuensinya besar. Energinya juga makin besar, sehingga ujung gamma paling berbahaya.
+~ Urutan dari frekuensi terkecil :: radio, mikro, inframerah, cahaya tampak, ultraviolet, sinar-X, gamma
+~ Urutan warna dari panjang gelombang terbesar :: merah, jingga, kuning, hijau, biru, nila, ungu
+~ Panjang gelombang cahaya tampak :: sekitar 400 sampai 700 nm
+* Kegunaan masing-masing
++ Radio untuk siaran dan komunikasi. Gelombang mikro untuk Wi-Fi, radar, satelit, dan oven. Inframerah untuk remote dan kamera panas. Ultraviolet untuk mensterilkan dan membantu kulit membuat vitamin D. Sinar-X untuk foto rontgen. Gamma untuk terapi kanker dan sterilisasi alat.
+~ Gelombang radio :: siaran radio, TV, dan komunikasi
+~ Gelombang mikro :: Wi-Fi, radar, satelit, dan oven microwave
+~ Inframerah :: remote TV, kamera panas, dan sensor
+~ Ultraviolet :: sterilisasi dan deteksi uang palsu
+~ Sinar-X :: foto rontgen dan pemeriksaan barang di bandara
+~ Sinar gamma :: terapi kanker dan sterilisasi alat medis
+* Bahaya dan perlindungan
++ Yang punya energi besar seperti ultraviolet (sebagian), sinar-X, dan gamma bisa merusak sel dan DNA, disebut radiasi pengion. Pakai tabir surya, dan petugas rontgen berlindung di balik timbal. Sinyal HP dan Wi-Fi bukan radiasi pengion, efek utamanya hanya pemanasan yang sangat kecil.
+~ Radiasi pengion :: radiasi yang bisa melepas elektron dari atom dan merusak sel, misalnya sinar-X dan gamma
+~ Lapisan ozon :: lapisan yang menyerap sebagian besar sinar ultraviolet
+* Energi dan komunikasi
++ Untuk mengirim suara lewat radio, sinyal suara ditumpangkan ke gelombang pembawa. Kalau yang diubah tingginya namanya AM, jangkauannya jauh. Kalau yang diubah frekuensinya namanya FM, suaranya lebih jernih. Radar menghitung jarak dari waktu pantulan, dibagi dua karena bolak-balik.
+~ AM dan FM :: AM mengubah amplitudo, FM mengubah frekuensi gelombang pembawa
+~ Jarak dengan radar :: $s = \frac{c t}{2}$
+& Frekuensi 100 MHz. Panjang gelombangnya? :: 3 m
+& Mana yang lebih cepat di ruang hampa, radio atau gamma? :: sama cepat
+& Pulsa radar kembali setelah 2 × 10⁻⁴ s. Jaraknya? :: 30 km
 - Gelombang elektromagnetik merambat tanpa medium dengan cepat rambat $3 \times 10^8$ m/s di ruang hampa.
 - Medan listrik dan medan magnetnya saling tegak lurus dan tegak lurus arah rambat.
 - Urutan dari frekuensi rendah: gelombang radio, mikro, inframerah, cahaya tampak, ultraviolet, sinar X, sinar gamma.
@@ -236,6 +756,35 @@
 > $\lambda = \frac{3 \times 10^8}{10^8} = 3$ m.
 ! Bunyi bukan gelombang elektromagnetik. Bunyi butuh medium.
 # ch-fisika-12-6
+* Kenapa butuh fisika baru
++ Akhir abad ke-19 banyak orang mengira fisika sudah selesai. Tetapi ada beberapa hal yang tidak cocok: warna benda panas, cahaya yang melepas elektron, dan kecepatan cahaya yang selalu sama. Dari situ lahir dua teori besar: kuantum untuk dunia sangat kecil, dan relativitas untuk gerak sangat cepat.
+~ Fisika klasik :: fisika sebelum 1900, cocok untuk benda sehari-hari yang besar dan lambat
+~ Fisika modern :: fisika sejak sekitar 1900, meliputi teori kuantum dan relativitas
+* Energi yang terpotong-potong
++ Max Planck mengusulkan energi dipancarkan dalam paket kecil yang disebut kuanta, bukan mengalir terus. Seperti uang koin: kamu tidak bisa membayar setengah koin. Einstein lalu menyebut paket cahaya itu foton. Makin tinggi frekuensinya, makin besar energi satu foton.
+~ Kuanta :: paket energi terkecil yang tidak bisa dibagi lagi
+~ Foton :: paket energi cahaya, tidak punya massa diam
+~ Tetapan Planck :: $h = 6{,}63 \times 10^{-34}$ J s
+~ Energi n foton :: $E = n h f$
+~ 1 eV :: $1{,}6 \times 10^{-19}$ joule
+* Dualisme gelombang dan partikel
++ Cahaya bisa berinterferensi seperti gelombang, tetapi juga bisa menabrak elektron seperti partikel. Louis de Broglie bertanya, kalau cahaya bisa begitu, apa partikel juga punya sifat gelombang? Ternyata benar, elektron bisa berdifraksi. Benda sehari-hari juga punya, tetapi panjang gelombangnya terlalu kecil untuk diamati.
+~ Dualisme gelombang dan partikel :: cahaya dan partikel punya sifat gelombang sekaligus partikel
+~ Hipotesis de Broglie :: partikel yang bergerak punya panjang gelombang
+~ Bukti sifat gelombang elektron :: difraksi elektron oleh kristal (percobaan Davisson dan Germer)
+~ Momentum foton :: $p = \frac{h}{\lambda}$
+* Atom menurut Bohr
++ Bohr mengusulkan elektron hanya boleh berada di lintasan tertentu. Saat pindah ke lintasan lebih rendah, elektron melepas foton dengan energi sama dengan selisih tingkatnya. Karena itu tiap unsur punya garis warna khas, seperti sidik jari, yang dipakai untuk mengetahui bahan penyusun bintang.
+~ Energi tingkat n atom hidrogen :: $E_n = -\frac{13{,}6}{n^2}$ eV
+~ Spektrum garis :: garis warna khas tiap unsur karena elektron berpindah tingkat energi
+~ Deret Balmer :: perpindahan elektron ke tingkat n = 2, sebagian berupa cahaya tampak
+* Ketidakpastian dan penerapannya
++ Heisenberg menunjukkan posisi dan momentum partikel tidak bisa diketahui sama-sama tepat. Ini bukan karena alatnya kurang bagus, tetapi memang sifat alam. Dari fisika modern lahir laser, chip komputer, mikroskop elektron, sel surya, dan MRI.
+~ Asas ketidakpastian Heisenberg :: posisi dan momentum tidak bisa diketahui tepat bersamaan
+~ Contoh teknologi kuantum :: laser, transistor, mikroskop elektron, sel surya
+& Energi elektron hidrogen di n = 2? :: -3,4 eV
+& Frekuensi foton naik 2 kali. Energinya? :: naik 2 kali
+& Laju partikel naik 2 kali. Panjang gelombang de Broglienya? :: jadi setengah
 - Fisika klasik gagal menjelaskan benda yang sangat cepat dan sangat kecil. Dari sana lahir relativitas dan mekanika kuantum.
 - Planck mengusulkan energi radiasi dipancarkan dalam paket-paket yang disebut kuanta.
 - Cahaya punya sifat gelombang dan partikel (dualisme). Partikel cahaya disebut foton.
@@ -247,6 +796,35 @@
 > Energi foton A dua kali energi foton B.
 ! Panjang gelombang yang lebih besar berarti energi foton lebih kecil, bukan lebih besar.
 # ch-fisika-12-7
+* Gerak itu relatif
++ Penumpang di kereta merasa dirinya diam, orang di stasiun melihatnya bergerak. Keduanya benar menurut kerangkanya. Untuk kecepatan biasa, kecepatan tinggal dijumlahkan. Bola 10 m/s yang dilempar ke depan dari kereta 20 m/s terlihat 30 m/s dari tanah.
+~ Kerangka acuan :: sudut pandang pengamat untuk mengukur gerak
+~ Kerangka inersial :: kerangka yang diam atau bergerak dengan kecepatan tetap
+~ Percobaan Michelson dan Morley :: tidak menemukan eter, laju cahaya sama ke semua arah
+* Dua postulat Einstein
++ Anehnya, cahaya tidak ikut aturan itu. Dari kereta secepat apa pun, cahaya senter tetap diukur 300.000 km/s oleh semua orang. Einstein menerima ini sebagai dasar. Postulat pertama: hukum fisika sama di semua kerangka inersial. Postulat kedua: laju cahaya di ruang hampa sama untuk semua pengamat.
+~ Postulat pertama :: hukum fisika sama di semua kerangka acuan inersial
+~ Postulat kedua :: laju cahaya di ruang hampa sama bagi semua pengamat
+~ Batas kecepatan :: tidak ada benda bermassa yang bisa mencapai laju cahaya
+* Akibatnya: waktu dan panjang berubah
++ Kalau laju cahaya harus tetap, berarti waktu dan jarak yang menyesuaikan. Jam yang bergerak berjalan lebih lambat menurut pengamat diam, disebut dilatasi waktu. Benda yang bergerak tampak lebih pendek searah geraknya, disebut kontraksi panjang. Efeknya baru terasa kalau lajunya mendekati c.
++ Contoh: untuk v = 0,6c faktornya 1,25, dan untuk v = 0,8c faktornya $\frac{5}{3}$. Hafalkan dua ini karena sering keluar.
+~ Dilatasi waktu (arti) :: waktu pada benda bergerak berjalan lebih lambat menurut pengamat diam
+~ Kontraksi panjang (arti) :: benda bergerak tampak lebih pendek searah geraknya
+~ Faktor Lorentz untuk 0,6c dan 0,8c :: 1,25 dan $\frac{5}{3}$
+~ Waktu proper :: selang waktu yang diukur pengamat yang ikut bergerak bersama kejadian
+~ Panjang proper :: panjang yang diukur pengamat yang diam terhadap benda
+* Penjumlahan kecepatan dan energi
++ Dua pesawat yang masing-masing melaju 0,5c berlawanan arah tidak saling melihat 1c, tetapi 0,8c. Massa juga ternyata bentuk energi. Massa 1 gram setara dengan energi yang sangat besar, dan inilah sumber energi matahari dan reaktor nuklir.
+~ Penjumlahan kecepatan relativistik :: $u = \frac{v_1 + v_2}{1 + \frac{v_1 v_2}{c^2}}$
+~ Energi total :: $E = \gamma m c^2$
+~ Energi kinetik relativistik :: $E_k = (\gamma - 1) m c^2$
+* Buktinya ada di sekitar kita
++ Partikel muon dari atmosfer bisa sampai ke tanah karena waktunya melambat. Satelit GPS harus mengoreksi jamnya, kalau tidak posisi di peta akan meleset berkilo-kilometer dalam sehari. Relativitas umum menambahkan bahwa gravitasi juga melambatkan waktu dan membelokkan cahaya.
+~ Relativitas umum :: gravitasi sebagai lengkungan ruang dan waktu oleh massa
+& Pesawat 0,6c, waktu di pesawat 4 tahun. Menurut bumi? :: 5 tahun
+& Tongkat 10 m bergerak 0,8c. Panjangnya menurut pengamat diam? :: 6 m
+& Alat sehari-hari yang memerlukan koreksi relativitas? :: GPS
 - Hukum fisika sama di semua kerangka acuan inersia.
 - Cepat rambat cahaya di ruang hampa sama bagi semua pengamat.
 - Jam yang bergerak cepat terlihat berjalan lebih lambat (dilatasi waktu).
@@ -260,6 +838,35 @@
 > $L = 100 \times 0,8 = 80$ m.
 ! Yang memendek hanya panjang searah gerak. Tinggi dan lebarnya tetap.
 # ch-fisika-12-8
+* Radiasi benda hitam
++ Besi yang dipanaskan mula-mula merah, lalu jingga, lalu putih. Makin panas, puncak pancarannya bergeser ke panjang gelombang yang lebih pendek. Benda hitam adalah model benda yang menyerap semua radiasi yang datang. Dari warnanya, astronom bisa menaksir suhu bintang: bintang biru lebih panas daripada yang merah.
+~ Benda hitam :: benda ideal yang menyerap semua radiasi yang mengenainya, emisivitasnya 1
+~ Pergeseran Wien (arti) :: makin panas benda, makin pendek panjang gelombang puncaknya
+~ Suhu jadi 2 kali :: daya radiasinya jadi 16 kali
+~ Bencana ultraviolet :: teori klasik meramalkan radiasi tak hingga di daerah ultraviolet, tidak cocok dengan percobaan
+* Planck menyelesaikannya
++ Teori klasik gagal di panjang gelombang pendek. Planck menemukan rumus yang cocok dengan menganggap energi hanya bisa berupa kelipatan hf. Awalnya ia sendiri ragu, tetapi ide itu menjadi awal teori kuantum.
+~ Gagasan Planck :: energi getaran hanya boleh kelipatan bulat dari $hf$
+~ Energi foton :: $E = h f = \frac{h c}{\lambda}$
+* Efek fotolistrik
++ Cahaya yang mengenai logam bisa melepas elektron. Anehnya, cahaya merah yang sangat terang tidak melepas apa pun, sedangkan ultraviolet redup bisa. Menurut Einstein, satu foton memberi energi ke satu elektron. Kalau energinya kurang dari fungsi kerja, elektron tidak lepas, seberapa pun terangnya cahaya.
++ Jadi frekuensi menentukan energi elektron, sedangkan intensitas menentukan jumlah elektronnya. Pada grafik energi kinetik terhadap frekuensi, kemiringannya selalu h.
+~ Efek fotolistrik (arti) :: lepasnya elektron dari logam karena disinari cahaya
+~ Fungsi kerja :: energi paling kecil untuk melepas elektron dari logam, $W_0 = h f_0$
+~ Frekuensi ambang :: frekuensi terkecil yang bisa melepas elektron
+~ Pengaruh intensitas :: menambah jumlah elektron, bukan energinya
+~ Pengaruh frekuensi :: menambah energi kinetik elektron
+~ Potensial henti :: $e V_0 = E_{k,maks}$
+* Efek Compton dan sinar-X
++ Saat sinar-X menabrak elektron, sinarnya terhambur dengan panjang gelombang lebih besar karena sebagian energinya diberikan ke elektron. Ini bukti kuat bahwa cahaya bertingkah seperti partikel. Sinar-X sendiri dihasilkan saat elektron cepat menabrak logam.
+~ Efek Compton :: panjang gelombang foton bertambah setelah menabrak elektron
+~ Pergeseran Compton :: $\Delta \lambda = \frac{h}{m_e c}(1 - \cos \theta)$
+* Kegunaan
++ Sel surya dan sensor cahaya memakai pelepasan elektron di bahan. Termometer inframerah menaksir suhu dari radiasi tubuh. Mikroskop elektron memakai sifat gelombang elektron yang jauh lebih pendek daripada cahaya.
+~ Mikroskop elektron :: memakai panjang gelombang elektron yang sangat pendek agar bisa melihat benda sangat kecil
+& Energi foton 5 eV, fungsi kerja 3 eV. Energi kinetik maksimumnya? :: 2 eV
+& Cahaya di bawah frekuensi ambang dibuat lebih terang. Elektron lepas? :: tidak
+& Mana yang lebih panas, bintang biru atau merah? :: biru
 - Efek fotolistrik adalah lepasnya elektron dari logam karena disinari cahaya.
 - Elektron lepas hanya kalau frekuensi cahaya melebihi frekuensi ambang logam.
 - Menambah intensitas menambah jumlah elektron, bukan energi tiap elektron.
@@ -272,6 +879,36 @@
 > $E_k = 2$ eV.
 ! Cahaya yang sangat terang tetap tidak melepaskan elektron kalau frekuensinya di bawah frekuensi ambang.
 # ch-fisika-12-9
+* Isi inti atom
++ Inti atom sangat kecil, tetapi memuat hampir semua massa atom. Isinya proton dan neutron. Pada lambang $^{A}_{Z}X$, Z adalah jumlah proton dan A jumlah proton ditambah neutron. Atom dengan Z sama tetapi neutronnya berbeda disebut isotop, misalnya karbon-12 dan karbon-14.
+~ Nomor atom (Z) :: jumlah proton
+~ Nomor massa (A) :: jumlah proton dan neutron
+~ Isotop, isobar, isoton :: Z sama, A sama, dan jumlah neutron sama
+~ Gaya inti :: gaya sangat kuat berjarak pendek yang mengikat proton dan neutron
+* Energi ikat
++ Kalau inti ditimbang, massanya sedikit lebih kecil daripada jumlah proton dan neutronnya. Selisih ini disebut defek massa dan berubah menjadi energi yang mengikat inti. Makin besar energi ikat per nukleon, makin stabil intinya. Yang paling stabil ada di sekitar besi.
+~ Defek massa :: selisih massa penyusun inti dengan massa intinya
+~ Energi ikat per nukleon :: energi ikat dibagi nomor massa, ukuran kestabilan inti
+* Radioaktivitas
++ Inti yang tidak stabil meluruh dengan memancarkan radiasi. Alfa adalah inti helium, bisa ditahan kertas. Beta adalah elektron cepat, ditahan aluminium tipis. Gamma adalah gelombang elektromagnetik, perlu timbal atau beton tebal. Daya tembusnya berkebalikan dengan daya ionisasinya.
++ Pada peluruhan alfa, A berkurang 4 dan Z berkurang 2. Pada beta minus, A tetap dan Z bertambah 1. Jumlah A dan Z kiri dan kanan harus sama.
+~ Peluruhan alfa :: A berkurang 4, Z berkurang 2
+~ Peluruhan beta minus :: A tetap, Z bertambah 1
+~ Peluruhan gamma :: A dan Z tetap, intinya melepas energi
+~ Urutan daya tembus :: gamma paling besar, lalu beta, lalu alfa
+* Waktu paruh
++ Waktu paruh adalah waktu sampai jumlah inti radioaktif tinggal setengah. Setelah dua kali waktu paruh tersisa seperempat, bukan nol. Karbon-14 punya waktu paruh sekitar 5.730 tahun dan dipakai untuk menaksir umur fosil.
+~ Waktu paruh :: waktu yang dibutuhkan agar setengah inti radioaktif meluruh
+~ Aktivitas :: banyak peluruhan tiap detik, $A = \lambda N$, satuannya becquerel
+~ Tetapan peluruhan :: $\lambda = \frac{0{,}693}{T}$
+* Reaksi inti dan pemanfaatannya
++ Fisi membelah inti berat seperti uranium, dipakai di PLTN. Fusi menggabungkan inti ringan, terjadi di matahari. Di reaktor, batang kendali menyerap neutron supaya reaksinya terkendali. Radioisotop dipakai untuk memeriksa tiroid (iodin-131), terapi kanker (kobalt-60), mencari kebocoran pipa, dan pemuliaan tanaman. Limbahnya berbahaya sehingga harus disimpan dengan aman.
+~ Fisi :: pembelahan inti berat menjadi inti yang lebih ringan
+~ Fusi :: penggabungan inti ringan menjadi inti yang lebih berat, terjadi di matahari
+~ Batang kendali reaktor :: menyerap neutron untuk mengatur laju reaksi
+& Neutron pada $^{23}_{11}Na$? :: 12
+& Zat 80 g, waktu paruh 5 hari. Sisa setelah 15 hari? :: 10 g
+& $^{238}_{92}U$ memancarkan alfa. Hasilnya? :: $^{234}_{90}Th$
 - Inti atom terdiri dari proton dan neutron. Nomor massa adalah jumlah keduanya.
 - Isotop punya jumlah proton sama, tetapi jumlah neutron berbeda.
 - Peluruhan alfa mengurangi nomor massa 4 dan nomor atom 2. Peluruhan beta minus menambah nomor atom 1.
@@ -285,6 +922,38 @@
 > $80 \times \left(\frac{1}{2}\right)^3 = 10$ g.
 ! Setelah dua kali waktu paruh zat tidak habis, tetapi tersisa seperempat.
 # ch-fisika-12-10
+* Analog dan digital
++ Jam jarum bergerak terus menerus, itu analog. Jam angka melompat dari satu angka ke berikutnya, itu digital. Sinyal analog punya nilai yang bersambung, sedangkan sinyal digital hanya punya dua keadaan, 0 dan 1. Digital lebih tahan gangguan, mudah disimpan, dan bisa diolah komputer.
+~ Sinyal analog :: sinyal yang nilainya berubah secara bersambung
+~ Sinyal digital :: sinyal dengan nilai terputus, hanya 0 dan 1
+~ Kelebihan digital :: tahan gangguan, mudah disimpan, disalin, dan diolah
+* Sistem bilangan
++ Komputer memakai biner karena transistor cuma punya dua keadaan: hidup atau mati. Tiap posisi biner bernilai pangkat dua. $1011_2 = 8 + 0 + 2 + 1 = 11$. Untuk mengubah desimal ke biner, bagi dua terus dan baca sisanya dari bawah ke atas. Heksadesimal dipakai untuk menulis biner dengan lebih ringkas.
+~ Bit :: satu angka biner, 0 atau 1
+~ Byte :: 8 bit
+~ Biner ke desimal :: jumlahkan pangkat dua dari posisi yang bernilai 1
+~ Heksadesimal :: sistem bilangan basis 16, memakai 0-9 dan A-F, satu digit sama dengan 4 bit
+* Gerbang logika
++ Gerbang logika adalah rangkaian kecil yang mengambil keputusan dari masukan 0 dan 1. AND seperti dua sakelar seri, dua-duanya harus menyala. OR seperti dua sakelar paralel, cukup salah satu. NOT membalik. Kebalikan dari AND dan OR disebut NAND dan NOR. Semua hasilnya bisa ditulis dalam tabel kebenaran.
+~ Gerbang NOT :: membalik masukan, 0 jadi 1 dan 1 jadi 0
+~ Gerbang NAND :: kebalikan AND, keluaran 0 hanya kalau semua masukan 1
+~ Gerbang NOR :: kebalikan OR, keluaran 1 hanya kalau semua masukan 0
+~ Gerbang XOR :: keluaran 1 kalau kedua masukan berbeda
+~ Tabel kebenaran :: daftar semua kemungkinan masukan beserta keluarannya
+* Dari sensor ke angka
++ Dunia nyata itu analog, jadi alat digital butuh sensor dan pengubah. Sensor mengubah suhu, cahaya, atau tekanan menjadi tegangan. ADC mengubah tegangan jadi angka biner. Mikrokontroler mengolahnya, lalu hasilnya ditampilkan atau dipakai menggerakkan sesuatu. Makin banyak bit ADC, makin halus pembacaannya.
+~ Sensor :: alat yang mengubah besaran fisika menjadi sinyal listrik
+~ ADC :: pengubah sinyal analog menjadi digital
+~ DAC :: pengubah sinyal digital menjadi analog, misalnya untuk pengeras suara
+~ Mikrokontroler :: komputer kecil dalam satu chip untuk mengendalikan alat, misalnya di Arduino
+~ Aktuator :: bagian yang bergerak atau bekerja sesuai perintah, misalnya motor
+* Contoh nyata
++ Termometer digital, timbangan digital, lampu otomatis, dan penyiram tanaman pintar bekerja dengan urutan yang sama: sensor, pengolah, keluaran. Alat ukur digital mudah dibaca, tetapi tetap punya ketidakpastian dan perlu dikalibrasi.
+~ Kalibrasi :: menyesuaikan alat ukur dengan standar yang sudah diketahui benar
+& Ubah $1011_2$ ke desimal. :: 11
+& Ubah 13 ke biner. :: $1101_2$
+& Masukan AND 1 dan 0. Keluarannya? :: 0
+& Berapa banyak nilai pada 8 bit? :: 256
 - Sinyal analog berubah terus-menerus, sinyal digital hanya punya nilai tertentu, biasanya 0 dan 1.
 - Sistem bilangan biner memakai angka 0 dan 1.
 - Gerbang logika dasar: AND, OR, dan NOT. NAND adalah AND yang dibalik.

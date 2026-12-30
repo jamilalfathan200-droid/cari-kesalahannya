@@ -4,7 +4,7 @@ import { DetailLayout } from '@/components/layout/DetailLayout'
 import { Button } from '@/components/ui/button'
 import { EmptyState } from './states'
 
-/** A page that is built but not open to students yet (src/lib/features.ts). */
+/** An AI study page whose parent notice is still to come (src/lib/features.ts). */
 export function NotOpenYet({ title }: { title: string }) {
   return (
     <DetailLayout title={title}>
@@ -17,8 +17,8 @@ export function NotOpenYet({ title }: { title: string }) {
           </Button>
         }
       >
-        Kami masih memastikan aturannya untuk siswa. Rangkuman bab dan latihan
-        tetap bisa dipakai.
+        Fitur ini terbuka setelah orang tuamu mendapat kabar lewat email.
+        Rangkuman bab dan latihan tetap bisa dipakai.
       </EmptyState>
     </DetailLayout>
   )

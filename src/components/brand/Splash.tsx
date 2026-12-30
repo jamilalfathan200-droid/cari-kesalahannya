@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
+import { ABOUT } from '@/lib/about'
 
 const KEY = 'carikes.splash'
-const PLAY_MS = 3000
+const PLAY_MS = 4000
 const LEAVE_MS = 460
 
 /** Only on the two front doors, once per visit, and never for people who asked for less motion. */
@@ -91,10 +92,10 @@ export function Splash() {
         Cari Kesalahannya
       </p>
       <p
-        className="splash-letter text-ink-foreground/80 mt-5 max-w-72 text-balance"
+        className="splash-letter text-ink-foreground/80 mt-5 max-w-80 text-balance"
         style={at(1700)}
       >
-        Latihan menemukan dan memperbaiki langkah yang salah, untuk SMP dan SMA.
+        {ABOUT}
       </p>
     </div>
   )

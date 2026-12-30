@@ -4,10 +4,12 @@ Pegangan untuk pemilik saat aplikasi sudah dipakai siswa. Kalau ragu, kirim scre
 
 ## Kalau siswa bilang ada yang error
 
-1. **Fitur foto atau AI:** buka https://supabase.com/dashboard/project/_/functions → pilih fungsinya → **Logs**. Membaca foto = `read-photo`, memeriksa jawaban = `check-work`, petunjuk = `next-hint`, bimbingan = `guide-step`, batu loncatan = `stepping-stones`, email orang tua = `notify-parent`.
+1. **Fitur foto atau AI:** buka https://supabase.com/dashboard/project/_/functions → pilih fungsinya → **Logs**. Membaca foto = `read-photo`, memeriksa jawaban = `check-work`, petunjuk = `next-hint`, bimbingan = `guide-step`, batu loncatan = `stepping-stones`, rangkum materi = `read-page`, soal dari materi = `make-quiz`, tanya tutor = `ask-tutor`, email kabar ke orang tua = `announce-study-ai`, email orang tua = `notify-parent`.
 2. **Aplikasi tidak bisa dibuka:** buka https://vercel.com/alfadev/cari-kesalahannya/deployments. Baris paling atas harus **Ready**. Kalau **Error**, tekan titik tiga **⋯** pada baris **Ready** terakhir → **Instant Rollback**.
 3. **Tidak bisa masuk:** buka https://supabase.com/dashboard/project/_/logs/auth-logs.
 4. **Semua halaman gagal memuat data:** buka https://supabase.com/dashboard/project/_. Proyek gratis bisa berstatus **Paused** kalau lama tidak dipakai. Tekan **Restore project** atau **Resume project**.
+
+**Rangkum materi dan Tanya tutor** terbuka per siswa setelah orang tuanya diberi tahu. Kalau ada siswa lama yang belum bisa memakainya: **Profil** → **Halaman admin** → **Kabar ortu** → **Kirim email dan buka fiturnya**.
 
 Laporan siswa lewat tombol **Laporkan** ada di app: **Profil** → **Halaman admin** → **Laporan**.
 

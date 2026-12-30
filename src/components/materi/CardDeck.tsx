@@ -1,6 +1,5 @@
-import { ArrowCounterClockwiseIcon, CardsIcon } from '@phosphor-icons/react'
+import { ArrowCounterClockwiseIcon } from '@phosphor-icons/react'
 import { useRef, useState } from 'react'
-import { EmptyState } from '@/components/patterns/states'
 import { MathText } from '@/components/player/MathText'
 import { Button } from '@/components/ui/button'
 import { Progress } from '@/components/ui/progress'
@@ -11,14 +10,6 @@ export function CardDeck({ cards }: { cards: Card[] }) {
   const [queue, setQueue] = useState(cards)
   const [open, setOpen] = useState(false)
   const top = useRef<HTMLHeadingElement>(null)
-
-  if (cards.length === 0) {
-    return (
-      <EmptyState title="Belum ada kartu di bab ini" icon={CardsIcon}>
-        Isi bab ini lebih cocok dilatih lewat soal.
-      </EmptyState>
-    )
-  }
 
   const known = cards.length - queue.length
   function next(knows: boolean) {
@@ -48,20 +39,18 @@ export function CardDeck({ cards }: { cards: Card[] }) {
       {card ? (
         <>
           <div className="mt-4 flex min-h-64 flex-col justify-center gap-4 rounded-[20px] border p-5 text-center break-words">
+            {card.ask && (
+              <p className="text-muted-foreground -mb-2 text-sm">{card.ask}</p>
+            )}
             <p className="text-xl leading-relaxed font-semibold">
               <MathText text={card.front} />
             </p>
             <div role="status">
               {open && (
                 <div className="border-t pt-4">
-                  <p className="text-primary text-xl leading-relaxed font-semibold">
+                  <p className="text-primary text-lg leading-relaxed font-semibold">
                     <MathText text={card.back} />
                   </p>
-                  {card.note && (
-                    <p className="text-muted-foreground mt-2">
-                      <MathText text={card.note} />
-                    </p>
-                  )}
                 </div>
               )}
             </div>

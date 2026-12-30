@@ -1,12 +1,12 @@
 import { leaks } from './guide.ts'
-import { askTutorReply, type ReadPageReply } from './prompts.ts'
+import { askTutorReply, type MakeQuizReply } from './prompts.ts'
 
 // Checks for "Rangkum halaman buku" (T-66) and "Tanya tutor" (T-67).
 
 const same = (s: string) => s.toLowerCase().replace(/[\s.]+/g, '')
 
 /** Quiz questions whose options are all different; the rest is dropped. */
-export const usableQuiz = (quiz: ReadPageReply['quiz']) =>
+export const usableQuiz = (quiz: MakeQuizReply['quiz']) =>
   quiz.filter((q) => {
     const options = [q.correct, ...q.wrong].map(same)
     return new Set(options).size === options.length

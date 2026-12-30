@@ -27,9 +27,11 @@ Deno.serve(
         token: profile.parent_token,
       }),
     )
+    const now = new Date().toISOString()
     const { error } = await db
       .from('profiles')
-      .update({ parent_notified_at: new Date().toISOString() })
+      // This email also names the study tools, so it opens them (T-68).
+      .update({ parent_notified_at: now, study_ai_notice_at: now })
       .eq('id', id)
     if (error) throw error
     return { ok: true }

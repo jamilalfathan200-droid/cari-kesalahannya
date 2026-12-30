@@ -1,4 +1,33 @@
 # ch-matematika-10-1
+* Mengingat lagi sifat pangkat
++ Pangkat atau eksponen adalah perkalian berulang. Semua sifatnya hanya berlaku kalau bilangan pokoknya sama: dikali berarti pangkatnya dijumlah, dibagi berarti dikurangi, dan dipangkatkan lagi berarti dikalikan.
++ Pangkat nol hasilnya 1, pangkat negatif artinya kebalikan, dan pangkat pecahan artinya akar. Jadi $8^{\frac{2}{3}}$ dibaca "akar pangkat tiga dari 8, lalu dikuadratkan", hasilnya $2^2 = 4$.
+~ Perkalian pangkat :: $a^m \times a^n = a^{m+n}$
+~ Pembagian pangkat :: $a^m : a^n = a^{m-n}$
+~ Pangkat dipangkatkan :: $(a^m)^n = a^{mn}$
+~ Pangkat negatif :: $a^{-n} = \frac{1}{a^n}$
+~ Pangkat pecahan :: $a^{\frac{m}{n}} = \sqrt[n]{a^m}$
+* Bentuk akar
++ Sederhanakan akar dengan mengeluarkan faktor kuadratnya: $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$. Penyebut yang berisi akar sebaiknya dirasionalkan. Kalau penyebutnya $a + \sqrt{b}$, kalikan atas dan bawah dengan sekawannya, yaitu $a - \sqrt{b}$, supaya akarnya hilang.
+~ Bentuk sekawan :: pasangan dengan tanda tengah dibalik. Sekawan $3 + \sqrt{2}$ adalah $3 - \sqrt{2}$
+* Apa itu logaritma
++ Logaritma menjawab pertanyaan "pangkat berapa?". $\log_2 8 = 3$ karena 2 harus dipangkatkan 3 supaya jadi 8. Jadi logaritma adalah kebalikan pangkat, seperti pembagian adalah kebalikan perkalian.
++ Kalau basisnya tidak ditulis, artinya basis 10. Jadi $\log 100 = 2$. Yang dilogaritmakan harus positif, dan basisnya harus positif serta bukan 1.
+~ Logaritma :: pangkat yang dibutuhkan basis untuk menghasilkan suatu bilangan. $\log_a b = c$ berarti $a^c = b$
+~ Numerus :: bilangan yang dicari logaritmanya, harus lebih dari 0
+~ Syarat basis logaritma :: lebih dari 0 dan bukan 1
+* Sifat logaritma
++ Karena logaritma itu pangkat, sifatnya mirip sifat pangkat. Perkalian di dalam log berubah jadi penjumlahan, pembagian jadi pengurangan, dan pangkat bisa turun ke depan. Yang sering salah: $\log(x + y)$ tidak bisa dipecah.
++ Kalau basisnya tidak enak dihitung, ganti basisnya. $\log_8 4 = \frac{\log_2 4}{\log_2 8} = \frac{2}{3}$.
+~ Nilai $\log_a a$ dan $\log_a 1$ :: 1 dan 0
+* Pemakaian sehari-hari
++ Logaritma dipakai saat angkanya merentang dari sangat kecil sampai sangat besar. Contohnya skala gempa, tingkat bunyi dalam desibel, dan pH larutan. Naik satu angka di skala gempa berarti getarannya sekitar 10 kali lebih besar. Logaritma juga dipakai menghitung berapa lama tabungan atau bakteri mencapai jumlah tertentu.
+& Berapa $\log_2 32$? :: 5
+& Berapa $\log 1000$? :: 3
+& Berapa $8^{\frac{2}{3}}$? :: 4
+& Ubah $3^4 = 81$ ke bentuk logaritma. :: $\log_3 81 = 4$
+& Berapa $\log_6 4 + \log_6 9$? :: 2, karena $\log_6 36 = 2$
+& Bolehkah $\log(x + y)$ dipecah jadi $\log x + \log y$? :: tidak, yang boleh hanya perkalian
 - Sifat pangkat berlaku kalau bilangan pokoknya sama: dikali berarti pangkat dijumlah, dibagi berarti pangkat dikurangi.
 - Pangkat pecahan adalah bentuk akar: $a^{\frac{m}{n}} = \sqrt[n]{a^m}$.
 - Logaritma adalah kebalikan pangkat. $\log_a b = c$ berarti $a^c = b$, dengan a > 0, a ≠ 1, dan b > 0.
@@ -13,6 +42,32 @@
 > Jumlahnya $5$.
 ! $\log(x + y)$ tidak sama dengan $\log x + \log y$. Yang boleh dipecah hanya perkalian.
 # ch-matematika-10-2
+* Barisan dan deret itu beda
++ Barisan adalah daftar angka yang berurutan, misalnya 3, 5, 7, 9. Deret adalah penjumlahannya: 3 + 5 + 7 + 9. Kalau ditanya "suku ke-10", jawabannya satu bilangan di barisan. Kalau ditanya "jumlah 10 suku pertama", kamu menjumlahkan semuanya.
+~ Barisan :: daftar bilangan dengan aturan tertentu
+~ Deret :: penjumlahan suku-suku barisan
+~ $U_n$ dan $S_n$ :: suku ke-n dan jumlah n suku pertama
+* Barisan aritmetika
++ Cirinya selisih yang tetap, disebut beda. Kursi bioskop yang tiap barisnya bertambah 2 termasuk contoh ini. Untuk mencari beda dari dua suku yang tidak berurutan, bagi selisih nilainya dengan selisih urutannya. Kalau $U_3 = 10$ dan $U_8 = 30$, bedanya $\frac{30 - 10}{8 - 3} = 4$.
+~ Beda (b) :: $U_n - U_{n-1}$
+~ Suku tengah barisan aritmetika :: $\frac{a + U_n}{2}$, kalau banyak sukunya ganjil
+* Deret aritmetika
++ Ada cerita terkenal tentang Gauss kecil yang menjumlahkan 1 sampai 100 dengan cepat. Triknya memasangkan depan dan belakang: 1 + 100, 2 + 99, dan seterusnya, semuanya 101. Ada 50 pasang, jadi 5.050. Dari ide inilah rumus jumlah aritmetika muncul: rata-rata suku pertama dan terakhir dikali banyak sukunya.
+~ Jumlah aritmetika kalau suku terakhir diketahui :: $S_n = \frac{n}{2}(a + U_n)$
+* Barisan dan deret geometri
++ Cirinya rasio yang tetap: tiap suku didapat dengan mengalikan angka yang sama. Kertas yang dilipat dua terus menerus menghasilkan 2, 4, 8, 16 lapis. Pertumbuhannya cepat. Kalau rasionya antara -1 dan 1, suku-sukunya makin kecil mendekati nol.
+~ Rasio (r) :: $\frac{U_n}{U_{n-1}}$
+* Deret geometri tak hingga
++ Mungkin aneh, menjumlahkan tanpa henti tetapi hasilnya ada. Coba $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + ...$, hasilnya makin mendekati 1 dan tidak pernah lewat. Syaratnya rasio di antara -1 dan 1. Deret seperti ini disebut konvergen. Kalau rasionya di luar itu, jumlahnya terus membesar dan disebut divergen.
++ Contoh klasiknya bola yang memantul. Lintasannya terdiri dari deret turun dan deret naik, jadi hitung keduanya.
+~ Deret konvergen :: deret tak hingga yang jumlahnya menuju satu nilai, terjadi kalau $-1 < r < 1$
+~ Deret divergen :: deret tak hingga yang jumlahnya tidak menuju satu nilai
+~ Mencari suku dari jumlah :: $U_n = S_n - S_{n-1}$
+& Berapa jumlah 1 sampai 100? :: 5.050
+& $U_3 = 10$ dan $U_8 = 30$. Berapa bedanya? :: 4
+& Rasio dari 2, 6, 18? :: 3
+& Berapa jumlah tak hingga $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + ...$? :: 1
+& $S_n = n^2 + 2n$. Berapa $U_1$? :: 3
 - Barisan aritmetika punya beda (b) yang tetap. Barisan geometri punya rasio (r) yang tetap.
 - Deret adalah jumlah suku-suku barisan.
 - Deret geometri tak hingga punya jumlah hanya kalau $-1 < r < 1$.
@@ -28,6 +83,35 @@
 > $S_{10} = 5 \times 24 = 120$.
 ! Bedakan suku ke-10 (satu bilangan) dan jumlah 10 suku pertama.
 # ch-matematika-10-3
+* Vektor dan skalar
++ Kalau temanmu bilang "jalan 5 meter", kamu masih bingung ke mana. Kalau dia bilang "jalan 5 meter ke utara", baru jelas. Besaran yang punya besar dan arah disebut vektor, contohnya perpindahan, kecepatan, dan gaya. Yang cuma punya besar, seperti massa, suhu, dan waktu, disebut skalar.
+~ Vektor :: besaran yang punya besar dan arah
+~ Skalar :: besaran yang hanya punya besar
+~ Panjang (besar) vektor :: ukuran panah vektornya, dihitung dengan Pythagoras
+* Cara menulis vektor
++ Vektor digambar sebagai anak panah. Panjang panahnya menunjukkan besar, ujungnya menunjukkan arah. Di bidang koordinat, vektor ditulis dengan komponen (x, y): x untuk gerak mendatar, y untuk gerak tegak. Vektor (3, -2) berarti 3 ke kanan dan 2 ke bawah.
+~ Komponen vektor :: bagian mendatar (x) dan tegak (y) dari vektor
+~ Vektor posisi :: vektor dari titik asal O ke suatu titik
+~ Vektor nol :: vektor yang panjangnya 0 dan arahnya tidak tentu
+~ Dua vektor sama :: panjang dan arahnya sama, walaupun letaknya beda
+~ Vektor lawan :: vektor yang panjangnya sama tetapi arahnya berlawanan, ditulis $-\vec{a}$
+* Menjumlah dan mengurangi
++ Secara gambar ada dua cara. Cara segitiga: sambungkan pangkal vektor kedua ke ujung vektor pertama, lalu tarik garis dari awal ke akhir. Cara jajar genjang: pangkal keduanya disatukan, hasilnya diagonalnya. Secara hitungan, jumlahkan saja x dengan x dan y dengan y. Mengurangi vektor sama dengan menambah lawannya.
+~ Cara segitiga :: pangkal vektor kedua ditempel ke ujung vektor pertama
+~ Cara jajar genjang :: kedua pangkal disatukan, hasilnya diagonal jajar genjang
+~ Resultan :: vektor hasil penjumlahan
+* Mengali dengan skalar
++ $2\vec{a}$ berarti panah yang dua kali lebih panjang dengan arah sama. $-\vec{a}$ berarti panjangnya tetap tetapi berbalik arah. Kalau dua vektor bisa ditulis sebagai kelipatan satu sama lain, keduanya sejajar, misalnya (2, 3) dan (4, 6).
+~ Perkalian skalar dengan vektor :: $k(x, y) = (kx, ky)$
+~ Syarat dua vektor sejajar :: yang satu kelipatan dari yang lain
+* Vektor satuan dan pemakaiannya
++ Vektor satuan adalah vektor yang panjangnya tepat 1. Gunanya menunjukkan arah saja. Untuk membuatnya, bagi vektor dengan panjangnya sendiri. Perahu yang menyeberang sungai berarus, pesawat yang kena angin samping, dan dua orang yang menarik benda dengan arah berbeda semuanya dihitung dengan menjumlahkan vektor.
+~ Vektor satuan $\vec{i}$ dan $\vec{j}$ :: (1, 0) dan (0, 1)
+& Kecepatan termasuk vektor atau skalar? :: vektor
+& Berapa panjang vektor (6, 8)? :: 10
+& Hitung (2, 3) + (4, -1). :: (6, 2)
+& Vektor dari A(1, 2) ke B(4, 6)? :: (3, 4)
+& Apakah (2, 3) dan (4, 6) sejajar? :: ya, (4, 6) adalah dua kali (2, 3)
 - Vektor punya besar dan arah, sedangkan skalar hanya punya besar.
 - Vektor dijumlahkan per komponen.
 - Dikali skalar negatif membuat arah vektor berbalik.
@@ -41,6 +125,32 @@
 > Panjangnya $\sqrt{3^2 + 4^2} = \sqrt{25} = 5$.
 ! Vektor AB adalah B dikurangi A, bukan sebaliknya.
 # ch-matematika-10-4
+* Kenapa ada trigonometri
++ Trigonometri membantu menghitung panjang yang susah diukur langsung, misalnya tinggi menara, dengan modal sudut dan satu sisi. Idenya dari kesebangunan: semua segitiga siku-siku yang sudut lancipnya sama punya perbandingan sisi yang sama, besar atau kecil.
+* Nama sisi dan tiga perbandingan
++ Pilih dulu satu sudut lancip, lalu beri nama sisinya. Sisi depan ada di seberang sudut itu. Sisi samping menempel pada sudut. Sisi miring selalu di depan sudut 90°. Kalau sudutnya diganti, sisi depan dan samping bertukar. Banyak orang menghafalnya dengan "sin demi, cos sami, tan desa".
+~ Sisi depan :: sisi di seberang sudut yang dibahas
+~ Sisi samping :: sisi yang menempel pada sudut yang dibahas, selain sisi miring
+~ Sisi miring :: sisi terpanjang, di depan sudut 90°
+~ Demi, sami, desa :: sin = depan/miring, cos = samping/miring, tan = depan/samping
+* Sudut istimewa
++ Ada tiga sudut yang nilainya sebaiknya dihafal: 30°, 45°, dan 60°. Kalau lupa, gambar saja segitiganya. Sudut 45° berasal dari segitiga dengan sisi 1, 1, $\sqrt{2}$. Sudut 30° dan 60° berasal dari segitiga dengan sisi 1, $\sqrt{3}$, 2.
+~ $\sin 30°$, $\sin 45°$, $\sin 60°$ :: $\frac{1}{2}$, $\frac{\sqrt{2}}{2}$, $\frac{\sqrt{3}}{2}$
+~ $\cos 30°$, $\cos 45°$, $\cos 60°$ :: $\frac{\sqrt{3}}{2}$, $\frac{\sqrt{2}}{2}$, $\frac{1}{2}$
+~ $\tan 30°$, $\tan 45°$, $\tan 60°$ :: $\frac{\sqrt{3}}{3}$, $1$, $\sqrt{3}$
+* Hubungan antarperbandingan
++ Sin, cos, dan tan saling terkait. Tan adalah sin dibagi cos. Kalau satu nilai diketahui, dua lainnya bisa dicari lewat Pythagoras. Misalnya $\sin \alpha = \frac{3}{5}$: sisi depan 3, miring 5, jadi samping 4. Maka $\cos \alpha = \frac{4}{5}$ dan $\tan \alpha = \frac{3}{4}$.
+~ Tangen dari sin dan cos :: $\tan \alpha = \frac{\sin \alpha}{\cos \alpha}$
+~ Sudut berpenyiku :: $\sin \alpha = \cos(90° - \alpha)$
+* Sudut elevasi dan depresi
++ Kalau kamu mendongak melihat puncak gedung, sudut antara garis mendatar dan arah pandangmu disebut sudut elevasi. Kalau kamu melihat ke bawah dari atas tebing, namanya sudut depresi. Saat menghitung tinggi, jangan lupa menambahkan tinggi mata pengamat ke tanah.
++ Langkah soal cerita: gambar segitiganya, tandai yang diketahui, tentukan yang ditanya termasuk sisi apa, lalu pilih sin, cos, atau tan.
+~ Sudut elevasi :: sudut dari garis mendatar ke atas
+~ Sudut depresi :: sudut dari garis mendatar ke bawah
+& $\sin \alpha = \frac{3}{5}$. Berapa $\cos \alpha$? :: $\frac{4}{5}$
+& Diketahui jarak ke gedung dan sudut elevasi. Pakai apa untuk mencari tinggi? :: tan
+& Jarak 10 m, sudut elevasi 45°. Tingginya? :: 10 m
+& Berapa $\sin^2 30° + \cos^2 30°$? :: 1
 - Perbandingan trigonometri berlaku pada segitiga siku-siku dan bergantung pada sudut yang dipilih.
 - Sisi depan ada di seberang sudut, sisi samping menempel pada sudut, dan sisi miring ada di depan sudut siku-siku.
 - Nilai yang perlu dihafal: $\sin 30° = \frac{1}{2}$, $\sin 45° = \frac{\sqrt{2}}{2}$, $\sin 60° = \frac{\sqrt{3}}{2}$.
@@ -54,6 +164,34 @@
 > $\sin 30° = \frac{t}{10}$, jadi $t = 10 \times \frac{1}{2} = 5$ m.
 ! Tentukan sisi depan dan samping dari sudut yang ditanya. Kalau sudutnya diganti, keduanya bertukar.
 # ch-matematika-10-5
+* Dari dua ke tiga variabel
++ Kalau di SMP kamu menyelesaikan dua persamaan dengan x dan y, sekarang ada tiga hal yang belum diketahui, jadi butuh tiga persamaan. Contohnya harga pensil, buku, dan penghapus dari tiga struk belanja yang berbeda.
+~ SPLTV :: sistem tiga persamaan linear dengan tiga variabel
+~ Penyelesaian SPLTV :: tiga nilai (x, y, z) yang memenuhi ketiga persamaan
+* Cara menyelesaikan SPLTV
++ Strateginya mengecilkan masalah. Pilih satu variabel untuk dihilangkan, lalu lakukan eliminasi dua kali dengan pasangan persamaan yang berbeda. Hasilnya dua persamaan dengan dua variabel, yang sudah kamu kuasai. Setelah dua nilai ketemu, masukkan ke salah satu persamaan awal untuk nilai ketiga.
++ Pastikan variabel yang dihilangkan sama pada kedua eliminasi. Kalau yang pertama menghilangkan z dan yang kedua menghilangkan x, kamu malah berputar-putar. Terakhir, cek jawabannya di ketiga persamaan.
+~ Eliminasi :: menghilangkan satu variabel dengan menjumlah atau mengurangkan persamaan
+~ Substitusi :: mengganti variabel dengan nilai atau bentuk lain
+~ Langkah pertama SPLTV :: hilangkan variabel yang sama dari dua pasang persamaan
+* Banyaknya penyelesaian
++ Biasanya jawabannya satu. Tetapi kalau saat eliminasi muncul sesuatu yang mustahil seperti 0 = 5, berarti tidak ada penyelesaian. Kalau muncul 0 = 0, penyelesaiannya tak terhingga, karena salah satu persamaan sebenarnya tidak memberi informasi baru.
+~ Muncul 0 = 5 saat eliminasi :: tidak ada penyelesaian
+~ Muncul 0 = 0 saat eliminasi :: penyelesaiannya tak terhingga banyak
+* Pertidaksamaan linear dua variabel
++ Bentuk seperti $x + y \leq 10$ jawabannya bukan satu titik, tetapi satu daerah. Gambar dulu garis $x + y = 10$. Garis itu membagi bidang jadi dua, dan kita tinggal memilih sisi yang benar dengan menguji satu titik. Titik (0, 0) paling gampang: $0 + 0 \leq 10$ benar, jadi daerah yang memuat (0, 0) adalah jawabannya.
+~ Garis penuh :: dipakai untuk $\leq$ dan $\geq$, garisnya ikut termasuk
+~ Garis putus-putus :: dipakai untuk $<$ dan $>$, garisnya tidak termasuk
+~ Titik uji :: titik di luar garis untuk menentukan sisi mana yang benar, biasanya (0, 0)
+* Sistem pertidaksamaan
++ Kalau syaratnya lebih dari satu, gambar semuanya dalam satu bidang. Jawabannya adalah daerah yang memenuhi semua syarat sekaligus. Ini dipakai dalam masalah nyata, misalnya menentukan berapa kue A dan B yang bisa dibuat dengan tepung dan gula terbatas. Jangan lupa syarat $x \geq 0$ dan $y \geq 0$, karena banyak kue tidak mungkin negatif.
+~ Daerah penyelesaian :: daerah yang memenuhi semua pertidaksamaan sekaligus
+~ Kendala :: syarat atau batasan yang ditulis sebagai pertidaksamaan
+& Berapa persamaan yang dibutuhkan untuk tiga variabel? :: tiga
+& Kapan (0, 0) tidak bisa jadi titik uji? :: kalau garisnya melalui (0, 0)
+& Apakah (2, 3) memenuhi $x + y < 5$? :: tidak, karena jumlahnya tepat 5
+& Kenapa soal barang selalu punya syarat $x \geq 0$? :: karena jumlah barang tidak bisa negatif
+& $x + y + z = 6$, $x = 1$, $y = 2$. Berapa z? :: 3
 - Sistem persamaan linear tiga variabel (SPLTV) diselesaikan dengan menghilangkan satu variabel dulu sampai menjadi dua variabel.
 - Daerah penyelesaian pertidaksamaan linear dicari dengan menggambar garis, lalu menguji satu titik, misalnya (0, 0).
 - Garis penuh dipakai untuk ≤ dan ≥, garis putus-putus untuk < dan >.
@@ -66,6 +204,34 @@
 > Penyelesaiannya (1, 2, 3).
 ! Titik (0, 0) tidak bisa dipakai menguji kalau garisnya melalui (0, 0).
 # ch-matematika-10-6
+* Bentuk parabola
++ Lemparan bola basket dan air mancur membentuk lengkungan yang sama, namanya parabola. Lengkungan ini adalah grafik fungsi kuadrat, yaitu fungsi yang pangkat tertingginya 2. Angka di depan $x^2$, yaitu a, menentukan bentuknya: positif terbuka ke atas seperti senyum, negatif terbuka ke bawah. Makin besar angkanya, makin ramping.
+~ Fungsi kuadrat :: fungsi dengan pangkat tertinggi 2 dan $a \neq 0$
+~ Parabola :: nama grafik fungsi kuadrat
+~ Kalau a > 0 :: parabola terbuka ke atas dan punya nilai minimum
+~ Kalau a < 0 :: parabola terbuka ke bawah dan punya nilai maksimum
+~ Peran c :: grafik memotong sumbu Y di (0, c)
+* Titik puncak dan sumbu simetri
++ Parabola itu simetris. Garis tegak yang membelahnya disebut sumbu simetri, dan titik puncaknya ada di garis itu. Cari x puncak dulu, lalu masukkan ke fungsi untuk mendapat y-nya. Cara ini lebih aman daripada menghafal rumus $-\frac{D}{4a}$.
+~ Titik puncak :: titik terendah atau tertinggi parabola
+* Titik potong dan diskriminan
++ Parabola memotong sumbu X saat $f(x) = 0$. Banyaknya titik potong bisa ditebak dari diskriminan tanpa menghitung akarnya. Kalau D negatif dan a positif, seluruh grafik melayang di atas sumbu X, disebut definit positif.
+~ D > 0 :: memotong sumbu X di dua titik
+~ D = 0 :: menyinggung sumbu X di satu titik
+~ D < 0 :: tidak memotong sumbu X
+~ Definit positif :: selalu bernilai positif, syaratnya $a > 0$ dan $D < 0$
+~ Definit negatif :: selalu bernilai negatif, syaratnya $a < 0$ dan $D < 0$
+* Menyusun rumus fungsi
++ Pilih bentuk yang cocok dengan yang diketahui. Kalau diketahui titik puncak (p, q), pakai $f(x) = a(x - p)^2 + q$. Kalau diketahui dua titik potong sumbu X, pakai $f(x) = a(x - x_1)(x - x_2)$. Kalau diketahui tiga titik biasa, masukkan ke bentuk umum dan selesaikan sistem persamaannya. Nilai a dicari dengan memasukkan satu titik lain.
+~ Bentuk puncak :: $f(x) = a(x - p)^2 + q$
+~ Bentuk faktor :: $f(x) = a(x - x_1)(x - x_2)$
+* Mencari nilai terbesar atau terkecil
++ Soal "luas maksimum" atau "keuntungan terbesar" sering berupa fungsi kuadrat. Misalnya pagar 40 m untuk kebun persegi panjang. Kalau panjangnya x, lebarnya $20 - x$, jadi luasnya $20x - x^2$. Puncaknya di $x = 10$, dan luas terbesarnya 100 m².
+& Ke mana arah buka $y = -2x^2 + 3$? :: ke bawah
+& Sumbu simetri $y = x^2 - 6x + 5$? :: $x = 3$
+& Titik potong sumbu Y dari $y = x^2 - 6x + 5$? :: (0, 5)
+& Titik puncak $y = (x - 2)^2 + 7$? :: (2, 7)
+& Pagar 40 m, kebun persegi panjang. Luas terbesarnya? :: 100 m²
 - Grafik fungsi kuadrat berbentuk parabola. Kalau a > 0 terbuka ke atas, kalau a < 0 terbuka ke bawah.
 - Titik potong sumbu Y adalah (0, c). Titik potong sumbu X dicari dari $f(x) = 0$.
 - Diskriminan menentukan banyak titik potong sumbu X: D > 0 dua, D = 0 satu, D < 0 tidak ada.
@@ -80,6 +246,33 @@
 > Titik puncaknya (2, -1).
 ! Pada rumus sumbu simetri ada tanda minus di depan b. Kalau b negatif, hasilnya positif.
 # ch-matematika-10-7
+* Menyajikan data
++ Data yang banyak biasanya dikelompokkan ke dalam kelas, misalnya nilai 60 sampai 69, 70 sampai 79, dan seterusnya. Tabel seperti ini disebut distribusi frekuensi. Kelebihannya ringkas, kekurangannya nilai aslinya tidak kelihatan lagi. Untuk menggambarnya dipakai histogram.
+~ Histogram :: diagram batang untuk data berkelompok, batangnya saling menempel
+~ Poligon frekuensi :: garis yang menghubungkan titik tengah atas batang histogram
+~ Titik tengah kelas :: rata-rata batas bawah dan batas atas kelas
+~ Panjang kelas :: selisih tepi atas dan tepi bawah kelas
+~ Frekuensi kumulatif :: jumlah frekuensi sampai kelas tersebut
+* Ukuran pemusatan
++ Mean, median, dan modus menunjukkan di mana data berkumpul. Untuk data berkelompok, mean dihitung dengan titik tengah tiap kelas karena nilai aslinya tidak diketahui. Median dan modusnya diperkirakan di dalam kelas yang memuatnya.
++ Kalau ada pencilan, mean ikut tertarik, sedangkan median tetap tenang. Gaji 5 orang: 3, 3, 4, 4, dan 50 juta. Mean-nya 12,8 juta padahal hampir semua orang bergaji 3 sampai 4 juta. Median 4 juta lebih menggambarkan keadaan.
+~ Median :: nilai tengah data yang sudah diurutkan
+~ Modus :: nilai atau kelas dengan frekuensi terbesar
+~ Pencilan :: data yang jauh sekali dari yang lain
+* Ukuran letak
++ Kuartil membagi data terurut jadi empat bagian sama banyak. Persentil membaginya jadi seratus. Kalau nilaimu di persentil ke-90, artinya nilaimu lebih tinggi dari sekitar 90% peserta. Kuartil bisa digambar dengan diagram kotak garis (box plot).
+~ Kuartil :: tiga nilai yang membagi data terurut jadi empat bagian sama banyak
+~ Persentil :: nilai yang membagi data terurut jadi seratus bagian
+~ Diagram kotak garis :: gambar yang memuat nilai terkecil, $Q_1$, median, $Q_3$, dan nilai terbesar
+* Ukuran penyebaran
++ Dua kelas bisa punya rata-rata sama tetapi sebarannya beda. Jangkauan gampang dihitung tetapi cuma melihat dua ujung. Varians dan simpangan baku memakai semua data: hitung selisih tiap data dari mean, kuadratkan, rata-ratakan, lalu akarkan. Simpangan baku kecil berarti datanya mirip-mirip.
+~ Varians (arti) :: rata-rata kuadrat selisih data terhadap mean
+~ Simpangan baku (arti) :: akar dari varians, satuannya sama dengan data
+~ Batas pencilan :: di bawah $Q_1 - 1{,}5 \times H$ atau di atas $Q_3 + 1{,}5 \times H$ dengan $H = Q_3 - Q_1$
+& Varians 9. Berapa simpangan bakunya? :: 3
+& Simpangan baku kelas A 2 dan kelas B 10. Mana yang nilainya lebih merata? :: kelas A
+& Titik tengah kelas 60 sampai 69? :: 64,5
+& Kalau ada pencilan, lebih baik pakai mean atau median? :: median
 - Ukuran pemusatan: mean, median, dan modus. Ukuran penyebaran: jangkauan, simpangan baku, dan varians.
 - Pencilan (nilai yang sangat jauh) sangat memengaruhi mean, tetapi hampir tidak memengaruhi median.
 - Simpangan baku kecil berarti data berkumpul di dekat rata-rata.
@@ -94,6 +287,34 @@
 > Varians $\frac{8}{3}$, sekitar 2,67.
 ! Simpangan baku adalah akar dari varians. Jangan berhenti di varians kalau yang ditanya simpangan baku.
 # ch-matematika-10-8
+* Mengingat dasar peluang
++ Peluang mengukur seberapa mungkin sesuatu terjadi, dari 0 (mustahil) sampai 1 (pasti). Cara menghitungnya: banyak hasil yang diinginkan dibagi banyak semua hasil. Kuncinya ada di mendaftar ruang sampel dengan teliti, bisa memakai tabel atau diagram pohon.
+~ Peluang :: banyak hasil yang diinginkan dibagi banyak semua hasil yang mungkin
+~ Ruang sampel :: kumpulan semua hasil yang mungkin
+~ Kejadian majemuk :: gabungan dua kejadian atau lebih, dengan kata "atau" atau "dan"
+~ Distribusi peluang :: daftar peluang dari setiap hasil, jumlah semuanya 1
+* Kejadian saling lepas
++ Dua kejadian saling lepas kalau tidak bisa terjadi bersamaan. Satu dadu tidak mungkin menunjukkan angka 2 dan 5 sekaligus. Untuk kata "atau", peluangnya tinggal dijumlahkan: $\frac{1}{6} + \frac{1}{6} = \frac{1}{3}$.
+~ Saling lepas :: dua kejadian yang tidak bisa terjadi bersamaan
+~ Tidak saling lepas :: dua kejadian yang bisa terjadi bersamaan, jadi irisannya harus dikurangkan
+* Kalau ada yang tumpang tindih
++ Ambil satu kartu dari 52 kartu. Peluang mendapat kartu hati atau kartu king? Ada 13 hati dan 4 king, tetapi king hati dihitung dua kali. Jadi $\frac{13}{52} + \frac{4}{52} - \frac{1}{52} = \frac{16}{52}$. Aturan umum ini berlaku untuk semua soal "atau". Pada kejadian saling lepas, irisannya nol.
+~ Irisan $A \cap B$ :: kejadian A dan B terjadi bersamaan
+~ Gabungan $A \cup B$ :: A terjadi, atau B terjadi, atau keduanya
+* Kejadian saling bebas
++ Dua kejadian saling bebas kalau hasil yang satu tidak memengaruhi yang lain, misalnya melempar koin lalu melempar dadu. Untuk kata "dan", kalikan peluangnya. Peluang muncul angka pada koin dan 6 pada dadu: $\frac{1}{2} \times \frac{1}{6} = \frac{1}{12}$.
++ Jangan samakan saling lepas dengan saling bebas. Saling lepas artinya tidak bisa bersamaan. Saling bebas artinya tidak saling memengaruhi. Kalau dua kejadian saling lepas dan masing-masing mungkin terjadi, keduanya justru tidak bebas, karena yang satu terjadi membuat yang lain mustahil.
+~ Saling bebas :: hasil yang satu tidak memengaruhi peluang yang lain
+~ Cara mengecek saling bebas :: periksa apakah $P(A \cap B) = P(A) \times P(B)$
+* Memilih cara
++ Baca kata kuncinya. "Atau" berarti dijumlah, lalu periksa apakah ada irisan. "Dan" berarti dikali, asalkan saling bebas. "Paling sedikit satu" lebih cepat dihitung lewat komplemen: 1 dikurangi peluang tidak ada sama sekali.
+~ Paling sedikit satu :: 1 dikurangi peluang tidak ada sama sekali
+~ Komplemen :: $P(A') = 1 - P(A)$
+& Peluang angka 2 atau 5 pada satu dadu? :: $\frac{1}{3}$
+& Peluang kartu hati atau king dari 52 kartu? :: $\frac{16}{52} = \frac{4}{13}$
+& Peluang koin angka dan dadu 6? :: $\frac{1}{12}$
+& Dua koin dilempar. Peluang paling sedikit satu angka? :: $\frac{3}{4}$
+& $P(A) = 0{,}5$, $P(B) = 0{,}4$, saling bebas. Berapa $P(A \cap B)$? :: 0,2
 - Dua kejadian saling lepas kalau tidak bisa terjadi bersamaan.
 - Dua kejadian saling bebas kalau yang satu tidak memengaruhi yang lain.
 - Kata "atau" memakai penjumlahan, kata "dan" pada kejadian bebas memakai perkalian.
@@ -106,6 +327,34 @@
 > $\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$.
 ! Kalau dua kejadian bisa terjadi bersamaan, irisannya harus dikurangkan supaya tidak terhitung dua kali.
 # ch-matematika-10-9
+* Mengenal persamaan kuadrat
++ Persamaan kuadrat adalah persamaan yang pangkat tertinggi variabelnya 2, bentuknya $ax^2 + bx + c = 0$. Nilai x yang memenuhinya disebut akar. Karena pangkatnya 2, akarnya paling banyak dua. Sebelum mulai, pindahkan semua suku supaya ruas kanan menjadi 0.
+~ Persamaan kuadrat :: persamaan berbentuk $ax^2 + bx + c = 0$ dengan $a \neq 0$
+~ Akar persamaan :: nilai x yang membuat persamaan benar
+* Cara 1: memfaktorkan
++ Cari dua bilangan yang kalau dikali hasilnya c dan kalau dijumlah hasilnya b. Untuk $x^2 + 7x + 12$, bilangannya 3 dan 4, jadi $(x + 3)(x + 4) = 0$ dan akarnya -3 dan -4. Cara ini berdasar pada fakta bahwa kalau hasil kali dua bilangan nol, salah satunya pasti nol.
++ Kalau a bukan 1, cari dua bilangan yang hasil kalinya $a \times c$. Kalau tidak ada c, keluarkan x: $x^2 - 5x = x(x - 5)$. Jangan membagi kedua ruas dengan x, nanti akar $x = 0$ hilang.
+~ Sifat hasil kali nol :: kalau $p \times q = 0$, maka $p = 0$ atau $q = 0$
+~ Selisih dua kuadrat :: $x^2 - a^2 = (x - a)(x + a)$
+* Cara 2: melengkapkan kuadrat
++ Ubah bentuknya jadi kuadrat sempurna. Untuk $x^2 + 6x = 7$, tambahkan kuadrat dari setengah koefisien x, yaitu 9, ke dua ruas: $(x + 3)^2 = 16$. Jadi $x + 3 = \pm 4$, artinya $x = 1$ atau $x = -7$. Ingat tanda plus minusnya.
+~ Yang ditambahkan saat melengkapkan kuadrat :: $\left(\frac{b}{2}\right)^2$ di kedua ruas, kalau koefisien $x^2$ sudah 1
+~ Kuadrat sempurna :: $(x + p)^2 = x^2 + 2px + p^2$
+* Cara 3: rumus abc
++ Rumus abc selalu bisa dipakai, terutama kalau susah difaktorkan. Catat dulu a, b, dan c beserta tandanya. Bagian di dalam akar disebut diskriminan, dan dari situ kamu langsung tahu jenis akarnya.
+~ D > 0 :: dua akar real yang berbeda
+~ D = 0 :: dua akar real yang sama (kembar)
+~ D < 0 :: tidak punya akar real
+* Jumlah, hasil kali, dan persamaan baru
++ Jumlah dan hasil kali akar bisa langsung dibaca dari koefisien. Ini berguna untuk soal seperti "hitung $x_1^2 + x_2^2$", karena sama dengan $(x_1 + x_2)^2 - 2x_1x_2$. Kalau akarnya diketahui p dan q, persamaannya bisa disusun kembali.
+~ Menyusun persamaan dari akar p dan q :: $x^2 - (p + q)x + pq = 0$
+~ Jumlah kuadrat akar :: $(x_1 + x_2)^2 - 2x_1 x_2$
+& Selesaikan $x^2 + 7x + 12 = 0$. :: $x = -3$ atau $x = -4$
+& Selesaikan $x^2 - 5x = 0$. :: $x = 0$ atau $x = 5$
+& Selesaikan $x^2 = 16$. :: $x = 4$ atau $x = -4$
+& Berapa D dari $x^2 + 2x + 5 = 0$? :: -16, jadi tidak punya akar real
+& Jumlah akar $2x^2 - 8x + 3 = 0$? :: 4
+& Persamaan kuadrat dengan akar 2 dan 5? :: $x^2 - 7x + 10 = 0$
 - Persamaan kuadrat bisa diselesaikan dengan memfaktorkan, melengkapkan kuadrat, atau rumus abc.
 - Diskriminan menunjukkan jenis akar: D > 0 dua akar berbeda, D = 0 akar kembar, D < 0 tidak punya akar real.
 - Jumlah dan hasil kali akar bisa dicari tanpa menghitung akarnya.
@@ -119,6 +368,34 @@
 > $x = 2$ atau $x = 3$.
 ! Dari $(x - 2) = 0$ didapat $x = 2$, bukan $x = -2$.
 # ch-matematika-10-10
+* Apa itu fungsi eksponen
++ Pada fungsi eksponen, variabelnya ada di pangkat, misalnya $f(x) = 2^x$. Bedakan dengan $x^2$ yang variabelnya di bawah. Pertambahannya cepat sekali: $2^{10}$ baru 1.024, tetapi $2^{20}$ sudah lebih dari sejuta. Itulah kenapa berita viral dan penyakit menular bisa menyebar begitu cepat.
+~ Fungsi eksponen :: fungsi dengan variabel di pangkat, $f(x) = a \cdot b^x$
+~ Syarat basis b :: $b > 0$ dan $b \neq 1$
+~ Arti a pada $a \cdot b^x$ :: nilai awal, yaitu nilai saat $x = 0$
+* Grafiknya
++ Kalau basisnya lebih dari 1, grafiknya naik makin curam. Kalau di antara 0 dan 1, grafiknya turun makin landai. Keduanya selalu di atas sumbu X dan hanya mendekatinya tanpa pernah menyentuh. Garis yang didekati tetapi tidak disentuh ini disebut asimtot.
+~ Asimtot :: garis yang terus didekati grafik tetapi tidak pernah disentuh. Pada $y = b^x$ asimtotnya sumbu X
+~ Basis lebih dari 1 :: grafik naik, disebut pertumbuhan
+~ Basis di antara 0 dan 1 :: grafik turun, disebut peluruhan
+~ Titik yang selalu dilalui $y = b^x$ :: (0, 1)
+* Pertumbuhan
++ Kalau sesuatu bertambah 5% setiap tahun, artinya tiap tahun dikali 1,05. Setelah n tahun, nilai awalnya dikali $1{,}05^n$. Ini berlaku untuk jumlah penduduk, tabungan berbunga majemuk, dan bakteri. Kalau jadi dua kali lipat setiap 3 jam, dalam 12 jam terjadi 4 kali penggandaan, jadi dikali $2^4 = 16$.
+~ Faktor pertumbuhan 5% :: 1,05
+~ Banyak penggandaan :: lama waktu dibagi waktu untuk sekali menggandakan
+* Peluruhan
++ Kalau berkurang 20% tiap tahun, yang tersisa 80%, jadi dikali 0,8. Harga motor bekas dan kadar obat di tubuh mengikuti pola ini. Zat radioaktif punya waktu paruh, yaitu waktu sampai jumlahnya tinggal setengah. Setelah 3 kali waktu paruh, sisanya $\left(\frac{1}{2}\right)^3 = \frac{1}{8}$.
+~ Faktor peluruhan 20% :: 0,8
+~ Waktu paruh :: waktu yang dibutuhkan sampai jumlahnya tinggal setengah
+* Persamaan dan pertidaksamaan eksponen
++ Samakan dulu basisnya, baru samakan pangkatnya. $2^{x+1} = 16$ diubah jadi $2^{x+1} = 2^4$, jadi $x = 3$. Pada pertidaksamaan, kalau basisnya lebih dari 1 tandanya tetap. Kalau basisnya di antara 0 dan 1, tandanya dibalik.
+~ Pertidaksamaan dengan basis antara 0 dan 1 :: tandanya dibalik saat membandingkan pangkat
+& Selesaikan $2^{x+1} = 16$. :: $x = 3$
+& Zat 80 gram, waktu paruh 5 hari. Sisa setelah 15 hari? :: 10 gram
+& Berapa nilai $f(0)$ kalau $f(x) = 7 \cdot 3^x$? :: 7
+& Bakteri 50 menjadi dua kali tiap jam. Setelah 4 jam? :: 800
+& Apakah $f(x) = x^3$ fungsi eksponen? :: bukan, variabelnya tidak di pangkat
+& Selesaikan $9^x = 27$. :: $x = \frac{3}{2}$
 - Fungsi eksponen berbentuk $f(x) = a \cdot b^x$ dengan b > 0 dan b ≠ 1.
 - Kalau b > 1 grafiknya naik (pertumbuhan). Kalau 0 < b < 1 grafiknya turun (peluruhan).
 - Grafik $f(x) = b^x$ selalu melalui (0, 1) dan tidak pernah memotong sumbu X.
@@ -131,6 +408,37 @@
 > $f(5) = 100 \times 32 = 3200$ ekor.
 ! $100 \times 2^5$ bukan $200^5$. Pangkat dihitung dulu, baru dikalikan.
 # ch-matematika-11-1
+* Mengingat fungsi
++ Fungsi itu seperti mesin: satu masukan menghasilkan tepat satu keluaran. Domain adalah semua masukan yang boleh, range adalah semua keluaran yang muncul. Penyebut tidak boleh nol dan isi akar genap tidak boleh negatif, jadi domain perlu diperiksa.
+~ Domain :: semua nilai x yang boleh dimasukkan
+~ Range :: semua nilai hasil fungsi
+~ Domain $\frac{1}{x - 3}$ :: semua bilangan real kecuali 3
+~ Domain $\sqrt{x - 2}$ :: $x \geq 2$
+* Operasi pada fungsi
++ Dua fungsi bisa dijumlah, dikurang, dikali, atau dibagi. Caranya langsung mengoperasikan rumusnya, misalnya $(f + g)(x) = f(x) + g(x)$. Domain hasilnya adalah irisan domain keduanya, dan untuk pembagian penyebutnya tidak boleh nol.
+~ Penjumlahan fungsi :: $(f + g)(x) = f(x) + g(x)$
+~ Pembagian fungsi :: $\left(\frac{f}{g}\right)(x) = \frac{f(x)}{g(x)}$ dengan $g(x) \neq 0$
+* Komposisi fungsi
++ Komposisi berarti dua mesin disambung. Keluaran mesin pertama jadi masukan mesin kedua. Pada $(f \circ g)(x)$ yang bekerja duluan adalah g, yang paling dekat dengan x. Contohnya harga setelah diskon lalu ditambah ongkir. Kalau urutannya dibalik, hasilnya biasanya beda.
++ Untuk mencari rumusnya, ganti semua x di f dengan g(x). Kalau $f(x) = 2x + 1$ dan $g(x) = x - 3$, maka $(f \circ g)(x) = 2(x - 3) + 1 = 2x - 5$.
+~ $(f \circ g)(x)$ :: kerjakan g dulu, lalu hasilnya masuk ke f
+~ Fungsi identitas :: $I(x) = x$, hasilnya sama dengan masukannya
+~ Apakah $f \circ g$ sama dengan $g \circ f$? :: umumnya tidak
+* Fungsi invers
++ Invers adalah mesin yang membatalkan. Kalau f mengubah 3 jadi 7, maka $f^{-1}$ mengubah 7 jadi 3. Tidak semua fungsi punya invers. Syaratnya setiap hasil hanya boleh berasal dari satu masukan. $f(x) = x^2$ tidak punya invers di semua bilangan real karena 3 dan -3 sama-sama menghasilkan 9.
++ Cara mencari: tulis $y = f(x)$, buat x sendirian, lalu tukar hurufnya. Untuk $f(x) = 2x + 6$: $x = \frac{y - 6}{2}$, jadi $f^{-1}(x) = \frac{x - 6}{2}$. Cek dengan memasukkan satu angka.
+~ Fungsi invers :: fungsi yang mengembalikan hasil ke nilai asalnya
+~ Fungsi injektif (satu-satu) :: masukan yang berbeda selalu menghasilkan nilai berbeda
+~ Fungsi surjektif (pada) :: semua anggota kodomain punya pasangan
+~ Fungsi bijektif :: injektif sekaligus surjektif, jadi punya invers
+~ Grafik fungsi dan inversnya :: saling bercermin terhadap garis $y = x$
+~ $f \circ f^{-1}$ :: menghasilkan fungsi identitas
+* Hubungan komposisi dan invers
++ Kalau kamu memakai kaus kaki lalu sepatu, untuk membukanya sepatu dulu baru kaus kaki. Invers komposisi juga begitu, urutannya dibalik. Ini berguna untuk soal yang memberi $f \circ g$ dan salah satu fungsinya, lalu menanyakan fungsi yang lain.
+& $f(x) = 2x + 1$, $g(x) = x - 3$. Berapa $(f \circ g)(5)$? :: 5
+& Invers dari $f(x) = 2x + 6$? :: $f^{-1}(x) = \frac{x - 6}{2}$
+& $f(4) = 9$. Berapa $f^{-1}(9)$? :: 4
+& Kenapa $f(x) = x^2$ di semua bilangan real tidak punya invers? :: karena 3 dan -3 menghasilkan nilai yang sama
 - Pada $(f \circ g)(x)$, fungsi g dikerjakan dulu, baru f.
 - Komposisi fungsi umumnya tidak komutatif: $f \circ g$ biasanya berbeda dari $g \circ f$.
 - Fungsi punya invers kalau bijektif (satu-satu dan pada).
@@ -143,6 +451,35 @@
 > $f(9) = 2 \times 9 + 1 = 19$.
 ! $f^{-1}(x)$ adalah fungsi invers, bukan $\frac{1}{f(x)}$.
 # ch-matematika-11-2
+* Unsur lingkaran
++ Bab ini membahas hubungan sudut dan garis pada lingkaran. Ingat dulu istilahnya: jari-jari, diameter, tali busur (garis antara dua titik di lingkaran), busur (lengkungannya), juring, dan tembereng. Busur yang kurang dari setengah lingkaran disebut busur kecil, sisanya busur besar.
+~ Tali busur :: ruas garis yang menghubungkan dua titik pada lingkaran
+~ Busur kecil dan busur besar :: bagian lengkung yang kurang dan yang lebih dari setengah lingkaran
+~ Apotema :: jarak tegak lurus dari pusat ke tali busur, membagi tali busur sama panjang
+* Sudut pusat dan sudut keliling
++ Sudut keliling selalu setengah sudut pusat yang menghadap busur sama. Kenapa? Tarik garis dari titik sudut keliling melewati pusat, akan muncul dua segitiga sama kaki yang sudut luarnya dua kali sudut alasnya. Dari sini muncul dua akibat penting: sudut keliling yang menghadap busur sama besarnya sama, dan yang menghadap diameter pasti 90°.
+~ Sudut pusat :: sudut dengan titik sudut di pusat lingkaran
+~ Sudut keliling :: sudut dengan titik sudut di lingkaran, kedua kakinya tali busur
+~ Dua sudut keliling dengan busur sama :: besarnya sama
+~ Sudut keliling menghadap diameter :: 90°
+* Segi empat tali busur
++ Kalau keempat titik sudut segi empat ada di lingkaran, sudut yang berhadapan berjumlah 180°. Alasannya, kedua sudut itu menghadap dua busur yang kalau digabung jadi satu lingkaran penuh, 360°, dan setengahnya 180°.
+~ Segi empat tali busur :: segi empat yang keempat titik sudutnya pada lingkaran, sudut berhadapan berjumlah 180°
+* Garis singgung
++ Garis singgung menyentuh lingkaran di satu titik dan tegak lurus jari-jarinya. Dari satu titik di luar lingkaran bisa ditarik dua garis singgung yang sama panjang. Bentuk yang terjadi dengan kedua jari-jarinya seperti layang-layang. Panjangnya dicari dengan Pythagoras.
+~ Garis singgung :: garis yang menyentuh lingkaran tepat di satu titik
+~ Dua garis singgung dari satu titik luar :: sama panjang
+~ Panjang garis singgung dari titik luar :: $\sqrt{d^2 - r^2}$ dengan d jarak titik ke pusat
+~ Sudut antara tali busur dan garis singgung :: sama dengan sudut keliling yang menghadap busur di dalamnya
+* Garis singgung dua lingkaran
++ Bayangkan rantai sepeda yang menghubungkan dua gir. Bagian lurusnya adalah garis singgung persekutuan luar. Kalau rantainya disilang, itu garis singgung persekutuan dalam. Rumusnya mirip Pythagoras: yang luar memakai selisih jari-jari, yang dalam memakai jumlahnya. Karena itu yang dalam selalu lebih pendek.
+~ Garis singgung persekutuan luar (arti) :: menyinggung dua lingkaran di sisi yang sama, tidak memotong garis pusatnya
+~ Garis singgung persekutuan dalam (arti) :: menyinggung dua lingkaran sambil memotong ruas garis antarpusatnya
+& Sudut pusat 140°. Sudut kelilingnya? :: 70°
+& Segi empat tali busur punya sudut 80°. Sudut di hadapannya? :: 100°
+& Jari-jari 6, jarak titik ke pusat 10. Panjang garis singgung? :: 8
+& Jari-jari 5, tali busur 8. Berapa apotemanya? :: 3
+& Apakah segitiga dengan satu sisi berupa diameter selalu siku-siku? :: ya, kalau titik ketiganya ada di lingkaran
 - Sudut pusat dua kali sudut keliling yang menghadap busur yang sama.
 - Sudut keliling yang menghadap diameter besarnya 90°.
 - Pada segi empat tali busur, sudut yang berhadapan jumlahnya 180°.
@@ -155,6 +492,36 @@
 > $\sqrt{169 - 25} = \sqrt{144} = 12$ cm.
 ! Garis singgung luar memakai selisih jari-jari, garis singgung dalam memakai jumlahnya.
 # ch-matematika-11-3
+* Dua variabel sekaligus
++ Sampai kelas 10 kamu mengolah satu jenis data, misalnya nilai saja. Sekarang kita melihat hubungan dua hal, misalnya jam belajar dan nilai. Yang diduga memengaruhi disebut variabel bebas (x), yang dipengaruhi disebut variabel terikat (y).
+~ Data bivariat :: data yang tiap orang atau objeknya punya dua nilai, misalnya jam belajar dan nilai
+~ Variabel bebas (x) :: variabel yang diduga memengaruhi atau dipakai untuk memperkirakan
+~ Variabel terikat (y) :: variabel yang diperkirakan
+* Diagram pencar
++ Tiap siswa digambar sebagai satu titik (x, y). Dari kumpulan titiknya kelihatan polanya: naik ke kanan, turun ke kanan, atau acak. Titik yang jauh sendirian disebut pencilan dan bisa mengubah kesimpulan, jadi periksa apakah itu salah catat atau memang kasus khusus.
+~ Diagram pencar :: grafik titik-titik (x, y) untuk melihat hubungan dua variabel
+~ Pencilan :: titik yang letaknya jauh dari pola titik lain
+~ Korelasi positif :: y cenderung naik saat x naik
+~ Korelasi negatif :: y cenderung turun saat x naik
+~ Tidak berkorelasi :: titik-titiknya acak tanpa pola naik atau turun
+* Garis regresi
++ Kalau titiknya membentuk pola lurus, kita bisa menarik garis yang paling dekat dengan semua titik. Caranya disebut kuadrat terkecil, karena garisnya dipilih supaya jumlah kuadrat jarak tegak titik ke garis sekecil mungkin. Garis ini dipakai untuk memperkirakan.
++ Pada $\hat{y} = 50 + 5x$, angka 5 berarti setiap tambahan satu jam belajar, nilai diperkirakan naik 5. Angka 50 adalah perkiraan nilai saat x = 0.
+~ Metode kuadrat terkecil :: memilih garis dengan jumlah kuadrat selisih titik ke garis yang paling kecil
+~ Arti b pada $\hat{y} = a + bx$ :: perubahan perkiraan y setiap x bertambah 1
+~ Residu :: selisih nilai asli dengan nilai perkiraan, $y - \hat{y}$
+* Kekuatan hubungan
++ Koefisien korelasi r nilainya dari -1 sampai 1. Tandanya menunjukkan arah, besarnya menunjukkan kekuatan. r = -0,9 lebih kuat daripada r = 0,4. Kalau dikuadratkan jadi koefisien determinasi. $r = 0{,}9$ memberi $r^2 = 0{,}81$, artinya sekitar 81% variasi nilai bisa dijelaskan oleh jam belajar, sisanya karena hal lain.
+~ Koefisien korelasi r :: angka dari -1 sampai 1 yang menunjukkan arah dan kekuatan hubungan linear
+~ r = 0 :: tidak ada hubungan linear
+* Hati-hati menyimpulkan
++ Penjualan es krim dan jumlah orang tenggelam sama-sama naik di musim panas, tetapi es krim bukan penyebabnya. Penyebabnya cuaca. Selain itu, jangan memakai garis regresi untuk nilai x yang jauh di luar data. Data jam belajar 1 sampai 6 jam tidak bisa dipakai memperkirakan nilai orang yang belajar 20 jam.
+~ Ekstrapolasi :: memperkirakan di luar rentang data, hasilnya kurang bisa dipercaya
+~ Interpolasi :: memperkirakan di dalam rentang data, lebih bisa dipercaya
+& Mana yang lebih kuat, r = -0,9 atau r = 0,4? :: r = -0,9
+& r = 0,9. Berapa koefisien determinasinya? :: 0,81 atau 81%
+& Apakah korelasi membuktikan sebab-akibat? :: tidak, bisa ada penyebab lain
+& Usia mobil dan harga jualnya biasanya berkorelasi apa? :: negatif
 - Diagram pencar memperlihatkan hubungan dua variabel.
 - Korelasi positif: y cenderung naik saat x naik. Korelasi negatif: y cenderung turun.
 - Koefisien korelasi r bernilai dari -1 sampai 1. Makin dekat ke 1 atau -1, makin kuat hubungannya.
@@ -168,6 +535,35 @@
 > Perkiraannya $80$.
 ! Korelasi tidak berarti sebab-akibat. Dua hal bisa naik bersamaan karena penyebab lain.
 # ch-matematika-12-1
+* Mengingat barisan dan deret
++ Barisan adalah urutan bilangan, deret adalah penjumlahannya. Di kelas 12 yang ditekankan adalah pemakaiannya: cicilan, tabungan, pantulan bola, sampai pertumbuhan penduduk. Kuncinya mengenali apakah tiap langkah ditambah angka yang sama (aritmetika) atau dikali angka yang sama (geometri).
+~ Barisan aritmetika :: tiap suku didapat dengan menambah beda yang tetap
+~ Barisan geometri :: tiap suku didapat dengan mengalikan rasio yang tetap
+~ Suku ke-n aritmetika :: $U_n = a + (n - 1)b$
+~ Suku ke-n geometri :: $U_n = a r^{n-1}$
+* Sisipan
++ Kadang di antara dua bilangan disisipkan beberapa bilangan supaya jadi barisan. Misalnya di antara 4 dan 16 disisipkan 3 bilangan. Sekarang ada 4 langkah dari 4 ke 16, jadi bedanya $\frac{16 - 4}{4} = 3$, hasilnya 4, 7, 10, 13, 16. Untuk geometri idenya sama, tetapi memakai akar.
+~ Beda setelah disisipkan k bilangan :: $\frac{y - x}{k + 1}$ untuk sisipan di antara x dan y
+~ Rasio setelah disisipkan k bilangan :: $\sqrt[k+1]{\frac{y}{x}}$
+* Suku tengah
++ Kalau banyak suku barisannya ganjil, ada satu suku tepat di tengah. Pada aritmetika nilainya rata-rata suku pertama dan terakhir. Pada geometri nilainya akar dari hasil kali keduanya. Ini berguna untuk soal "tiga bilangan membentuk barisan", karena bisa dimisalkan $a - b$, $a$, $a + b$ atau $\frac{a}{r}$, $a$, $ar$.
+~ Suku tengah aritmetika :: $\frac{a + U_n}{2}$
+~ Suku tengah geometri :: $\sqrt{a \times U_n}$
+~ Permisalan tiga suku aritmetika :: $a - b$, $a$, $a + b$
+~ Permisalan tiga suku geometri :: $\frac{a}{r}$, $a$, $ar$
+* Deret geometri tak hingga
++ Kalau rasionya di antara -1 dan 1, suku-sukunya makin kecil sampai hampir nol, sehingga jumlah semuanya mendekati satu nilai. Inilah yang disebut konvergen. Contohnya desimal berulang: $0{,}333... = 0{,}3 + 0{,}03 + 0{,}003 + ...$, dengan $a = 0{,}3$ dan $r = 0{,}1$, jumlahnya $\frac{1}{3}$.
+~ Konvergen :: jumlahnya menuju satu nilai, syaratnya $|r| < 1$
+~ Divergen :: jumlahnya tidak menuju satu nilai, terjadi kalau $|r| \geq 1$
+* Soal nyata
++ Bola jatuh dari 10 m dan memantul $\frac{3}{4}$ dari tinggi sebelumnya. Lintasan turun: $10 + 7{,}5 + ...$, jumlahnya 40 m. Lintasan naik: $7{,}5 + ...$, jumlahnya 30 m. Jadi totalnya 70 m. Banyak yang lupa menghitung salah satunya.
++ Untuk tabungan yang setorannya naik tetap tiap bulan, pakai deret aritmetika. Untuk gaji yang naik sekian persen tiap tahun, pakai geometri.
+~ Panjang lintasan bola memantul :: jumlah lintasan turun ditambah jumlah lintasan naik
+& Di antara 4 dan 16 disisipkan 3 bilangan. Bedanya? :: 3
+& Suku tengah dari 3, ..., 27 (aritmetika)? :: 15
+& Bola jatuh 10 m, memantul $\frac{3}{4}$. Total lintasannya? :: 70 m
+& Gaji naik 5% per tahun mengikuti barisan apa? :: geometri dengan rasio 1,05
+& Ubah 0,333... jadi pecahan. :: $\frac{1}{3}$
 - Barisan aritmetika ditambah bilangan tetap, barisan geometri dikali bilangan tetap.
 - Sisipan k bilangan di antara dua suku aritmetika mengubah beda menjadi $\frac{b}{k + 1}$.
 - Deret geometri tak hingga konvergen kalau $|r| < 1$.
@@ -180,6 +576,36 @@
 > $S_\infty = \frac{8}{1 - \frac{1}{2}} = 16$.
 ! Rumus jumlah tak hingga tidak berlaku kalau r lebih dari 1 atau kurang dari -1.
 # ch-matematika-12-2
+* Uang dan waktu
++ Uang Rp1.000.000 hari ini lebih berharga daripada Rp1.000.000 tahun depan, karena bisa diputar dan harga barang naik. Karena itu orang yang meminjamkan uang meminta bunga. Uang awal disebut modal atau pokok, dan tambahannya disebut bunga, dihitung dalam persen per periode.
+~ Modal (pokok) :: uang awal yang ditabung, diinvestasikan, atau dipinjam
+~ Bunga :: imbalan karena memakai uang orang lain, dihitung dalam persen
+~ Periode bunga :: jangka waktu setiap kali bunga dihitung, misalnya sebulan atau setahun
+~ Investasi :: menaruh uang supaya nilainya bertambah di masa depan
+* Bunga tunggal
++ Bunganya selalu dihitung dari modal awal, jadi tambahannya sama tiap periode, seperti barisan aritmetika. Modal 1 juta dengan bunga 10% per tahun bertambah Rp100.000 setiap tahun. Setelah 3 tahun jadi 1,3 juta.
+~ Pertumbuhan pada bunga tunggal :: mengikuti barisan aritmetika
+* Bunga majemuk
++ Bunganya dihitung dari saldo terakhir, jadi bunga ikut berbunga. Modal yang sama setelah 3 tahun jadi $1.000.000 \times 1{,}1^3 = 1.331.000$ rupiah. Awalnya bedanya sedikit, tetapi makin lama makin jauh. Ini bagus untuk tabungan, tetapi berbahaya untuk utang, misalnya pinjaman online yang menunggak.
++ Perhatikan periodenya. Bunga 12% per tahun yang dihitung tiap bulan berarti 1% per bulan, dan 2 tahun berarti n = 24.
+~ Pertumbuhan pada bunga majemuk :: mengikuti barisan geometri dengan rasio $1 + i$
+~ Mengubah bunga tahunan ke bulanan :: dibagi 12, lalu waktunya juga dihitung dalam bulan
+~ Nilai tunai :: nilai uang sekarang dari sejumlah uang di masa depan, $M_0 = \frac{M_n}{(1 + i)^n}$
+* Anuitas dan cicilan
++ Anuitas adalah cicilan yang besarnya tetap setiap periode, seperti kredit motor atau rumah. Di dalamnya ada dua bagian: bunga dan angsuran pokok. Di awal, utangnya masih besar sehingga sebagian besar cicilan habis untuk bunga. Lama-lama utangnya mengecil, jadi bagian angsurannya membesar.
+~ Anuitas (arti) :: pembayaran yang besarnya tetap tiap periode, terdiri dari angsuran dan bunga
+~ Angsuran :: bagian cicilan yang mengurangi utang pokok
+~ Hubungan anuitas :: anuitas = angsuran + bunga
+~ Bagian bunga pada cicilan tetap :: makin lama makin kecil
+* Memilih dengan bijak
++ Sebelum meminjam, hitung total yang dibayar, bukan cuma cicilan per bulan. Cicilan kecil dengan waktu panjang biasanya totalnya lebih mahal. Untuk investasi, janji untung besar yang pasti dan cepat patut dicurigai. Periksa apakah lembaganya terdaftar di OJK.
+~ Penyusutan (depresiasi) :: turunnya nilai barang karena dipakai atau menua
+~ OJK :: Otoritas Jasa Keuangan, lembaga yang mengawasi jasa keuangan di Indonesia
+& Rp1.000.000, bunga tunggal 10% per tahun, 3 tahun. Jadi berapa? :: Rp1.300.000
+& Rp1.000.000, bunga majemuk 10% per tahun, 3 tahun. Jadi berapa? :: Rp1.331.000
+& Bunga 12% per tahun dihitung bulanan. Berapa i-nya? :: 1% atau 0,01
+& Mana yang tumbuh lebih cepat, bunga tunggal atau majemuk? :: majemuk, kalau lebih dari satu periode
+& Anuitas Rp500.000, bunganya Rp200.000. Angsurannya? :: Rp300.000
 - Bunga tunggal dihitung dari modal awal. Bunga majemuk dihitung dari modal ditambah bunga sebelumnya.
 - Suku bunga dan lama waktu harus memakai periode yang sama, misalnya sama-sama bulan.
 - Anuitas adalah pembayaran tetap tiap periode yang terdiri dari angsuran dan bunga.
@@ -192,6 +618,36 @@
 > $M_2 = 1.000.000 \times 1,21 = 1.210.000$, yaitu Rp1.210.000.
 ! 10% harus ditulis 0,1 di dalam rumus, bukan 10.
 # ch-matematika-12-3
+* Aturan dasar menghitung cara
++ Kaidah pencacahan membantu menghitung banyak kemungkinan tanpa mendaftarnya satu per satu. Kalau langkahnya berurutan (pilih baju lalu celana), dikali. Kalau hanya memilih salah satu dari beberapa kelompok (naik bus atau kereta), dijumlah.
++ Untuk menyusun angka, buat kotak sebanyak digitnya, lalu isi berapa pilihan tiap kotak. Bilangan 3 angka berbeda dari angka 1, 2, 3, 4, 5: $5 \times 4 \times 3 = 60$. Kalau ada syarat seperti "genap", isi kotak yang bersyarat dulu.
+~ Aturan perkalian :: langkah berurutan, banyak caranya dikalikan
+~ Aturan penjumlahan :: memilih salah satu kelompok, banyak caranya dijumlahkan
+~ Aturan pengisian tempat :: buat kotak untuk tiap posisi, isi banyak pilihannya, lalu kalikan
+~ Kotak yang diisi lebih dulu :: kotak yang punya syarat
+* Faktorial
++ Tanda seru berarti perkalian menurun sampai 1. $5! = 5 \times 4 \times 3 \times 2 \times 1 = 120$, yaitu banyak cara menyusun 5 orang dalam satu baris. Saat ada pembagian faktorial, coret yang sama: $\frac{8!}{6!} = 8 \times 7 = 56$.
+~ Faktorial :: $n! = n \times (n - 1) \times ... \times 1$
+~ Nilai $0!$ :: 1
+* Permutasi
++ Permutasi menghitung susunan yang urutannya penting. Memilih ketua, sekretaris, dan bendahara dari 10 orang: $10 \times 9 \times 8 = 720$. Kalau orangnya sama tetapi jabatannya ditukar, hasilnya dianggap beda.
++ Ada dua bentuk khusus. Kalau ada huruf yang kembar, bagi dengan faktorial banyaknya huruf kembar: susunan kata "MAMA" ada $\frac{4!}{2! \, 2!} = 6$. Kalau duduknya melingkar, satu orang dijadikan patokan, jadi $(n - 1)!$.
+~ Permutasi (arti) :: susunan yang memperhatikan urutan
+* Kombinasi
++ Kombinasi menghitung pilihan yang urutannya tidak penting. Memilih 3 orang untuk piket dari 10 orang: $\frac{720}{3!} = 120$, karena setiap kelompok 3 orang tadi terhitung 6 kali. Bersalaman, memilih tim, dan mengambil bola dari kotak termasuk kombinasi.
++ Kalau ada syarat, pecah kasusnya. "Tim 3 orang dengan 2 putra dan 1 putri" berarti pilih putra dan putri terpisah, lalu kalikan. "Paling sedikit satu putri" bisa dihitung dari semua cara dikurangi cara tanpa putri.
+~ Kombinasi (arti) :: pilihan yang tidak memperhatikan urutan
+~ Hubungan permutasi dan kombinasi :: $C(n, r) = \frac{P(n, r)}{r!}$
+~ Sifat simetri kombinasi :: $C(n, r) = C(n, n - r)$
+* Binomial Newton
++ Angka kombinasi juga muncul saat menjabarkan $(a + b)^n$. Untuk n = 3 koefisiennya 1, 3, 3, 1, sama dengan baris segitiga Pascal. Jadi $(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$.
+~ Suku pada $(a + b)^n$ :: $C(n, r) \, a^{n-r} b^r$ dengan r mulai dari 0
+& 3 baju dan 4 celana. Berapa pasangan? :: 12
+& Berapa susunan dari kata MAMA? :: 6
+& 5 orang duduk melingkar. Berapa cara? :: 24
+& 10 orang saling bersalaman sekali. Berapa salaman? :: 45
+& Memilih ketua dan wakil, permutasi atau kombinasi? :: permutasi
+& Berapa $\frac{8!}{6!}$? :: 56
 - Aturan perkalian dipakai kalau pilihan dilakukan berurutan. Aturan penjumlahan dipakai kalau memilih salah satu.
 - Permutasi memperhatikan urutan, misalnya memilih ketua dan wakil.
 - Kombinasi tidak memperhatikan urutan, misalnya memilih anggota tim.
@@ -205,6 +661,34 @@
 > $C(5, 2) = \frac{5 \times 4}{2 \times 1} = 10$ cara.
 ! Tanyakan dulu: kalau urutannya ditukar, apakah hasilnya berbeda? Kalau ya, pakai permutasi.
 # ch-matematika-12-4
+* Peluang dengan kaidah pencacahan
++ Kalau ruang sampelnya besar, mendaftar semuanya tidak mungkin. Gunakan kombinasi untuk menghitung banyak cara. Dari 5 bola merah dan 3 putih diambil 2 sekaligus. Semua cara $C(8, 2) = 28$, dua-duanya merah $C(5, 2) = 10$, jadi peluangnya $\frac{10}{28} = \frac{5}{14}$.
+~ Diambil sekaligus :: urutan tidak penting, hitung dengan kombinasi
+~ Peluang dengan kombinasi :: banyak cara yang diinginkan dibagi banyak semua cara
+* Kejadian majemuk
++ "Atau" berarti gabungan: jumlahkan, lalu kurangi irisannya. "Dan" berarti irisan: kalikan, dengan memperhatikan apakah kejadian pertama memengaruhi kedua. Kalau dua kejadian tidak bisa terjadi bersamaan (saling lepas), irisannya nol.
+~ Aturan penjumlahan peluang :: $P(A \cup B) = P(A) + P(B) - P(A \cap B)$
+~ Saling lepas :: $P(A \cap B) = 0$
+~ Saling bebas :: $P(A \cap B) = P(A) \times P(B)$
+* Peluang bersyarat
++ Peluang bisa berubah kalau kita dapat informasi baru. Peluang dadu menunjukkan 2 adalah $\frac{1}{6}$. Tetapi kalau diberi tahu hasilnya genap, kemungkinannya tinggal 2, 4, 6, jadi peluangnya $\frac{1}{3}$. Ruang sampelnya mengecil. Tulisan $P(A|B)$ dibaca "peluang A dengan syarat B sudah terjadi".
++ Data tabel gampang dihitung begini: ambil baris atau kolom sesuai syaratnya, lalu hitung bagiannya. Hati-hati, $P(A|B)$ biasanya tidak sama dengan $P(B|A)$.
+~ $P(A|B)$ :: peluang A terjadi kalau B sudah terjadi
+~ Akibat mengetahui B sudah terjadi :: ruang sampelnya mengecil jadi hanya B
+* Dengan dan tanpa pengembalian
++ Kalau bola yang diambil dikembalikan, keadaannya sama seperti semula, jadi kedua pengambilan saling bebas. Kalau tidak dikembalikan, jumlah bola berkurang dan peluang kedua berubah. Gambar diagram pohon, tulis peluang di tiap cabang, kalikan sepanjang jalur, lalu jumlahkan jalur-jalur yang memenuhi.
+~ Dengan pengembalian :: kejadian saling bebas, peluangnya tetap
+~ Tanpa pengembalian :: kejadian tidak bebas, isi dan jumlahnya berkurang
+~ Aturan diagram pohon :: kalikan sepanjang cabang, jumlahkan antarjalur
+* Mengecek dan menyiasati
++ Untuk memeriksa apakah A dan B bebas, bandingkan $P(A \cap B)$ dengan $P(A) \times P(B)$. Untuk kalimat "paling sedikit satu", hitung kebalikannya. Peluang paling sedikit satu putih dari contoh tadi: $1 - \frac{5}{14} = \frac{9}{14}$.
+~ Paling sedikit satu :: $1 - P(\text{tidak ada satu pun})$
+~ Tanda A dan B saling bebas lewat syarat :: $P(A|B) = P(A)$
+& Dadu diketahui genap. Peluang angka 2? :: $\frac{1}{3}$
+& $P(A \cap B) = 0{,}2$ dan $P(B) = 0{,}5$. Berapa $P(A|B)$? :: 0,4
+& 5 merah dan 3 putih, diambil 2 sekaligus. Peluang keduanya merah? :: $\frac{5}{14}$
+& Melempar koin dua kali, bebas atau tidak? :: saling bebas
+& $P(A) = 0{,}6$, $P(B) = 0{,}5$, $P(A \cap B) = 0{,}3$. Bebas? :: ya, karena $0{,}6 \times 0{,}5 = 0{,}3$
 - Peluang bersyarat adalah peluang A kalau B sudah terjadi.
 - Dua kejadian saling bebas kalau $P(A|B) = P(A)$.
 - Pengambilan tanpa pengembalian mengubah jumlah yang tersisa.
@@ -218,6 +702,33 @@
 > $\frac{3}{5} \times \frac{2}{4} = \frac{6}{20} = \frac{3}{10}$.
 ! Tanpa pengembalian, penyebut pada pengambilan kedua berkurang satu.
 # ch-matematika-12-5
+* Mengubah grafik tanpa menghitung ulang
++ Kalau kamu sudah tahu bentuk $y = x^2$, kamu bisa menggambar $y = (x - 3)^2 + 2$ tanpa membuat tabel. Cukup geser grafiknya. Inilah transformasi fungsi: menggeser, mencerminkan, meregangkan, dan memampatkan.
++ Patokan umumnya: perubahan di luar f memengaruhi arah tegak (y) dan sesuai dugaan. Perubahan di dalam kurung, dekat x, memengaruhi arah mendatar dan terasa terbalik.
+~ Perubahan di luar f :: memengaruhi arah tegak
+~ Perubahan di dalam kurung :: memengaruhi arah mendatar, arahnya terasa terbalik
+* Translasi
++ Menambah angka di luar menaikkan grafik, menguranginya menurunkan. $f(x - 3)$ menggeser ke kanan 3. Kenapa ke kanan? Karena supaya hasilnya sama seperti dulu, x sekarang harus 3 lebih besar.
+~ Geser ke bawah sejauh b :: $y = f(x) - b$
+~ Geser ke kiri sejauh a :: $y = f(x + a)$
+* Refleksi
++ Minus di luar membalik nilai y, jadi grafiknya bercermin pada sumbu X. Minus di depan x membalik kiri dan kanan, jadi bercermin pada sumbu Y. Fungsi seperti $x^2$ tidak berubah saat dicerminkan terhadap sumbu Y karena sudah simetris, disebut fungsi genap.
+~ Fungsi genap :: $f(-x) = f(x)$, simetris terhadap sumbu Y
+~ Fungsi ganjil :: $f(-x) = -f(x)$, simetris terhadap titik asal
+* Meregang dan memampat
++ $2f(x)$ membuat semua tinggi jadi dua kali, grafiknya meregang tegak. $\frac{1}{2}f(x)$ membuatnya lebih pendek. $f(2x)$ memampatkan grafik ke arah sumbu Y sampai setengah lebarnya, karena nilai yang dulu dicapai di x = 4 sekarang sudah dicapai di x = 2.
+~ $kf(x)$ dengan $k > 1$ :: grafik meregang tegak k kali
+~ $kf(x)$ dengan $0 < k < 1$ :: grafik memampat tegak
+~ $f(kx)$ dengan $k > 1$ :: grafik memampat mendatar jadi $\frac{1}{k}$ kali
+~ $f(kx)$ dengan $0 < k < 1$ :: grafik meregang mendatar
+* Menggabungkan beberapa transformasi
++ Kalau ada beberapa perubahan, kerjakan bertahap dan tulis fungsinya di tiap langkah. Urutan bisa mengubah hasil: grafik yang dikali 2 lalu dinaikkan 3 menjadi $2f(x) + 3$, sedangkan dinaikkan 3 lalu dikali 2 menjadi $2f(x) + 6$. Pemakaiannya ada di gelombang bunyi: tinggi grafik menunjukkan keras lemahnya, kerapatannya menunjukkan tinggi rendahnya nada.
+~ Titik (a, b) pada f setelah jadi $f(x - 3) + 2$ :: $(a + 3, b + 2)$
+& $y = x^2$ digeser 4 ke kiri. Persamaannya? :: $y = (x + 4)^2$
+& $y = \sqrt{x}$ dicerminkan terhadap sumbu X? :: $y = -\sqrt{x}$
+& f dikali 2 lalu dinaikkan 3? :: $2f(x) + 3$
+& f dinaikkan 3 lalu dikali 2? :: $2f(x) + 6$
+& Puncak $y = x^2$ setelah jadi $y = (x - 1)^2 - 5$? :: (1, -5)
 - Menambah bilangan di luar fungsi menggeser grafik ke atas atau ke bawah.
 - Mengganti x dengan $x - a$ menggeser grafik ke kanan sejauh a.
 - $-f(x)$ mencerminkan terhadap sumbu X, $f(-x)$ mencerminkan terhadap sumbu Y.
@@ -231,6 +742,33 @@
 > Geser ke atas 2: $y = (x - 3)^2 + 2$.
 ! $f(x - 3)$ bergeser ke kanan, bukan ke kiri, walaupun tandanya minus.
 # ch-matematika-12-6
+* Bagian-bagian lingkaran
++ Kalau piza dipotong dari tengah, tiap potongnya disebut juring. Pinggiran melengkungnya disebut busur. Kalau dua ujung busur dihubungkan garis lurus, garis itu tali busur, dan daerah kecil di antara keduanya disebut tembereng.
+~ Busur :: bagian dari keliling lingkaran
+~ Juring :: daerah yang dibatasi dua jari-jari dan satu busur
+~ Tembereng :: daerah yang dibatasi tali busur dan busur
+~ Tali busur :: garis lurus antara dua titik pada lingkaran
+~ Sudut pusat :: sudut di pusat lingkaran yang menentukan besar busur dan juringnya
+* Menghitung dengan derajat
++ Semuanya soal perbandingan dengan 360°. Sudut 60° adalah seperenam lingkaran, jadi busurnya seperenam keliling dan juringnya seperenam luas. Sebaliknya, kalau diketahui panjang busur atau luas juring, sudutnya bisa dicari dengan perbandingan yang sama.
+~ Perbandingan dasar :: $\frac{\alpha}{360°} = \frac{\text{panjang busur}}{\text{keliling}} = \frac{\text{luas juring}}{\text{luas lingkaran}}$
+~ Keliling juring :: panjang busur ditambah dua jari-jari
+* Mengenal radian
++ Derajat itu buatan manusia (kenapa 360?), sedangkan radian muncul dari lingkarannya sendiri. Satu radian adalah sudut yang panjang busurnya sama dengan jari-jari, kira-kira 57,3°. Karena keliling $2 \pi r$, satu putaran sama dengan $2 \pi$ radian. Untuk mengubah, ingat saja $180° = \pi$.
+~ Satu radian :: sudut pusat yang panjang busurnya sama dengan jari-jari, sekitar 57,3°
+~ Derajat ke radian :: dikali $\frac{\pi}{180}$
+~ Radian ke derajat :: dikali $\frac{180}{\pi}$
+~ Satu putaran :: 360° atau $2 \pi$ radian
+* Luas tembereng
++ Hitung luas juringnya, lalu kurangi segitiga yang dibentuk dua jari-jari dan tali busur. Untuk sudut 90°, segitiganya siku-siku dengan luas $\frac{1}{2}r^2$. Untuk sudut lain, luasnya $\frac{1}{2}r^2 \sin \alpha$.
+~ Luas segitiga di dalam juring :: $\frac{1}{2} r^2 \sin \alpha$
+* Pemakaian
++ Panjang busur dipakai menghitung jarak ujung jarum jam, lintasan ayunan, dan jarak dua kota di permukaan bumi. Luas juring dipakai untuk daerah yang disapu penyiram taman atau wiper mobil. Untuk wiper, kurangi juring besar dengan juring kecil karena karetnya tidak sampai ke pusat.
+& Ubah 60° ke radian. :: $\frac{\pi}{3}$
+& Ubah $\frac{3\pi}{4}$ radian ke derajat. :: 135°
+& $r = 10$ cm, $\theta = 2$ radian. Panjang busurnya? :: 20 cm
+& Juring 120° itu berapa bagian lingkaran? :: sepertiga
+& $r = 6$ cm, $\theta = 1$ radian. Luas juringnya? :: 18 cm²
 - Busur adalah bagian keliling, juring adalah bagian luas yang dibatasi dua jari-jari.
 - Tembereng adalah daerah antara tali busur dan busur.
 - Radian adalah satuan sudut: $180° = \pi$ radian.

@@ -201,6 +201,7 @@ export async function createProfile(input: ProfileInput) {
         parent_token: '00000000-0000-0000-0000-000000000000',
         consent_at: now,
         parent_notified_at: null,
+        study_ai_notice_at: now,
         created_at: now,
       },
     })
@@ -237,10 +238,12 @@ export async function notifyParent() {
       { method: 'POST' },
     )
     if (!error && data?.ok && state.profile) {
+      const now = new Date().toISOString()
       setState({
         profile: {
           ...state.profile,
-          parent_notified_at: new Date().toISOString(),
+          parent_notified_at: now,
+          study_ai_notice_at: now,
         },
       })
     }
@@ -291,7 +294,8 @@ export async function deleteMyData() {
   await db.auth.signOut({ scope: 'local' })
 }
 
-/** Whether this account may open "Rangkum halaman buku" and "Tanya tutor" (src/lib/features.ts). */
+/** Whether this account may open "Rangkum materi" and "Tanya tutor" (src/lib/features.ts). */
 export function useStudyAi(): boolean {
-  return mayUseStudyAi(useSession().admin ? 'admin' : 'student')
+  const { admin, profile } = useSession()
+  return admin || (profile !== null && mayUseStudyAi(profile))
 }

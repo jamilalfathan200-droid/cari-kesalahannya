@@ -515,6 +515,8 @@
     "stepping-stones": { "verify_jwt": false },
     "guide-step": { "verify_jwt": false },
     "read-page": { "verify_jwt": false },
+    "make-quiz": { "verify_jwt": false },
     "ask-tutor": { "verify_jwt": false },
+    "announce-study-ai": { "verify_jwt": false },
   },
 }

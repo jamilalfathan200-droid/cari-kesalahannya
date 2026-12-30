@@ -16,6 +16,7 @@ export type Caller = {
   level: 'SMP' | 'SMA'
   grade: number
   role: 'student' | 'admin'
+  study_ai_notice_at: string | null
 }
 
 /** The signed-in caller's id, profile or not (a half-finished sign-up can still delete itself). */
@@ -54,7 +55,7 @@ export async function requireUser(
     requireAuthId(req, db),
     db
       .from('profiles')
-      .select('id, level, grade, role')
+      .select('id, level, grade, role, study_ai_notice_at')
       .eq('id', claimed)
       .maybeSingle(),
   ])
@@ -64,9 +65,13 @@ export async function requireUser(
   return profile as Caller
 }
 
-/** The new study tools are not open to students yet (src/lib/features.ts). */
+/** The study tools open once the parent was told about them (src/lib/features.ts). */
 export function requireStudyAi(user: Caller) {
-  if (!mayUseStudyAi(user.role)) {
-    throw new HttpError(403, 'not_open', 'Fitur ini belum dibuka.')
+  if (!mayUseStudyAi(user)) {
+    throw new HttpError(
+      403,
+      'not_open',
+      'Fitur ini dibuka setelah orang tuamu mendapat kabar lewat email.',
+    )
   }
 }

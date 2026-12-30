@@ -1,4 +1,33 @@
 # ch-bahasa-indonesia-7-1
+* Mengenal teks deskripsi
++ Coba ceritakan pantai favoritmu sampai temanmu seolah berdiri di sana. Itulah teks deskripsi: menggambarkan satu objek dengan rinci. Objeknya bisa tempat, orang, hewan, atau benda. Bukan sekadar "pantainya bagus", tetapi pasirnya seperti apa, bunyinya bagaimana, baunya apa.
+~ Teks deskripsi :: teks yang menggambarkan objek dengan rinci sehingga pembaca seolah mengalaminya
+~ Tujuan teks deskripsi :: membuat pembaca seolah melihat, mendengar, dan merasakan objek
+~ Ciri objek teks deskripsi :: khusus, satu objek tertentu, misalnya Pantai Kuta
+* Susunannya
++ Mulai dengan identifikasi: nama, letak, dan gambaran umum. Lalu deskripsi bagian: rincian dari satu sisi ke sisi lain. Tutup dengan kesan. Urutannya bisa dari depan ke belakang, dari yang besar ke kecil, atau dari yang paling menarik.
+~ Identifikasi :: gambaran umum objek: nama, letak, dan ciri utamanya
+~ Deskripsi bagian :: rincian tiap bagian objek
+~ Simpulan atau kesan :: perasaan atau pendapat penulis tentang objek
+* Memakai pancaindra
++ Kalimat jadi hidup kalau memakai pancaindra. "Angin asin menerpa wajahku" memakai perabaan dan penciuman. Pakai kata khusus: bukan "berjalan" tetapi "menyusuri", bukan "wangi" tetapi "harum melati".
+~ Kalimat perincian :: kalimat yang merinci bagian objek memakai pancaindra
+~ Kata khusus :: kata yang maknanya sempit dan jelas, misalnya melirik, bukan melihat
+~ Kata sifat dalam deskripsi :: menggambarkan keadaan, misalnya sejuk, biru jernih, berkilau
+* Majas
++ Personifikasi membuat benda seolah manusia: "ombak berkejaran". Simile membandingkan dengan kata seperti: "airnya bening seperti kaca". Pakai secukupnya supaya tidak berlebihan.
+~ Personifikasi :: majas yang memberi sifat manusia pada benda, misalnya "angin berbisik"
+~ Simile :: perbandingan memakai kata seperti, bagai, atau laksana
+~ Hiperbola :: melebih-lebihkan, misalnya "suaranya mengguncang langit"
+* Ejaan yang perlu diingat
++ Kata depan di, ke, dari ditulis terpisah kalau menunjukkan tempat: di pantai, ke gunung. Awalan di- ditulis serangkai kalau diikuti kata kerja: dilihat, ditulis. Nama tempat memakai huruf besar: Danau Toba, Pulau Lombok.
+~ di sebagai kata depan :: ditulis terpisah karena menunjukkan tempat, misalnya di rumah
+~ di- sebagai awalan :: ditulis serangkai karena membentuk kata kerja, misalnya dimakan
+~ Huruf kapital nama tempat :: huruf pertama tiap unsur nama, misalnya Gunung Rinjani
+~ Kata sinonim dan antonim :: kata yang artinya mirip, dan kata yang artinya berlawanan
+& "Lampu kota menari di permukaan sungai." Majas apa? :: personifikasi
+& Perbaiki: "Kami bermain dipantai." :: Kami bermain di pantai.
+& "Bau ikan bakar menggelitik hidung." Pancaindra apa? :: penciuman
 - Teks deskripsi menggambarkan objek sehingga pembaca seolah melihat, mendengar, atau merasakannya.
 - Strukturnya: identifikasi (gambaran umum), deskripsi bagian (rincian), dan simpulan atau kesan.
 - Kalimat perincian memakai pancaindra: penglihatan, pendengaran, penciuman, perabaan, dan pengecapan.
@@ -9,6 +38,36 @@
 > "Pasirnya putih dan halus, airnya biru jernih sampai karang di dasarnya terlihat."
 ! "Di" sebagai awalan ditulis serangkai (dimakan), sebagai kata depan ditulis terpisah (di meja).
 # ch-bahasa-indonesia-7-2
+* Dunia yang tidak mungkin
++ Cerita fantasi berisi hal ajaib: sepatu yang bisa terbang, pintu menuju masa lalu, naga yang bersahabat. Walau khayal, ceritanya tetap punya aturan sendiri. Kalau naganya tidak bisa berenang, jangan tiba-tiba ia menyelam tanpa alasan.
+~ Cerita fantasi :: cerita khayalan yang memuat keajaiban atau dunia yang tidak nyata
+~ Fantasi total dan irisan :: seluruhnya dunia khayal, dan campuran dengan dunia nyata
+~ Latar lintas ruang dan waktu :: latar cerita berpindah antara masa atau dunia yang berbeda
+* Susunan cerita
++ Orientasi mengenalkan tokoh, tempat, dan waktu. Komplikasi memunculkan masalah yang makin rumit sampai puncak. Resolusi menyelesaikannya. Tanpa masalah, cerita terasa datar.
+~ Orientasi :: bagian pengenalan tokoh, latar, dan keadaan awal
+~ Komplikasi :: bagian masalah yang berkembang sampai puncak
+~ Resolusi :: bagian penyelesaian masalah
+~ Klimaks :: puncak ketegangan cerita
+* Unsur cerita
++ Tokoh punya watak, terlihat dari ucapan dan tindakannya. Protagonis tokoh utama yang didukung, antagonis penentangnya. Latar ada tempat, waktu, suasana. Alur bisa maju, mundur, atau campuran. Tema adalah gagasan pokok, amanat adalah pesannya.
+~ Protagonis dan antagonis :: tokoh yang didukung pembaca, dan tokoh yang menentangnya
+~ Latar :: tempat, waktu, dan suasana cerita
+~ Alur maju, mundur, campuran :: urut dari awal, mulai dari masa lalu, dan gabungan
+~ Tema dan amanat :: gagasan pokok cerita, dan pesan yang ingin disampaikan
+~ Watak :: sifat tokoh, terlihat dari ucapan, tindakan, dan pikirannya
+* Sudut pandang
++ Kalau penceritanya "aku", pembaca hanya tahu yang dipikirkan aku. Kalau memakai "ia", pencerita bisa tahu semua tokoh (serba tahu) atau hanya mengikuti satu tokoh. Pilih satu dan jangan berganti di tengah.
+~ Sudut pandang orang pertama :: pencerita memakai "aku" atau "saya"
+~ Sudut pandang orang ketiga serba tahu :: pencerita tahu pikiran semua tokoh
+* Menulis dialog
++ Kalimat langsung diapit tanda petik dan huruf pertamanya kapital: Ibu berkata, "Masuklah." Kalau pengantarnya di belakang, pakai koma sebelum tanda petik penutup: "Masuklah," kata Ibu. Kalimat tidak langsung: Ibu menyuruhku masuk.
+~ Kalimat langsung :: ucapan yang dikutip persis dan diapit tanda petik
+~ Kalimat tidak langsung :: ucapan yang diceritakan kembali tanpa tanda petik
+~ Kata sambung urutan waktu :: setelah itu, kemudian, sementara itu, tiba-tiba
+& "Rani menemukan pintu cahaya, lalu terjebak di sana." Bagian apa? :: komplikasi
+& Perbaiki: Ayah bertanya "kamu dari mana"? :: Ayah bertanya, "Kamu dari mana?"
+& "Hutan itu gelap dan mencekam." Menunjukkan latar? :: suasana
 - Cerita fantasi memuat keajaiban dan dunia khayal.
 - Strukturnya: orientasi (pengenalan), komplikasi (masalah), dan resolusi (penyelesaian).
 - Unsur cerita: tokoh, latar, alur, sudut pandang, tema, dan amanat.
@@ -19,6 +78,35 @@
 > "Ayo, masuk ke gua itu!" kata Rara.
 ! Tanda baca akhir ucapan ditulis di dalam tanda petik.
 # ch-bahasa-indonesia-7-3
+* Petunjuk yang bisa diikuti
++ Resep sup, cara mencuci tangan, dan aturan main gobak sodor semuanya teks prosedur. Tujuannya supaya orang berhasil melakukannya. Kalau ada satu langkah hilang, hasilnya bisa gagal. Coba minta temanmu mengikuti tulisanmu tanpa bertanya.
+~ Teks prosedur :: teks berisi langkah-langkah melakukan atau membuat sesuatu
+~ Jenis teks prosedur :: cara membuat, cara menggunakan, dan cara melakukan
+~ Tujuan teks prosedur :: membantu pembaca mencapai hasil dengan langkah yang benar
+* Susunannya
++ Mulai dengan judul dan tujuan, misalnya "Cara Membuat Sup Bayam". Lalu alat dan bahan dengan takaran. Langkah ditulis berurutan. Penutup berisi saran atau harapan.
++ Contoh singkat: "Cara Membuat Teh Jahe. Bahan: 1 ruas jahe, 1 kantong teh, 200 ml air. Langkah: memarkan jahe, rebus selama 5 menit, lalu tuang ke gelas berisi teh."
+~ Susunan teks prosedur :: tujuan, alat dan bahan, langkah-langkah, penutup
+~ Judul teks prosedur :: menyebut hal yang dibuat atau dilakukan, biasanya diawali "Cara"
+~ Bagian yang boleh tidak ada :: penutup, serta alat dan bahan pada prosedur sederhana
+* Bahasa yang dipakai
++ Pakai kalimat perintah: "Potong wortel." Kata kerjanya imperatif, kadang berakhiran -kan atau -lah: masukkan, aduklah. Tambahkan keterangan cara ("perlahan"), alat ("dengan pisau"), dan waktu ("selama lima menit"). Kata penghubungnya kemudian, setelah itu, lalu.
+~ Kalimat perintah :: kalimat yang menyuruh, misalnya "Cuci sayurnya."
+~ Kalimat saran dan larangan :: "Sebaiknya pakai air bersih.", dan "Jangan memasak terlalu lama."
+~ Kata kerja imperatif :: kata kerja perintah, misalnya potong, tuangkan, aduklah
+~ Keterangan cara, alat, waktu :: perlahan, dengan pisau, selama 5 menit
+~ Konjungsi urutan :: pertama, kemudian, selanjutnya, terakhir
+* Kata baku
++ Banyak kata yang sering salah tulis. Yang baku: apotek, praktik, nasihat, izin, risiko, jadwal, sekadar, hakikat, sistem. Kalau ragu, cek KBBI daring.
+~ Bentuk baku apotik, praktek, nasehat :: apotek, praktik, nasihat
+~ Bentuk baku ijin, resiko, jadual :: izin, risiko, jadwal
+~ KBBI :: Kamus Besar Bahasa Indonesia, rujukan kata baku
+* Menjaga tubuh
++ Topik bab ini hal baik bagi tubuh: makan sayur, minum cukup, tidur cukup, dan bergerak. Saat menulis resep sehat, sebutkan manfaatnya supaya orang tertarik mencoba.
+~ Kalimat fakta manfaat :: menyertakan alasan, misalnya "Bayam mengandung zat besi"
+& "Aduk selama 3 menit." Keterangan apa yang dipakai? :: waktu
+& Perbaiki: "Minumlah obat dari apotik." :: Minumlah obat dari apotek.
+& Langkah ditulis acak. Apa akibatnya? :: pembaca bingung dan hasilnya bisa gagal
 - Teks prosedur berisi langkah melakukan atau membuat sesuatu.
 - Strukturnya: tujuan, alat dan bahan, langkah-langkah, dan penutup.
 - Cirinya memakai kalimat perintah, kata kerja imperatif (potong, masukkan), dan keterangan cara (perlahan).
@@ -29,6 +117,36 @@
 > Kata yang benar "Masukkan gula ke dalam air."
 ! "Masukan" berarti saran atau input, "masukkan" adalah perintah.
 # ch-bahasa-indonesia-7-4
+* Apa itu berita
++ Berita melaporkan kejadian nyata yang penting atau menarik. Beda dengan cerita, berita tidak boleh dikarang. Penulisnya memeriksa dulu ke orang yang tahu (narasumber) sebelum menulis.
+~ Teks berita :: laporan tentang peristiwa nyata yang baru, penting, atau menarik
+~ Narasumber :: orang yang memberi keterangan untuk berita
+~ Syarat berita :: faktual, aktual, penting, dan menarik
+* 5W + 1H
++ Berita lengkap menjawab: apa yang terjadi, siapa yang terlibat, kapan, di mana, mengapa, dan bagaimana. Coba cari keenamnya di paragraf awal. Biasanya apa, siapa, kapan, di mana ada di sana. Mengapa dan bagaimana biasanya dijelaskan di paragraf berikutnya.
+~ 5W + 1H :: what, who, when, where, why, how
+~ ADIKSIMBA :: apa, di mana, kapan, siapa, mengapa, bagaimana
+~ Pertanyaan "mengapa" :: menanyakan penyebab atau alasan
+~ Pertanyaan "bagaimana" :: menanyakan proses atau keadaan
+* Susunan piramida terbalik
++ Yang paling penting di atas, rincian di bawah. Jadi pembaca yang terburu-buru tetap dapat intinya. Urutannya judul, kepala berita (lead), tubuh, ekor. Ekor berita boleh dipotong tanpa menghilangkan inti.
+~ Kepala berita (lead) :: paragraf awal yang memuat inti berita
+~ Tubuh berita :: rincian peristiwa
+~ Ekor berita :: keterangan tambahan yang kurang penting
+~ Piramida terbalik :: susunan berita dari yang terpenting ke yang kurang penting
+* Fakta dan opini
++ "Kebakaran terjadi pukul 02.00" adalah fakta, bisa diperiksa. "Petugas itu sangat hebat" adalah opini. Kata seperti "menurut saya", "sangat indah", "seharusnya" menandai opini. Berita yang baik memisahkan keduanya.
+~ Fakta :: hal yang benar terjadi dan bisa dibuktikan
+~ Opini :: pendapat seseorang yang bisa berbeda-beda
+~ Tanda opini :: kata menurut saya, sebaiknya, sangat, mungkin
+* Kalimat aktif, pasif, dan bahasa berita
++ Aktif: "Warga menanam bakau." Pasif: "Bakau ditanam warga." Artinya sama, yang ditonjolkan berbeda. Bahasa berita baku, singkat, dan jelas. Konjungsi bahwa dipakai mengutip: "Ia mengatakan bahwa sungai mulai bersih."
+~ Kalimat aktif dan pasif :: subjek melakukan (me-, ber-), dan subjek dikenai (di-, ter-)
+~ Kata baku dalam berita :: dipakai supaya jelas dan resmi bagi semua pembaca
+~ Konjungsi bahwa :: menghubungkan ucapan atau pernyataan dalam kalimat tidak langsung
+& Ubah jadi pasif: "Siswa membersihkan pantai." :: Pantai dibersihkan siswa.
+& "Banjir melanda tiga desa pada Senin malam." Menjawab unsur apa saja? :: apa, di mana, kapan
+& "Pemandangannya paling indah di dunia." Fakta atau opini? :: opini
 - Teks berita melaporkan peristiwa nyata dan baru.
 - Isinya menjawab 5W + 1H: apa, siapa, kapan, di mana, mengapa, dan bagaimana.
 - Struktur berita: judul, kepala berita, tubuh, dan ekor. Yang terpenting ditulis di awal.
@@ -39,6 +157,37 @@
 > Kata "sangat seru" adalah penilaian, jadi opini.
 ! Judul yang heboh belum tentu sesuai isi. Baca beritanya sampai selesai.
 # ch-bahasa-indonesia-7-5
+* Fiksi dan nonfiksi
++ Novel dan komik itu fiksi, isinya rekaan. Ensiklopedia dan buku pelajaran itu nonfiksi, isinya fakta. Ada juga yang di tengah, misalnya novel sejarah. Sebelum membaca, lihat sampul, judul, dan ringkasan di belakang untuk menebak isinya.
+~ Buku fiksi :: berisi cerita rekaan, misalnya novel dan komik
+~ Buku nonfiksi :: berisi fakta, misalnya ensiklopedia dan biografi
+~ Blurb :: ringkasan menarik di sampul belakang buku
+* Bagian buku
++ Kalau mencari bab, buka daftar isi. Kalau mencari kata tertentu, buka indeks di belakang. Kalau tidak tahu arti istilah, buka glosarium. Kalau ingin tahu sumbernya, buka daftar pustaka.
+~ Daftar isi :: daftar bab dan nomor halamannya
+~ Indeks :: daftar kata penting beserta halamannya, di bagian belakang
+~ Glosarium :: daftar istilah dan artinya
+~ Daftar pustaka :: daftar sumber yang dipakai penulis
+~ Kata pengantar (prakata) :: tulisan pembuka dari penulis
+* Cara membaca cepat
++ Skimming: baca judul, paragraf awal, dan kalimat pertama tiap paragraf untuk tahu gambaran umum. Scanning: mata mencari satu hal, misalnya nomor telepon. Membaca intensif berarti pelan dan teliti untuk paham betul.
+~ Skimming :: membaca sekilas untuk tahu gambaran umum
+~ Scanning :: memindai untuk mencari informasi tertentu
+~ Membaca intensif :: membaca teliti untuk memahami sepenuhnya
+* Gagasan utama
++ Setiap paragraf punya satu gagasan utama. Kalau ada di awal disebut deduktif, di akhir induktif, di awal dan akhir campuran. Kalimat lainnya menjelaskan. Coba tanyakan: paragraf ini sebenarnya mau bilang apa?
+~ Gagasan utama :: hal pokok yang dibahas dalam satu paragraf
+~ Kalimat penjelas :: kalimat yang mendukung gagasan utama
+~ Paragraf deduktif dan induktif :: gagasan utama di awal, dan di akhir
+~ Paragraf campuran :: gagasan utama di awal lalu ditegaskan di akhir
+* Merangkum dan menanggapi
++ Catat gagasan utama tiap paragraf, lalu susun dengan kalimatmu sendiri. Rangkuman tidak memuat pendapatmu. Kalau tanggapan, justru pendapatmu yang dibutuhkan, lengkap dengan alasannya.
+~ Rangkuman :: isi pokok bacaan yang ditulis singkat dengan kalimat sendiri
+~ Beda rangkuman dan tanggapan :: rangkuman tanpa pendapat, tanggapan berisi pendapat dan alasan
+~ Peta pikiran :: catatan bercabang untuk mengingat isi buku
+& Mencari jadwal kereta tertentu di daftar panjang memakai cara? :: scanning
+& Tidak tahu arti "fotosintesis" di buku. Buka bagian? :: glosarium
+& "Jadi, sungai harus dijaga." ada di akhir paragraf sebagai pokoknya. Jenisnya? :: induktif
 - Buku fiksi berisi cerita rekaan, buku nonfiksi berisi fakta dan penjelasan.
 - Bagian buku: daftar isi, glosarium (arti istilah), indeks, dan daftar pustaka.
 - Memindai (scanning) mencari informasi tertentu, membaca sekilas (skimming) mencari gambaran umum.
@@ -49,6 +198,36 @@
 > Biasanya kalimat itu ada di awal atau akhir.
 ! Rangkuman bukan menyalin beberapa kalimat dari buku.
 # ch-bahasa-indonesia-7-6
+* Kenapa masih menulis surat
++ Chat memang cepat, tetapi surat dipakai untuk hal penting: izin tidak masuk, undangan, atau menyampaikan perasaan dengan lebih dalam. Yang membedakan adalah kepada siapa dan untuk apa.
+~ Surat :: alat komunikasi tertulis dari satu pihak ke pihak lain
+~ Surat pribadi :: surat untuk teman atau keluarga dengan bahasa akrab
+~ Surat resmi (dinas) :: surat dari lembaga atau untuk urusan resmi dengan bahasa baku
+* Bagian surat pribadi
++ Isinya tempat dan tanggal, salam pembuka, isi pembuka (menanyakan kabar), isi utama, penutup, salam penutup, dan nama. Bahasanya akrab tetapi tetap sopan, terutama untuk orang yang lebih tua.
+~ Bagian surat pribadi :: tempat tanggal, salam, pembuka, isi, penutup, nama
+~ Contoh salam pembuka pribadi :: "Halo, Dini!" atau "Untuk Nenek tersayang,"
+~ Kata sapaan :: kata untuk memanggil, misalnya Bapak, Ibu, Kakak, ditulis dengan huruf kapital
+* Bagian surat resmi
++ Kop surat memuat nama dan alamat lembaga. Lalu nomor, lampiran, hal, tanggal, alamat tujuan, salam "Dengan hormat,", isi, penutup, tanda tangan, nama terang, dan tembusan. Alamat tujuan memakai Yth.
+~ Kop surat :: kepala surat berisi nama, alamat, dan lambang lembaga
+~ Hal dan lampiran :: isi pokok surat, dan berkas yang disertakan
+~ Yth. :: Yang terhormat, ditulis di depan nama penerima
+~ Salam pembuka surat resmi :: "Dengan hormat,"
+~ Tembusan :: pihak lain yang juga menerima salinan surat
+* Surel dan pesan ke guru
++ Isi subjek jelas ("Izin tidak masuk, Raka 7B"), beri salam, perkenalkan diri, sampaikan maksud, ucapkan terima kasih. Hindari singkatan seperti "yg", "gmn", dan jangan mengirim larut malam.
+~ Subjek surel :: judul singkat isi pesan
+~ Pesan sopan kepada guru :: salam, nama dan kelas, maksud, terima kasih
+* Bahasa dan ejaan
++ Kalimat efektif singkat dan jelas. "Kami mengundang Bapak untuk hadir pada acara..." lebih baik daripada berputar-putar. Setelah salam pembuka memakai koma. Tanggal ditulis lengkap: Bandung, 5 Agustus 2026.
+~ Kalimat efektif :: kalimat singkat, jelas, dan tidak bermakna ganda
+~ Tanda baca setelah salam pembuka :: koma
+~ Penulisan tanggal surat :: nama kota, koma, lalu tanggal lengkap tanpa titik
+~ Penulisan nomor dan alamat :: singkatan resmi seperti Jln. dan No. boleh di alamat
+& Surat undangan rapat OSIS kepada orang tua termasuk surat? :: resmi
+& Perbaiki: "Dengan Hormat" :: Dengan hormat,
+& Perbaiki pesan: "Pak bsk saya g masuk" :: Selamat malam, Pak. Saya Raka kelas 7B. Besok saya izin tidak masuk karena sakit. Terima kasih.
 - Surat pribadi untuk teman atau keluarga, bahasanya santai dan sopan.
 - Surat resmi memakai bahasa baku dan punya kop, nomor, lampiran, hal, salam, isi, dan tanda tangan.
 - Isi surat terdiri dari pembuka, isi, dan penutup.
@@ -59,6 +238,36 @@
 > "Selamat pagi, Bu. Saya Dimas dari kelas 7A."
 ! Kata sapaan ditulis dengan huruf besar: Ibu Guru, Bapak Kepala Sekolah.
 # ch-bahasa-indonesia-8-1
+* Melaporkan yang diamati
++ Kamu mengamati kucing: makanannya, cara bergerak, cara berkembang biak, lalu menuliskannya sebagai pengetahuan umum. Itulah laporan hasil observasi. Yang dibahas kucing secara umum, bukan si Belang di rumahmu. Kalau membahas si Belang saja, itu deskripsi.
+~ Teks LHO :: teks yang memaparkan hasil pengamatan tentang suatu objek secara umum dan sesuai fakta
+~ Beda LHO dan deskripsi :: LHO tentang jenis secara umum, deskripsi tentang satu objek tertentu
+~ Sifat LHO :: objektif, faktual, dan sistematis
+* Susunannya
++ Pernyataan umum mengenalkan objek: apa itu dan termasuk kelompok apa. Deskripsi bagian merinci: ciri, tempat hidup, makanan. Simpulan menutup dengan manfaat atau rangkuman.
++ Contoh pembuka: "Kelelawar adalah mamalia yang dapat terbang. Hewan ini aktif pada malam hari." Definisinya dulu, baru rinciannya.
+~ Pernyataan umum :: pembuka berisi pengertian dan golongan objek
+~ Deskripsi bagian dalam LHO :: rincian ciri dan bagian objek
+~ Deskripsi manfaat :: penjelasan kegunaan objek bagi kehidupan
+* Melakukan observasi
++ Tentukan objek, buat daftar yang akan diamati, amati, dan catat. Tambahkan wawancara atau buku. Tulis apa adanya: "tinggi pohon sekitar 3 meter", bukan "pohonnya tinggi sekali".
+~ Observasi :: mengamati objek langsung dengan teliti dan mencatatnya
+~ Langkah menulis LHO :: tentukan objek, amati, catat, buat kerangka, tulis, periksa
+~ Kerangka tulisan :: rencana urutan isi sebelum menulis
+~ Data hasil pengamatan :: ukuran, jumlah, warna, dan perilaku yang benar-benar terlihat
+* Bahasa LHO
++ Kalimat definisi menjelaskan pengertian: "Paus adalah mamalia laut." Kalimat klasifikasi mengelompokkan: "Paus dibagi menjadi dua." Pakai kata benda umum, istilah ilmiah, dan kalimat baku.
+~ Kalimat definisi :: menjelaskan pengertian, memakai adalah, ialah, merupakan
+~ Kalimat klasifikasi :: mengelompokkan, memakai dibagi menjadi, terdiri atas, tergolong
+~ Kata teknis :: istilah bidang tertentu, misalnya herbivor dan mamalia
+~ Konjungsi penambahan dan perbedaan :: dan, serta, selain itu, sedangkan, namun
+* Memeriksa
++ Setelah selesai, cek: apakah ada pendapat pribadi yang masuk, apakah data benar, apakah kalimatnya baku. "Terdiri dari" yang baku adalah "terdiri atas".
+~ Bentuk baku "terdiri dari" :: terdiri atas
+~ Menyunting :: memeriksa dan memperbaiki isi, kalimat, dan ejaan
+& "Komodo adalah kadal terbesar di dunia." Kalimat apa? :: definisi
+& "Kucingku Milo sangat lucu dan manja." Cocok untuk LHO? :: tidak, itu deskripsi dan pendapat
+& "Tumbuhan dibagi menjadi dua kelompok." Kalimat apa? :: klasifikasi
 - Teks laporan hasil observasi (LHO) memaparkan hasil pengamatan secara umum dan apa adanya.
 - Strukturnya: pernyataan umum, deskripsi bagian, dan simpulan atau deskripsi manfaat.
 - Bahasanya baku, objektif, dan memakai kata teknis.
@@ -69,6 +278,36 @@
 > Jadi kalimat kedua.
 ! Jangan memasukkan pendapat pribadi seperti "menurut saya lucu" ke dalam LHO.
 # ch-bahasa-indonesia-8-2
+* Kata yang mengajak
++ Setiap hari kita melihat ratusan ajakan: beli ini, hemat listrik, jangan buang sampah. Iklan, slogan, dan poster sama-sama membujuk dengan kata singkat. Bedanya, slogan hanya kalimat, poster memadukan gambar, dan iklan bisa di mana saja termasuk video.
+~ Iklan :: pesan untuk mengenalkan dan mengajak orang memakai barang, jasa, atau ide
+~ Slogan :: kalimat pendek yang mudah diingat untuk menyampaikan tujuan
+~ Poster :: gambar dan tulisan singkat yang ditempel di tempat umum
+* Jenis iklan
++ Iklan komersial menjual, iklan layanan masyarakat mengajak kebaikan. Di koran ada iklan baris (singkat), iklan kolom (lebih besar, ada gambar), dan iklan advertorial (mirip artikel). Di TV ada audio visual.
+~ Iklan komersial dan layanan masyarakat :: untuk menjual, dan untuk mengajak kebaikan
+~ Iklan baris dan iklan kolom :: singkat beberapa baris, dan berkotak dengan gambar
+~ Iklan cetak, elektronik, digital :: di koran, di radio atau TV, dan di internet
+* Bahasa persuasif
++ Pakai kata ajakan: ayo, mari, segera. Pakai kalimat pendek, rima, atau permainan kata: "Buang sampah pada tempatnya, sehat lingkungannya". Sebut keunggulan yang nyata, bukan "obat segala penyakit".
+~ Bahasa persuasif :: bahasa yang membujuk pembaca
+~ Kata ajakan :: ayo, mari, segera, jangan lewatkan
+~ Ciri slogan yang baik :: pendek, mudah diingat, dan bermakna jelas
+~ Rima dalam slogan :: persamaan bunyi supaya mudah diingat
+~ Kalimat pujian produk :: sebutkan keunggulan nyata, bukan janji berlebihan
+* Membuat poster
++ Tentukan pesan dan sasaran. Pilih satu gambar kuat, tulisan besar, dan warna kontras. Jangan penuh tulisan. Orang harus paham dalam tiga detik saat lewat.
+~ Unsur poster :: gambar, kalimat singkat, warna menarik, dan nama pembuat pesan
+~ Sasaran :: orang yang dituju oleh iklan atau poster
+~ Tata letak poster :: pesan utama paling besar, sisanya mendukung
+* Iklan yang jujur
++ Sebagai pembaca, tanyakan: apa buktinya, siapa yang membuat, apa yang tidak disebutkan? Hati-hati dengan tulisan kecil "syarat dan ketentuan berlaku". Iklan tidak boleh menghina atau menipu.
+~ Iklan menyesatkan :: iklan yang janjinya tidak benar atau menyembunyikan syarat
+~ Pesan tersirat :: maksud yang tidak ditulis langsung, misalnya memakai produk ini berarti keren
+~ Hiperbola dalam iklan :: ungkapan berlebihan, misalnya "sekali cuci bersih selamanya"
+& "Hemat air hari ini, selamat esok hari." Bentuk apa? :: slogan
+& "Ayo donor darah!" dari PMI termasuk iklan? :: layanan masyarakat
+& Poster penuh paragraf panjang. Apa kekurangannya? :: sulit dibaca sekilas
 - Iklan menawarkan barang, jasa, atau ajakan supaya orang tertarik.
 - Slogan adalah kalimat pendek yang mudah diingat. Poster memadukan gambar dan kalimat singkat.
 - Iklan layanan masyarakat mengajak kebaikan, tidak menjual barang.
@@ -79,6 +318,36 @@
 > "Kelas bersih, belajar tak letih."
 ! Slogan perusahaan memperkenalkan merek, poster memberi informasi atau ajakan.
 # ch-bahasa-indonesia-8-3
+* Ilmu dengan bahasa sehari-hari
++ Artikel ilmiah populer menjelaskan ilmu supaya orang biasa paham, misalnya "Kenapa kita menguap?" di majalah. Isinya tetap berdasarkan penelitian, tetapi bahasanya ringan dan contohnya dekat. Berbeda dengan karya ilmiah murni yang ditulis untuk ahli.
+~ Artikel ilmiah populer :: tulisan berisi ilmu yang disampaikan dengan bahasa mudah untuk umum
+~ Beda ilmiah murni dan populer :: untuk ahli dengan istilah teknis, dan untuk umum dengan bahasa ringan
+* Susunannya
++ Pendahuluan menarik perhatian, misalnya lewat pertanyaan atau cerita pendek. Isi menjelaskan dengan bukti. Simpulan merangkum dan memberi saran. Judulnya singkat dan memancing rasa ingin tahu.
++ Contoh pembuka: "Pernah menguap karena melihat temanmu menguap? Ternyata bukan karena mengantuk saja." Pembaca langsung penasaran dan ingin tahu jawabannya.
+~ Pendahuluan artikel :: pembuka yang mengenalkan topik dan menarik perhatian
+~ Isi artikel :: penjelasan dengan argumen, data, dan contoh
+~ Simpulan artikel :: rangkuman gagasan dan saran
+~ Judul menarik :: singkat, sesuai isi, dan memancing rasa ingin tahu
+* Menguatkan dengan bukti
++ Pendapat tanpa bukti lemah. Pakai data ("menurut WHO..."), hasil penelitian, atau pendapat ahli. Pilih sumber tepercaya: buku, jurnal, situs resmi. Fakta mendukung, opini menjelaskan pandanganmu.
+~ Argumen :: alasan yang didukung bukti
+~ Bukti yang kuat :: data, hasil penelitian, dan pendapat ahli
+~ Sumber tepercaya :: buku, jurnal, dan situs lembaga resmi
+* Mengutip dengan jujur
++ Kutipan langsung menyalin persis dan memakai tanda petik. Kutipan tidak langsung memakai kalimat sendiri. Keduanya wajib menyebut sumber. Menyalin tanpa menyebut sumber adalah plagiarisme.
+~ Kutipan langsung :: menyalin persis kata penulis dengan tanda petik
+~ Kutipan tidak langsung (parafrasa) :: menuliskan gagasan orang dengan kalimat sendiri
+~ Plagiarisme :: mengaku tulisan orang lain sebagai milik sendiri
+~ Penulisan daftar pustaka :: nama, tahun, judul (miring), kota: penerbit
+* Kata baku dan kalimat
++ Kata serapan punya bentuk baku: analisis (bukan analisa), risiko, kualitas, aktivitas, standar, metode. Istilah asing ditulis miring. Satu paragraf satu gagasan, dan pakai kata penghubung supaya mengalir.
+~ Bentuk baku analisa, kwalitas, aktifitas :: analisis, kualitas, aktivitas
+~ Penulisan istilah asing :: dicetak miring
+~ Kata penghubung sebab akibat :: karena, sehingga, akibatnya, oleh karena itu
+& "Menurut BMKG, 2025 termasuk tahun yang sangat panas." Kalimat ini menguatkan dengan? :: data atau pendapat lembaga
+& Mengubah kalimat orang dengan kata sendiri tetapi tanpa sumber. Boleh? :: tidak, tetap harus menyebut sumber
+& Perbaiki: "Hasil analisa menunjukan resiko tinggi." :: Hasil analisis menunjukkan risiko tinggi.
 - Artikel ilmiah populer menyampaikan ilmu dengan bahasa yang mudah dipahami umum.
 - Strukturnya: pendahuluan, isi (argumen dan bukti), lalu simpulan.
 - Argumen harus didukung data atau pendapat ahli.
@@ -89,6 +358,36 @@
 > Tambahkan bukti: sebutkan hasil penelitian dan sumbernya.
 ! Mengganti beberapa kata dari tulisan orang lain tanpa sumber tetap plagiat.
 # ch-bahasa-indonesia-8-4
+* Menilai dengan adil
++ Setelah menonton film, kamu pasti punya pendapat. Teks ulasan menuliskannya dengan alasan, bukan sekadar "bagus banget". Pembaca ingin tahu: ceritanya tentang apa, kuatnya di mana, lemahnya di mana, dan cocok untuk siapa.
+~ Teks ulasan :: teks yang menilai kelebihan dan kekurangan suatu karya
+~ Tujuan ulasan :: memberi pertimbangan kepada orang sebelum membaca atau menonton
+~ Karya yang bisa diulas :: buku, film, drama, lagu, dan pameran
+* Susunannya
++ Orientasi mengenalkan karya: judul, pengarang, jenis, tebal. Tafsiran isi menceritakan singkat tanpa membocorkan akhir. Evaluasi menilai kelebihan dan kekurangan. Rangkuman memberi kesimpulan dan saran.
+~ Orientasi ulasan :: pengenalan judul, pengarang, dan gambaran umum karya
+~ Tafsiran :: penjelasan isi karya menurut pengulas
+~ Evaluasi :: penilaian kelebihan dan kekurangan disertai alasan
+~ Rangkuman ulasan :: kesimpulan dan saran untuk pembaca
+~ Sinopsis :: ringkasan cerita
+* Yang dinilai dari karya fiksi
++ Nilai tema (menarik atau tidak), tokoh (terasa hidup atau tidak), alur (seru atau membingungkan), latar, dan gaya bahasa. Bandingkan dengan karya sejenis kalau perlu. Setiap penilaian diberi contoh dari ceritanya.
+~ Unsur intrinsik :: unsur di dalam cerita: tema, tokoh, alur, latar, sudut pandang, amanat
+~ Unsur ekstrinsik :: unsur dari luar, misalnya latar belakang pengarang dan nilai budaya
+~ Penilaian yang kuat :: disertai alasan dan contoh dari karya
+~ Penokohan :: cara pengarang menggambarkan watak tokoh
+* Bahasa ulasan
++ Pakai kata sifat penilai: menyentuh, menegangkan, datar. Pakai kata penghubung pertentangan untuk menyeimbangkan: "Alurnya lambat, tetapi akhir ceritanya mengejutkan." Kritik karyanya, bukan pribadi pengarang.
+~ Konjungsi pertentangan :: tetapi, namun, sedangkan, walaupun
+~ Kata sifat penilai :: menarik, menyentuh, datar, membosankan, mengejutkan
+~ Kritik santun :: menilai karya, bukan menghina pengarangnya
+* Menulis ulasanmu
++ Baca sampai selesai, tandai bagian penting, tulis tiga kelebihan dan satu dua kekurangan. Hindari spoiler. Judul karya ditulis miring dan kapital: novel Laskar Pelangi. Tutup dengan saran untuk siapa karya itu cocok.
+~ Spoiler :: membocorkan bagian penting atau akhir cerita
+~ Penulisan judul buku :: dicetak miring dengan huruf kapital di tiap kata utama
+& "Novel ini karya Andrea Hirata, terbit tahun 2005." Bagian apa? :: orientasi
+& "Filmnya jelek!" Apa yang kurang? :: alasan dan contoh
+& "Tokohnya kuat, namun latarnya kurang jelas." Konjungsi apa? :: pertentangan
 - Teks ulasan menilai kelebihan dan kekurangan karya.
 - Strukturnya: orientasi (pengenalan karya), tafsiran atau isi, evaluasi (penilaian), dan rangkuman.
 - Unsur yang diulas: tema, tokoh, alur, latar, dan gaya bahasa.
@@ -99,6 +398,37 @@
 > "Alur novel ini terasa lambat karena tiga bab pertama hanya berisi pengenalan tokoh."
 ! Jangan membocorkan akhir cerita dalam ulasan.
 # ch-bahasa-indonesia-8-5
+* Puisi itu padat
++ Puisi mengungkapkan perasaan dengan kata yang sedikit tetapi dalam. Barisnya disebut larik, kumpulan larik disebut bait. Puisi rakyat seperti pantun punya aturan tetap, puisi bebas tidak. Kamu bisa mulai dari satu perasaan, misalnya rindu.
+~ Puisi :: karya sastra yang mengungkapkan perasaan dengan bahasa padat dan indah
+~ Larik dan bait :: baris puisi, dan kumpulan larik
+~ Puisi rakyat dan puisi bebas :: terikat aturan (pantun, syair, gurindam), dan tidak terikat
+* Puisi lama
++ Pantun punya empat baris: dua sampiran, dua isi, rimanya a-b-a-b, tiap baris 8 sampai 12 suku kata. Syair empat baris semuanya isi dengan rima a-a-a-a. Gurindam dua baris, baris pertama sebab, baris kedua akibat.
+~ Pantun :: 4 baris, dua sampiran dan dua isi, rima a-b-a-b
+~ Syair :: 4 baris semuanya isi, rima a-a-a-a
+~ Gurindam :: 2 baris berisi nasihat, sebab lalu akibat
+~ Sampiran :: dua baris pertama pantun sebagai pengantar bunyi
+* Diksi dan imaji
++ Diksi adalah pilihan kata. "Senja" terasa berbeda dari "sore". Imaji membuat pembaca membayangkan: melihat (visual), mendengar (auditif), merasakan (taktil). "Daun berbisik" membuat kita mendengar.
+~ Diksi :: pemilihan kata yang tepat dan bermakna
+~ Imaji visual, auditif, taktil :: seolah melihat, mendengar, dan meraba atau merasakan
+~ Tipografi :: bentuk susunan tulisan puisi
+~ Rima :: persamaan bunyi dalam puisi
+* Majas
++ Simile: "matanya seperti bintang". Metafora: "ia bintang kelas". Personifikasi: "malam memelukku". Hiperbola: "menangis sampai banjir". Litotes merendah: "mampirlah ke gubukku". Ironi menyindir halus.
+~ Metafora :: membandingkan langsung tanpa kata seperti, misalnya "ibu adalah matahariku"
+~ Litotes :: merendahkan diri, misalnya "terimalah makanan seadanya"
+~ Ironi :: sindiran halus dengan mengatakan kebalikannya
+~ Repetisi :: pengulangan kata untuk menegaskan
+* Menulis dan membaca puisi
++ Tulis bebas dulu, lalu buang kata yang tidak perlu. Saat membacakan, perhatikan lafal, tekanan, jeda, dan ekspresi. Beri tanda jeda di naskahmu. Pahami maknanya dulu, baru suaranya mengikuti.
+~ Lafal, intonasi, ekspresi :: kejelasan ucapan, naik turunnya nada, dan mimik wajah
+~ Deklamasi :: membawakan puisi tanpa teks dengan gerak dan ekspresi
+~ Amanat puisi :: pesan yang ingin disampaikan penyair
+& "Hujan menari di atap rumahku." Majas apa? :: personifikasi
+& "Buah manggis di dalam peti / ... " Baris ini dalam pantun termasuk? :: sampiran
+& "Engkau pelita di gelapku" memakai majas? :: metafora
 - Puisi disusun dalam larik (baris) dan bait.
 - Unsur puisi: diksi (pilihan kata), rima (persamaan bunyi), majas, imaji (citraan), dan tipografi (bentuk tulisan).
 - Simile membandingkan dengan kata "seperti" atau "bagai", metafora membandingkan langsung.
@@ -109,6 +439,37 @@
 > Kalimatnya melebih-lebihkan, jadi hiperbola.
 ! "Wajahnya seperti bulan" adalah simile karena memakai kata "seperti", bukan metafora.
 # ch-bahasa-indonesia-8-6
+* Berbicara di depan umum
++ Hampir semua orang gugup saat berpidato. Yang membantu adalah persiapan: tahu siapa pendengarnya, apa tujuannya, dan berlatih. Pidato yang bagus tidak harus panjang. Pesannya satu dan jelas.
+~ Pidato :: berbicara di depan orang banyak untuk menyampaikan gagasan
+~ Tujuan pidato :: memberi tahu (informatif), mengajak (persuasif), dan menghibur (rekreatif)
+~ Mengenal pendengar :: menyesuaikan isi dan bahasa dengan usia dan kebutuhan mereka
+* Susunan pidato
++ Pembukaan: salam, sapaan dari yang paling dihormati, ucapan syukur, dan pengantar topik. Isi: gagasan dengan alasan dan contoh. Penutup: simpulan, ajakan, permintaan maaf, dan salam. Contoh penutup: "Teman-teman, mulai hari ini, mari bawa botol minum sendiri. Terima kasih."
+~ Pembukaan pidato :: salam, sapaan, ucapan syukur, dan pengantar topik
+~ Isi pidato :: gagasan utama dengan alasan, data, dan contoh
+~ Penutup pidato :: simpulan, ajakan, terima kasih, dan salam
+~ Urutan sapaan :: dimulai dari orang yang paling dihormati
+* Cara membawakan
++ Naskah dibaca, aman tetapi kaku. Menghafal bagus tetapi berisiko lupa. Impromptu dadakan. Ekstemporan memakai garis besar, paling disarankan karena terasa alami.
+~ Metode naskah dan menghafal :: membaca teks, dan mengingat seluruh teks
+~ Metode impromptu :: berbicara tanpa persiapan
+~ Metode ekstemporan :: memakai catatan garis besar, paling disarankan
+* Bahasa yang membujuk
++ Pakai kata "kita" supaya terasa bersama. Pakai pertanyaan retoris: "Maukah kita terus begini?" Ulangi kalimat kunci. Beri contoh nyata yang dekat dengan pendengar, misalnya sampah di selokan sekolah.
+~ Pertanyaan retoris :: pertanyaan yang tidak perlu dijawab, untuk menegaskan
+~ Kata "kita" dan "kami" :: mengajak pendengar, dan tidak termasuk pendengar
+~ Kata kerja ajakan :: marilah, ayo, jagalah
+~ Kalimat kunci :: kalimat pendek yang diulang supaya diingat
+* Penampilan
++ Berdiri tegak, pandang semua sisi, bicara tidak terlalu cepat, beri jeda setelah kalimat penting. Gerakan tangan secukupnya. Latihan di depan cermin atau rekam suaramu, lalu perbaiki.
+~ Kontak mata :: memandang pendengar supaya merasa diajak bicara
+~ Artikulasi dan intonasi :: kejelasan ucapan, dan naik turunnya nada
+~ Jeda :: berhenti sebentar supaya pendengar mencerna
+~ Cara mengurangi gugup :: berlatih, tarik napas, dan kuasai bahan
+& "Bapak kepala sekolah yang saya hormati, teman-teman yang saya cintai." Bagian apa? :: pembukaan
+& Ketua kelas diminta bicara mendadak. Metode apa? :: impromptu
+& "Siapa yang rela sungainya jadi tempat sampah?" termasuk? :: pertanyaan retoris
 - Pidato menyampaikan gagasan di depan orang banyak.
 - Strukturnya: salam dan pembukaan, isi, penutup.
 - Pidato persuasif mengajak, informatif memberi tahu, dan rekreatif menghibur.
@@ -119,6 +480,34 @@
 > "Marilah kita membawa botol minum sendiri mulai besok."
 ! Sebut dulu tamu yang paling dihormati saat menyapa hadirin.
 # ch-bahasa-indonesia-9-1
+* Cerita sekali duduk
++ Cerpen selesai dibaca sekali duduk, biasanya di bawah 10.000 kata. Karena pendek, ia fokus pada satu masalah dan sedikit tokoh. Topik bab ini keluarga: pengorbanan, kerinduan, salah paham, hal yang dekat dengan kita.
+~ Cerpen :: cerita rekaan singkat yang berpusat pada satu masalah
+~ Beda cerpen dan novel :: cerpen satu masalah dan pendek, novel banyak masalah dan panjang
+* Unsur di dalam dan di luar
++ Unsur intrinsik membangun cerita dari dalam. Unsur ekstrinsik memengaruhi dari luar, misalnya cerita dari pengarang Minang yang membahas merantau. Nilai yang bisa diambil: moral, sosial, agama, budaya.
+~ Unsur intrinsik cerpen :: tema, tokoh, alur, latar, sudut pandang, gaya bahasa, amanat
+~ Unsur ekstrinsik cerpen :: latar belakang pengarang, budaya, agama, dan keadaan masyarakat
+~ Nilai moral dan nilai sosial :: tentang baik buruk perilaku, dan tentang hubungan antarmanusia
+* Alur dan konflik
++ Struktur lengkapnya abstrak (boleh tidak ada), orientasi, komplikasi, evaluasi, resolusi, dan koda. Konflik bisa di dalam hati tokoh, dengan orang lain, atau dengan alam. Konflik inilah yang membuat kita terus membaca.
+~ Struktur cerpen :: abstrak, orientasi, komplikasi, evaluasi, resolusi, koda
+~ Koda :: bagian akhir berisi pelajaran atau pesan
+~ Konflik batin :: pertentangan dalam hati tokoh
+~ Konflik sosial dalam cerita :: pertentangan tokoh dengan tokoh lain atau masyarakat
+* Watak tokoh
++ Pengarang bisa menyebut langsung "Ia pelit" (analitik) atau menunjukkannya lewat tindakan: "Ia menghitung ulang uang kembalian tiga kali" (dramatik). Cara kedua lebih hidup.
+~ Penokohan analitik dan dramatik :: watak disebut langsung, dan ditunjukkan lewat tindakan atau dialog
+~ Tokoh utama dan tokoh tambahan :: paling banyak diceritakan, dan mendukung cerita
+~ Tokoh bulat dan datar :: wataknya berkembang, dan wataknya tetap
+* Menulis cerpenmu
++ Mulai dari kejadian kecil: bekal yang tertinggal, telepon yang tidak diangkat. Buka dengan adegan, bukan penjelasan. Pakai dialog pendek. Akhirnya bisa terbuka supaya pembaca berpikir sendiri. Minta teman membaca lalu perbaiki.
+~ Ide cerita :: bisa dari pengalaman, berita, atau pengamatan
+~ Akhir terbuka dan tertutup :: penyelesaian dibiarkan pembaca, dan semua masalah selesai
+~ Majas dan kiasan dalam cerpen :: membuat gambaran lebih kuat, misalnya "rumah itu menunggu"
+& "Bu Sari diam saja, tetapi matanya basah." Penokohan apa? :: dramatik
+& Dina bingung memilih menemani ibu atau ikut lomba. Konflik apa? :: batin
+& "Seharusnya aku berterima kasih lebih awal." di akhir cerita termasuk? :: koda
 - Cerpen selesai dibaca dalam sekali duduk dan berpusat pada satu masalah.
 - Unsur intrinsik ada di dalam cerita: tema, tokoh, alur, latar, sudut pandang, dan amanat.
 - Unsur ekstrinsik ada di luar cerita, misalnya latar belakang pengarang dan budaya.
@@ -129,6 +518,36 @@
 > Sinta berwatak penyayang dan rela berkorban.
 ! Amanat adalah pesan, tema adalah gagasan pokok. Keduanya tidak sama.
 # ch-bahasa-indonesia-9-2
+* Resensi buku
++ Resensi membantu orang memutuskan apakah sebuah buku layak dibaca. Berbeda dengan sinopsis yang hanya menceritakan isi, resensi memberi penilaian. Penulisnya disebut resensator. Ia jujur, adil, dan tidak membocorkan akhir cerita.
+~ Resensi :: tulisan yang membahas dan menilai isi buku
+~ Beda resensi dan sinopsis :: resensi menilai, sinopsis hanya meringkas
+~ Resensator :: penulis resensi
+* Bagian resensi
++ Judul resensi, identitas buku, pengantar, ringkasan, kelebihan, kekurangan, dan penutup berupa saran. Identitas memuat judul, penulis, penerbit, tahun, tebal, dan ISBN. Tulis kelebihan dan kekurangan dengan bukti halaman atau kutipan.
++ Contoh penilaian: "Tokoh Lala terasa hidup karena ia juga pernah salah. Sayangnya, bagian akhirnya terlalu cepat." Seimbang dan ada alasannya.
+~ Identitas buku :: judul, penulis, penerbit, tahun terbit, tebal, dan ISBN
+~ Isi resensi :: identitas, ringkasan, kelebihan, kekurangan, dan penilaian
+~ ISBN :: nomor unik untuk setiap buku
+* Membandingkan buku
++ Dua buku bertema sama bisa dibandingkan dari tokohnya, sudut pandang, dan gaya bahasa. Buat tabel dua kolom dulu. Kata penghubungnya: sama-sama, sedangkan, sebaliknya, lebih daripada.
+~ Kata perbandingan :: sama-sama, serupa dengan, sedangkan, sebaliknya, lebih daripada
+~ Diagram Venn :: dua lingkaran untuk melihat persamaan dan perbedaan
+~ Hal yang dibandingkan :: tema, tokoh, alur, latar, dan gaya bahasa
+* Membaca lebih dalam
++ Tanyakan: apa pesan yang tidak ditulis langsung? Apakah aku setuju? Kata yang maknanya bisa ganda disebut ambigu. Makna denotatif adalah arti sebenarnya, konotatif arti kiasan: "tangan kanan" bisa berarti orang kepercayaan.
+~ Makna tersurat dan tersirat :: tertulis langsung, dan harus disimpulkan
+~ Denotatif dan konotatif :: makna sebenarnya, dan makna kiasan
+~ Contoh konotatif :: "tangan kanan" berarti orang kepercayaan
+~ Kata ambigu :: kata atau kalimat yang bisa bermakna lebih dari satu
+* Ejaan
++ Titik dua dipakai sebelum rincian: "Buku ini punya tiga tokoh: Lala, Bimo, dan Nenek." Jangan pakai titik dua setelah "yaitu" atau "adalah". Judul buku miring, judul bab memakai tanda petik.
+~ Titik dua :: dipakai sebelum rincian yang didahului pernyataan lengkap
+~ Titik dua setelah "yaitu" :: tidak dipakai
+~ Penulisan judul bab atau cerpen :: diapit tanda petik
+& "Buku ini cocok untuk pembaca yang suka petualangan." Bagian apa? :: penutup atau saran
+& Perbaiki: "Tokohnya yaitu: Rani, dan Beno" :: Tokohnya yaitu Rani dan Beno.
+& "Ia sudah banyak makan garam." Maknanya? :: berpengalaman (konotatif)
 - Resensi membahas isi buku secara kritis, lengkap dengan kelebihan dan kekurangannya.
 - Isinya: identitas buku, ringkasan, kelebihan, kekurangan, dan penilaian.
 - Identitas buku memuat judul, penulis, penerbit, tahun terbit, dan tebal.
@@ -139,6 +558,38 @@
 > Judul: Laskar Pelangi. Penulis: Andrea Hirata.
 ! Ringkasan dalam resensi cukup singkat. Jangan menceritakan seluruh isi buku.
 # ch-bahasa-indonesia-9-3
+* Teks persuasif
++ Kamu ingin teman-temanmu berhenti menyebar hoaks. Marah-marah biasanya tidak berhasil. Teks persuasif mengajak dengan alasan yang masuk akal dan contoh yang menyentuh, supaya orang mau berubah sendiri.
+~ Teks persuasif :: teks yang mengajak pembaca melakukan atau meyakini sesuatu
+~ Tujuan teks persuasif :: memengaruhi pembaca lewat alasan dan ajakan
+* Susunannya
++ Kenalkan masalah, beri rangkaian alasan dengan data, ajak dengan jelas, lalu tegaskan kembali. Ajakannya harus bisa dilakukan: "Periksa sumber sebelum membagikan" lebih baik daripada "Jadilah orang baik".
++ Contoh singkat: "Setiap hari ribuan pesan bohong menyebar lewat grup keluarga. Akibatnya, orang bisa salah minum obat atau membenci tetangganya. Karena itu, mari periksa sumbernya sebelum menekan tombol bagikan. Satu menit memeriksa lebih baik daripada menyesal." Di situ ada masalah, alasan, ajakan, dan penegasan.
+~ Pengenalan isu :: pembuka yang menjelaskan masalah
+~ Rangkaian argumen :: alasan dengan fakta dan contoh
+~ Pernyataan ajakan :: kalimat yang mengajak bertindak
+~ Penegasan kembali :: penutup yang mengulang inti, misalnya diawali "dengan demikian"
+* Bahasa persuasif
++ Ciri bahasanya: kata ajakan (mari, sebaiknya), kata teknis, konjungsi sebab akibat (karena, sehingga), dan kata kerja seperti diharapkan. Pakai fakta supaya tidak terdengar memaksa.
+~ Kata ajakan dan saran :: mari, ayo, sebaiknya, hendaknya
+~ Konjungsi argumentatif :: jika, sebab, karena, dengan demikian, oleh karena itu
+~ Fakta dalam teks persuasif :: menguatkan alasan supaya pembaca percaya
+* Sopan di internet
++ Netiket mengingatkan ada manusia di balik layar. Baca ulang sebelum mengirim. HURUF BESAR SEMUA terasa seperti berteriak. Minta izin sebelum mengunggah foto. Jangan ikut mengejek. Pikirkan jejak digitalmu.
+~ Netiket :: sopan santun di internet
+~ Huruf kapital semua dalam pesan :: terkesan berteriak atau marah
+~ Saring sebelum sharing :: periksa kebenaran sebelum membagikan
+~ Komentar yang santun :: menanggapi isi, tanpa ejekan
+* Padanan kata asing
++ Bahasa Indonesia punya padanan: daring (online), luring (offline), unggah (upload), unduh (download), gawai (gadget), surel (email), warganet (netizen), swafoto (selfie), tautan (link).
+~ Daring dan luring :: online dan offline
+~ Unggah dan unduh :: upload dan download
+~ Tautan dan surel :: link dan email
+~ Gawai dan swafoto :: gadget dan selfie
+~ Warganet :: netizen
+& "Mari kita periksa berita sebelum menyebarkannya." Bagian apa? :: pernyataan ajakan
+& Ganti dengan kata Indonesia: "Upload selfie-mu secara online." :: Unggah swafotomu secara daring.
+& "Ayo hemat listrik karena biayanya mahal." Konjungsi apa? :: karena (sebab akibat)
 - Teks persuasif mengajak pembaca melakukan sesuatu.
 - Strukturnya: pengenalan masalah, alasan, ajakan, dan penegasan kembali.
 - Netiket adalah sopan santun berkomunikasi di internet.
@@ -149,6 +600,36 @@
 > "Ayo batasi waktu layar supaya mata dan tidur kita tetap sehat."
 ! Ajakan tanpa alasan mudah diabaikan. Beri bukti atau contoh.
 # ch-bahasa-indonesia-9-4
+* Dari hobi jadi usaha
++ Suka menggambar bisa menjual stiker, suka masak bisa membuka pesanan kue. Supaya laku, orang harus tahu dan tertarik. Di sinilah kemampuan berbahasa berguna: menulis promosi, mewawancarai pengusaha, dan melaporkannya.
+~ Teks promosi :: teks yang mengenalkan produk supaya orang tertarik membeli
+~ Peluang usaha dari hobi :: kegemaran yang menghasilkan barang atau jasa yang dibutuhkan orang
+* Menulis promosi
++ Sebut nama produk, keunggulan, harga, dan cara membeli. Mulai dengan masalah pembeli: "Kaus kaki sering melorot?" Jujur tentang ukuran dan bahan. Foto yang terang lebih meyakinkan daripada kata "terbaik".
++ Contoh: "Kaus kaki sering melorot? Coba Kaki Rapi, rajutan katun dengan karet lembut. Rp15.000 sepasang. Pesan lewat Raka, kelas 9A." Singkat, jelas, dan jujur.
+~ Isi teks promosi :: nama produk, keunggulan, harga, dan cara memesan
+~ Kalimat pembuka promosi :: menyentuh kebutuhan atau masalah calon pembeli
+~ Promosi yang jujur :: sesuai keadaan produk dan tidak berlebihan
+~ Testimoni :: pendapat pembeli yang sudah memakai
+* Wawancara
++ Siapkan daftar pertanyaan, buat janji, perkenalkan diri, minta izin merekam, dengarkan, lalu ucapkan terima kasih. Pertanyaan terbuka ("Bagaimana Kakak memulai?") memberi jawaban lebih kaya daripada pertanyaan ya atau tidak.
+~ Wawancara :: tanya jawab untuk menggali informasi dari narasumber
+~ Pertanyaan terbuka dan tertutup :: jawabannya panjang, dan jawabannya ya atau tidak
+~ Persiapan wawancara :: tentukan topik, narasumber, daftar pertanyaan, dan waktu
+~ Etika wawancara :: sopan, meminta izin merekam, dan tidak menyela
+~ Narasumber :: orang yang memberi informasi dalam wawancara
+* Melaporkan hasil
++ Laporan wawancara memuat topik, narasumber, waktu, tempat, dan isi. Bisa berbentuk tanya jawab atau narasi. Pilih bagian penting, jangan mengubah maksud narasumber.
+~ Laporan wawancara :: topik, tujuan, narasumber, waktu, tempat, dan hasil
+~ Laporan bentuk narasi :: jawaban narasumber diceritakan kembali dalam paragraf
+* Kata baku
++ Yang baku: silakan (bukan silahkan), izin, terampil (bukan trampil), omzet, kreatif, cendera mata. Nama merek ditulis dengan huruf kapital.
+~ Bentuk baku silahkan dan trampil :: silakan dan terampil
+~ Bentuk baku omset dan cinderamata :: omzet dan cendera mata
+~ Penulisan harga :: Rp15.000, tanpa spasi setelah Rp
+& "Apakah Kakak suka memasak?" pertanyaan terbuka atau tertutup? :: tertutup
+& Perbaiki: "Silahkan pesan, harga Rp. 10.000,-" :: Silakan pesan, harga Rp10.000.
+& Kalimat "dibuat dari katun yang menyerap keringat" menyebutkan? :: keunggulan
 - Teks promosi memperkenalkan produk supaya orang tertarik.
 - Isinya: nama produk, keunggulan, harga, dan cara membeli.
 - Wawancara memakai pertanyaan terbuka (bagaimana, mengapa) supaya jawabannya panjang.
@@ -159,6 +640,34 @@
 > "Bagaimana Ibu menarik pembeli pada bulan-bulan awal?"
 ! Promosi harus jujur. Jangan menyebut khasiat yang tidak terbukti.
 # ch-bahasa-indonesia-9-5
+* Menceritakan pengalaman
++ Teks rekon menceritakan kembali kejadian yang sudah lewat: liburan ke laut, lomba, atau peristiwa sejarah. Bedanya dengan cerpen, rekon tidak harus punya konflik besar. Yang penting urutannya jelas dan pembaca ikut merasakan.
+~ Teks rekon :: teks yang menceritakan kembali pengalaman atau peristiwa masa lalu
+~ Rekon pribadi, faktual, imajinatif :: pengalaman sendiri, kejadian nyata, dan cerita rekaan
+~ Beda rekon dan narasi cerpen :: rekon fokus urutan kejadian, cerpen punya konflik
+* Susunannya
++ Orientasi menjawab siapa, di mana, kapan. Urutan peristiwa menceritakan dari awal sampai akhir. Reorientasi berisi kesan dan perasaan. Jangan masukkan semua hal kecil, pilih yang paling berkesan. Cukup tiga atau empat kejadian penting supaya ceritanya tidak melelahkan.
+~ Orientasi rekon :: pengenalan siapa, di mana, dan kapan
+~ Urutan peristiwa :: kejadian disusun menurut waktu
+~ Reorientasi :: penutup berisi kesan atau pendapat
+* Bahasa rekon
++ Memakai kata kerja tindakan (berlayar, menyelam), keterangan waktu dan tempat, serta konjungsi waktu. Kata ganti aku atau kami. Tambahkan detail pancaindra supaya hidup.
+~ Konjungsi waktu :: ketika, setelah itu, kemudian, sementara, akhirnya
+~ Keterangan waktu dan tempat :: "pagi itu", "di Pelabuhan Sunda Kelapa"
+~ Kata kerja tindakan :: menunjukkan perbuatan, misalnya mendayung dan berenang
+* Menulis di- dan titik koma
++ Ingat trik: kalau bisa diganti "ke", tulis terpisah. "Di laut" bisa jadi "ke laut", jadi terpisah. "Dilihat" tidak bisa jadi "kelihat", jadi serangkai. Titik koma memisahkan kalimat setara tanpa kata penghubung: "Ombak tenang; angin sepoi."
+~ Cara membedakan di dan di- :: kalau bisa diganti "ke" atau menunjukkan tempat, ditulis terpisah
+~ Titik koma :: memisahkan kalimat setara tanpa kata penghubung
+~ Tanda koma sebelum "tetapi" :: dipakai, misalnya "Aku lelah, tetapi senang."
+~ Kata "ke luar" dan "keluar" :: ke arah luar (terpisah), dan lawan kata masuk (serangkai)
+* Laut Indonesia
++ Topik bab ini laut: nelayan, terumbu karang, sampah plastik, dan pelaut Bugis dengan perahu pinisi. Kamu bisa menulis pengalaman di pantai atau menceritakan kembali peristiwa bahari.
+~ Pinisi :: perahu layar tradisional Bugis dan Makassar
+~ Biota dan terumbu karang :: makhluk hidup di suatu tempat, dan rumah bagi ikan
+& "Akhirnya kami pulang dengan hati gembira." Bagian apa? :: reorientasi
+& Perbaiki: "Kapal itu di tarik kelaut." :: Kapal itu ditarik ke laut.
+& "Minggu lalu aku dan ayah pergi ke Pulau Derawan." Bagian apa? :: orientasi
 - Teks rekon menceritakan kembali pengalaman atau peristiwa masa lalu secara berurutan.
 - Strukturnya: orientasi, urutan peristiwa, dan penutup atau kesan.
 - Memakai kata penghubung waktu: lalu, kemudian, setelah itu, dan akhirnya.
@@ -169,6 +678,35 @@
 > Urutannya 3, 2, 1.
 ! Rekon faktual berisi kejadian nyata, rekon imajinatif berisi rekaan.
 # ch-bahasa-indonesia-9-6
+* Memikirkan masa depan
++ SMA atau SMK? Pertanyaan ini tidak punya satu jawaban benar. Teks diskusi membantu melihat dari dua sisi sebelum memutuskan. Kamu menimbang alasan yang mendukung dan yang menolak, lalu menyimpulkan.
+~ Teks diskusi :: teks yang membahas suatu masalah dari sisi yang setuju dan tidak setuju
+~ Pro dan kontra :: pendapat yang mendukung, dan yang menolak
+* Susunan teks diskusi
++ Isu dikenalkan dulu, lalu argumen mendukung, argumen menolak, dan simpulan atau saran. Beri tempat yang seimbang untuk kedua sisi. Simpulan boleh memilih, asal dijelaskan alasannya.
+~ Isu :: masalah yang dibahas dan menimbulkan pendapat berbeda
+~ Argumen mendukung dan menolak :: alasan setuju, dan alasan tidak setuju, masing-masing dengan bukti
+~ Simpulan diskusi :: jalan tengah atau pilihan disertai alasan
+~ Bahasa teks diskusi :: konjungsi pertentangan, kata modalitas, dan istilah sesuai topik
+* Berdiskusi dengan santun
++ Dengarkan sampai selesai, ajukan pendapat dengan alasan, dan tanggapi idenya. "Saya memahami maksud Raka, tetapi menurut saya..." Ada moderator yang mengatur dan notulis yang mencatat.
+~ Moderator dan notulis :: pengatur jalannya diskusi, dan pencatat hasilnya
+~ Kalimat menyanggah santun :: "Saya menghargai pendapat itu, tetapi ..."
+~ Kata modalitas :: harus, sebaiknya, mungkin, pasti
+* Surat lamaran
++ Surat lamaran dibuat untuk melamar kerja, organisasi, atau beasiswa. Isinya: tempat dan tanggal, hal, alamat tujuan, salam, data diri, kemampuan, lampiran, harapan, dan tanda tangan. Bahasanya baku dan percaya diri, tidak merendah berlebihan.
+~ Bagian surat lamaran :: tanggal, hal, alamat, salam, data diri, isi, lampiran, penutup, tanda tangan
+~ Daftar riwayat hidup :: ringkasan data diri, pendidikan, pengalaman, dan kemampuan
+~ Pembuka surat lamaran :: "Dengan hormat," lalu menyebut sumber informasi lowongan
+~ Penutup surat lamaran :: harapan untuk wawancara dan ucapan terima kasih
+* Menulis rencana
++ Tujuan yang baik jelas dan ada langkahnya: "Tahun ini saya menabung Rp10.000 seminggu untuk kursus gambar." Bagi menjadi jangka pendek dan panjang, lalu periksa tiap bulan.
+~ Tujuan jangka pendek dan panjang :: dicapai dalam waktu dekat, dan dalam beberapa tahun
+~ Rencana yang baik :: jelas, bisa diukur, ada langkah dan batas waktu
+~ Motivasi :: alasan yang mendorong seseorang mencapai tujuan
+& "Sebagian orang berpendapat SMK lebih cepat kerja, tetapi ..." termasuk teks? :: diskusi
+& Perbaiki: "Dengan hormat Bapak kepala HRD" pada salam surat :: Dengan hormat,
+& "Menurutku kamu salah, kamu kan tidak pintar." Apa yang keliru? :: menyerang orangnya, bukan pendapatnya
 - Teks diskusi memuat pendapat yang mendukung (pro) dan menolak (kontra), lalu simpulan.
 - Argumen yang baik punya alasan dan bukti.
 - Surat lamaran termasuk surat resmi: memakai bahasa baku dan salam "Dengan hormat,".

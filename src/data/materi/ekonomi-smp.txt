@@ -1,4 +1,34 @@
 # ch-ekonomi-7-1
+* Kebutuhan dan keinginan
++ Kamu butuh sepatu untuk sekolah, tetapi kamu ingin sepatu merek terkenal. Yang pertama kebutuhan, yang kedua keinginan. Membedakannya membuat uang jajan lebih awet. Dahulukan yang kalau tidak dipenuhi akan mengganggu hidup atau belajarmu.
+~ Kebutuhan :: hal yang harus dipenuhi untuk hidup layak
+~ Keinginan :: hal yang enak dimiliki tetapi bisa ditunda
+~ Kebutuhan primer :: makanan, pakaian, tempat tinggal
+~ Kebutuhan sekunder dan tersier :: pelengkap seperti meja dan ponsel, dan barang mewah
+~ Kebutuhan menurut waktu :: sekarang, yang akan datang, dan mendadak
+* Kelangkaan
++ Kebutuhan tidak ada habisnya, sedangkan alat pemuasnya terbatas. Keadaan ini disebut kelangkaan. Karena langka, kita harus memilih. Kalau uang Rp20.000 kamu belikan bakso, kamu kehilangan kesempatan membeli buku. Itu disebut biaya peluang.
+~ Kelangkaan :: kebutuhan tidak terbatas sedangkan sumber daya terbatas
+~ Penyebab kelangkaan :: penduduk bertambah, sumber daya terbatas, bencana, dan pemakaian boros
+~ Biaya peluang :: nilai pilihan terbaik yang dikorbankan
+~ Skala prioritas :: daftar kebutuhan dari yang paling penting
+* Kegiatan ekonomi
++ Petani menanam padi (produksi), truk mengangkutnya ke pasar (distribusi), dan kamu memakannya (konsumsi). Ketiganya saling bergantung. Kalau distribusi macet, sayur busuk di desa dan mahal di kota.
+~ Produksi :: kegiatan menghasilkan atau menambah guna barang dan jasa
+~ Distribusi :: kegiatan menyalurkan barang dari produsen ke konsumen
+~ Konsumsi :: kegiatan memakai barang dan jasa
+~ Faktor produksi :: alam, tenaga kerja, modal, dan kewirausahaan
+* Sumber daya dan potensi daerah
++ Sumber daya ada tiga: alam, manusia, dan modal. Setiap daerah punya kelebihan sendiri. Pesisir punya ikan dan garam, dataran tinggi sayur dan wisata sejuk, kota punya jasa. Kalau dikelola, potensi itu jadi pekerjaan bagi warganya.
+~ Potensi ekonomi daerah :: kekayaan atau kelebihan daerah yang bisa dikembangkan menjadi pendapatan
+~ Sumber daya manusia :: tenaga, keterampilan, dan pikiran manusia
+~ Barang bebas dan barang ekonomi :: tersedia berlimpah tanpa membayar (udara), dan perlu pengorbanan untuk mendapatkannya
+* Bertindak hemat
++ Prinsip ekonomi: dengan pengorbanan tertentu dapat hasil sebesar mungkin. Contohnya membandingkan harga sebelum membeli, mematikan lampu, dan menabung. Hemat bukan pelit, tetapi tepat.
+~ Prinsip ekonomi :: hasil sebesar mungkin dengan pengorbanan sekecil mungkin
+& Obat saat sakit mendadak termasuk kebutuhan? :: mendesak
+& Tukang cukur menghasilkan barang atau jasa? :: jasa
+& Uang dipakai nonton padahal bisa dipakai kursus. Biaya peluangnya? :: kursus
 - Kebutuhan adalah hal yang harus dipenuhi, keinginan boleh ditunda.
 - Kebutuhan menurut pentingnya: primer (makan), sekunder (meja), dan tersier (barang mewah).
 - Sumber daya terbatas, sedangkan kebutuhan tidak terbatas. Keadaan ini disebut kelangkaan.
@@ -9,6 +39,36 @@
 > Sisa Rp30.000 bisa ditabung untuk mainan.
 ! Barang langka bukan berarti hanya barang yang sulit dicari. Air bersih juga bisa langka kalau jumlahnya tidak cukup.
 # ch-ekonomi-7-2
+* Memberi kail, bukan ikan
++ Kalau orang lapar diberi ikan, ia kenyang sehari. Kalau diajari memancing, ia bisa makan terus. Itulah pemberdayaan: membuat orang mampu berdiri sendiri. Berbeda dengan bantuan sesaat, pemberdayaan mengembangkan keterampilan, modal, dan kepercayaan diri.
+~ Pemberdayaan masyarakat :: upaya membuat masyarakat mampu mengembangkan potensinya sendiri
+~ Tujuan pemberdayaan :: masyarakat mandiri, sejahtera, dan bisa menyelesaikan masalahnya
+~ Beda pemberdayaan dan bantuan sesaat :: pemberdayaan membuat mandiri, bantuan sesaat hanya membantu sebentar
+* Bentuk pemberdayaan
++ Bentuknya bisa pelatihan menjahit, modal usaha bergulir, desa wisata, atau bank sampah. Pelakunya warga sendiri, dibantu pemerintah, perusahaan, atau lembaga. Warga harus ikut merencanakan, supaya programnya sesuai kebutuhan.
+~ Bank sampah :: tempat menabung sampah yang bisa didaur ulang menjadi uang
+~ Desa wisata :: desa yang mengembangkan alam dan budayanya untuk wisata
+~ BUMDes :: badan usaha yang dimiliki desa
+~ Partisipasi :: keterlibatan warga dalam merencanakan dan menjalankan program
+* UMKM
++ Warung, penjual kue, dan pengrajin termasuk UMKM. Usahanya kecil, tetapi jumlahnya puluhan juta dan menyerap sebagian besar tenaga kerja Indonesia. Tantangannya modal, pemasaran, dan pencatatan keuangan. Sekarang banyak yang berjualan lewat internet.
+~ UMKM :: usaha mikro, kecil, dan menengah
+~ Peran UMKM :: menyerap tenaga kerja dan menambah pendapatan warga
+~ Tantangan UMKM :: modal, pemasaran, dan pencatatan keuangan
+* Koperasi
++ Koperasi dimiliki dan dikelola anggotanya. Setiap anggota punya satu suara, berapa pun simpanannya. Keuntungannya disebut SHU dan dibagikan sesuai jasa anggota. Bapak Koperasi Indonesia adalah Mohammad Hatta. Di sekolahmu mungkin ada koperasi siswa.
+~ Koperasi :: usaha bersama berasas kekeluargaan yang dimiliki anggotanya
+~ Bapak Koperasi Indonesia :: Mohammad Hatta
+~ SHU :: sisa hasil usaha koperasi yang dibagikan kepada anggota
+~ Simpanan pokok dan simpanan wajib :: dibayar sekali saat masuk, dan dibayar rutin
+~ Rapat anggota :: kekuasaan tertinggi dalam koperasi
+* Gotong royong dan kewirausahaan
++ Wirausahawan melihat masalah sebagai peluang. Sifatnya kreatif, berani mengambil risiko yang dihitung, jujur, dan pantang menyerah. Kegiatan bersama seperti arisan dan kerja bakti memperkuat kepercayaan antarwarga, dan kepercayaan memudahkan usaha.
+~ Wirausahawan :: orang yang membuka usaha dengan melihat peluang dan berani mengambil risiko
+~ Sifat wirausahawan :: kreatif, jujur, berani, disiplin, pantang menyerah
+& Hari Koperasi Indonesia tanggal? :: 12 Juli
+& Anggota dengan simpanan lebih besar punya suara lebih banyak? :: tidak, satu anggota satu suara
+& Pelatihan membatik untuk ibu-ibu termasuk? :: pemberdayaan masyarakat
 - Pemberdayaan masyarakat berarti membuat masyarakat mampu mengembangkan potensinya sendiri.
 - Bentuknya antara lain pelatihan keterampilan, koperasi, dan bantuan modal usaha.
 - UMKM adalah usaha mikro, kecil, dan menengah. UMKM menyerap banyak tenaga kerja.
@@ -19,6 +79,37 @@
 > Mereka memperoleh keterampilan dan penghasilan, bukan hanya bantuan sesaat.
 ! Memberi sembako saja adalah bantuan sosial, belum pemberdayaan.
 # ch-ekonomi-7-3
+* Permintaan dan penawaran
++ Saat mangga murah, orang membeli lebih banyak. Saat mahal, berkurang. Itu hukum permintaan. Penjual kebalikannya, makin mahal makin semangat menjual. Selain harga, permintaan dipengaruhi pendapatan, selera, harga barang lain, dan jumlah pembeli.
+~ Permintaan :: jumlah barang yang ingin dan mampu dibeli pada berbagai harga
+~ Hukum permintaan :: harga naik, jumlah yang diminta turun
+~ Penawaran :: jumlah barang yang ingin dijual pada berbagai harga
+~ Hukum penawaran :: harga naik, jumlah yang ditawarkan naik
+~ Barang pengganti dan pelengkap :: bisa saling menggantikan (teh dan kopi), dan dipakai bersama (motor dan bensin)
+* Terbentuknya harga
++ Pembeli mau murah, penjual mau mahal. Setelah tawar-menawar bertemulah harga yang sama-sama diterima. Itu harga keseimbangan. Kalau harga di atasnya, barang menumpuk. Kalau di bawahnya, barang jadi rebutan dan langka. Menjelang Lebaran permintaan naik, jadi harga daging ikut naik.
+~ Harga keseimbangan :: harga saat jumlah diminta sama dengan jumlah ditawarkan
+~ Kelebihan penawaran :: harga terlalu tinggi sehingga barang menumpuk
+~ HET :: harga eceran tertinggi yang ditetapkan pemerintah
+* Pasar
++ Pasar tidak harus berupa gedung. Asal ada penjual, pembeli, barang, dan kesepakatan harga, itu pasar, termasuk toko daring. Di pasar tradisional bisa menawar, di pasar modern harganya tetap. Pasar monopoli hanya punya satu penjual.
+~ Syarat pasar :: ada penjual, pembeli, barang, dan kesepakatan harga
+~ Pasar tradisional dan pasar modern :: harga bisa ditawar, dan harga pas
+~ Pasar monopoli dan oligopoli :: satu penjual, dan beberapa penjual
+* Uang
++ Dulu orang barter, menukar beras dengan ikan. Susah kalau yang ditawarkan tidak cocok. Lalu muncul uang. Uang yang baik mudah dibawa, tahan lama, sulit dipalsukan, dan nilainya stabil. Sekarang ada uang kartal, uang giral, dan uang elektronik.
+~ Barter :: menukar barang dengan barang
+~ Fungsi asli uang :: alat tukar dan satuan hitung
+~ Uang kartal dan uang giral :: uang kertas dan logam, dan saldo di bank seperti cek
+* Lembaga keuangan
++ Bank menyimpan uang nasabah dan meminjamkannya ke yang membutuhkan. Bank Indonesia adalah bank sentral yang mencetak uang dan menjaga nilai rupiah. Tabunganmu dijamin LPS sampai batas tertentu. Lembaga bukan bank misalnya pegadaian, asuransi, dan dana pensiun.
+~ Bank Indonesia :: bank sentral yang mengedarkan uang dan menjaga nilai rupiah
+~ Bank umum :: menghimpun tabungan dan memberi kredit
+~ LPS dan OJK :: menjamin simpanan nasabah, dan mengawasi lembaga keuangan
+~ Pegadaian :: meminjamkan uang dengan jaminan barang
+& Harga cabai naik saat musim hujan karena? :: penawaran berkurang akibat panen gagal
+& Gula naik harganya. Permintaan teh cenderung? :: turun, karena barang pelengkap
+& Lembaga yang mencetak rupiah? :: Bank Indonesia menerbitkan, dicetak Perum Peruri
 - Permintaan: kalau harga naik, jumlah yang dibeli biasanya turun. Penawaran: kalau harga naik, jumlah yang dijual naik.
 - Harga keseimbangan terbentuk saat jumlah yang diminta sama dengan yang ditawarkan.
 - Pasar adalah tempat atau cara pembeli dan penjual bertemu, termasuk toko daring.
@@ -29,6 +120,36 @@
 > Harga daging naik.
 ! Hukum permintaan berlaku kalau hal lain dianggap tetap, misalnya pendapatan dan selera.
 # ch-ekonomi-8-1
+* Indonesia yang majemuk
++ Di kelasmu mungkin ada teman dari suku dan agama berbeda. Indonesia majemuk karena wilayahnya kepulauan, alamnya berbeda, dan banyak didatangi bangsa lain. Kemajemukan memperkaya budaya, tetapi juga butuh sikap saling menghormati.
+~ Masyarakat majemuk :: masyarakat yang terdiri dari banyak suku, agama, ras, dan budaya
+~ Penyebab kemajemukan Indonesia :: bentuk kepulauan, letak strategis, dan perbedaan alam
+~ Enam agama yang diakui :: Islam, Kristen, Katolik, Hindu, Buddha, Khonghucu
+* Pelapisan dan pembedaan
++ Masyarakat berbeda secara mendatar, misalnya suku dan agama, tidak ada yang lebih tinggi. Ini disebut diferensiasi. Ada juga yang bertingkat, misalnya kekayaan, pendidikan, dan jabatan. Ini disebut stratifikasi.
+~ Diferensiasi sosial :: pembedaan mendatar tanpa tingkatan, misalnya suku dan agama
+~ Stratifikasi sosial :: pembedaan bertingkat, misalnya kekayaan dan pendidikan
+~ Dasar stratifikasi :: kekayaan, kekuasaan, kehormatan, dan ilmu
+* Mobilitas sosial
++ Anak petani yang jadi dokter mengalami mobilitas vertikal naik. Manajer yang diberhentikan mengalami mobilitas turun. Guru yang pindah sekolah dengan jabatan sama mengalami mobilitas horizontal. Salurannya antara lain sekolah, pekerjaan, organisasi, dan pernikahan.
+~ Mobilitas sosial :: perpindahan kedudukan seseorang atau kelompok
+~ Mobilitas vertikal naik dan turun :: kedudukan naik, dan kedudukan turun
+~ Mobilitas horizontal :: pindah ke kedudukan yang setara
+~ Mobilitas antargenerasi :: perbedaan kedudukan orang tua dan anak
+~ Saluran mobilitas sosial :: sekolah, organisasi, ekonomi, agama, dan pernikahan
+* Konflik
++ Perbedaan kepentingan bisa memicu konflik. Konflik tidak selalu dengan kekerasan. Cara menyelesaikannya bisa lewat musyawarah, mediasi (dengan penengah yang memberi saran), arbitrase (penengah yang memutuskan), atau pengadilan.
+~ Konflik sosial :: pertentangan antara dua pihak atau lebih
+~ Mediasi dan arbitrase :: penengah hanya memberi saran, dan penengah memberi keputusan mengikat
+~ Kompromi :: masing-masing pihak mengurangi tuntutannya
+* Integrasi
++ Integrasi terjadi kalau semua kelompok merasa satu. Sumpah Pemuda adalah contohnya: pemuda dari berbagai daerah memilih satu tanah air, bangsa, dan bahasa. Kita menjaganya dengan toleransi, bahasa Indonesia, dan gotong royong.
+~ Integrasi sosial :: menyatunya unsur masyarakat yang berbeda
+~ Pendorong integrasi :: toleransi, kesempatan yang sama, dan musuh atau tujuan bersama
+~ Penghambat integrasi :: prasangka, kesenjangan, dan sikap merasa paling baik
+& Pegawai naik jadi kepala bagian. Mobilitas apa? :: vertikal naik
+& Hansip melerai pertengkaran lalu memberi saran. Cara apa? :: mediasi
+& Perbedaan agama termasuk stratifikasi atau diferensiasi? :: diferensiasi
 - Indonesia majemuk karena punya banyak suku, agama, bahasa, dan adat.
 - Mobilitas sosial adalah perpindahan kedudukan: vertikal (naik atau turun) dan horizontal (setara).
 - Keberagaman pekerjaan membuat masyarakat saling membutuhkan.
@@ -39,6 +160,36 @@
 > Jadi mobilitas horizontal.
 ! Akulturasi memadukan dua budaya tanpa menghilangkan yang asli. Asimilasi menghasilkan budaya baru.
 # ch-ekonomi-8-2
+* Kedatangan bangsa Barat
++ Rempah-rempah seperti pala dan cengkih sangat mahal di Eropa. Portugis menguasai Malaka tahun 1511, lalu Belanda datang tahun 1596 dan mendirikan VOC tahun 1602. Awalnya berdagang, lama-lama menguasai. VOC bubar 1799 karena korupsi dan utang, lalu Belanda memerintah langsung.
+~ Tujuan bangsa Barat ke Nusantara :: gold (kekayaan), glory (kejayaan), gospel (penyebaran agama)
+~ VOC :: kongsi dagang Belanda, berdiri 1602 dan bubar 1799
+~ Tanam paksa :: aturan van den Bosch (1830), rakyat wajib menanam tanaman ekspor
+~ Kerja rodi :: kerja paksa zaman Belanda, misalnya jalan Anyer-Panarukan oleh Daendels
+* Perlawanan
++ Rakyat melawan di banyak daerah: Pattimura di Maluku (1817), Diponegoro di Jawa (1825 sampai 1830), Imam Bonjol di Sumatra Barat, Cut Nyak Dien di Aceh. Mereka kalah antara lain karena berjuang sendiri-sendiri dan diadu domba.
+~ Perang Diponegoro :: 1825 sampai 1830 di Jawa
+~ Devide et impera :: politik adu domba Belanda
+~ Sebab perlawanan daerah gagal :: berjuang sendiri-sendiri, senjata kalah, dan diadu domba
+* Kebangkitan nasional
++ Politik etis membuka sekolah, dan lahirlah kaum terpelajar yang sadar perlu bersatu. Budi Utomo berdiri 20 Mei 1908, lalu Sarekat Islam, Indische Partij, Taman Siswa, dan PNI (1927). Puncaknya Sumpah Pemuda 28 Oktober 1928.
+~ Politik etis :: irigasi, edukasi, emigrasi, digagas van Deventer
+~ Budi Utomo :: organisasi pergerakan pertama, 20 Mei 1908
+~ Sumpah Pemuda :: 28 Oktober 1928, satu tanah air, bangsa, dan bahasa
+~ Ki Hajar Dewantara :: pendiri Taman Siswa, hari lahirnya jadi Hari Pendidikan Nasional
+* Jepang dan kemerdekaan
++ Jepang menduduki Indonesia tahun 1942 dan memaksa rakyat jadi romusa. BPUPKI dan PPKI menyiapkan kemerdekaan. Setelah Jepang menyerah, golongan muda membawa Soekarno dan Hatta ke Rengasdengklok supaya segera memproklamasikan. Proklamasi dibacakan 17 Agustus 1945 di Jalan Pegangsaan Timur 56, Jakarta.
+~ Romusa :: kerja paksa zaman Jepang
+~ Peristiwa Rengasdengklok :: golongan muda mendesak Soekarno-Hatta segera memproklamasikan kemerdekaan
+~ Pengetik naskah proklamasi dan penjahit bendera :: Sayuti Melik dan Fatmawati
+* Nasionalisme sekarang
++ Kita tidak perlu mengangkat senjata. Belajar sungguh-sungguh, memakai produk lokal, menolak hoaks yang memecah belah, dan menghargai perbedaan juga bentuk cinta tanah air. Nasionalisme sehat tidak merendahkan bangsa lain, itu bedanya dengan chauvinisme.
+~ Nasionalisme :: rasa cinta dan bangga kepada bangsa sendiri
+~ Chauvinisme :: cinta tanah air berlebihan sampai merendahkan bangsa lain
+~ Jati diri bangsa Indonesia :: Pancasila, bahasa Indonesia, gotong royong, dan Bhinneka Tunggal Ika
+& Hari Kebangkitan Nasional diperingati tanggal? :: 20 Mei
+& Siapa pembuat jalan Anyer-Panarukan? :: Daendels
+& Lagu Indonesia Raya diciptakan oleh? :: W.R. Supratman
 - Nasionalisme adalah rasa cinta dan bangga kepada bangsa.
 - Budi Utomo (20 Mei 1908) menjadi tanda kebangkitan nasional. Sumpah Pemuda diikrarkan 28 Oktober 1928.
 - Proklamasi kemerdekaan dibacakan 17 Agustus 1945.
@@ -50,6 +201,35 @@
 > Menjunjung bahasa persatuan, bahasa Indonesia.
 ! Nasionalisme berbeda dari chauvinisme, yaitu merendahkan bangsa lain.
 # ch-ekonomi-8-3
+* Siapa saja pelaku ekonomi
++ Keluarga membeli barang dan menyediakan tenaga kerja. Perusahaan membuat barang dan membayar upah. Pemerintah mengatur, membangun jalan, dan memungut pajak. Masyarakat luar negeri membeli dan menjual ke kita. Uang dan barang berputar di antara mereka.
+~ Peran rumah tangga :: konsumen dan penyedia faktor produksi
+~ Peran perusahaan :: menghasilkan barang dan membayar upah, sewa, bunga
+~ Peran pemerintah dalam ekonomi :: mengatur, melayani, memungut pajak, dan membangun fasilitas umum
+~ BUMN, BUMS, koperasi :: milik negara, milik swasta, dan milik anggota
+~ Pasal 33 UUD 1945 :: perekonomian disusun atas asas kekeluargaan, kekayaan alam dikuasai negara untuk kemakmuran rakyat
+* Pertumbuhan dan pembangunan
++ Pertumbuhan ekonomi berarti produksi bertambah. Pembangunan lebih luas: pendidikan, kesehatan, dan pemerataan ikut membaik. Negara bisa tumbuh cepat tetapi rakyat kecilnya tertinggal, jadi pemerataan sama pentingnya.
+~ Pertumbuhan ekonomi :: naiknya produksi barang dan jasa suatu negara
+~ Pembangunan ekonomi :: naiknya kesejahteraan rakyat secara menyeluruh
+* Perdagangan
++ Perdagangan antardaerah terjadi karena hasil tiap daerah berbeda. Antarnegara ada ekspor dan impor. Indonesia mengekspor batu bara, minyak sawit, nikel, dan tekstil, serta mengimpor mesin, gandum, dan kedelai. Alat bayar yang diterima dunia disebut devisa.
+~ Ekspor :: menjual barang ke luar negeri
+~ Impor :: membeli barang dari luar negeri
+~ Devisa :: alat pembayaran luar negeri, misalnya dolar
+~ Neraca perdagangan surplus dan defisit :: ekspor lebih besar, dan impor lebih besar
+~ Tarif dan kuota :: pajak barang impor, dan batas jumlah barang impor
+* Pajak dan APBN
++ Jalan, sekolah negeri, dan puskesmas dibiayai pajak. Pajak langsung dibayar sendiri seperti pajak penghasilan, pajak tidak langsung dititipkan di harga barang seperti PPN. Pemerintah menyusun APBN tiap tahun bersama DPR.
+~ Pajak :: iuran wajib kepada negara tanpa imbalan langsung
+~ PPh dan PPN :: pajak penghasilan, dan pajak pertambahan nilai barang
+~ APBN dan APBD :: anggaran negara, dan anggaran daerah
+~ Retribusi :: pungutan karena memakai layanan tertentu, misalnya parkir
+* Mencintai produk dalam negeri
++ Setiap membeli produk lokal, uangmu berputar di sini dan membuka lapangan kerja. Tetapi produk kita juga harus bermutu supaya bisa bersaing.
+& Ekspor Rp500 triliun, impor Rp450 triliun. Neracanya? :: surplus Rp50 triliun
+& PLN termasuk badan usaha apa? :: BUMN
+& Kenapa Indonesia mengimpor gandum? :: iklimnya kurang cocok untuk menanam gandum
 - Pembangunan ekonomi bertujuan meningkatkan kesejahteraan seluruh rakyat.
 - Pelaku ekonomi: rumah tangga, perusahaan, pemerintah, dan masyarakat luar negeri. Di Indonesia juga ada BUMN, swasta, dan koperasi.
 - Ekspor menjual barang ke luar negeri, impor membeli dari luar negeri.
@@ -61,6 +241,36 @@
 > Neracanya surplus Rp50 triliun.
 ! Surplus berarti ekspor lebih besar, defisit berarti impor lebih besar.
 # ch-ekonomi-9-1
+* Belanja dari genggaman
++ Dulu membeli baju harus ke pasar, sekarang tinggal klik. Itulah ekonomi digital: kegiatan ekonomi yang memakai internet. Bukan cuma belanja, tetapi juga ojek daring, kursus, tiket, hiburan, sampai pembuat konten yang dapat penghasilan.
+~ Ekonomi digital :: kegiatan ekonomi yang memakai teknologi internet
+~ E-commerce :: jual beli barang atau jasa lewat internet
+~ Marketplace (lokapasar) :: tempat daring yang mempertemukan banyak penjual dan pembeli
+~ Startup :: perusahaan rintisan, biasanya berbasis teknologi
+* Jenis transaksi
++ Kalau perusahaan menjual ke pembeli biasa disebut B2C. Kalau orang menjual ke orang lain, misalnya barang bekas, disebut C2C. Kalau antarperusahaan disebut B2B. Pembayarannya bisa transfer, dompet digital, QRIS, atau bayar di tempat.
+~ B2C, C2C, B2B :: perusahaan ke konsumen, konsumen ke konsumen, dan antarperusahaan
+~ QRIS :: standar kode QR nasional untuk pembayaran
+~ Dompet digital :: aplikasi untuk menyimpan uang dan membayar
+~ COD :: bayar di tempat saat barang diterima
+~ Fintech :: layanan keuangan berbasis teknologi
+* Untung dan rugi
++ Penjual kecil bisa menjangkau pembeli dari seluruh Indonesia tanpa sewa toko. Pembeli bisa membandingkan harga. Tetapi ada barang palsu, penipuan, belanja berlebihan, dan toko tradisional yang kehilangan pembeli. Kurir dan pembuat konten muncul, sementara beberapa pekerjaan lama berkurang.
+~ Keuntungan ekonomi digital :: pasar luas, hemat waktu, dan banyak pilihan
+~ Risiko ekonomi digital :: penipuan, pencurian data, dan belanja berlebihan
+~ Pekerjaan baru di era digital :: pembuat konten, kurir, pengembang aplikasi, dan penjual daring
+* Aman bertransaksi
++ Jangan pernah memberi kode OTP dan kata sandi, bahkan kepada orang yang mengaku petugas bank. Baca ulasan, beli lewat aplikasi resmi, dan curigai harga yang terlalu murah. Jangan klik tautan hadiah. Untuk pinjaman online, cek apakah terdaftar di OJK.
+~ OTP :: kode rahasia sekali pakai, tidak boleh diberikan kepada siapa pun
+~ Phishing :: penipuan yang memancing data lewat tautan atau pesan palsu
+~ Tanda toko daring mencurigakan :: harga terlalu murah, ulasan palsu, dan minta bayar di luar aplikasi
+~ Pinjaman online ilegal :: tidak terdaftar di OJK, bunganya tinggi, dan menyalahgunakan data
+* Memulai usaha digital
++ Mulai dari barang yang kamu kenal, foto yang jelas, tulis keterangan jujur, balas pesan cepat, dan catat uang masuk serta keluar. Konsumen dilindungi undang-undang, jadi penjual wajib jujur dan pembeli berhak mengadu.
+~ Hak konsumen :: mendapat barang sesuai, informasi jujur, dan ganti rugi
+& Menjual sepatu bekas ke orang lain lewat aplikasi termasuk? :: C2C
+& Ada yang mengaku bank dan meminta OTP. Yang dilakukan? :: tolak dan jangan beri
+& Pabrik membeli bahan ke pabrik lain secara daring termasuk? :: B2B
 - Ekonomi digital memakai internet untuk membuat, menjual, dan membayar barang atau jasa.
 - Contohnya lokapasar (marketplace), ojek daring, dan dompet digital.
 - Kelebihannya pasar lebih luas dan transaksi cepat. Risikonya penipuan, kebocoran data, dan boros.
@@ -71,6 +281,35 @@
 > Jangan dikirim, lalu blokir dan laporkan pengirimnya.
 ! Paylater adalah utang. Bayarannya bisa lebih mahal karena bunga dan denda.
 # ch-ekonomi-9-2
+* Masalah yang masih ada
++ Indonesia terus membangun, tetapi masih ada orang miskin, pengangguran, dan daerah yang belum punya jalan atau internet yang baik. Masalah ini saling terkait: pendidikan rendah membuat sulit dapat kerja, penghasilan jadi kecil, lalu anak sulit sekolah. Lingkaran ini harus diputus.
+~ Kemiskinan :: tidak mampu memenuhi kebutuhan dasar yang layak
+~ Lingkaran kemiskinan :: pendidikan rendah, penghasilan rendah, lalu anak juga sulit sekolah
+~ Garis kemiskinan :: batas pengeluaran minimal yang ditetapkan BPS
+* Pengangguran
++ Pengangguran bisa terjadi karena sedang pindah kerja, keterampilan tidak cocok, musim, atau ekonomi lesu. Ada juga setengah menganggur, yaitu bekerja kurang dari 35 jam seminggu. Solusinya pelatihan, magang, informasi kerja, dan membuka usaha.
+~ Pengangguran friksional :: sedang berpindah atau mencari pekerjaan
+~ Pengangguran struktural :: keterampilannya tidak cocok dengan pekerjaan yang ada
+~ Pengangguran musiman :: tidak bekerja karena musim, misalnya petani setelah panen
+~ Setengah menganggur :: bekerja kurang dari 35 jam seminggu dan masih mencari kerja
+~ Angkatan kerja :: penduduk usia 15 tahun ke atas yang bekerja atau mencari kerja
+* Kesenjangan
++ Kesenjangan terjadi antara kaya dan miskin, kota dan desa, serta barat dan timur Indonesia. Akibatnya banyak yang pindah ke kota dan muncul rasa tidak adil. Pemerintah mengatasinya dengan dana desa, jalan, sekolah, dan pajak yang lebih besar untuk yang berpenghasilan tinggi.
+~ Kesenjangan sosial ekonomi :: jarak yang besar dalam pendapatan dan fasilitas
+~ Pajak progresif :: persentase pajak makin besar untuk penghasilan makin tinggi
+~ Dana desa :: dana dari pemerintah pusat untuk membangun desa
+* Ukuran pembangunan
++ Pembangunan diukur dengan PDB, pendapatan per kapita, IPM, dan angka kemiskinan. IPM menilai umur harapan hidup, pendidikan, dan pengeluaran. Angka-angka ini membantu melihat apakah pembangunan benar dirasakan rakyat.
+~ Pendapatan per kapita :: pendapatan nasional dibagi jumlah penduduk
+~ IPM :: indeks dari umur harapan hidup, pendidikan, dan pengeluaran
+* Peluang masa depan
++ Indonesia sedang punya banyak penduduk usia kerja, disebut bonus demografi. Potensinya besar: laut, wisata, ekonomi kreatif, dan energi terbarukan. Peluang ini hanya berguna kalau anak mudanya terampil. Pembangunan juga harus menjaga alam, sesuai 17 tujuan SDGs.
+~ Bonus demografi :: jumlah penduduk usia 15-64 tahun jauh lebih banyak daripada yang lain
+~ SDGs :: 17 tujuan pembangunan berkelanjutan sampai 2030
+~ Ekonomi kreatif :: usaha dari ide dan kreativitas, misalnya kuliner, desain, dan gim
+& Pendapatan nasional Rp1.000 triliun, penduduk 20 juta. Per kapitanya? :: Rp50 juta
+& Pekerja pabrik diganti mesin dan tidak punya keterampilan lain. Pengangguran apa? :: struktural
+& Membantu warga miskin dengan pelatihan kerja termasuk upaya apa? :: pemberdayaan
 - Tantangan pembangunan: kemiskinan, pengangguran, kesenjangan, dan mutu pendidikan.
 - Pengangguran terjadi kalau orang yang mencari kerja tidak mendapat pekerjaan.
 - Kesenjangan terlihat dari perbedaan pendapatan dan fasilitas antardaerah.

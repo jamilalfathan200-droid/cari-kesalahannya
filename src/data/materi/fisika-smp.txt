@@ -1,4 +1,36 @@
 # ch-fisika-7-1
+* Sains itu cara mencari tahu
++ Sains bukan cuma hafalan, tetapi cara menjawab rasa penasaran dengan bukti. Kenapa es mencair? Kenapa langit biru? IPA punya beberapa cabang: fisika mempelajari benda dan energi, kimia mempelajari zat dan perubahannya, biologi mempelajari makhluk hidup, astronomi mempelajari benda langit.
+~ Fisika :: ilmu tentang benda, gerak, gaya, dan energi
+~ Kimia :: ilmu tentang zat, susunan, dan perubahannya
+~ Biologi :: ilmu tentang makhluk hidup dan kehidupannya
+* Langkah metode ilmiah
++ Ilmuwan bekerja dengan langkah yang teratur supaya hasilnya bisa dipercaya dan diulang orang lain. Mulai dari mengamati, lalu membuat pertanyaan, menulis dugaan sementara, mencoba, mencatat data, dan menyimpulkan. Kalau dugaannya ternyata salah, itu bukan gagal, karena kita tetap dapat pengetahuan baru.
+~ Pengamatan (observasi) :: mengumpulkan informasi dengan pancaindra atau alat
+~ Hipotesis :: dugaan sementara yang bisa diuji dengan percobaan
+~ Kesimpulan :: jawaban atas pertanyaan berdasarkan data, bukan berdasarkan keinginan
+~ Data kualitatif :: data berupa sifat atau keterangan, misalnya warna dan bau
+~ Data kuantitatif :: data berupa angka hasil mengukur, misalnya 15 cm
+* Merancang percobaan yang adil
++ Percobaan yang baik hanya mengubah satu hal dalam satu waktu. Kalau kamu mengubah jumlah pupuk dan jumlah air sekaligus, kamu tidak tahu mana yang membuat tanaman tumbuh lebih cepat. Ulangi pengukuran beberapa kali supaya kesalahan kecil bisa dirata-ratakan.
+~ Variabel bebas :: hal yang sengaja diubah
+~ Variabel terikat :: hal yang diamati atau diukur hasilnya
+~ Variabel kontrol :: hal yang dibuat tetap sama supaya percobaan adil
+* Mengukur dan satuan
++ Mengukur berarti membandingkan dengan satuan. Jengkal tiap orang beda, jadi dunia memakai satuan baku yang disebut SI. Besaran yang satuannya ditetapkan lebih dulu disebut besaran pokok. Yang dihitung dari besaran pokok, seperti luas dan kecepatan, disebut besaran turunan.
++ Pilih alat sesuai benda: penggaris untuk buku, jangka sorong untuk diameter pipa, mikrometer untuk tebal kertas, neraca untuk massa, stopwatch untuk waktu. Saat membaca, mata harus tegak lurus skala supaya tidak salah baca.
+~ Satuan baku :: satuan yang nilainya sama untuk semua orang, misalnya meter
+~ Besaran turunan :: besaran yang dihitung dari besaran pokok, misalnya luas dan kecepatan
+~ Kesalahan paralaks :: salah baca karena mata tidak tegak lurus skala
+* Aman di laboratorium
++ Pakai jas lab, kacamata pelindung, dan sarung tangan kalau diperlukan. Jangan mencicipi atau mencium langsung bahan kimia. Kibaskan uapnya ke arah hidung dengan tangan. Kalau ada yang tumpah atau pecah, segera lapor guru. Ikat rambut panjang saat memakai api.
+~ Simbol tengkorak :: bahan beracun
+~ Simbol api :: bahan mudah terbakar
+~ Simbol cairan menetes ke tangan :: bahan korosif, bisa merusak kulit dan logam
+& Alat untuk mengukur tebal kertas? :: mikrometer sekrup
+& Satuan SI untuk massa dan suhu? :: kilogram dan kelvin
+& Kalau hipotesis tidak terbukti, apakah percobaannya gagal? :: tidak, hasilnya tetap jadi pengetahuan
+& Ubah 2,5 km ke meter. :: 2.500 m
 - Metode ilmiah dimulai dari mengamati, bertanya, membuat hipotesis, melakukan percobaan, menganalisis data, lalu menarik kesimpulan.
 - Hipotesis adalah dugaan sementara yang bisa diuji.
 - Variabel bebas sengaja diubah, variabel terikat diamati hasilnya, dan variabel kontrol dibuat tetap.
@@ -12,6 +44,36 @@
 > Jenis tanaman dan jumlah air dibuat sama, jadi itu variabel kontrol.
 ! Kilogram adalah satuan massa. Berat adalah gaya dan satuannya newton.
 # ch-fisika-7-2
+* Suhu dan cara mengukurnya
++ Tangan kita tidak bisa diandalkan untuk mengukur suhu. Setelah memegang es, air biasa terasa hangat. Karena itu dipakai termometer, yang berisi cairan yang memuai kalau panas. Suhu sebenarnya menunjukkan seberapa cepat partikel bergerak: makin panas, makin cepat.
+~ Suhu :: ukuran panas atau dinginnya benda, menunjukkan gerak rata-rata partikelnya
+~ Termometer :: alat pengukur suhu, bekerja karena zat memuai saat dipanaskan
+~ Titik beku dan titik didih air :: 0°C dan 100°C, atau 32°F dan 212°F
+~ Celsius ke Reamur :: $T_R = \frac{4}{5} T_C$
+* Kalor
++ Kalor adalah energi yang pindah dari benda panas ke benda dingin sampai suhunya sama. Jumlah kalor yang dibutuhkan tergantung massa, jenis zat, dan kenaikan suhunya. Air punya kalor jenis besar, jadi lama panas dan lama dingin. Itulah kenapa pantai siang hari lebih sejuk daripada pasirnya.
+~ Kalor :: energi panas yang berpindah karena beda suhu, satuannya joule
+~ Kalor jenis :: kalor untuk menaikkan suhu 1 kg zat sebesar 1°C
+~ Kesetimbangan termal :: keadaan saat dua benda sudah sama suhunya
+~ Asas Black :: kalor yang dilepas benda panas sama dengan kalor yang diterima benda dingin
+~ Satu kalori :: sekitar 4,2 joule
+* Kalor dan perubahan wujud
++ Saat es mencair, suhunya tetap 0°C walaupun dipanaskan terus. Kalornya habis dipakai untuk melepaskan ikatan antarpartikel, bukan menaikkan suhu. Kalor seperti ini disebut kalor laten. Setelah semua es jadi air, barulah suhunya naik lagi.
+~ Kalor lebur dan kalor uap :: $Q = m L$ dan $Q = m U$, kalor untuk mengubah wujud tanpa menaikkan suhu
+* Tiga cara kalor berpindah
++ Konduksi terjadi pada sendok logam yang ikut panas di dalam sup. Konveksi terjadi pada air mendidih yang berputar dan angin laut. Radiasi terjadi pada panas matahari dan api unggun, tidak butuh zat perantara. Termos dibuat untuk menghambat ketiganya sekaligus.
+~ Konduksi :: kalor merambat lewat zat tanpa zatnya ikut pindah
+~ Konveksi :: kalor berpindah bersama aliran zat cair atau gas
+~ Radiasi :: kalor berpindah tanpa zat perantara
+~ Konduktor dan isolator :: penghantar panas yang baik (logam) dan yang buruk (kayu, plastik)
+* Pemuaian
++ Benda padat memuai sedikit, zat cair lebih banyak, gas paling banyak. Karena itu sambungan rel dan jembatan diberi celah, dan kabel listrik dipasang agak kendur. Air punya keanehan: dari 0°C ke 4°C justru menyusut, sehingga es mengapung dan ikan tetap hidup di bawahnya.
+~ Anomali air :: air menyusut saat dipanaskan dari 0°C ke 4°C
+~ Bimetal :: dua logam berbeda yang ditempel, melengkung saat dipanaskan karena pemuaiannya beda
+& 25°C berapa kelvin? :: 298 K
+& 100°C berapa Fahrenheit? :: 212°F
+& Kenapa sambungan rel diberi celah? :: supaya ada ruang saat rel memuai
+& Panas matahari sampai ke bumi dengan cara apa? :: radiasi
 - Suhu menunjukkan panas atau dinginnya benda. Kalor adalah energi panas yang berpindah dari suhu tinggi ke suhu rendah.
 - Kalor berpindah dengan konduksi (lewat zat padat), konveksi (ikut aliran zat cair atau gas), dan radiasi (tanpa zat perantara).
 - Kebanyakan benda memuai saat dipanaskan dan menyusut saat didinginkan.
@@ -25,6 +87,35 @@
 > $Q = 2 \times 4.200 \times 10 = 84.000$ J.
 ! Suhu dan kalor berbeda. Suhu diukur dalam derajat, kalor dalam joule.
 # ch-fisika-7-3
+* Kapan benda disebut bergerak
++ Benda disebut bergerak kalau posisinya berubah terhadap titik acuan. Kamu yang duduk di bus diam terhadap kursi, tetapi bergerak terhadap pohon di pinggir jalan. Jadi gerak itu relatif, tergantung dilihat dari mana.
+~ Titik acuan :: patokan untuk menentukan benda bergerak atau diam
+~ Gerak relatif :: benda bisa disebut bergerak atau diam tergantung acuannya
+~ Jarak :: panjang seluruh lintasan yang ditempuh
+~ Perpindahan :: jarak lurus dari posisi awal ke akhir beserta arahnya
+* Kelajuan, kecepatan, dan percepatan
++ Jalan 3 m ke timur lalu 4 m ke utara: jaraknya 7 m, perpindahannya cuma 5 m. Kelajuan memakai jarak, kecepatan memakai perpindahan dan punya arah. Kalau kecepatan berubah, berarti ada percepatan. Mengerem juga percepatan, tetapi nilainya negatif dan sering disebut perlambatan.
+~ GLB :: gerak lurus beraturan, kecepatannya tetap dan percepatannya nol
+~ GLBB :: gerak lurus berubah beraturan, percepatannya tetap
+~ km/jam ke m/s :: dibagi 3,6
+~ Percepatan negatif :: benda makin lambat, disebut perlambatan
+* Gaya
++ Gaya adalah tarikan atau dorongan. Gaya bisa membuat benda bergerak, berhenti, berbelok, atau berubah bentuk. Ada gaya sentuh seperti gesekan dan pegas, ada juga gaya tak sentuh seperti gravitasi dan magnet. Kalau searah, gaya dijumlah. Kalau berlawanan, dikurangi.
+~ Gaya :: tarikan atau dorongan, satuannya newton (N)
+~ Resultan gaya :: gabungan semua gaya pada benda
+~ Gaya gesek :: gaya yang menahan gerak saat dua permukaan bersentuhan
+~ Massa dan berat :: massa jumlah zat dalam kg dan tetap di mana saja, berat gaya tarik gravitasi dalam newton
+* Hukum Newton
++ Hukum I: benda cenderung mempertahankan keadaannya, sifat ini disebut inersia. Makanya badanmu terdorong ke depan saat bus mengerem. Hukum II: makin besar gaya makin besar percepatan, tetapi makin besar massa makin susah dipercepat. Hukum III: kalau kamu mendorong tembok, tembok mendorongmu sama kuat. Perenang mendorong air ke belakang dan air mendorongnya ke depan.
+~ Hukum I Newton :: benda tetap diam atau bergerak lurus dengan kecepatan tetap kalau resultan gayanya nol
+~ Inersia (kelembaman) :: kecenderungan benda mempertahankan keadaannya
+~ Hukum III Newton :: setiap aksi menimbulkan reaksi yang sama besar dan berlawanan arah pada benda lain
+* Gesekan, teman atau lawan
++ Gesekan berguna supaya kita tidak terpeleset dan rem bisa bekerja. Tetapi gesekan juga membuat mesin aus dan panas. Untuk menambah gesekan, permukaan dibuat kasar, seperti alur ban. Untuk menguranginya, dipakai oli, roda, atau bentuk yang licin.
+& 72 km/jam berapa m/s? :: 20 m/s
+& Berjalan 3 m ke timur lalu 4 m ke utara. Perpindahannya? :: 5 m
+& Berat benda 5 kg kalau g = 10 m/s²? :: 50 N
+& Kenapa badan terdorong ke depan saat bus mengerem? :: karena inersia, tubuh cenderung tetap bergerak
 - Jarak adalah panjang seluruh lintasan. Perpindahan adalah jarak lurus dari awal ke akhir beserta arahnya.
 - Kelajuan dihitung dari jarak, kecepatan dari perpindahan.
 - Hukum I Newton: benda tetap diam atau bergerak lurus beraturan kalau gaya totalnya nol.
@@ -39,6 +130,36 @@
 > $a = 5$ m/s².
 ! Gaya aksi dan reaksi bekerja pada dua benda berbeda, jadi tidak saling menghilangkan.
 # ch-fisika-7-4
+* Isi tata surya
++ Tata surya adalah Matahari dan semua benda yang mengelilinginya karena tarikan gravitasi. Matahari adalah bintang, menghasilkan cahaya sendiri dari reaksi nuklir. Planet tidak punya cahaya sendiri, hanya memantulkan. Empat planet dalam berbatu dan kecil, empat planet luar besar dan berupa gas atau es.
+~ Matahari :: bintang di pusat tata surya, menghasilkan cahaya dan panas sendiri
+~ Urutan planet dari Matahari :: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus
+~ Planet dalam (berbatu) :: Merkurius, Venus, Bumi, Mars
+~ Planet terbesar dan planet terpanas :: Jupiter dan Venus
+~ Asteroid :: batuan kecil yang kebanyakan mengorbit di antara Mars dan Jupiter
+~ Komet :: benda es dan debu yang berekor saat mendekati Matahari
+~ Meteor dan meteorit :: meteor terbakar di atmosfer, meteorit sampai ke tanah
+~ Satelit alami :: benda langit yang mengelilingi planet, misalnya Bulan
+* Gerak Bumi
++ Bumi punya dua gerakan utama. Berputar pada porosnya disebut rotasi, akibatnya ada siang dan malam, matahari tampak terbit di timur, dan ada perbedaan waktu. Mengelilingi Matahari disebut revolusi, akibatnya ada pergantian musim dan perubahan panjang siang malam.
++ Musim bukan karena jarak ke Matahari, tetapi karena sumbu Bumi miring. Saat belahan utara condong ke Matahari, di sana musim panas dan di selatan musim dingin. Indonesia di khatulistiwa, jadi hanya mengalami kemarau dan hujan.
+~ Rotasi Bumi :: perputaran Bumi pada porosnya, sekitar 24 jam
+~ Revolusi Bumi :: gerak Bumi mengelilingi Matahari, sekitar 365,25 hari
+~ Tahun kabisat :: tahun dengan 366 hari, karena sisa 0,25 hari dikumpulkan 4 tahun
+* Bulan dan fasenya
++ Bulan mengelilingi Bumi sekitar 27,3 hari, dan dari bulan purnama ke purnama berikutnya sekitar 29,5 hari. Bentuknya tampak berubah karena bagian terang yang kelihatan dari Bumi berubah. Kita selalu melihat sisi Bulan yang sama, karena waktu rotasi dan revolusinya sama. Gravitasi Bulan dan Matahari juga menyebabkan pasang surut air laut.
+~ Fase Bulan :: bulan baru, sabit, separuh, cembung, purnama, lalu mengecil lagi
+~ Pasang surut :: naik turunnya air laut karena gravitasi Bulan dan Matahari
+* Gerhana
++ Gerhana terjadi kalau Matahari, Bumi, dan Bulan segaris. Gerhana matahari terjadi siang hari saat fase bulan baru, dan tidak boleh dilihat langsung tanpa pelindung khusus. Gerhana bulan terjadi malam saat purnama dan aman dilihat. Gerhana tidak terjadi tiap bulan karena orbit Bulan miring sekitar 5°.
+~ Gerhana matahari :: Bulan berada di antara Matahari dan Bumi
+~ Gerhana bulan :: Bumi berada di antara Matahari dan Bulan
+~ Umbra dan penumbra :: bayangan inti yang gelap dan bayangan kabur di sekitarnya
+& Kenapa ada siang dan malam? :: karena rotasi Bumi
+& Kenapa ada pergantian musim? :: karena sumbu Bumi miring saat berevolusi
+& Gerhana matahari terjadi pada fase bulan apa? :: bulan baru
+& Kenapa Bulan tampak bercahaya? :: memantulkan cahaya Matahari
+& Gaya apa yang menahan planet di orbitnya? :: gravitasi Matahari
 - Bumi berotasi sekitar 24 jam, sehingga ada siang dan malam. Bumi berevolusi sekitar 365,25 hari.
 - Pergantian musim terjadi karena sumbu bumi miring sekitar 23,5° saat bumi mengelilingi matahari.
 - Planet dalam tata surya: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus.
@@ -50,6 +171,36 @@
 > Selisih waktunya 2 jam (WIT dan WIB).
 ! Musim bukan disebabkan jarak bumi ke matahari, tetapi kemiringan sumbu bumi.
 # ch-fisika-8-1
+* Usaha dalam fisika
++ Dalam fisika, usaha baru terjadi kalau gaya membuat benda berpindah. Mendorong tembok sampai berkeringat tetap usahanya nol, karena temboknya diam. Menjinjing tas sambil berjalan mendatar juga tidak dihitung usaha oleh gaya angkat, karena arah gayanya tegak lurus dengan gerak.
+~ Usaha (arti) :: gaya dikali perpindahan yang searah gaya, satuannya joule
+~ Satu joule :: usaha oleh gaya 1 N yang memindahkan benda sejauh 1 m
+~ Usaha nol :: benda tidak berpindah, atau gayanya tegak lurus perpindahan
+~ Usaha negatif :: gaya berlawanan arah gerak, misalnya gesekan
+* Energi dan perubahannya
++ Energi adalah kemampuan melakukan usaha. Bentuknya banyak: gerak, listrik, kimia, panas, cahaya, bunyi. Energi tidak hilang, hanya berubah bentuk. Senter mengubah energi kimia baterai jadi listrik, lalu jadi cahaya dan panas.
++ Benda bergerak punya energi kinetik, makin cepat makin besar, bahkan kecepatan dua kali membuat energinya empat kali. Benda yang tinggi punya energi potensial. Saat kelapa jatuh, energi potensialnya berubah jadi kinetik, sementara jumlahnya tetap kalau gesekan udara diabaikan.
+~ Energi :: kemampuan untuk melakukan usaha
+~ Energi kinetik (arti) :: energi karena bergerak
+~ Energi potensial gravitasi :: energi karena ketinggian
+~ Energi mekanik :: jumlah energi kinetik dan energi potensial
+~ Hukum kekekalan energi :: energi tidak bisa diciptakan atau dimusnahkan, hanya berubah bentuk
+* Daya
++ Dua orang mengangkat karung yang sama ke lantai dua melakukan usaha yang sama. Tetapi yang lebih cepat punya daya lebih besar. Daya menunjukkan seberapa cepat energi dipakai, satuannya watt. Lampu 10 watt memakai 10 joule tiap detik.
+~ Daya (arti) :: usaha tiap satuan waktu, satuannya watt
+* Tuas, katrol, dan kawan-kawan
++ Pesawat sederhana membuat kerja terasa ringan dengan memperkecil gaya atau mengubah arahnya. Imbalannya, jarak yang ditempuh jadi lebih panjang, jadi usahanya tetap sama. Tuas dibagi tiga jenis berdasarkan apa yang ada di tengah: titik tumpu, beban, atau kuasa.
++ Katrol tetap hanya mengubah arah gaya, sedangkan katrol bebas mengurangi gaya jadi setengah. Bidang miring yang makin landai makin ringan tetapi makin panjang, contohnya tangga, jalan berkelok di gunung, dan sekrup.
+~ Tuas jenis 1 :: titik tumpu di tengah, contohnya gunting dan jungkat-jungkit
+~ Tuas jenis 2 :: beban di tengah, contohnya gerobak dorong dan pembuka botol
+~ Tuas jenis 3 :: kuasa di tengah, contohnya pinset dan sekop
+~ Keuntungan mekanis :: perbandingan beban dengan gaya kuasa, $\frac{w}{F}$
+~ Keuntungan mekanis katrol tetap dan katrol bebas :: 1 dan 2
+~ Bidang miring :: permukaan miring untuk memindahkan benda, $\frac{w}{F} = \frac{s}{h}$
+& Gaya 20 N memindahkan meja 3 m. Usahanya? :: 60 J
+& Benda 2 kg bergerak 3 m/s. Energi kinetiknya? :: 9 J
+& Benda 2 kg di ketinggian 5 m (g = 10). Energi potensialnya? :: 100 J
+& Kecepatan jadi 2 kali. Energi kinetiknya jadi berapa kali? :: 4 kali
 - Usaha terjadi kalau gaya membuat benda berpindah searah gaya. Mendorong tembok yang diam berarti usahanya nol.
 - Energi tidak bisa diciptakan atau dimusnahkan, hanya berubah bentuk.
 - Energi mekanik adalah jumlah energi potensial dan energi kinetik.
@@ -64,6 +215,35 @@
 > $F = \frac{300}{1,5} = 200$ N.
 ! Pesawat sederhana mengurangi gaya, bukan usaha. Jaraknya menjadi lebih panjang.
 # ch-fisika-8-2
+* Tekanan zat padat
++ Diinjak sepatu hak tinggi lebih sakit daripada diinjak sepatu datar, walaupun orangnya sama. Penyebabnya luas bidang tekan. Makin kecil luasnya, makin besar tekanannya. Karena itu pisau ditajamkan, paku dibuat runcing, dan kaki bebek berselaput supaya tidak amblas di lumpur.
+~ Tekanan (arti) :: gaya tiap satuan luas, satuannya pascal (Pa)
+~ Cara memperbesar tekanan :: perbesar gaya atau perkecil luas bidang tekan
+* Tekanan zat cair
++ Saat menyelam, telinga terasa sakit karena air di atasmu menekan. Makin dalam makin besar tekanannya, dan arahnya ke segala penjuru. Yang berpengaruh hanya kedalaman, massa jenis, dan gravitasi. Bentuk wadah tidak berpengaruh. Karena itu dinding bendungan dibuat makin tebal ke bawah.
+~ Tekanan hidrostatis :: tekanan zat cair yang diam karena beratnya sendiri
+~ Massa jenis :: massa dibagi volume, $\rho = \frac{m}{V}$
+~ Bejana berhubungan :: permukaan zat cair sejenis di bejana yang terhubung selalu sama tinggi
+* Hukum Pascal
++ Kalau zat cair di ruang tertutup ditekan, tekanannya diteruskan sama besar ke semua arah. Gaya kecil di penampang kecil bisa jadi gaya besar di penampang besar. Dongkrak hidrolik, rem mobil, dan kursi dokter gigi memakai prinsip ini.
+~ Hukum Pascal (arti) :: tekanan pada zat cair di ruang tertutup diteruskan sama besar ke segala arah
+~ Alat yang memakai hukum Pascal :: dongkrak hidrolik, rem hidrolik, kursi dokter gigi
+* Hukum Archimedes
++ Badan terasa lebih ringan di kolam karena air mendorong ke atas. Besarnya dorongan sama dengan berat air yang dipindahkan. Kapal baja bisa terapung karena berongga, sehingga massa jenis rata-ratanya lebih kecil dari air. Kapal selam mengatur tenggelam dan terapung dengan mengisi atau membuang air di tangkinya.
+~ Hukum Archimedes :: benda dalam zat cair mendapat gaya ke atas sebesar berat zat cair yang dipindahkannya
+~ Terapung :: massa jenis benda lebih kecil dari zat cair
+~ Melayang :: massa jenis benda sama dengan zat cair
+~ Tenggelam :: massa jenis benda lebih besar dari zat cair
+~ Berat semu :: berat di udara dikurangi gaya apung
+* Tekanan udara dan gas
++ Udara juga punya berat dan menekan kita. Di permukaan laut tekanannya 1 atm atau 76 cmHg. Makin tinggi tempatnya, makin tipis udaranya, jadi tekanannya turun dan napas terasa berat di gunung. Minum dengan sedotan juga memanfaatkan tekanan udara. Gas di ruang tertutup yang dipanaskan tekanannya naik, jadi kaleng semprot tidak boleh dibakar.
+~ Barometer :: alat pengukur tekanan udara
+~ 1 atm :: 76 cmHg, sekitar 101.300 Pa
+& Gaya 100 N pada luas 2 m². Tekanannya? :: 50 Pa
+& Tekanan air di kedalaman 2 m (g = 10)? :: 20.000 Pa
+& Kenapa kapal baja bisa terapung? :: berongga, jadi massa jenis rata-ratanya lebih kecil dari air
+& Berat di udara 50 N, di air 30 N. Gaya apungnya? :: 20 N
+& Kenapa pisau tajam lebih mudah memotong? :: luas bidang tekannya kecil, jadi tekanannya besar
 - Tekanan adalah gaya dibagi luas bidang tekan. Makin kecil luasnya, makin besar tekanannya.
 - Tekanan zat cair makin besar kalau makin dalam.
 - Hukum Pascal: tekanan pada zat cair tertutup diteruskan sama besar ke segala arah. Contohnya dongkrak hidrolik.
@@ -78,6 +258,36 @@
 > $F_2 = 5 \times 200 = 1000$ N.
 ! Tekanan zat cair bergantung pada kedalaman dari permukaan, bukan tinggi dari dasar.
 # ch-fisika-8-3
+* Getaran
++ Getaran adalah gerak bolak-balik melewati titik seimbang, seperti ayunan atau senar gitar. Satu getaran dihitung dari satu titik sampai kembali ke titik itu dengan arah yang sama. Banyaknya getaran tiap detik disebut frekuensi, dan waktu untuk satu getaran disebut periode. Keduanya saling berkebalikan.
+~ Getaran :: gerak bolak-balik melalui titik seimbang
+~ Amplitudo :: simpangan terjauh dari titik seimbang
+~ Frekuensi :: banyak getaran tiap detik, satuannya hertz (Hz)
+~ Periode (arti) :: waktu untuk satu kali getaran
+* Gelombang
++ Gelombang adalah getaran yang merambat. Yang berpindah energinya, bukan zatnya. Daun di permukaan air naik turun saat ombak lewat, tetapi tidak ikut pergi jauh. Pada gelombang transversal ada bukit dan lembah, pada longitudinal ada rapatan dan renggangan.
+~ Gelombang transversal :: arah getar tegak lurus arah rambat, contohnya cahaya dan gelombang tali
+~ Gelombang longitudinal :: arah getar searah arah rambat, contohnya bunyi
+~ Panjang gelombang :: jarak satu gelombang penuh, misalnya puncak ke puncak berikutnya
+* Bunyi
++ Bunyi berasal dari benda yang bergetar dan butuh zat perantara, jadi di ruang angkasa tidak terdengar apa-apa. Rambatannya paling cepat di zat padat, lalu cair, lalu gas. Manusia mendengar bunyi 20 sampai 20.000 Hz. Kelelawar memakai bunyi di atas itu untuk menentukan arah.
++ Frekuensi menentukan tinggi rendah nada, amplitudo menentukan keras lemahnya. Pantulan bunyi yang datang setelah bunyi asli selesai disebut gema. Pantulan dipakai untuk mengukur kedalaman laut dan USG.
+~ Audiosonik :: bunyi 20 sampai 20.000 Hz yang bisa didengar manusia
+~ Infrasonik dan ultrasonik :: bunyi di bawah 20 Hz dan di atas 20.000 Hz
+~ Gema dan gaung :: gema terdengar setelah bunyi asli selesai, gaung bercampur dengan bunyi asli
+* Cahaya
++ Cahaya merambat lurus, jadi ada bayangan. Kalau kena permukaan rata, cahaya dipantulkan dengan sudut pantul sama dengan sudut datang. Kalau masuk ke zat lain, cahaya berbelok atau membias, itulah kenapa sedotan di gelas tampak patah. Cahaya putih terdiri dari banyak warna yang terurai menjadi pelangi.
+~ Hukum pemantulan :: sudut datang sama dengan sudut pantul
+~ Pembiasan :: pembelokan cahaya saat masuk ke zat yang kerapatannya berbeda
+~ Dispersi :: penguraian cahaya putih menjadi warna pelangi
+* Cermin, lensa, dan mata
++ Cermin datar membuat bayangan sama besar. Cermin cekung mengumpulkan cahaya, dipakai di senter. Cermin cembung menyebarkan cahaya dan pandangannya luas, dipakai di spion. Lensa cembung mengumpulkan cahaya, lensa cekung menyebarkan. Rabun jauh dibantu lensa cekung, rabun dekat dibantu lensa cembung.
+~ Cermin cembung :: menyebarkan cahaya, bayangannya selalu maya, tegak, dan lebih kecil
+~ Rabun jauh (miopi) :: tidak jelas melihat benda jauh, dibantu lensa cekung
+~ Rabun dekat (hipermetropi) :: tidak jelas melihat benda dekat, dibantu lensa cembung
+& Panjang gelombang 2 m, frekuensi 5 Hz. Cepat rambatnya? :: 10 m/s
+& Kenapa di ruang hampa tidak ada bunyi? :: karena bunyi butuh zat perantara
+& Dalam 10 detik ada 50 getaran. Frekuensinya? :: 5 Hz
 - Gelombang memindahkan energi, bukan zat perantaranya.
 - Gelombang transversal bergetar tegak lurus arah rambat, gelombang longitudinal bergetar searah arah rambat. Bunyi adalah gelombang longitudinal.
 - Bunyi butuh zat perantara, sedangkan cahaya bisa merambat di ruang hampa.
@@ -92,6 +302,38 @@
 > Jaraknya $340$ m.
 ! Pada gema, bunyi menempuh jarak bolak-balik, jadi hasilnya dibagi 2.
 # ch-fisika-8-4
+* Bagian dalam Bumi
++ Bumi berlapis-lapis seperti telur rebus. Kulit luarnya, kerak, sangat tipis. Di bawahnya ada mantel yang sangat panas dan mengalir pelan. Paling dalam ada inti luar yang cair dan inti dalam yang padat karena tekanannya luar biasa besar. Gerakan inti luar menghasilkan medan magnet Bumi.
+~ Kerak :: lapisan terluar yang tipis dan padat, tempat kita hidup
+~ Mantel :: lapisan tebal dan panas di bawah kerak, bisa mengalir sangat lambat
+~ Inti luar dan inti dalam :: inti luar cair, inti dalam padat, keduanya terutama besi dan nikel
+~ Litosfer :: kerak dan bagian atas mantel yang kaku, terpecah jadi lempeng
+~ Astenosfer :: bagian mantel yang lunak, tempat lempeng bergerak di atasnya
+* Lempeng yang bergerak
++ Litosfer terpecah menjadi lempeng-lempeng yang bergerak beberapa sentimeter tiap tahun, kira-kira secepat tumbuhnya kuku. Penggeraknya arus konveksi di mantel. Dulu semua benua menyatu jadi Pangaea. Buktinya garis pantai yang cocok, fosil yang sama, dan batuan yang mirip di benua yang berjauhan.
+~ Pangaea :: benua besar tempat semua benua dulu menyatu
+~ Batas konvergen :: lempeng saling bertumbukan, membentuk gunung dan palung
+~ Batas divergen :: lempeng saling menjauh, membentuk punggung tengah samudra
+~ Batas transform :: lempeng saling bergeser, sering menimbulkan gempa
+~ Subduksi :: lempeng samudra menyusup ke bawah lempeng lain
+* Gempa bumi
++ Lempeng yang tersangkut menyimpan energi seperti penggaris yang dibengkokkan. Saat terlepas tiba-tiba, terjadilah gempa. Alat pencatatnya seismograf. Kekuatannya dinyatakan dengan magnitudo. Kalau gempanya besar, dangkal, dan di dasar laut, bisa muncul tsunami. Tandanya air laut surut mendadak, dan kamu harus segera lari ke tempat tinggi.
+~ Hiposentrum :: pusat gempa di dalam Bumi
+~ Episentrum :: titik di permukaan tepat di atas hiposentrum
+~ Seismograf :: alat pencatat getaran gempa
+~ Tsunami :: gelombang besar akibat gangguan di dasar laut, misalnya gempa
+* Gunung api
++ Magma adalah batuan cair di dalam Bumi, dan disebut lava kalau sudah keluar. Letusan membawa bahaya seperti awan panas, abu, dan lahar. Tetapi abunya lama-lama menyuburkan tanah, dan panasnya bisa jadi sumber listrik.
+~ Magma dan lava :: magma batuan cair di dalam Bumi, lava yang sudah keluar ke permukaan
+~ Lahar :: campuran bahan letusan dengan air yang mengalir turun
+~ Cincin Api Pasifik :: jalur gunung api dan gempa di sekeliling Samudra Pasifik
+* Hidup di daerah rawan bencana
++ Mitigasi berarti mengurangi risiko sebelum bencana. Saat gempa, lindungi kepala, berlindung di bawah meja yang kuat, dan jauhi kaca. Setelah berhenti, keluar lewat tangga, jangan lift. Ketahui jalur evakuasi dan siapkan tas siaga.
+~ Mitigasi bencana :: usaha mengurangi risiko dan dampak bencana
+& Tiga lempeng besar yang bertemu di Indonesia? :: Eurasia, Indo-Australia, dan Pasifik
+& Apa yang menggerakkan lempeng? :: arus konveksi di mantel
+& Air laut surut mendadak setelah gempa. Apa yang dilakukan? :: segera pergi ke tempat tinggi
+& Lapisan Bumi mana yang cair? :: inti luar
 - Lapisan bumi dari luar ke dalam: kerak, mantel, inti luar (cair), dan inti dalam (padat).
 - Lempeng tektonik bergerak karena arus konveksi di mantel.
 - Lempeng bisa saling bertumbukan (konvergen), saling menjauh (divergen), atau bergeser (transform).
@@ -103,6 +345,35 @@
 > Gesekan lempeng melepaskan energi sebagai gempa.
 ! Hiposentrum adalah pusat gempa di dalam bumi, episentrum ada di permukaan.
 # ch-fisika-9-1
+* Tekanan pada benda padat
++ Tekanan menunjukkan seberapa terpusat sebuah gaya. Gaya yang sama terasa sangat berbeda kalau luasnya beda. Ban truk dibuat banyak dan lebar supaya jalan tidak rusak, sedangkan jarum dibuat kecil supaya mudah menembus. Satuan tekanan adalah pascal, sama dengan N/m².
+~ Tekanan (arti) :: gaya yang bekerja pada tiap satuan luas
+~ Satu pascal :: 1 newton per meter persegi
+~ Hubungan tekanan dan luas :: berbanding terbalik, makin kecil luas makin besar tekanan
+* Tekanan di dalam zat cair
++ Kalau botol dilubangi di tiga ketinggian, lubang paling bawah memancarkan air paling jauh. Itu bukti tekanan bertambah dengan kedalaman. Kedalaman selalu dihitung dari permukaan air, bukan dari dasar wadah. Air laut lebih rapat dari air tawar, jadi tekanannya sedikit lebih besar pada kedalaman sama.
+~ Tekanan hidrostatis (arti) :: tekanan oleh zat cair yang diam, bergantung massa jenis, gravitasi, dan kedalaman
+~ Arah tekanan zat cair :: ke segala arah
+* Pascal dan Archimedes
++ Tekanan di ruang tertutup diteruskan ke segala arah (Pascal), dipakai dongkrak dan rem. Benda yang dicelup mendapat dorongan ke atas (Archimedes), dipakai kapal, balon udara, dan hidrometer. Balon udara naik karena udara panas di dalamnya lebih ringan daripada udara luar.
+~ Hukum Pascal :: tekanan pada zat cair tertutup diteruskan sama besar ke segala arah, $\frac{F_1}{A_1} = \frac{F_2}{A_2}$
+~ Hukum Archimedes :: gaya ke atas sama dengan berat zat cair yang dipindahkan
+~ Hidrometer :: alat pengukur massa jenis zat cair
+~ Kapal selam :: menyelam dengan mengisi tangkinya dengan air, naik dengan membuang airnya
+* Tekanan udara dan gas
++ Udara menekan kita dari segala arah, tetapi tidak terasa karena tekanan di dalam tubuh seimbang. Di gunung tekanannya turun, sehingga air mendidih di bawah 100°C dan nasi lebih lama matang. Angin bertiup dari daerah bertekanan tinggi ke rendah. Pada gas tertutup dengan suhu tetap, volume dikecilkan maka tekanannya naik.
+~ Hukum Boyle :: pada suhu tetap, $P_1 V_1 = P_2 V_2$
+~ Arah angin :: dari tekanan tinggi ke tekanan rendah
+~ Tiap naik 100 m :: tekanan udara turun sekitar 1 cmHg
+* Tekanan pada makhluk hidup
++ Jantung menekan darah supaya beredar ke seluruh tubuh. Tekanan darah normal sekitar 120/80 mmHg. Angka pertama saat jantung menguncup, angka kedua saat mengendur. Bernapas juga memakai beda tekanan: dada membesar, tekanan di paru-paru turun, udara masuk. Pada tumbuhan, air naik dari akar ke daun dengan bantuan daya kapiler, tekanan akar, dan isapan daun.
+~ Sistol dan diastol :: tekanan saat jantung menguncup dan saat mengendur
+~ Tensimeter :: alat pengukur tekanan darah
+~ Kapilaritas :: naiknya zat cair lewat pipa atau celah yang sangat sempit
+& Tekanan pada kedalaman 3 m di air (g = 10)? :: 30.000 Pa
+& Kenapa air di gunung mendidih di bawah 100°C? :: tekanan udaranya lebih rendah
+& Tensi 120/80, mana sistolnya? :: 120
+& Volume gas jadi setengah, suhu tetap. Tekanannya? :: jadi dua kali
 - Tekanan zat padat bergantung pada gaya dan luas bidang tekan.
 - Tekanan hidrostatis bergantung pada massa jenis zat cair dan kedalaman.
 - Benda terapung, melayang, atau tenggelam ditentukan oleh perbandingan massa jenisnya dengan zat cair.
@@ -115,6 +386,38 @@
 > $P = 50.000$ Pa.
 ! Bentuk wadah tidak memengaruhi tekanan hidrostatis. Yang berpengaruh kedalamannya.
 # ch-fisika-9-2
+* Listrik statis
++ Rambut yang tertarik penggaris setelah digosok adalah listrik statis. Elektron pindah dari rambut ke penggaris, jadi keduanya bermuatan. Muatan sejenis tolak-menolak, yang berbeda tarik-menarik. Petir adalah lompatan listrik statis dalam jumlah raksasa antara awan dan tanah.
+~ Muatan negatif :: benda kelebihan elektron
+~ Muatan positif :: benda kekurangan elektron
+~ Hukum Coulomb :: $F = k \frac{q_1 q_2}{r^2}$, makin dekat gayanya makin besar
+~ Elektroskop :: alat untuk mengetahui benda bermuatan listrik atau tidak
+* Listrik dinamis
++ Arus listrik adalah aliran muatan. Bayangkan air di pipa: tegangan seperti beda tinggi yang mendorong, arus seperti banyaknya air yang lewat, hambatan seperti pipa yang sempit. Ketiganya dihubungkan oleh hukum Ohm. Arus hanya mengalir kalau rangkaiannya tertutup.
+~ Kuat arus (I) :: banyak muatan yang lewat tiap detik, satuannya ampere, $I = \frac{q}{t}$
+~ Tegangan (V) :: beda potensial yang mendorong arus, satuannya volt
+~ Hambatan (R) :: penghalang aliran arus, satuannya ohm (Ω)
+~ Amperemeter dan voltmeter :: amperemeter dipasang seri, voltmeter dipasang paralel
+* Seri dan paralel
++ Pada rangkaian seri, semua lampu di satu jalur. Satu putus, semua mati. Pada paralel, tiap lampu punya jalur sendiri, jadi satu putus yang lain tetap menyala. Karena itu listrik di rumah dipasang paralel, dan tegangannya sama 220 volt untuk semua alat.
+~ Rangkaian seri :: satu jalur, arusnya sama, tegangannya terbagi
+~ Rangkaian paralel :: bercabang, tegangannya sama, arusnya terbagi
+* Energi, daya, dan keamanan listrik
++ Daya menunjukkan energi yang dipakai tiap detik. Tagihan listrik dihitung dalam kWh. Satu kWh sama dengan memakai alat 1.000 watt selama 1 jam. Sekring atau MCB memutus arus kalau terlalu besar supaya kabel tidak terbakar. Jangan memegang alat listrik dengan tangan basah dan jangan menumpuk colokan.
+~ 1 kWh :: energi alat 1.000 watt selama 1 jam, sama dengan 3.600.000 joule
+~ Sekring atau MCB :: pengaman yang memutus arus kalau terlalu besar
+* Magnet dan induksi
++ Magnet punya kutub utara dan selatan yang tidak bisa dipisahkan. Kawat berarus juga menghasilkan medan magnet. Kalau dililitkan pada besi, jadilah elektromagnet yang bisa dinyalakan dan dimatikan, dipakai di bel dan pengangkat besi tua. Sebaliknya, magnet yang digerakkan di dekat kumparan menghasilkan listrik. Generator dan transformator bekerja dengan cara ini.
+~ Elektromagnet :: magnet dari kumparan berarus, bisa dinyalakan dan dimatikan
+~ Induksi elektromagnetik :: timbulnya arus listrik karena medan magnet berubah
+~ Generator dan motor listrik :: generator mengubah gerak jadi listrik, motor mengubah listrik jadi gerak
+~ Transformator :: alat untuk menaikkan atau menurunkan tegangan AC, $\frac{V_p}{V_s} = \frac{N_p}{N_s}$
+* Sumber energi
++ Minyak, gas, dan batu bara akan habis dan menghasilkan karbon dioksida. Energi terbarukan seperti matahari, angin, air, panas bumi, dan biomassa bisa terus tersedia. Indonesia punya potensi panas bumi besar karena banyak gunung api.
+& Tegangan 12 V, hambatan 4 Ω. Arusnya? :: 3 A
+& Hambatan 6 Ω dan 3 Ω dipasang paralel. Penggantinya? :: 2 Ω
+& Kenapa listrik rumah dipasang paralel? :: tegangan sama dan satu alat mati tidak memengaruhi yang lain
+& Setrika 300 W dipakai 2 jam. Berapa kWh? :: 0,6 kWh
 - Muatan sejenis tolak-menolak, muatan berbeda jenis tarik-menarik.
 - Pada rangkaian seri, arusnya sama di semua hambatan. Pada rangkaian paralel, tegangannya sama.
 - Kutub magnet yang sama tolak-menolak, yang berbeda tarik-menarik.

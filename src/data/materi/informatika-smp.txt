@@ -1,4 +1,34 @@
 # ch-informatika-7-1
+* Informatika bukan cuma main komputer
++ Banyak yang mengira informatika itu belajar mengetik. Padahal intinya memecahkan masalah dengan mengolah data, memakai langkah yang jelas. Komputer hanya alatnya. Saat kamu menyusun jadwal piket yang adil, kamu sudah berpikir seperti ahli informatika.
+~ Informatika :: ilmu mengolah data menjadi informasi secara teratur, biasanya dengan komputer
+~ TIK :: Teknologi Informasi dan Komunikasi, alat dan aplikasi untuk mengolah dan mengirim informasi
+~ Beda informatika dan TIK :: informatika mempelajari cara berpikir dan ilmunya, TIK mempelajari pemakaian alatnya
+* Data dan informasi
++ Angka 80, 75, 90 adalah data. "Rata-rata nilai kelas kita 82" adalah informasi. Data belum punya arti, informasi sudah diolah dan bisa dipakai mengambil keputusan. Komputer bekerja dengan pola masukan, proses, keluaran.
+~ Data :: fakta mentah yang belum diolah
+~ Informasi :: data yang sudah diolah sehingga bermakna
+~ Input, proses, output :: data dimasukkan, diolah, lalu hasilnya ditampilkan
+* Isi pelajarannya
++ Ada delapan bidang: berpikir komputasional, teknologi informasi, sistem komputer, jaringan dan internet, analisis data, algoritma dan pemrograman, dampak sosial, dan praktik lintas bidang. Kamu akan mencobanya satu per satu, ada yang tanpa komputer.
+~ Delapan elemen informatika :: BK, TIK, SK, JKI, AD, AP, DSI, PLB
+~ BK dan AP :: berpikir komputasional, dan algoritma serta pemrograman
+~ Unplugged :: belajar informatika tanpa memakai komputer
+* Keterampilan generik
++ Kemampuan ini dipakai di semua pelajaran. Kolaborasi berarti bekerja bersama. Komunikasi berarti menyampaikan ide dengan jelas. Berpikir kritis berarti menilai dengan bukti, berpikir kreatif berarti mencari cara baru. Aplikasi yang hebat hampir selalu buatan tim.
+~ Keterampilan generik :: kemampuan umum yang berguna di semua bidang, misalnya kerja sama dan komunikasi
+~ Kolaborasi :: bekerja sama untuk mencapai tujuan bersama
+~ Berpikir kritis :: menilai informasi dengan bukti dan alasan
+~ Berpikir kreatif :: menemukan ide atau cara baru
+~ Komunikasi efektif :: pesan dipahami sama oleh pengirim dan penerima
+* Kerja tim dan laporan
++ Bagi tugas sesuai kemampuan, sepakati batas waktu, dan saling membantu. Dengarkan pendapat yang berbeda, kritik idenya bukan orangnya. Hasilnya ditulis dalam laporan: tujuan, langkah, hasil, dan kesimpulan. Saat presentasi, bicara jelas dan jangan hanya membaca slide.
+~ Isi laporan kegiatan :: tujuan, langkah kerja, hasil, dan kesimpulan
+~ Memberi kritik yang baik :: mengomentari hasil kerjanya, disertai saran
+~ Presentasi yang baik :: ringkas, jelas, dan tidak hanya membaca slide
+& Daftar tinggi badan teman sekelas termasuk data atau informasi? :: data
+& Menyusun kartu bernomor tanpa komputer termasuk kegiatan? :: unplugged
+& Satu orang mengerjakan semua tugas kelompok. Keterampilan apa yang kurang? :: kolaborasi
 - Informatika mempelajari cara mengolah data dengan komputer untuk memecahkan masalah.
 - Data adalah fakta mentah, informasi adalah data yang sudah diolah sehingga bermakna.
 - Keterampilan generik yang dilatih: kolaborasi, komunikasi, berpikir kritis, dan berpikir kreatif.
@@ -10,6 +40,34 @@
 > Informasinya: rata-rata suhu pasien 39°C, jadi ia demam.
 ! Pandai memakai aplikasi belum sama dengan menguasai informatika.
 # ch-informatika-7-2
+* Apa itu berpikir komputasional
++ Berpikir komputasional bukan berpikir seperti robot, tetapi cara menyelesaikan masalah supaya langkahnya jelas dan bisa dijalankan orang atau komputer. Ada empat bagian yang saling membantu. Kamu memakainya saat memasak, merapikan kamar, atau bermain gim strategi.
+~ Berpikir komputasional :: cara memecahkan masalah dengan langkah yang jelas sehingga bisa dijalankan manusia atau komputer
+~ Empat fondasinya :: dekomposisi, pengenalan pola, abstraksi, algoritma
+* Dekomposisi dan pola
++ Mengadakan pentas seni terasa berat. Pecah jadi panggung, acara, konsumsi, dan dana, tiap bagian jadi ringan. Itu dekomposisi. Pengenalan pola berarti melihat kesamaan. Barisan 2, 5, 8, 11 polanya tambah 3, jadi berikutnya 14.
+~ Dekomposisi :: memecah masalah besar menjadi bagian kecil
+~ Pengenalan pola :: menemukan kesamaan atau keteraturan
+~ Contoh dekomposisi :: membagi persiapan acara menjadi acara, dana, dan konsumsi
+* Abstraksi dan algoritma
++ Peta kereta tidak menggambar setiap pohon, hanya stasiun dan jalurnya. Itu abstraksi: ambil yang penting saja. Algoritma adalah urutan langkahnya, seperti resep. Algoritma yang baik jelas, berurutan, dan pasti selesai. Kalau ditukar urutannya, hasilnya bisa salah: pakai sepatu dulu baru kaus kaki, misalnya.
+~ Abstraksi :: mengambil bagian penting dan mengabaikan yang tidak perlu
+~ Algoritma :: urutan langkah yang jelas untuk menyelesaikan masalah
+~ Ciri algoritma yang baik :: jelas, berurutan, berakhir, dan memberi hasil yang benar
+* Mencari dan mengurutkan
++ Mencari nama di daftar bisa satu per satu dari atas (sekuensial). Kalau sudah urut, buka di tengah lalu buang separuhnya (biner), jauh lebih cepat. Mengurutkan kartu bisa dengan menukar yang bersebelahan (bubble sort).
+~ Pencarian sekuensial :: memeriksa data satu per satu
+~ Pencarian biner :: membagi dua data yang sudah terurut
+~ Bubble sort :: menukar dua data bersebelahan kalau urutannya salah
+~ Tumpukan dan antrean :: yang terakhir masuk keluar dulu, dan yang pertama masuk keluar dulu
+* Biner dan logika
++ Komputer hanya mengenal dua keadaan: mati (0) dan hidup (1). Nilai tempat biner dari kanan 1, 2, 4, 8, 16. Jadi 101 berarti 4 + 1 = 5. Pernyataan logika bisa benar atau salah. "Dan" benar kalau semuanya benar, "atau" benar kalau salah satu benar.
+~ Bilangan biner :: bilangan yang hanya memakai angka 0 dan 1
+~ Nilai tempat biner dari kanan :: 1, 2, 4, 8, 16, ...
+~ Logika "dan" dan "atau" :: benar jika semua benar, dan benar jika minimal satu benar
+& Biner 110 sama dengan? :: 6
+& Tumpukan piring: yang diambil duluan yang mana? :: yang terakhir ditaruh
+& 3, 6, 12, 24, ... berikutnya? :: 48 (dikali 2)
 - Berpikir komputasional punya empat bagian: dekomposisi, pengenalan pola, abstraksi, dan algoritma.
 - Dekomposisi memecah masalah besar menjadi kecil.
 - Abstraksi mengambil hal yang penting saja.
@@ -20,6 +78,37 @@
 > $14 + 3 = 17$.
 ! Periksa pola pada semua angka, jangan hanya dua angka pertama.
 # ch-informatika-7-3
+* Mencari informasi di internet
++ Browser adalah aplikasi untuk membuka halaman web, misalnya Chrome dan Firefox. Mesin pencari seperti Google membantu menemukan halamannya. Pakai kata kunci yang pendek dan tepat. Tanda kutip mencari kalimat yang persis sama, tanda minus menghilangkan kata tertentu. Setelah ketemu, periksa siapa penulis dan tanggalnya.
+~ Peramban (browser) :: aplikasi untuk membuka halaman web, misalnya Chrome
+~ Mesin pencari :: layanan mencari informasi di web, misalnya Google dan Bing
+~ URL :: alamat halaman web
+~ Tanda kutip di mesin pencari :: mencari kata yang persis sama
+~ Hyperlink :: teks atau gambar yang kalau diklik membuka halaman lain
+* Mengatur berkas dan folder
++ Berkas (file) menyimpan data, folder tempat mengelompokkannya. Beri nama yang jelas seperti "IPA_laporan_tumbuhan", bukan "baru1". Ekstensi memberi tahu jenisnya: .docx dokumen, .jpg foto, .mp4 video. Simpan cadangan di flashdisk atau awan.
+~ Folder :: tempat mengelompokkan berkas
+~ Ekstensi berkas :: akhiran yang menunjukkan jenis berkas, misalnya .jpg dan .pdf
+~ Penyimpanan awan :: menyimpan berkas di internet, misalnya Google Drive
+~ Ctrl+C, Ctrl+V, Ctrl+Z :: menyalin, menempel, dan membatalkan
+* Surel
++ Surel (email) dipakai untuk pesan resmi. Isi kolom To dengan penerima utama, Cc untuk tembusan yang terlihat, Bcc yang tersembunyi. Tulis subjek yang jelas, salam, isi singkat, dan nama. Jangan membuka lampiran dari pengirim tak dikenal.
+~ To, Cc, Bcc :: penerima utama, tembusan yang terlihat, dan tembusan yang tersembunyi
+~ Subjek email :: judul singkat isi pesan
+~ Lampiran (attachment) :: berkas yang ikut dikirim bersama email
+~ Spam :: pesan yang tidak diinginkan, biasanya iklan atau penipuan
+* Aplikasi perkantoran
++ Pengolah kata untuk surat dan makalah: atur huruf, paragraf, tabel, gambar. Lembar kerja untuk hitungan. Presentasi untuk menjelaskan di depan kelas. Slide yang baik sedikit teks, hurufnya besar, dan warnanya kontras.
+~ Pengolah kata :: aplikasi membuat dokumen, misalnya Word dan Google Docs
+~ Lembar kerja :: aplikasi mengolah angka, misalnya Excel dan Google Sheets
+~ Aplikasi presentasi :: aplikasi membuat slide, misalnya PowerPoint dan Google Slides
+~ Slide yang baik :: sedikit teks, huruf besar, dan warna kontras
+* Konten digital
++ Konten bisa berupa teks, gambar, suara, video, dan animasi. Gabungannya disebut multimedia. Saat memakai gambar orang lain, tuliskan sumbernya.
+~ Multimedia :: gabungan teks, gambar, suara, dan video
+& Mengirim email ke guru dan tidak ingin alamat lain terlihat, pakai kolom? :: Bcc
+& Berkas lagu biasanya berekstensi? :: .mp3
+& Menghitung uang kas kelas paling cocok memakai? :: lembar kerja
 - Peramban (browser) membuka halaman web, mesin pencari menemukan informasi dengan kata kunci.
 - Folder mengelompokkan berkas. Beri nama yang jelas supaya mudah dicari.
 - Email punya alamat penerima, subjek, isi, dan lampiran.
@@ -30,6 +119,36 @@
 > Hasilnya hanya halaman yang memuat kalimat itu.
 ! Hasil pencarian teratas belum tentu paling benar. Periksa siapa penulisnya.
 # ch-informatika-7-4
+* Tiga unsur komputer
++ Komputer butuh perangkat keras (yang bisa dipegang), perangkat lunak (program), dan pengguna. Tanpa salah satunya, komputer tidak berguna. HP, laptop, ATM, dan konsol gim juga komputer. Coba hitung, ada berapa komputer di rumahmu?
+~ Perangkat keras (hardware) :: bagian komputer yang bisa disentuh
+~ Perangkat lunak (software) :: program yang menjalankan komputer
+~ Brainware :: manusia yang memakai komputer
+* Masukan dan keluaran
++ Alat masukan memasukkan data: keyboard, tetikus, mikrofon, kamera, pemindai. Alat keluaran menampilkan hasil: monitor, printer, pengeras suara. Layar sentuh HP bisa keduanya.
+~ Perangkat masukan :: memasukkan data, misalnya keyboard, tetikus, dan pemindai
+~ Perangkat keluaran :: menampilkan hasil, misalnya monitor dan printer
+~ Perangkat masukan sekaligus keluaran :: layar sentuh
+* Otak dan ingatan
++ CPU mengolah semua perintah, kecepatannya diukur dalam GHz. RAM seperti meja kerja: cepat tetapi kosong saat listrik mati. Penyimpanan seperti lemari: isinya tetap. SSD lebih cepat daripada hard disk. Makin besar RAM, makin banyak aplikasi yang bisa dibuka bersamaan.
+~ CPU :: pemroses semua perintah, disebut otak komputer
+~ RAM :: memori sementara, isinya hilang saat komputer mati
+~ ROM :: memori tetap berisi program awal komputer
+~ Hard disk dan SSD :: penyimpanan tetap, SSD lebih cepat
+~ Motherboard :: papan yang menghubungkan semua komponen
+~ Byte, KB, MB, GB :: satuan ukuran data, makin ke kanan makin besar
+* Perangkat lunak
++ Sistem operasi adalah program utama yang menghubungkan pengguna, aplikasi, dan perangkat keras. Contohnya Windows, macOS, Linux, Android, iOS. Aplikasi berjalan di atasnya, misalnya WhatsApp. Saat menghubungkan printer, dibutuhkan driver.
+~ Sistem operasi :: perangkat lunak utama yang mengatur perangkat keras dan aplikasi
+~ Aplikasi :: program untuk tugas tertentu, misalnya pengolah kata
+~ Driver :: program supaya perangkat keras dikenali sistem operasi
+* Merawat
++ Matikan dengan menu shut down, jangan langsung cabut listrik. Jauhkan dari air, bersihkan debu, perbarui sistem, dan pasang antivirus. Kalau macet, coba tutup aplikasi atau hidupkan ulang dulu.
+~ Booting :: proses menyalakan komputer sampai siap dipakai
+~ Bluetooth dan USB :: menghubungkan perangkat tanpa kabel jarak dekat, dan dengan kabel
+& Tugas yang belum disimpan hilang saat listrik padam karena masih ada di? :: RAM
+& Android termasuk perangkat apa? :: perangkat lunak (sistem operasi)
+& Mikrofon termasuk perangkat? :: masukan
 - Perangkat keras bisa disentuh, perangkat lunak berupa program.
 - Alat masukan: keyboard, tetikus, dan mikrofon. Alat keluaran: monitor, printer, dan pengeras suara.
 - CPU memproses instruksi. RAM menyimpan sementara, SSD dan hard disk menyimpan tetap.
@@ -39,6 +158,35 @@
 > Isi RAM hilang saat daya mati.
 ! Layar sentuh adalah alat masukan dan keluaran sekaligus.
 # ch-informatika-7-5
+* Kenapa komputer dihubungkan
++ Dulu memindahkan berkas harus dengan disket. Sekarang tinggal kirim lewat jaringan. Jaringan membuat kita berbagi berkas, printer, internet, dan bermain bersama. Dua HP yang tersambung hotspot pun sudah membentuk jaringan.
+~ Jaringan komputer :: beberapa perangkat yang terhubung supaya bisa berbagi data dan alat
+~ Manfaat jaringan :: berbagi berkas, berbagi printer dan internet, serta berkomunikasi
+* Ukuran jaringan
++ PAN di sekitar satu orang, misalnya HP dan jam pintar. LAN di rumah, sekolah, atau kantor. MAN satu kota. WAN antarkota atau antarnegara. Internet adalah gabungan sangat banyak jaringan.
+~ PAN :: jaringan pribadi jarak dekat, misalnya Bluetooth HP dan earphone
+~ LAN :: jaringan satu gedung, misalnya sekolah
+~ MAN dan WAN :: jaringan satu kota, dan antarkota atau antarnegara
+~ Internet :: jaringan dunia yang menghubungkan miliaran perangkat
+* Cara tersambung
++ Bisa dengan kabel (stabil) atau nirkabel (praktis). Modem menerjemahkan sinyal dari penyedia, router membagikannya. Penyedia internet disebut ISP. Data seluler memakai menara, Wi-Fi memakai router.
+~ ISP :: perusahaan penyedia layanan internet
+~ Router :: menghubungkan jaringan rumah dengan internet dan membagi koneksi
+~ Modem :: mengubah sinyal dari penyedia supaya bisa dipakai perangkat
+~ Wi-Fi dan data seluler :: internet tanpa kabel lewat router, dan lewat menara operator
+~ Bandwidth :: banyaknya data yang bisa lewat tiap detik, dalam Mbps
+* Isi internet
++ Internet tidak sama dengan web. Internet adalah jaringannya, web adalah kumpulan halaman yang berjalan di atasnya. Layanan lain ada email, video, dan gim daring. Alamat situs seperti belajar.go.id punya akhiran yang memberi petunjuk: .go.id pemerintah, .sch.id sekolah, .com umum.
+~ World Wide Web :: kumpulan halaman web yang diakses lewat internet
+~ .go.id, .sch.id, .ac.id :: situs pemerintah, sekolah, dan perguruan tinggi
+~ Mengunduh dan mengunggah :: mengambil data dari internet, dan mengirim data ke internet
+* Aman di jaringan
++ Kata sandi yang kuat panjang dan campuran huruf, angka, simbol, serta berbeda di tiap akun. Hati-hati memakai Wi-Fi umum untuk hal penting. Selalu keluar (logout) di komputer umum.
+~ Kata sandi yang kuat :: panjang, campuran huruf, angka, dan simbol, serta tidak mudah ditebak
+~ Wi-Fi umum :: jangan dipakai untuk masuk bank atau mengirim data penting
+& Jaringan di laboratorium sekolah termasuk? :: LAN
+& Alamat berakhiran .go.id milik siapa? :: lembaga pemerintah
+& Kecepatan internet biasanya dinyatakan dalam? :: Mbps
 - Jaringan komputer menghubungkan perangkat supaya bisa berbagi data.
 - LAN mencakup satu gedung, MAN satu kota, dan WAN antarkota atau antarnegara.
 - Internet adalah jaringan terbesar di dunia. ISP menyediakan koneksinya.
@@ -49,6 +197,35 @@
 > Yang pertama memuat nama dan tahun, jadi mudah ditebak.
 ! Wi-Fi bukan internet. Wi-Fi bisa tersambung walaupun internetnya mati.
 # ch-informatika-7-6
+* Dari data jadi cerita
++ Kamu punya catatan uang jajan sebulan. Kalau hanya dilihat, membingungkan. Setelah dijumlah dan dibuat grafik, kelihatan hari apa kamu paling boros. Itulah analisis data: mengumpulkan, mengolah, menampilkan, lalu menyimpulkan. Mulailah dari data yang kecil dulu.
+~ Analisis data :: mengumpulkan, mengolah, dan menafsirkan data untuk mengambil kesimpulan
+~ Langkah analisis data :: kumpulkan, rapikan, olah, tampilkan, simpulkan
+~ Data kuantitatif dan kualitatif :: berupa angka, dan berupa keterangan
+* Mengenal lembar kerja
++ Lembar kerja terdiri dari kolom (A, B, C) dan baris (1, 2, 3). Pertemuannya disebut sel, alamatnya misalnya B3. Kumpulan sel disebut range, misalnya A1:A10. Isi sel bisa teks, angka, tanggal, atau rumus.
+~ Sel :: pertemuan kolom dan baris, misalnya B3
+~ Range :: kumpulan sel berdekatan, misalnya A1:B5
+~ Kolom dan baris :: ditandai huruf, dan ditandai angka
+* Menulis rumus
++ Semua rumus mulai dengan tanda sama dengan. Operatornya + tambah, - kurang, * kali, / bagi. Pakai alamat sel, bukan angkanya, supaya hasilnya ikut berubah saat data diganti. Contoh =B2*C2 untuk harga kali jumlah. Rumus bisa ditarik ke bawah.
+~ Awalan setiap rumus :: tanda sama dengan (=)
+~ Operator kali dan bagi di lembar kerja :: * dan /
+~ Kenapa rumus memakai alamat sel :: hasilnya otomatis berubah saat datanya diganti
+~ COUNT :: menghitung banyak sel yang berisi angka
+~ MAX dan MIN :: mencari nilai terbesar dan terkecil
+* Mengurutkan dan menyaring
++ Sort menyusun data dari kecil ke besar atau A ke Z. Filter menampilkan hanya data yang memenuhi syarat, misalnya nilai di bawah 75. Data yang disembunyikan filter tidak hilang.
+~ Sort :: mengurutkan data
+~ Filter :: menampilkan hanya data yang memenuhi syarat
+~ Ascending dan descending :: dari kecil ke besar, dan dari besar ke kecil
+* Membuat diagram
++ Diagram batang untuk membandingkan, garis untuk perubahan dari waktu ke waktu, lingkaran untuk bagian dari keseluruhan. Beri judul dan keterangan. Setelah itu tulis kesimpulan sesuai data, bukan sesuai keinginan.
+~ Diagram batang, garis, lingkaran :: membandingkan jumlah, melihat perubahan, dan melihat bagian dari keseluruhan
+~ Kelengkapan diagram :: judul, nama sumbu, dan legenda
+& Rata-rata nilai di C2 sampai C31 ditulis? :: =AVERAGE(C2:C31)
+& Sel di kolom D baris 7 ditulis? :: D7
+& Suhu tiap jam paling cocok ditampilkan dengan? :: diagram garis
 - Lembar kerja terdiri dari baris (angka) dan kolom (huruf). Pertemuannya disebut sel, misalnya C5.
 - Rumus selalu diawali tanda sama dengan.
 - SUM menjumlah, AVERAGE menghitung rata-rata, MAX nilai terbesar, MIN nilai terkecil, dan COUNT banyak data angka.
@@ -61,6 +238,36 @@
 > Hasilnya 80.
 ! Tanda titik dua berarti "sampai". B2:B4 mencakup tiga sel.
 # ch-informatika-7-7
+* Algoritma jadi program
++ Algoritma adalah rencana langkahnya, program adalah algoritma yang ditulis supaya komputer mengerti. Komputer sangat patuh tetapi tidak bisa menebak. Kalau langkahnya kurang satu, hasilnya salah. Sebelum membuat program, tulis dulu langkahnya dengan kalimat biasa.
+~ Algoritma :: urutan langkah yang jelas untuk menyelesaikan masalah
+~ Program :: algoritma yang ditulis dalam bahasa yang dimengerti komputer
+~ Bahasa pemrograman blok :: menyusun program dengan balok, misalnya Scratch dan Blockly
+* Mengenal Scratch
++ Di Scratch kamu menyusun balok seperti lego. Tokohnya disebut sprite, tempatnya disebut stage, dan susunan baloknya disebut script. Program biasanya mulai saat bendera hijau diklik. Balok punya warna: biru untuk gerak, ungu tampilan, kuning kejadian, jingga kontrol.
+~ Sprite :: tokoh atau benda yang diprogram di Scratch
+~ Stage :: tempat sprite tampil
+~ Script :: susunan balok perintah
+~ Bendera hijau :: tombol untuk memulai program
+~ Balok Motion, Looks, Events, Control :: gerakan, tampilan, pemicu, dan pengatur alur
+* Koordinat
++ Stage punya sumbu x (kiri kanan) dari -240 sampai 240 dan sumbu y (bawah atas) dari -180 sampai 180. Tengahnya (0, 0). Menambah x berarti ke kanan, menambah y berarti ke atas.
+~ Titik tengah stage :: x = 0 dan y = 0
+~ Change x by 10 :: bergeser 10 langkah ke kanan
+~ Lebar dan tinggi stage :: 480 dan 360
+* Perulangan dan percabangan
++ Daripada menulis "maju 10" seratus kali, pakai repeat 100. Forever mengulang terus. If then menjalankan perintah kalau syarat benar, misalnya kalau menyentuh tepi maka berbalik. If then else menyediakan pilihan lain.
+~ Repeat dan forever :: mengulang beberapa kali, dan mengulang terus-menerus
+~ If then :: menjalankan perintah hanya kalau syaratnya benar
+~ If then else :: memilih satu dari dua perintah
+* Variabel dan mencari kesalahan
++ Variabel seperti kotak bernama untuk menyimpan nilai, misalnya skor. Set mengisi nilainya, change menambahnya. Kalau program tidak sesuai, jalankan sedikit demi sedikit dan cari langkah yang salah. Kesalahan disebut bug, memperbaikinya disebut debugging.
+~ Variabel :: tempat menyimpan nilai yang bisa berubah, misalnya skor
+~ Set dan change :: mengisi nilai baru, dan menambah atau mengurangi nilai
+~ Bug dan debugging :: kesalahan program, dan proses memperbaikinya
+& Repeat 4: maju 100, putar 90°. Gambarnya? :: persegi
+& Skor awal 0, lalu change skor by 5 tiga kali. Skornya? :: 15
+& Sprite harus terus mengikuti mouse. Pakai balok? :: forever
 - Scratch memakai balok perintah yang disusun dari atas ke bawah.
 - Sprite adalah tokohnya, stage tempat tampilnya, dan script susunan perintahnya.
 - Perulangan memakai repeat (beberapa kali) atau forever (terus-menerus).
@@ -71,6 +278,35 @@
 > Setiap kali berbelok 90°, jadi terbentuk persegi.
 ! Urutan balok menentukan hasil. Kalau ditukar, hasilnya bisa berbeda.
 # ch-informatika-7-8
+* Dua sisi teknologi
++ Teknologi membuat kita bisa belajar dari mana saja, menelepon keluarga jauh, dan berjualan. Tetapi ada sisi lain: kecanduan, berita bohong, penipuan. Teknologi itu seperti pisau, berguna atau berbahaya tergantung pemakainya.
+~ Dampak positif teknologi :: komunikasi cepat, belajar mudah, dan peluang usaha
+~ Dampak negatif teknologi :: kecanduan, hoaks, penipuan, dan kurang bergerak
+~ Batas waktu layar :: aturan lama memakai gawai supaya tidak mengganggu tidur dan belajar
+* Data pribadi
++ Nama lengkap, alamat, tanggal lahir, nomor HP, foto KTP, dan kata sandi adalah data pribadi. Kalau jatuh ke orang jahat, bisa dipakai menipu. Atur akunmu supaya privat dan jangan unggah kartu identitas.
+~ Data pribadi :: keterangan yang bisa mengenali seseorang, misalnya alamat dan nomor HP
+~ Kode OTP :: kode rahasia sekali pakai yang tidak boleh diberikan kepada siapa pun
+~ Akun privat :: akun yang hanya bisa dilihat orang yang disetujui
+* Jejak digital
++ Unggahan, komentar, dan pencarianmu meninggalkan jejak. Meskipun dihapus, orang lain mungkin sudah menyimpannya. Tanyakan sebelum mengunggah: apakah aku tidak malu kalau guru atau calon atasanku melihat ini?
+~ Jejak digital :: rekaman aktivitas seseorang di internet
+~ Jejak aktif dan pasif :: sengaja kita unggah, dan terekam tanpa kita sadari
+* Hoaks dan penipuan
++ Hoaks sering berjudul heboh dan menyuruh membagikan. Periksa sumber, tanggal, dan foto, lalu bandingkan dengan media lain. Phishing memancing data lewat tautan hadiah atau pesan palsu. Jangan mudah klik.
+~ Hoaks :: berita bohong yang dibuat seolah benar
+~ Ciri hoaks :: judul heboh, sumber tidak jelas, dan menyuruh menyebarkan
+~ Phishing :: penipuan yang memancing data pribadi lewat tautan palsu
+~ Malware :: program jahat, misalnya virus
+~ Cara memeriksa berita :: lihat sumber, tanggal, dan bandingkan dengan media lain
+* Sopan di dunia maya
++ Di balik layar ada manusia yang punya perasaan. Pakai bahasa sopan, minta izin sebelum mengunggah foto teman, dan jangan ikut mengejek. Kalau kamu dirundung, jangan membalas, simpan bukti, blokir, dan ceritakan ke orang tua atau guru.
+~ Netiket :: sopan santun berkomunikasi di internet
+~ Perundungan siber :: menyakiti orang lewat media digital
+~ Langkah saat dirundung di internet :: jangan membalas, simpan bukti, blokir, dan lapor
+& "Selamat, kamu menang mobil! Klik di sini." Itu apa? :: phishing
+& Teman meminta kode OTP. Yang dilakukan? :: tolak
+& Mengunggah foto teman sebaiknya? :: minta izin dulu
 - Teknologi memudahkan komunikasi dan belajar, tetapi bisa menimbulkan kecanduan dan penipuan.
 - Hoaks adalah berita bohong yang sengaja disebarkan. Phishing adalah penipuan untuk mencuri data.
 - Jejak digital sulit dihapus, jadi pikirkan sebelum mengunggah.
@@ -81,6 +317,35 @@
 > Kalau tidak terbukti, jangan dibagikan.
 ! Pesan dari teman pun bisa salah atau dikirim dari akun yang dibajak.
 # ch-informatika-7-9
+* Menggabungkan semuanya
++ Di bab ini semua yang sudah dipelajari dipakai bersama untuk membuat karya nyata. Misalnya kuis pengetahuan IPA di Scratch, poster digital hemat air, atau tabel pemantau tanaman. Yang dinilai bukan hanya hasil, tetapi juga proses dan kerja timnya.
+~ Praktik Lintas Bidang (PLB) :: proyek yang memakai informatika untuk masalah di bidang lain
+~ Artefak komputasional :: karya hasil informatika, misalnya program, gim, atau poster digital
+* Menemukan masalah
++ Ide bagus datang dari masalah yang dekat. Antrean kantin panjang? Buku perpustakaan sulit dicari? Tanyakan kepada orang yang mengalaminya. Tulis masalahnya dalam satu kalimat supaya tim sepakat.
+~ Sumber ide proyek :: masalah nyata yang dialami orang di sekitar
+~ Pertanyaan awal proyek :: siapa penggunanya, apa masalahnya, dan apa yang mereka butuhkan
+* Merancang
++ Buat sketsa di kertas dulu, tentukan bagian yang wajib ada dan yang tambahan. Mulai dari yang wajib. Bagi tugas: perancang, pembuat, penguji, pencatat. Buat jadwal yang masuk akal.
+~ Sketsa :: gambar rancangan kasar sebelum dibuat
+~ Purwarupa (prototipe) :: contoh awal karya untuk dicoba
+~ Fitur wajib dan fitur tambahan :: yang harus ada, dan yang dikerjakan kalau ada waktu
+~ Peran dalam tim proyek :: perancang, pembuat, penguji, dan pencatat
+~ Jadwal proyek :: daftar tugas, penanggung jawab, dan batas waktunya
+* Membuat dan menguji
++ Buat bagian kecil lalu langsung dicoba, jangan menunggu semuanya selesai. Minta teman dari kelompok lain mencoba tanpa dibantu. Perhatikan di mana mereka bingung. Catat, lalu perbaiki.
+~ Pengujian :: mencoba karya untuk menemukan kesalahan
+~ Kenapa diuji orang lain :: pembuatnya sering tidak sadar bagian yang membingungkan
+~ Umpan balik :: tanggapan orang lain untuk memperbaiki karya
+~ Iterasi :: mengulang membuat, menguji, dan memperbaiki
+* Menampilkan karya
++ Saat presentasi, ceritakan masalahnya, tunjukkan karyanya, jelaskan cara kerja, dan akui yang masih kurang. Tulis dokumentasi berupa foto, catatan, dan petunjuk pemakaian. Sebutkan sumber gambar atau kode yang kamu pakai.
+~ Dokumentasi :: catatan proses, cara kerja, dan cara memakai karya
+~ Urutan presentasi karya :: masalah, solusi, cara kerja, dan rencana perbaikan
+~ Refleksi proyek :: menilai apa yang berhasil dan apa yang perlu diperbaiki
+& Langkah pertama membuat proyek? :: menemukan masalah
+& Semua penguji bingung mencari tombol mulai. Yang dilakukan? :: memperbaiki tampilannya lalu menguji lagi
+& Gim kuis IPA buatan sendiri termasuk? :: artefak komputasional
 - Praktik lintas bidang memakai informatika untuk menyelesaikan masalah di mata pelajaran atau kehidupan nyata.
 - Langkahnya: menemukan masalah, merancang, membuat, menguji, lalu memperbaiki.
 - Purwarupa adalah contoh awal untuk dicoba.
@@ -91,6 +356,37 @@
 > Setelah masalahnya jelas, baru rancang solusi, misalnya formulir pesanan.
 ! Jangan langsung membuat aplikasi sebelum tahu masalah yang sebenarnya.
 # ch-informatika-8-1
+* Delapan elemen, satu tujuan
++ Di kelas 8 kamu melanjutkan delapan elemen informatika. Semuanya bertujuan sama: membuatmu bisa menyelesaikan masalah dengan cara yang rapi. Elemen itu tidak berdiri sendiri. Membuat aplikasi absensi butuh logika (BK), kode (AP), data (AD), dan jaringan (JKI).
+~ BK dan TIK :: berpikir komputasional, dan teknologi informasi dan komunikasi
+~ SK dan JKI :: sistem komputer, dan jaringan komputer dan internet
+~ AD dan AP :: analisis data, dan algoritma dan pemrograman
+~ DSI dan PLB :: dampak sosial informatika, dan praktik lintas bidang
+* Cara belajarnya
++ Ada kegiatan memakai komputer (plugged) dan tanpa komputer (unplugged), misalnya memberi instruksi teman yang matanya ditutup. Gagal itu biasa. Programmer pun lebih banyak memperbaiki kesalahan daripada menulis kode baru.
+~ Plugged dan unplugged :: memakai komputer, dan tanpa komputer
+~ Belajar lewat proyek :: belajar dengan membuat karya nyata
+* Berpikir kritis
++ Saat menerima informasi, tanyakan: siapa yang bilang, apa buktinya, apakah ada pendapat lain. Fakta bisa dibuktikan, opini adalah pendapat. "Air mendidih pada 100°C di permukaan laut" fakta, "biru warna paling bagus" opini.
+~ Berpikir kritis :: menilai informasi dengan bukti sebelum percaya
+~ Fakta dan opini :: bisa dibuktikan, dan pendapat seseorang
+~ Pertanyaan berpikir kritis :: siapa sumbernya, apa buktinya, dan apakah ada sudut pandang lain
+* Bekerja dalam tim
++ Tim yang baik punya tujuan yang sama, peran jelas, dan komunikasi terbuka. Kalau ada perselisihan, kembali ke tujuan dan pilih solusi berdasarkan alasan. Alat seperti dokumen bersama dan papan tugas membantu semua orang tahu perkembangan.
+~ Ciri tim yang baik :: tujuan sama, peran jelas, dan komunikasi terbuka
+~ Dokumen kolaboratif :: berkas yang bisa dikerjakan banyak orang bersamaan
+~ Papan tugas :: daftar tugas yang belum, sedang, dan sudah dikerjakan
+~ Notula :: catatan hasil rapat
+* Mengomunikasikan hasil
++ Pembaca laporan ingin tahu apa masalahnya, apa yang kamu lakukan, dan hasilnya. Pakai gambar dan tabel seperlunya. Saat presentasi, sesuaikan bahasa dengan pendengar. Menjelaskan ke adik kelas berbeda dengan ke guru.
+~ Menyesuaikan komunikasi :: bahasa dipilih sesuai siapa pendengarnya
+~ Infografik :: informasi yang disajikan lewat gambar dan sedikit teks
+~ Atribusi :: mencantumkan pembuat asli karya yang dipakai
+~ Manajemen waktu :: membagi waktu sesuai pentingnya tugas
+~ Kegigihan (persisten) :: terus mencoba dan memperbaiki walau gagal
+& Mencari kesalahan rumus di lembar kerja termasuk elemen? :: AD (analisis data)
+& Menilai apakah media sosial berdampak buruk termasuk elemen? :: DSI
+& "Aplikasi ini paling keren sedunia" termasuk fakta atau opini? :: opini
 - Informatika terdiri dari elemen BK, TIK, SK, JKI, AD, AP, DSI, dan PLB.
 - BK berpikir komputasional, SK sistem komputer, JKI jaringan komputer dan internet, AD analisis data, AP algoritma dan pemrograman.
 - Kegiatan tanpa komputer disebut unplugged, misalnya bermain kartu langkah.
@@ -100,6 +396,35 @@
 > Itu elemen Analisis Data (AD).
 ! Belajar informatika tidak selalu harus di depan komputer.
 # ch-informatika-8-2
+* Fungsi
++ Bayangkan mesin jus: masukan jeruk, keluar jus jeruk. Masukan yang sama selalu memberi keluaran yang sama. Itulah fungsi. Kalau aturannya "kali 2 tambah 1", masukan 5 menghasilkan 11. Fungsi bisa disusun: keluaran satu fungsi jadi masukan fungsi berikutnya.
+~ Fungsi :: aturan yang mengubah satu masukan menjadi satu keluaran
+~ Komposisi fungsi :: keluaran satu fungsi menjadi masukan fungsi lain
+~ Input dan output fungsi :: nilai yang dimasukkan dan hasilnya
+* Himpunan dan pengelompokan
++ Data yang sejenis bisa dikumpulkan dalam himpunan, misalnya siswa yang ikut basket. Irisan berarti yang ikut dua-duanya, gabungan berarti yang ikut salah satu atau keduanya. Komputer memakainya saat menyaring data.
+~ Himpunan :: kumpulan benda dengan syarat yang jelas
+~ Irisan dan gabungan :: anggota di kedua himpunan, dan anggota di salah satu atau keduanya
+~ Contoh irisan :: siswa yang ikut basket dan juga musik
+* Sistem bilangan
++ Kita memakai desimal karena jari kita sepuluh. Komputer memakai biner karena sirkuitnya hanya hidup atau mati. Heksadesimal memakai 0 sampai 9 lalu A sampai F, dipakai untuk kode warna seperti #FF0000 untuk merah.
+~ Basis biner, desimal, heksadesimal :: 2, 10, dan 16
+~ A sampai F pada heksadesimal :: bernilai 10 sampai 15
+~ Kegunaan heksadesimal :: menulis bilangan biner panjang dengan ringkas, misalnya kode warna
+* Mengubah bilangan
++ Biner ke desimal: tulis nilai tempat 16, 8, 4, 2, 1 di atas angkanya, lalu jumlahkan yang bernilai 1. Jadi 10110 = 16 + 4 + 2 = 22. Desimal ke biner: bagi 2 terus dan catat sisanya, dibaca dari bawah. 13 dibagi 2 sisa 1, 6 sisa 0, 3 sisa 1, 1 sisa 1, jadi 1101.
+~ Bit :: satu angka biner, 0 atau 1
+~ Nilai terbesar dari 4 bit :: 1111 = 15
+~ Banyak nilai dari n bit :: $2^n$
+~ Biner 1000 :: 8
+* Struktur data dan strategi
++ Data yang disusun rapi lebih cepat dicari. Stack seperti tumpukan buku, queue seperti antrean tiket. Pohon seperti silsilah keluarga. Memilih susunan yang tepat adalah bagian dari memecahkan masalah.
+~ Struktur data :: cara menyusun data supaya mudah dipakai
+~ Stack dan queue :: terakhir masuk pertama keluar (LIFO), dan pertama masuk pertama keluar (FIFO)
+~ Pohon (tree) :: struktur bercabang dari satu akar, seperti silsilah keluarga
+& f = kali 3 lalu kurang 2. Masukan 4 menghasilkan? :: 10
+& Biner 11001 sama dengan desimal? :: 25
+& Heksadesimal 1A sama dengan? :: 26
 - Fungsi mengubah satu masukan menjadi satu keluaran dengan aturan tetap.
 - Biner memakai basis 2, desimal basis 10, dan heksadesimal basis 16 (0 sampai 9 dan A sampai F).
 - Nilai tempat biner dari kanan: 1, 2, 4, 8, 16, dan seterusnya.
@@ -111,6 +436,35 @@
 > Baca dari bawah: 1101.
 ! Sisa pembagian dibaca dari bawah ke atas, bukan dari atas.
 # ch-informatika-8-3
+* Aplikasi yang saling membantu
++ Kamu membuat laporan di pengolah kata, tabelnya dari lembar kerja, grafiknya dipakai lagi di presentasi. Menggabungkan isi antaraplikasi ini disebut integrasi. Hasilnya lebih cepat dan datanya sama di semua tempat.
+~ Integrasi antaraplikasi :: memakai isi satu aplikasi di aplikasi lain
+~ Manfaat integrasi :: hemat waktu dan data tetap sama di semua dokumen
+* Tempel biasa atau tertaut
++ Kalau grafik ditempel biasa, ia tidak ikut berubah saat datanya diganti. Kalau ditempel dengan tautan (paste link), ia ikut berubah. Pilih tautan untuk data yang masih berubah, pilih biasa untuk laporan yang sudah final.
+~ Paste biasa :: salinan yang tidak ikut berubah
+~ Paste link :: salinan yang ikut berubah kalau sumbernya berubah
+~ Risiko paste link :: rusak kalau berkas sumbernya dipindah atau dihapus
+* Surat massal
++ Mau mengirim 100 undangan dengan nama berbeda? Buat satu dokumen utama dan satu daftar nama, lalu gabungkan dengan mail merge. Tempat nama di surat disebut merge field.
+~ Mail merge :: membuat banyak dokumen dari satu surat utama dan satu daftar data
+~ Dokumen utama dan sumber data :: isi surat yang sama, dan tabel berisi nama serta alamat
+~ Merge field :: tempat di surat yang diisi otomatis dari data
+* Dokumen panjang yang rapi
++ Pakai gaya Heading untuk judul bab, jangan sekadar menebalkan huruf. Dengan heading, daftar isi dibuat otomatis dan nomor halamannya diperbarui sendiri. Header dan footer memuat nama serta nomor halaman. Section break membuat bagian dengan pengaturan halaman berbeda.
+~ Heading :: gaya judul yang bisa dibaca aplikasi untuk membuat daftar isi
+~ Daftar isi otomatis :: dibuat dari heading dan bisa diperbarui
+~ Header dan footer :: teks di bagian atas dan bawah setiap halaman
+~ Page break :: pindah ke halaman baru
+~ Referensi atau sitasi :: penyebutan sumber dalam dokumen
+* Mencari dan menyimpan dengan cerdas
++ Pakai "site:" untuk mencari di satu situs dan "filetype:pdf" untuk jenis berkas. Simpan dokumen di awan supaya bisa dikerjakan bersama. Atur hak akses: melihat, memberi komentar, atau mengedit.
+~ Kata "site" dan "filetype" di pencarian :: mencari di satu situs, dan mencari jenis berkas tertentu
+~ Hak akses dokumen :: melihat (viewer), berkomentar (commenter), mengedit (editor)
+~ Riwayat versi :: catatan perubahan sehingga bisa kembali ke versi lama
+& Sertifikat untuk 200 peserta dengan nama berbeda dibuat dengan? :: mail merge
+& Grafik di laporan harus ikut berubah tiap hari. Pakai? :: paste link
+& Guru hanya boleh melihat dokumenmu. Hak aksesnya? :: viewer
 - Integrasi antaraplikasi berarti memakai isi satu aplikasi di aplikasi lain.
 - Tempel biasa menyalin isi, tempel dengan tautan (link) ikut berubah kalau sumbernya berubah.
 - Mail merge membuat banyak surat dengan nama berbeda dari satu daftar data.
@@ -121,6 +475,36 @@
 > Buat satu surat, lalu pakai mail merge untuk mengisi namanya.
 ! Kalau berkas sumber dipindah atau dihapus, isi yang ditautkan tidak bisa diperbarui.
 # ch-informatika-8-4
+* Bagian dalam CPU
++ CPU punya ALU yang berhitung dan membandingkan, CU yang mengatur urutan kerja, dan register untuk menyimpan data sebentar. Ibarat dapur: CU kepala koki, ALU tukang masak, register piring kecil di dekat kompor.
+~ ALU :: bagian CPU yang berhitung dan membandingkan
+~ CU (Control Unit) :: bagian CPU yang mengatur jalannya instruksi
+~ Register :: penyimpanan sangat kecil dan cepat di dalam CPU
+~ Core (inti) :: unit pemroses, makin banyak makin banyak tugas bersamaan
+* Siklus kerja
++ Setiap perintah melewati ambil (fetch), terjemahkan (decode), jalankan (execute), dan simpan hasil. CPU 3 GHz melakukan sekitar tiga miliar detak dalam satu detik.
+~ Fetch, decode, execute :: mengambil, menerjemahkan, dan menjalankan instruksi
+~ GHz :: miliar detak per detik, ukuran kecepatan CPU
+~ Von Neumann :: rancangan komputer dengan program dan data disimpan di memori yang sama
+* Gerbang logika
++ Di dalam chip ada miliaran saklar kecil yang membentuk gerbang. AND seperti dua kunci yang harus terbuka bersama. OR seperti dua pintu, cukup satu. NOT membalik. Tabel kebenaran mencatat semua kemungkinan masukan dan hasilnya.
+~ Gerbang AND :: keluaran 1 hanya kalau semua masukan 1
+~ Gerbang OR :: keluaran 1 kalau minimal satu masukan 1
+~ Gerbang NOT :: membalik 0 menjadi 1 dan sebaliknya
+~ Tabel kebenaran :: daftar semua kemungkinan masukan dan keluarannya
+~ Transistor :: saklar elektronik kecil pembentuk gerbang logika
+* Data jadi bit
++ Huruf A disimpan sebagai angka 65 dalam kode ASCII, lalu jadi biner. Unicode menampung huruf dari semua bahasa dan emoji. Gambar disimpan sebagai titik warna (piksel), suara sebagai angka hasil perekaman. Satu byte sama dengan 8 bit.
+~ 1 byte :: 8 bit
+~ ASCII dan Unicode :: kode angka untuk huruf Latin, dan untuk huruf semua bahasa
+~ Piksel :: titik warna terkecil penyusun gambar
+~ RGB :: warna dari campuran merah, hijau, biru, masing-masing 0 sampai 255
+~ Resolusi :: jumlah piksel gambar, misalnya 1920 × 1080
+* Kerja sama perangkat
++ Saat kamu mengetik, keyboard mengirim sinyal, sistem operasi menerimanya, CPU mengolah, RAM menyimpan sementara, dan layar menampilkannya. Semua terjadi dalam sekejap.
+& 1 AND 0 hasilnya? :: 0
+& (1 OR 0) AND (NOT 0) hasilnya? :: 1
+& Berapa nilai berbeda yang bisa disimpan 1 byte? :: 256
 - CPU terdiri dari ALU (menghitung dan membandingkan) dan CU (mengatur instruksi).
 - Siklus kerja CPU: ambil (fetch), terjemahkan (decode), jalankan (execute).
 - Gerbang AND menghasilkan 1 kalau semua masukan 1. OR menghasilkan 1 kalau ada masukan 1. NOT membalik nilainya.
@@ -130,6 +514,36 @@
 > 0 OR 1 = 1.
 ! Kerjakan yang di dalam kurung dulu, sama seperti matematika.
 # ch-informatika-8-5
+* Alamat di internet
++ Supaya surat sampai perlu alamat. Di jaringan, alamat itu IP, misalnya 192.168.1.10. Karena sulit dihafal, dibuat nama seperti wikipedia.org. DNS bertugas seperti buku telepon yang mencari IP dari nama itu.
+~ Alamat IP :: alamat perangkat di jaringan
+~ IPv4 :: empat angka 0 sampai 255, misalnya 192.168.1.10
+~ DNS :: layanan yang mengubah nama situs menjadi alamat IP
+~ Domain :: nama situs yang mudah diingat, misalnya wikipedia.org
+* Perjalanan data
++ Foto yang kamu kirim dipotong menjadi paket-paket kecil. Tiap paket membawa alamat pengirim, tujuan, dan nomor urut. Paket bisa lewat jalan berbeda, lalu disusun lagi di tujuan. Kalau ada yang hilang, dikirim ulang.
+~ Paket data :: potongan kecil data yang dikirim lewat jaringan
+~ Isi kepala paket :: alamat asal, alamat tujuan, dan nomor urut
+~ Protokol :: aturan yang disepakati untuk bertukar data
+~ TCP/IP :: kumpulan protokol dasar internet
+* Perangkat jaringan
++ Switch menghubungkan komputer dalam satu jaringan. Router menghubungkan jaringan berbeda dan memilih jalur. Access point memancarkan Wi-Fi. Server menyediakan layanan, client memintanya.
+~ Switch :: menghubungkan perangkat dalam satu jaringan
+~ Access point :: pemancar Wi-Fi
+~ Server dan client :: komputer penyedia layanan, dan komputer yang memintanya
+~ Kabel UTP dan serat optik :: kabel tembaga berpilin, dan kabel yang memakai cahaya (sangat cepat)
+* Kecepatan
++ Bandwidth adalah lebar jalannya, latensi (ping) adalah lama perjalanannya. Menonton video butuh bandwidth besar, bermain gim butuh ping kecil. Kecepatan dihitung dalam bit per detik, sedangkan ukuran berkas dalam byte, jadi 8 Mbps kira-kira 1 MB tiap detik.
+~ Latensi (ping) :: waktu yang dibutuhkan data untuk sampai, dalam milidetik
+~ 8 Mbps :: sekitar 1 MB per detik
+* Keamanan
++ HTTPS mengacak data supaya tidak bisa dibaca di jalan, tandanya gambar gembok. Tetapi situs penipu pun bisa memakai HTTPS, jadi tetap periksa namanya. Aktifkan verifikasi dua langkah untuk akun penting.
+~ HTTP dan HTTPS :: aturan halaman web, dan versi yang dienkripsi
+~ Verifikasi dua langkah :: masuk akun dengan kata sandi dan kode tambahan
+~ Enkripsi :: mengacak data supaya hanya bisa dibaca yang berhak
+& Nama situs diubah menjadi alamat IP oleh? :: DNS
+& 192.168.1.300 alamat IP yang benar? :: tidak, angka terbesar 255
+& Gim daring terasa patah-patah walau internet cepat. Kemungkinan karena? :: latensi tinggi
 - Setiap perangkat di jaringan punya alamat IP. IPv4 terdiri dari 4 angka, masing-masing 0 sampai 255.
 - DNS mengubah nama situs menjadi alamat IP.
 - Switch menghubungkan perangkat dalam satu jaringan, router menghubungkan antarjaringan.
@@ -140,6 +554,36 @@
 > 300 lebih dari 255, jadi salah.
 ! Gembok HTTPS berarti sambungannya aman, bukan berarti pemilik situsnya pasti jujur.
 # ch-informatika-8-6
+* Rumus yang bisa memilih
++ Fungsi IF membuat lembar kerja bisa mengambil keputusan. Bentuknya =IF(syarat; hasil kalau benar; hasil kalau salah). Kalau pilihannya lebih dari dua, IF bisa ditulis di dalam IF. Perhatikan pemisahnya, ada yang memakai titik koma dan ada yang koma, tergantung pengaturan.
+~ Susunan IF :: =IF(syarat; hasil jika benar; hasil jika salah)
+~ IF bertingkat :: IF di dalam IF untuk lebih dari dua pilihan
+~ AND dan OR di lembar kerja :: benar jika semua syarat benar, dan benar jika salah satu benar
+* Menghitung dengan syarat
++ COUNTIF menghitung berapa banyak, SUMIF menjumlahkan nilainya. Misalnya COUNTIF untuk banyaknya siswa yang lulus, SUMIF untuk total penjualan roti saja. Syarat ditulis di antara tanda kutip.
+~ COUNTIF :: menghitung banyak data yang memenuhi syarat
+~ SUMIF :: menjumlahkan data yang memenuhi syarat
+~ COUNTA :: menghitung sel yang tidak kosong
+* Mencari data
++ VLOOKUP mencari di kolom paling kiri sebuah tabel lalu mengambil nilai di kolom yang kamu sebut. Misalnya mengetik NIS lalu keluar namanya. HLOOKUP melakukan hal sama tetapi tabelnya mendatar. Pakai FALSE supaya yang dicari harus persis sama.
+~ VLOOKUP dan HLOOKUP :: mencari pada tabel tegak, dan pada tabel mendatar
+~ Susunan VLOOKUP :: =VLOOKUP(yang dicari; tabel; nomor kolom; FALSE)
+~ FALSE pada VLOOKUP :: mencari yang persis sama
+~ #N/A :: data yang dicari tidak ditemukan
+* Alamat tetap
++ Saat rumus ditarik ke bawah, alamat sel ikut bergeser. Kadang ada sel yang tidak boleh bergeser, misalnya harga satuan. Kunci dengan tanda dolar di depan huruf dan angkanya. Tekan F4 untuk menambahkannya cepat.
+~ Alamat relatif :: alamat sel yang ikut berubah saat rumus disalin
+~ Alamat absolut :: alamat sel yang dikunci dengan tanda dolar sehingga tidak berubah
+~ Tombol F4 :: mengunci alamat sel dengan cepat
+* Meringkas dan menyajikan
++ Pivot table meringkas ratusan baris jadi tabel kecil, misalnya total penjualan tiap bulan. Conditional formatting mewarnai sel otomatis, misalnya nilai merah kalau di bawah 75. Setelah itu tulis kesimpulannya dengan kalimat.
+~ Pivot table :: tabel ringkasan dari data yang banyak
+~ Conditional formatting :: mewarnai sel otomatis sesuai syarat
+~ Validasi data :: membatasi isi sel, misalnya hanya angka 0 sampai 100
+~ #DIV/0! :: rumus membagi dengan nol atau sel kosong
+& Menghitung banyak siswa hadir "H" di C2:C31? :: =COUNTIF(C2:C31;"H")
+& Nilai 70, rumus =IF(A1>=75;"Lulus";"Remedial"). Hasilnya? :: Remedial
+& Rumus menampilkan #N/A pada VLOOKUP. Artinya? :: datanya tidak ditemukan
 - IF memilih hasil berdasarkan syarat.
 - COUNTIF menghitung data yang memenuhi syarat, SUMIF menjumlahkannya.
 - VLOOKUP mencari data secara tegak, HLOOKUP secara mendatar.
@@ -152,6 +596,36 @@
 > Yang tampil bagian ketiga: Remedial.
 ! Pemisah rumus bisa titik koma atau koma, tergantung pengaturan bahasa komputermu.
 # ch-informatika-8-7
+* Tiga cara menyusun langkah
++ Semua program di dunia tersusun dari tiga pola. Berurutan: jalankan dari atas ke bawah. Percabangan: pilih jalan sesuai syarat. Perulangan: ulangi selama perlu. Gabungkan ketiganya, dan kamu bisa membuat apa pun.
+~ Runtunan (sequence) :: perintah dijalankan berurutan
+~ Percabangan (selection) :: memilih perintah sesuai syarat
+~ Perulangan (loop) :: mengulang perintah beberapa kali
+* Menggambarkan algoritma
++ Sebelum menulis program, gambarkan alurnya. Diagram alir memakai bentuk: oval mulai dan selesai, jajar genjang masukan dan keluaran, persegi panjang proses, belah ketupat keputusan. Bisa juga dengan pseudocode, kalimat yang mirip kode.
+~ Flowchart (diagram alir) :: gambar langkah algoritma dengan simbol
+~ Oval dan persegi panjang :: mulai atau selesai, dan proses
+~ Belah ketupat dan jajar genjang :: keputusan, dan masukan atau keluaran
+~ Pseudocode :: langkah algoritma yang ditulis mirip kode tetapi memakai bahasa biasa
+* Variabel dan operator
++ Variabel menyimpan nilai. Perintah "x jadi x + 1" berarti nilai x bertambah satu. Operator perbandingan (lebih besar, sama dengan) menghasilkan benar atau salah. Mod memberi sisa pembagian, berguna untuk menentukan ganjil atau genap.
+~ Variabel :: tempat bernama untuk menyimpan nilai
+~ Mod :: sisa pembagian, misalnya 7 mod 2 = 1
+~ Cara mengecek bilangan genap :: bilangan mod 2 sama dengan 0
+~ Operator logika :: and, or, not
+* Fungsi atau balok buatan sendiri
++ Kalau ada langkah yang dipakai berkali-kali, jadikan satu fungsi dengan nama. Di Blockly atau Scratch disebut My Blocks. Program jadi pendek dan mudah diperbaiki, karena cukup mengubah satu tempat. Parameter adalah nilai yang dikirim ke fungsi.
+~ Fungsi :: kumpulan perintah bernama yang bisa dipanggil berulang
+~ Parameter :: nilai yang diberikan kepada fungsi
+~ Keuntungan memakai fungsi :: kode lebih pendek, rapi, dan mudah diperbaiki
+~ My Blocks :: balok buatan sendiri di Scratch
+* Mencari kesalahan
++ Kesalahan ada tiga: salah tulis (sintaks), berhenti saat berjalan (runtime), dan hasil tidak sesuai (logika). Yang terakhir paling susah karena tidak ada pesan. Lacak nilai variabel langkah demi langkah di kertas.
+~ Kesalahan sintaks, runtime, logika :: salah penulisan, berhenti saat dijalankan, dan hasilnya tidak sesuai
+~ Tracing :: melacak nilai variabel langkah demi langkah
+& x = 3, lalu ulangi 4 kali: x jadi x + 2. Nilai akhirnya? :: 11
+& 17 mod 5 berapa? :: 2
+& Simbol untuk "apakah nilai lebih dari 75?" di diagram alir? :: belah ketupat
 - Tiga struktur dasar program: berurutan, percabangan, dan perulangan.
 - Variabel menyimpan data dengan nama.
 - Fungsi adalah kumpulan langkah yang diberi nama dan bisa dipakai berulang.
@@ -162,6 +636,35 @@
 > Setelah ketiga 16.
 ! Pada program, x = x + 1 berarti nilai x ditambah 1, bukan persamaan matematika.
 # ch-informatika-8-8
+* Hak atas karya
++ Lagu, foto, tulisan, dan kode program ada pemiliknya. Hak cipta muncul otomatis saat karya dibuat. Memakai tanpa izin termasuk pelanggaran, meskipun gampang disalin. Mengaku karya orang sebagai milik sendiri disebut plagiat.
+~ Hak cipta :: hak pembuat atas karyanya, muncul otomatis saat karya dibuat
+~ Plagiarisme :: mengakui karya orang lain sebagai milik sendiri
+~ HAKI :: hak atas kekayaan intelektual: hak cipta, merek, dan paten
+~ Domain publik :: karya yang bebas dipakai karena masa perlindungannya habis atau dilepas
+* Lisensi
++ Lisensi adalah izin memakai karya. Creative Commons punya beberapa tanda: BY sebutkan pembuat, NC bukan untuk dijual, ND jangan diubah, SA bagikan dengan lisensi sama. Perangkat lunak ada yang berbayar, gratis (freeware), dan terbuka (open source).
+~ CC BY :: boleh dipakai asal menyebut pembuatnya
+~ NC, ND, SA :: bukan untuk komersial, tidak boleh diubah, dan dibagikan dengan lisensi sama
+~ Open source :: kode sumbernya terbuka, boleh dilihat dan diubah
+~ Freeware dan shareware :: gratis dipakai, dan gratis dicoba dalam waktu tertentu
+* Bahaya program bajakan
++ Program bajakan melanggar hukum, tidak dapat pembaruan, dan sering disusupi virus. Pakai pilihan gratis yang resmi: LibreOffice, GIMP, atau Google Docs.
+~ Program bajakan :: salinan tanpa izin, melanggar hukum dan rawan virus
+~ Pengganti gratis yang legal :: LibreOffice, GIMP, dan Google Docs
+* Pekerjaan yang berubah
++ Mesin menggantikan pekerjaan berulang, seperti penjaga gerbang tol. Tetapi muncul pekerjaan baru: pengembang aplikasi, analis data, pembuat konten. Pekerjaan yang butuh empati dan kreativitas lebih sulit digantikan.
+~ Otomatisasi :: pekerjaan dilakukan mesin atau program
+~ Pekerjaan yang mudah digantikan mesin :: yang berulang dan aturannya tetap
+~ Pekerjaan baru karena teknologi :: pengembang aplikasi, analis data, dan pembuat konten
+* Berbagi secara bertanggung jawab
++ Sebelum membagikan, pakai aturan sederhana: benar, bermanfaat, sopan, dan ada izinnya. UU ITE mengatur ucapan dan transaksi di dunia maya, jadi pencemaran nama dan penipuan daring bisa dihukum.
+~ UU ITE :: undang-undang tentang informasi dan transaksi elektronik
+~ Sebelum membagikan informasi :: pastikan benar, bermanfaat, sopan, dan berizin
+~ Kecakapan digital :: mampu memakai teknologi dengan aman, kritis, dan sopan
+& Gambar berlisensi CC BY-NC boleh dipakai di kaus yang dijual? :: tidak
+& Memakai foto orang untuk tugas sebaiknya menulis? :: nama pembuat dan sumbernya
+& Linux termasuk perangkat lunak? :: open source
 - Hak cipta melindungi karya, termasuk gambar, lagu, tulisan, dan program.
 - Creative Commons mengizinkan pemakaian karya dengan syarat tertentu.
 - Open source berarti kode sumbernya terbuka untuk dilihat dan diubah.
@@ -172,6 +675,34 @@
 > Tulis nama pembuat dan sumbernya.
 ! Gambar yang muncul di Google tidak otomatis bebas dipakai.
 # ch-informatika-8-9
+* Benda yang jadi pintar
++ Lampu jalan yang menyala sendiri saat gelap, penyiram tanaman yang bekerja saat tanah kering. Benda-benda ini punya sensor, otak kecil, dan penggerak. Kalau tersambung internet disebut Internet of Things (IoT). Kamu bisa mulai dari masalah kecil di rumah, misalnya jemuran yang kehujanan.
+~ Internet of Things (IoT) :: benda sehari-hari yang terhubung ke internet
+~ Contoh IoT :: lampu pintar, jam pintar, dan alat pemantau tanaman
+* Tiga bagian utama
++ Sensor merasakan (suhu, cahaya, jarak, kelembapan tanah). Mikrokontroler memutuskan. Aktuator bertindak (LED menyala, motor berputar, buzzer berbunyi). Ini sama dengan pola masukan, proses, keluaran.
+~ Sensor :: alat pembaca keadaan, misalnya suhu dan cahaya
+~ Mikrokontroler :: komputer kecil pengendali alat, misalnya Arduino dan micro:bit
+~ Aktuator :: bagian yang bertindak, misalnya motor, LED, dan buzzer
+~ Sensor ultrasonik dan LDR :: mengukur jarak, dan mengukur cahaya
+~ Kode berulang di Arduino :: setup() dijalankan sekali, loop() diulang terus
+* Merancang proyek
++ Tulis masalah, pengguna, dan cara kerjanya dalam kalimat "jika ... maka ...". Contoh: jika tanah kering, maka pompa menyala 5 detik. Buat daftar alat dan biaya. Pilih yang sederhana dulu.
+~ Aturan alat otomatis :: ditulis "jika ... maka ...", misalnya jika gelap maka lampu menyala
+~ Daftar kebutuhan :: alat, bahan, biaya, dan keterampilan yang diperlukan
+* Purwarupa dan uji
++ Simulator seperti Tinkercad membuatmu mencoba rangkaian tanpa alat asli. Uji satu bagian dulu: apakah sensornya terbaca? Ukur beberapa kali supaya yakin. Hati-hati dengan listrik, jangan memakai listrik PLN langsung.
+~ Simulator :: aplikasi mencoba rangkaian tanpa alat asli, misalnya Tinkercad
+~ Uji per bagian :: mencoba tiap komponen sebelum digabung
+~ Kalibrasi :: menyesuaikan alat supaya hasil ukurnya tepat
+~ Keamanan rangkaian :: pakai baterai tegangan rendah, jangan listrik PLN langsung
+* Mencatat dan membagikan
++ Catat versi, hasil uji, dan perubahan. Presentasikan masalah, demonstrasi, dan rencana berikutnya. Bagikan petunjuk supaya orang lain bisa membuatnya juga.
+~ Catatan versi :: daftar perubahan dari satu versi ke versi berikutnya
+~ Demonstrasi :: menunjukkan karya bekerja secara langsung
+& Lampu taman menyala saat gelap memakai sensor? :: cahaya (LDR)
+& Buzzer pada alarm termasuk sensor atau aktuator? :: aktuator
+& Alat salah membaca jarak 2 cm terus. Perlu dilakukan? :: kalibrasi
 - Internet of Things (IoT) adalah benda yang terhubung ke internet, misalnya lampu pintar.
 - Sensor membaca keadaan, mikrokontroler seperti Arduino mengolahnya, dan aktuator bergerak atau menyala.
 - Proyek dibuat bertahap: rancang, purwarupa, uji, perbaiki.
@@ -182,6 +713,35 @@
 > Keluaran: pompa menyiram air.
 ! Sensor hanya membaca. Yang mengambil keputusan adalah programnya.
 # ch-informatika-9-1
+* Bekal kelas 9
++ Di kelas 9 kamu tidak lagi hanya mengikuti langkah, tetapi memilih sendiri cara menyelesaikan masalah. Semua elemen dipakai bersama: data dikumpulkan, diolah dengan program, lalu hasilnya dibagikan dengan memikirkan dampaknya.
+~ Fokus informatika kelas 9 :: memakai berpikir komputasional untuk masalah nyata di sekitar
+~ Hubungan antar elemen :: data diolah dengan algoritma, dijalankan komputer, dan dibagikan lewat jaringan
+* Berpikir kritis dan kreatif
++ Keduanya bekerja bergantian. Pertama curahkan ide sebanyak mungkin tanpa menilai. Setelah itu baru saring dengan pertanyaan: mungkinkah, berapa biayanya, siapa yang terbantu. Kalau menilai terlalu cepat, ide bagus bisa mati duluan.
+~ Curah pendapat (brainstorming) :: mengumpulkan ide sebanyak mungkin tanpa menilai dulu
+~ Berpikir divergen dan konvergen :: memperbanyak ide, dan memilih ide terbaik
+~ Kriteria memilih ide :: bermanfaat, mungkin dikerjakan, dan sesuai waktu serta biaya
+* Kolaborasi dan komunikasi
++ Kerja tim yang sehat punya kesepakatan: kapan bertemu, bagaimana mengambil keputusan, apa yang dilakukan kalau ada yang tidak mengerjakan. Beri umpan balik dengan pola: yang bagus, yang membingungkan, saranmu.
+~ Kesepakatan tim :: aturan bersama tentang jadwal, tugas, dan cara memutuskan
+~ Umpan balik yang membangun :: sebutkan yang bagus, yang kurang, dan sarannya
+~ Mendengar aktif :: menyimak sampai selesai lalu memastikan maksudnya
+~ Menyelesaikan beda pendapat :: bandingkan alasan dan bukti, bukan orangnya
+* Portofolio
++ Kumpulkan karyamu: program, poster, laporan, lengkap dengan cerita prosesnya. Portofolio membantu saat mendaftar sekolah atau lomba. Pilih karya terbaik, bukan semuanya.
+~ Portofolio :: kumpulan karya terpilih sebagai bukti kemampuan
+~ Isi portofolio :: karya, penjelasan proses, dan peranmu
+~ Portofolio digital :: portofolio berupa halaman web atau folder daring
+* Refleksi dan rencana
++ Refleksi yang jujur menjawab tiga hal: apa yang berhasil, apa yang sulit, apa yang akan kulakukan berbeda. Buat tujuan yang jelas dan terukur, misalnya "minggu ini membuat kuis 5 soal dengan Python".
+~ Refleksi :: melihat kembali proses untuk belajar darinya
+~ Tujuan SMART :: jelas, terukur, bisa dicapai, relevan, dan ada batas waktu
+~ Pembelajar mandiri :: mencari sumber, mencoba, dan bertanya saat buntu
+~ Pola pikir bertumbuh :: percaya kemampuan bisa berkembang lewat latihan
+& "Saya ingin jago komputer" kurang apa? :: tidak terukur dan tidak ada batas waktu
+& Tahap mengumpulkan ide, bolehkah langsung mengejek ide teman? :: tidak
+& Program rusak lalu kamu mencatat penyebabnya untuk lain kali. Itu disebut? :: refleksi
 - Kelas 9 memakai berpikir komputasional untuk masalah nyata di sekitar siswa.
 - Berpikir kreatif berarti mencari ide baru, berpikir kritis menilai ide dengan bukti.
 - Portofolio mengumpulkan bukti hasil belajar.
@@ -191,6 +751,36 @@
 > Tulis yang perlu diperbaiki dan caranya, misalnya tombol diperbesar.
 ! Refleksi bukan daftar kegiatan saja, tetapi apa yang kamu pelajari darinya.
 # ch-informatika-9-2
+* Bernalar dengan logika
++ Dari "semua burung bertelur" dan "merpati burung", kita yakin merpati bertelur. Itu deduktif, hasilnya pasti. Dari melihat 10 angsa putih lalu menyimpulkan semua angsa putih, itu induktif, bisa salah karena ada angsa hitam.
+~ Deduktif :: dari aturan umum ke kasus khusus, kesimpulannya pasti kalau aturannya benar
+~ Induktif :: dari contoh ke kesimpulan umum, kesimpulannya mungkin
+~ Proposisi :: kalimat yang bisa dinilai benar atau salah
+* Jika maka
++ "Jika hujan, maka jalan basah." Kalimat ini hanya salah kalau hujan tetapi jalan tidak basah. Hati-hati membaliknya: jalan basah belum tentu karena hujan. Yang setara adalah kontraposisinya: jalan tidak basah, maka tidak hujan.
+~ Implikasi (jika p maka q) :: salah hanya kalau p benar dan q salah
+~ Konvers dan kontraposisi :: jika q maka p (belum tentu benar), dan jika bukan q maka bukan p (setara)
+~ Negasi "semua" :: "ada yang tidak"
+~ Tabel kebenaran :: daftar nilai benar salah untuk semua kemungkinan
+* Berhitung dengan biner
++ Menjumlah biner sama seperti biasa, tetapi menyimpan saat mencapai 2. 0 + 0 = 0, 1 + 0 = 1, 1 + 1 = 10. Contoh 101 + 11 = 1000, yaitu 5 + 3 = 8. Pengurangan meminjam 2 dari sebelah kiri.
+~ 1 + 1 dalam biner :: 10
+~ 1 + 1 + 1 dalam biner :: 11
+~ Heksadesimal ke biner :: tiap angka heksa menjadi 4 bit
+* Strategi memecahkan masalah
++ Kalau buntu, coba bekerja mundur, buat tabel, gambar, cari pola, atau selesaikan versi kecilnya. Teka-teki menyeberang sungai bisa diselesaikan dengan mencatat semua keadaan yang mungkin.
+~ Bekerja mundur :: mulai dari hasil akhir lalu mundur ke awal
+~ Menyederhanakan masalah :: menyelesaikan versi kecil dulu untuk menemukan polanya
+~ Graf :: titik-titik yang dihubungkan garis, misalnya peta jalan antarkota
+* Memilih yang terbaik
++ Kadang ada banyak jawaban dan kita mencari yang terbaik: jalan terpendek, biaya terkecil. Ini disebut optimasi. Cara rakus (greedy) mengambil yang terbaik di tiap langkah. Cepat, tetapi tidak selalu menghasilkan yang paling baik.
+~ Optimasi :: mencari solusi terbaik dengan batasan tertentu
+~ Greedy :: memilih yang terbaik di tiap langkah, cepat tetapi tidak selalu paling optimal
+~ Lintasan terpendek :: jalur dengan jarak total terkecil, dipakai aplikasi peta
+~ Representasi data :: cara mengubah informasi menjadi bentuk yang bisa diolah, misalnya kode
+& 110 + 11 dalam biner? :: 1001
+& Ani lulus maka ia dapat hadiah. Ia tidak dapat hadiah. Kesimpulannya? :: Ani tidak lulus
+& Dikali 2 lalu ditambah 3 menjadi 15. Bilangan awalnya? :: 6
 - Penalaran deduktif dari aturan umum ke contoh khusus. Penalaran induktif dari contoh ke kesimpulan umum.
 - "Jika p maka q" hanya salah kalau p benar dan q salah.
 - Penjumlahan biner: 1 + 1 = 10, jadi tulis 0 dan simpan 1.
@@ -201,6 +791,35 @@
 > $1 + 1 = 10$, jadi hasilnya 1000.
 ! Dari "jika hujan maka jalan basah", jalan basah belum tentu karena hujan.
 # ch-informatika-9-3
+* Membuat karya dari banyak sumber
++ Sebuah laporan yang bagus sering menggabungkan teks, tabel, grafik, foto, dan video. Rencanakan dulu isinya, baru pilih aplikasi. Pastikan gayanya sama: huruf, warna, dan ukuran yang konsisten.
+~ Integrasi konten :: menggabungkan teks, tabel, grafik, dan gambar dari beberapa aplikasi
+~ Konsistensi desain :: huruf, warna, dan tata letak seragam di semua halaman
+* Memetakan gagasan
++ Peta pikiran cocok untuk mengumpulkan ide: satu topik di tengah, cabang ke luar. Peta konsep cocok untuk menjelaskan hubungan: tiap garis diberi kata penghubung seperti "menyebabkan". Keduanya bisa dibuat di kertas atau aplikasi.
+~ Peta pikiran (mind map) :: ide pokok di tengah dengan cabang-cabang ke luar
+~ Peta konsep :: konsep yang dihubungkan garis berlabel kata penghubung
+* Mengumpulkan jawaban
++ Formulir daring seperti Google Forms membuat survei jadi mudah. Pilih jenis pertanyaan yang tepat: pilihan ganda untuk satu jawaban, kotak centang untuk banyak, skala untuk tingkat setuju. Buat pertanyaan netral dan jangan minta data pribadi yang tidak perlu.
+~ Pilihan ganda dan kotak centang :: hanya satu jawaban, dan boleh lebih dari satu
+~ Pertanyaan yang mengarahkan :: pertanyaan yang memancing jawaban tertentu, harus dihindari
+~ Skala linear :: jawaban berupa tingkat, misalnya 1 sampai 5
+* Memilih format
++ JPG kecil dan cocok untuk foto. PNG menyimpan latar transparan. SVG tetap tajam saat diperbesar. PDF tampilannya sama di semua perangkat. MP4 untuk video, MP3 untuk suara. Kompresi lossy membuang sebagian data, lossless tidak.
+~ JPG dan PNG :: untuk foto, dan untuk gambar berlatar transparan
+~ SVG :: gambar vektor yang tetap tajam saat diperbesar
+~ PDF :: dokumen yang tampilannya sama di semua perangkat
+~ Kompresi lossy dan lossless :: mengecilkan dengan membuang data, dan tanpa membuang data
+~ Gambar raster dan vektor :: tersusun dari piksel, dan dari garis serta kurva
+* Bekerja bersama daring
++ Beri komentar daripada langsung menghapus tulisan teman. Pakai mode saran supaya perubahan bisa disetujui. Riwayat versi menolongmu saat ada yang terhapus.
+~ Mode saran (suggesting) :: perubahan ditandai dulu dan bisa diterima atau ditolak
+~ Riwayat versi :: mengembalikan dokumen ke keadaan sebelumnya
+~ Komentar pada dokumen :: memberi catatan tanpa mengubah isinya
+~ Tautan berbagi :: alamat dokumen yang aksesnya bisa diatur
+& Logo yang akan dicetak besar sebaiknya berformat? :: SVG (vektor)
+& "Setujukah kamu bahwa kantin yang kotor itu buruk?" kurang baik karena? :: mengarahkan jawaban
+& Mengirim laporan supaya tampilannya tidak berubah, pakai format? :: PDF
 - Integrasi konten menggabungkan teks, tabel, grafik, dan gambar dari beberapa aplikasi.
 - Peta pikiran bercabang dari satu ide utama. Peta konsep menghubungkan konsep dengan garis berlabel.
 - Formulir daring mengumpulkan jawaban langsung ke lembar kerja.
@@ -211,6 +830,37 @@
 > Beri izin "edit" hanya kepada anggota kelompok.
 ! Tautan yang bisa dibuka "siapa saja" juga bisa dibuka orang asing.
 # ch-informatika-9-4
+* Tugas sistem operasi
++ Sistem operasi seperti manajer hotel. Ia membagi waktu CPU ke banyak aplikasi, mengatur kamar (memori), menjaga berkas, dan melayani perangkat. Berkat itu kamu bisa mendengar musik sambil mengetik.
+~ Fungsi sistem operasi :: mengatur proses, memori, berkas, perangkat, dan keamanan
+~ Kernel :: inti sistem operasi yang mengatur perangkat keras
+~ GUI dan CLI :: tampilan bergambar dengan klik, dan tampilan perintah teks
+~ Multitasking :: menjalankan beberapa program bersamaan
+~ Proses :: program yang sedang berjalan
+* Susunan memori
++ Makin cepat memori, makin mahal dan makin kecil. Register ada di dalam CPU, cache menyimpan yang sering dipakai, RAM untuk program yang sedang berjalan, SSD untuk menyimpan lama. Kalau RAM penuh, komputer memakai sebagian SSD dan jadi lambat.
+~ Cache :: memori cepat untuk data yang sering dipakai CPU
+~ Urutan memori dari tercepat :: register, cache, RAM, SSD, hard disk
+~ Memori volatil :: isinya hilang saat listrik mati, misalnya RAM
+~ Memori virtual :: sebagian SSD dipakai seolah RAM saat RAM penuh
+* Satuan data
++ 1 byte 8 bit, 1 KB 1.024 byte, 1 MB 1.024 KB, 1 GB 1.024 MB, 1 TB 1.024 GB. Kecepatan internet memakai bit. Berkas 100 MB lewat internet 20 Mbps: 100 × 8 : 20 = 40 detik.
+~ 1 TB :: 1.024 GB
+~ b kecil dan B besar :: bit dan byte
+* Gerbang logika lanjutan
++ XOR bernilai 1 kalau masukannya berbeda, seperti lampu tangga dengan dua saklar. NAND adalah kebalikan AND, NOR kebalikan OR. Dari NAND saja kita bisa membuat semua gerbang lain.
+~ XOR :: 1 kalau kedua masukan berbeda
+~ NAND dan NOR :: kebalikan AND, dan kebalikan OR
+~ Half adder :: rangkaian XOR dan AND untuk menjumlah dua bit
+* Memilih perangkat
++ Untuk mengetik dan belajar, prosesor biasa dan RAM 8 GB cukup. Untuk mengedit video, butuh lebih besar plus GPU. Baca spesifikasi, jangan hanya tergiur iklan. Kalau bermasalah, cek kabel, hidupkan ulang, lalu cari pesan kesalahannya.
+~ GPU :: pemroses gambar dan perhitungan paralel
+~ Spesifikasi :: daftar kemampuan komputer: CPU, RAM, penyimpanan, GPU
+~ Langkah pertama komputer bermasalah :: cek kabel dan daya, hidupkan ulang, baca pesan kesalahan
+~ Kompatibilitas :: perangkat atau program bisa bekerja bersama
+& 1 XOR 1 hasilnya? :: 0
+& Berkas 50 MB, internet 10 Mbps. Waktu unduhnya? :: 40 detik
+& 2 GB berapa MB? :: 2.048 MB
 - Kernel adalah inti sistem operasi yang mengatur perangkat keras.
 - Urutan memori dari yang tercepat: register, cache, RAM, SSD, hard disk.
 - 1 GB = 1.024 MB, dan 1 MB = 1.024 KB.
@@ -221,6 +871,36 @@
 > $\frac{800}{40} = 20$ detik.
 ! MB (megabyte) berbeda dari Mb (megabit). 1 byte = 8 bit.
 # ch-informatika-9-5
+* Rahasia yang aman
++ Julius Caesar mengirim pesan dengan menggeser huruf: A jadi D. Itu sandi Caesar, bentuk enkripsi sederhana. Sekarang enkripsi jauh lebih rumit dan melindungi chat, bank, dan belanja daringmu.
+~ Enkripsi dan dekripsi :: mengubah pesan menjadi kode, dan mengembalikannya
+~ Sandi Caesar :: menggeser huruf sejumlah tertentu dalam alfabet
+~ Kunci enkripsi :: rahasia untuk mengunci dan membuka pesan
+~ Enkripsi ujung ke ujung :: hanya pengirim dan penerima yang bisa membaca pesan
+* Ancaman
++ Virus menempel pada berkas, worm menyebar sendiri, trojan menyamar sebagai program baik, spyware mengintip, ransomware mengunci data dan minta tebusan. Ada juga rekayasa sosial, yaitu menipu orangnya, bukan mesinnya.
+~ Virus dan worm :: menempel pada berkas, dan menyebar sendiri lewat jaringan
+~ Trojan :: program jahat yang menyamar sebagai program baik
+~ Ransomware :: mengunci data lalu meminta tebusan
+~ Spyware :: mengintai dan mencuri data pengguna
+~ Rekayasa sosial :: menipu orang supaya memberikan data atau akses
+* Perlindungan
++ Pakai antivirus, firewall, pembaruan, cadangan data, dan kata sandi berbeda untuk tiap akun. Pengelola kata sandi membantu mengingat. Aturan cadangan 3-2-1: tiga salinan, dua jenis media, satu di tempat lain.
+~ Firewall :: penyaring lalu lintas jaringan
+~ Aturan cadangan 3-2-1 :: 3 salinan, 2 jenis media, 1 di tempat lain
+~ Autentikasi dua faktor (2FA) :: masuk dengan dua bukti, misalnya sandi dan kode
+* Protokol
++ Setiap layanan punya aturan. HTTP dan HTTPS untuk web, SMTP mengirim email, IMAP menerimanya, FTP memindah berkas. TCP memastikan semua data sampai, UDP mengutamakan cepat, cocok untuk video langsung.
+~ SMTP dan IMAP :: mengirim email, dan menerima email
+~ FTP :: memindahkan berkas antar komputer
+~ TCP dan UDP :: memastikan data lengkap, dan mengutamakan kecepatan
+* Terhubung dengan bijak
++ Internet kabel cocok untuk pekerjaan yang butuh stabil. Wi-Fi 5 GHz lebih cepat tetapi jangkauannya lebih pendek dari 2,4 GHz. Batasi izin aplikasi, dan hapus aplikasi yang tidak dipakai.
+~ Wi-Fi 2,4 GHz dan 5 GHz :: jangkauan lebih jauh, dan lebih cepat tetapi jangkauan pendek
+~ Izin aplikasi :: akses ke kamera, lokasi, kontak yang harus diberi seperlunya
+& "BUKU" dengan sandi Caesar geser 1 menjadi? :: CVLV
+& Data dikunci dan diminta uang tebusan. Serangan apa? :: ransomware
+& Menonton siaran langsung cocok memakai TCP atau UDP? :: UDP
 - Enkripsi mengubah data menjadi kode rahasia, dekripsi mengembalikannya.
 - Malware adalah program jahat: virus, spyware, dan ransomware.
 - Firewall menyaring lalu lintas jaringan.
@@ -231,6 +911,35 @@
 > Hasilnya EXNX.
 ! Antivirus tidak berguna kalau kamu sendiri memasang aplikasi dari sumber tidak jelas.
 # ch-informatika-9-6
+* Basis data
++ Data sekolah tidak ditulis di kertas berserakan, tetapi di basis data yang rapi. Isinya tabel. Tiap baris satu siswa (rekaman), tiap kolom satu keterangan (field). Aplikasi yang mengelolanya disebut DBMS.
+~ Basis data :: kumpulan data yang tersusun dan mudah dicari
+~ Rekaman (record) dan field :: baris data satu objek, dan kolom satu keterangan
+~ Kunci utama (primary key) :: kolom yang nilainya unik untuk tiap baris, misalnya NIS
+~ DBMS :: aplikasi pengelola basis data, misalnya MySQL dan Access
+~ Redundansi :: data yang sama tersimpan berulang, sebaiknya dihindari
+* Mengumpulkan data
++ Ambil data dari survei, pengamatan, atau alat (primer), atau dari BPS dan laporan (sekunder). Supaya adil, pilih responden yang mewakili. Bertanya hanya kepada anak basket tentang olahraga favorit akan menghasilkan data yang miring.
+~ Data primer dan sekunder :: dikumpulkan sendiri, dan dari pihak lain
+~ Sampel yang mewakili :: beragam seperti keseluruhan, supaya hasilnya tidak miring
+~ Data terbuka (open data) :: data yang boleh dipakai umum, misalnya data.go.id
+* Membersihkan
++ Data mentah sering kotor: "Jkt", "Jakarta", dan "jakarta" dianggap tiga kota berbeda. Seragamkan, hapus yang ganda, dan periksa yang aneh seperti umur 200. Data kotor menghasilkan kesimpulan kotor.
+~ Pembersihan data :: memperbaiki data ganda, kosong, salah tulis, dan tidak masuk akal
+~ Pencilan (outlier) :: nilai yang jauh berbeda dari yang lain
+* Menampilkan
++ Diagram pencar menunjukkan hubungan, misalnya jam belajar dan nilai. Garis untuk waktu, batang untuk perbandingan. Ingat, dua hal yang bergerak bersama belum tentu saling menyebabkan. Es krim dan orang tenggelam sama-sama naik saat musim panas.
+~ Diagram pencar (scatter) :: menunjukkan hubungan dua data angka
+~ Korelasi bukan sebab akibat :: dua hal bergerak bersama belum tentu yang satu menyebabkan yang lain
+~ Tren :: arah perubahan data dari waktu ke waktu
+~ Sumbu yang tidak mulai dari nol :: bisa membuat perbedaan tampak lebih besar dari sebenarnya
+* Menyimpulkan
++ Jawab pertanyaan awal dengan angka: "Siswa yang tidur di bawah 6 jam, 7 dari 10 mengaku mengantuk." Sebut keterbatasannya, misalnya hanya 30 responden. Lindungi nama responden.
+~ Kesimpulan data yang baik :: menjawab pertanyaan, memakai bukti angka, dan menyebut keterbatasan
+~ Anonimisasi :: menghapus identitas supaya orangnya tidak dikenali
+& Kolom yang cocok jadi kunci utama: nama, NIS, atau kelas? :: NIS
+& Hubungan tinggi dan berat badan cocok ditampilkan dengan? :: diagram pencar
+& Umur tertulis 150 tahun di data siswa. Itu disebut? :: pencilan atau data salah
 - Basis data menyimpan data dalam tabel. Baris disebut rekaman, kolom disebut field.
 - Kunci utama membedakan setiap baris, misalnya NIS.
 - Data primer diambil sendiri, data sekunder dari sumber lain.
@@ -241,6 +950,38 @@
 > NIS selalu berbeda, jadi lebih tepat.
 ! Data yang banyak belum tentu benar. Periksa cara pengambilannya.
 # ch-informatika-9-7
+* Dari balok ke teks
++ Sekarang kamu menulis kode sungguhan dengan Python. Bahasanya ringkas dan mirip bahasa Inggris. print("Halo") menampilkan tulisan. Huruf besar kecil dibedakan, dan spasi di awal baris punya arti.
+~ Python :: bahasa pemrograman teks yang ringkas dan mudah dibaca
+~ print() :: menampilkan sesuatu ke layar
+~ input() :: meminta masukan dari pengguna, hasilnya selalu teks
+~ Komentar di Python :: diawali tanda # dan tidak dijalankan
+* Variabel dan tipe data
++ nama = "Budi" menyimpan teks, umur = 14 menyimpan bilangan bulat, tinggi = 1.6 desimal, lulus = True benar salah. "5" + "5" menghasilkan "55" karena teks disambung, sedangkan 5 + 5 menghasilkan 10.
+~ int, float, str, bool :: bilangan bulat, desimal, teks, dan True atau False
+~ int("5") :: mengubah teks "5" menjadi angka 5
+~ = dan == :: mengisi nilai, dan membandingkan apakah sama
+~ // dan % :: hasil bagi bulat, dan sisa bagi
+~ ** :: pangkat, misalnya 2 ** 3 = 8
+* Percabangan
++ Tulis if syarat: lalu baris berikutnya menjorok ke dalam. elif untuk syarat lain, else untuk sisanya. Python berhenti di syarat pertama yang benar, jadi urutannya penting. Periksa nilai 90 dulu baru 75.
+~ if, elif, else :: jika, jika tidak lalu syarat lain, dan selain itu
+~ Indentasi :: spasi di awal baris yang menandai isi blok
+~ Tanda titik dua :: wajib di akhir baris if, for, while, dan def
+* Perulangan
++ for i in range(5) mengulang 5 kali dengan i bernilai 0 sampai 4. range(1, 6) menghasilkan 1 sampai 5. while mengulang selama syarat benar, jangan lupa mengubah nilainya supaya tidak berputar selamanya.
+~ for :: mengulang untuk jumlah atau daftar tertentu
+~ while :: mengulang selama syarat bernilai benar
+~ range(1, 6) :: 1, 2, 3, 4, 5
+~ Perulangan tak hingga :: terjadi kalau syarat while tidak pernah menjadi salah
+~ break :: menghentikan perulangan
+* Membaca kesalahan
++ Pesan galat memberi tahu baris dan jenisnya. SyntaxError salah tulis, NameError variabel belum dibuat, TypeError mencampur teks dan angka, IndentationError spasi salah. Baca baris terakhirnya dulu.
+~ SyntaxError dan NameError :: salah penulisan, dan nama belum dikenal
+~ TypeError :: tipe data tidak cocok, misalnya "umur" + 5
+& Hasil 17 % 5? :: 2
+& for i in range(3): print(i) menampilkan? :: 0, 1, 2
+& a = input() diisi 4, lalu print(a + a). Hasilnya? :: 44
 - Python menandai blok kode dengan indentasi (spasi di awal baris).
 - for mengulang sebanyak jumlah tertentu, while mengulang selama syaratnya benar.
 - Tipe data: int (bilangan bulat), float (desimal), str (teks), dan bool (True atau False).
@@ -251,6 +992,36 @@
 > Yang dicetak 0, 2, 4.
 ! Tanda = mengisi nilai, sedangkan == membandingkan dua nilai.
 # ch-informatika-9-8
+* Kecerdasan artifisial
++ AI belajar dari banyak contoh. Diberi ribuan foto kucing, ia belajar mengenali kucing. AI generatif bisa menulis dan menggambar, tetapi ia menebak yang paling mungkin, bukan tahu yang benar. Kadang ia mengarang dengan sangat yakin, disebut halusinasi.
+~ Kecerdasan artifisial (AI) :: sistem komputer yang meniru kemampuan berpikir manusia dengan belajar dari data
+~ AI generatif :: AI yang membuat teks, gambar, atau suara baru
+~ Halusinasi AI :: AI memberi jawaban salah yang terdengar meyakinkan
+~ Prompt :: perintah yang ditulis untuk AI
+~ Bias AI :: hasil tidak adil karena data latihnya tidak seimbang
+* Memakai AI untuk belajar
++ Minta AI menjelaskan, membuat soal latihan, atau memberi petunjuk. Jangan minta ia mengerjakan lalu kamu salin. Kamu yang rugi karena tidak belajar. Periksa jawabannya dengan buku, dan jujur kalau memakai bantuan AI.
+~ Cara baik memakai AI :: meminta penjelasan dan petunjuk, lalu memeriksa sendiri
+~ Yang tidak boleh diberikan ke AI :: data pribadi dan rahasia orang lain
+* Media sosial dan pikiran kita
++ Algoritma menampilkan yang membuatmu betah, jadi kamu terus melihat hal serupa. Lama-lama terasa semua orang sependapat. Ikuti sumber yang beragam. Tombol suka dan gulir tanpa akhir memang dirancang supaya kamu sulit berhenti.
+~ Algoritma media sosial :: pengatur konten yang ditampilkan sesuai kebiasaan pengguna
+~ Ruang gema (echo chamber) :: hanya bertemu pendapat yang sama
+~ Doomscrolling :: terus menggulir berita buruk tanpa henti
+* Palsu yang tampak asli
++ Deepfake bisa membuat seseorang seolah mengucapkan hal yang tidak pernah ia katakan. Tandanya gerak bibir tidak pas, cahaya aneh, atau jari yang ganjil, tetapi makin sulit dibedakan. Cek ke sumber resmi. Membuat deepfake untuk mempermalukan orang adalah kejahatan.
+~ Deepfake :: video, foto, atau suara palsu buatan AI yang meniru orang
+~ Cara memeriksa video mencurigakan :: cari sumber aslinya dan bandingkan dengan berita resmi
+~ Misinformasi dan disinformasi :: salah tanpa sengaja, dan sengaja menipu
+* Karier dan etika
++ Bidang ini punya banyak pekerjaan: programmer, desainer, analis data, ahli keamanan. Peretas etis menguji keamanan dengan izin. Meretas tanpa izin tetap melanggar hukum walau hanya iseng.
+~ Peretas etis (white hat) :: menguji keamanan dengan izin pemiliknya
+~ Peretas jahat (black hat) :: membobol sistem untuk keuntungan sendiri atau merusak
+~ Kewargaan digital :: hak dan tanggung jawab sebagai pengguna internet
+~ Profesi di bidang informatika :: programmer, desainer UI/UX, analis data, ahli keamanan siber
+& AI memberi judul buku yang ternyata tidak ada. Disebut? :: halusinasi
+& Menebak sandi akun teman untuk iseng termasuk? :: pelanggaran, karena tanpa izin
+& Semua isi berandamu sependapat denganmu. Gejala apa? :: ruang gema
 - AI generatif membuat teks, gambar, atau suara. Hasilnya bisa salah, jadi harus diperiksa.
 - Deepfake adalah video atau suara palsu yang meniru seseorang.
 - Algoritma media sosial menampilkan hal yang mirip dengan kesukaan kita.
@@ -261,6 +1032,34 @@
 > Periksa faktanya dan sebutkan kalau kamu memakai AI.
 ! Banyak disukai bukan berarti benar.
 # ch-informatika-9-9
+* Proyek penutup SMP
++ Ini kesempatan memakai semua yang kamu pelajari untuk membantu orang sungguhan. Contohnya aplikasi peminjaman buku, dasbor data sampah sekolah, atau alat pengingat minum obat. Mulai dari orangnya, bukan dari teknologinya. Tanyakan dulu apa yang menyulitkan mereka.
+~ Berpusat pada pengguna :: karya dirancang dari kebutuhan pemakainya
+~ Empati dalam desain :: memahami perasaan dan kesulitan pengguna lewat pengamatan dan wawancara
+* Memilih ide
++ Letakkan ide di matriks: manfaat besar atau kecil, usaha besar atau kecil. Dahulukan manfaat besar dengan usaha kecil. Tentukan produk paling sederhana yang sudah berguna (MVP), sisanya nanti.
+~ Matriks manfaat dan usaha :: alat memilih ide, dahulukan manfaat besar dan usaha kecil
+~ MVP :: versi paling sederhana yang sudah berguna
+~ Rumusan masalah pengguna :: siapa, butuh apa, dan kenapa
+* Bekerja bertahap
++ Cara agile membagi pekerjaan ke putaran pendek (sprint), misalnya satu minggu. Tiap akhir putaran ada hasil yang bisa dicoba. Papan kanban menunjukkan tugas yang akan, sedang, dan sudah dikerjakan.
+~ Agile :: bekerja dalam putaran singkat dan terus memperbaiki
+~ Sprint :: satu putaran kerja pendek dengan target jelas
+~ Papan kanban :: papan tugas dengan kolom belum, sedang, selesai
+~ Waterfall :: tahap dikerjakan berurutan sampai selesai
+* Menguji dengan pengguna
++ Beri tugas, misalnya "pinjam satu buku", lalu diam dan amati. Catat siapa yang berhasil dan berapa lama. Lima orang sudah cukup menemukan sebagian besar masalah. Jangan membela karyamu, dengarkan.
+~ Uji kegunaan (usability testing) :: calon pengguna mencoba karya sambil diamati
+~ Yang dicatat saat uji kegunaan :: berhasil atau tidak, waktu, dan bagian yang membingungkan
+~ Aksesibilitas :: karya bisa dipakai semua orang, termasuk penyandang disabilitas
+* Memamerkan karya
++ Siapkan cerita dua menit: masalah, solusi, bukti hasil uji, dan pelajaran. Tampilkan demo yang sudah dicoba berkali-kali, siapkan cadangan kalau internet mati. Minta masukan dan catat.
+~ Pitch :: presentasi singkat untuk meyakinkan orang tentang sebuah ide
+~ Rencana cadangan demo :: rekaman video atau tangkapan layar kalau alat gagal
+~ Dampak proyek :: perubahan yang dirasakan pengguna setelah memakai karya
+& 8 dari 10 pengguna berhasil. Tingkat keberhasilannya? :: 80%
+& Ide sulit dibuat dan manfaatnya kecil. Sebaiknya? :: jangan didahulukan
+& Aplikasi punya 1 fitur utama yang sudah bisa dipakai. Itu disebut? :: MVP
 - Cara kerja agile membagi proyek dalam tahap singkat dan terus memperbaikinya.
 - Uji kegunaan meminta calon pengguna mencoba produk.
 - Matriks manfaat dan usaha membantu memilih ide.

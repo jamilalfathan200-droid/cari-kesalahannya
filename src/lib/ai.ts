@@ -327,23 +327,39 @@ export const checkStep = (id: string, answer: string) =>
 
 export type BookPage = {
   title: string
-  points: string[]
+  sections: { heading: string; text: string; points: string[] }[]
   formulas: { name: string; text: string }[]
-  quiz: {
-    question: string
-    correct: string
-    wrong: string[]
-    explanation: string
-  }[]
 }
 
-/** Key points and a short quiz from a photo of a textbook page. */
-export function readPage(subjectSlug: string, photo: Blob) {
+export type QuizItem = {
+  question: string
+  correct: string
+  wrong: string[]
+  explanation: string
+}
+
+/** A complete summary of one photographed page. `before`: the last heading of the page before it. */
+export function readPage(subjectSlug: string, photo: Blob, before = '') {
   const form = new FormData()
   form.set('subject_id', dbId(`sub-${subjectSlug}`))
   form.set('photo', photo, 'halaman.jpg')
+  form.set('before', before)
   return invoke<BookPage>('read-page', form)
 }
+
+/** Questions about the summary; `avoid` are the ones the student already has. */
+export const makeQuiz = (
+  subjectSlug: string,
+  notes: string,
+  n: number,
+  avoid: string[],
+) =>
+  invoke<{ quiz: QuizItem[] }>('make-quiz', {
+    subject_id: dbId(`sub-${subjectSlug}`),
+    notes,
+    n,
+    avoid,
+  })
 
 export type TalkLine = { from: 'student' | 'tutor'; text: string }
 

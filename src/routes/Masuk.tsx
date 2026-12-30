@@ -14,6 +14,7 @@ import { Dots } from '@/components/ui/dots'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { LoadingState } from '@/components/patterns/states'
+import { ABOUT } from '@/lib/about'
 import { clearDeletedNotice, readDeletedNotice } from '@/lib/prototype'
 import { sendMagicLink, signInWithGoogle, useSession } from '@/lib/session'
 import { live } from '@/lib/supabase'
@@ -75,7 +76,7 @@ export default function Masuk() {
 
   return (
     <div className="bg-ink bg-kotak mx-auto flex min-h-svh max-w-[480px] flex-col">
-      <header className="after-splash animate-in fade-in text-ink-foreground relative overflow-hidden px-6 pt-8 pb-12 duration-500">
+      <header className="after-splash animate-in fade-in text-ink-foreground relative overflow-hidden px-6 pt-6 pb-10 duration-500">
         <DeskScene className="absolute top-4 -right-1 w-40" />
         <LogoMark tone="onPrimary" className="relative size-10" />
         <h1 className="relative mt-4 text-5xl leading-none font-extrabold">
@@ -84,8 +85,8 @@ export default function Masuk() {
         <p className="bg-marker text-marker-foreground relative mt-3 w-max -rotate-2 rounded-md px-2.5 py-0.5 font-semibold">
           Cari Kesalahannya
         </p>
-        <p className="text-ink-foreground/90 relative mt-3 max-w-72">
-          Temukan bagian yang salah, lalu perbaiki sendiri.
+        <p className="text-ink-foreground/90 relative mt-3 text-pretty">
+          {ABOUT}
         </p>
       </header>
 
