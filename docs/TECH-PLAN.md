@@ -256,6 +256,7 @@ Bucket `homework-photos`, private. Path `{user_id}/{photo_session_id}.jpg`. Poli
 | `/mapel/:slug` | student | Chapters (`slug` may be `ipa` / `ips` for SMP groups) |
 | `/latihan/:chapterId` | student | Bank practice, easy to hard (difficulty asc, then created_at), unanswered first |
 | `/materi/:chapterId` | student | Chapter explanation and flashcards |
+| `/panduan` | student | What every feature does, how to use it, what it gives (F-24); static text in the route file |
 | `/halaman` | student | "Rangkum materi": up to 10 pages, then sections, formulas and self-made questions (F-11) |
 | `/tanya/:chapterId` | student | Tutor for one chapter (F-22) |
 | `/ulangan` | student | Bank items due for review today, max 10 |

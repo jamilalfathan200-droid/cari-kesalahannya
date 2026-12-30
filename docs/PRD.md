@@ -99,6 +99,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | F-15 | Simulasi Ujian | Pilih mapel, bab, dan 10/20/30 soal; ada batas waktu, nilai, bab yang masih lemah, dan pembahasan | MVP |
 | F-21 | Rangkuman Bab & kartu hafalan | Penjelasan lengkap tiap bab dengan bahasa santai, rumus, satu contoh soal, dan kesalahan yang sering terjadi, lalu 15 sampai 30 kartu hafalan | MVP |
 | F-13 | Mode kelas untuk guru & kuis kelas | - | v2 |
+| F-24 | Panduan fitur | Tombol bulat "Panduan" di Beranda membuka penjelasan singkat semua fitur: gunanya, cara pakai, dan hasilnya | MVP |
 | F-16 | Upload file video sendiri | - | Nanti |
 | F-17 | Mode offline & aplikasi Android | - | Nanti |
 | F-18 | Jenjang SD & SMK, Sejarah (urutan & sebab-akibat) | - | Nanti |
@@ -245,6 +246,11 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Balasan yang memuat jawaban akhir soal dibuang oleh server sebelum sampai ke layar, kecuali siswa sudah menulis jawaban itu sendiri.
 - Percakapan tidak disimpan. Kalau dilaporkan, pertanyaan dan jawaban AI yang dilaporkan ikut terkirim, dan siswa diberi tahu.
 
+**F-24 Panduan fitur**
+- Tombol bulat "?" dengan tulisan "Panduan" ada di kanan atas Beranda.
+- Setiap fitur untuk siswa ada di panduan, dengan gunanya, cara pakai, hasilnya, dan tombol ke fiturnya kalau bisa dibuka langsung.
+- Nama tombol di panduan sama dengan yang tertulis di layar.
+
 ## 7. Halaman/layar
 
 | Halaman | Isi utama |
@@ -252,6 +258,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | Masuk | Logo dan nama "carikes" dengan nama lengkap "Cari Kesalahannya" di bawahnya, tombol Google, kolom email untuk link masuk, link Privasi, tulisan "Dibuat oleh alfadev" di bagian bawah |
 | Data awal | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), centang izin |
 | Beranda | Sapaan, target hari ini dan Ulangan Pintar, kotak mapel berwarna, tombol "Foto PR-ku", "Rangkum materi", dan "Simulasi Ujian", kartu "Kesalahan yang sering kamu lewatkan" |
+| Panduan | Semua fitur dalam 4 kelompok; ketuk satu fitur untuk membuka cara pakai dan hasilnya |
 | Rangkuman | Tab "Rangkuman" dan "Kartu hafalan" untuk satu bab, tombol ke latihan bab itu |
 | Rangkum materi | Pilih mapel, foto atau unggah sampai 10 halaman, lalu rangkuman per bagian, rumus, dan pilihan membuat soal |
 | Tanya tutor | Percakapan tentang satu bab, contoh pertanyaan, kolom tulis, tombol lapor |

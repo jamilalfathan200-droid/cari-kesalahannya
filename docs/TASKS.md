@@ -934,6 +934,14 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Done when: the Database workflow is green; the accounts and their answers are unchanged.
 - Notes: locked weekly backups made before this day still hold the addresses until GitHub deletes them (14 days). After restoring one, run the update of this migration again.
 
+### T-75 Panduan fitur di Beranda
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-73 · Feature: F-24
+- Goal: a student can read what every feature is for, how to use it and what comes out (owner's request).
+- Do: round "Panduan" button in the Beranda header; page `/panduan`. A new or changed feature is updated there too.
+- Done when: every student feature is listed and every button in the guide opens a real page.
+- How to check (for the user): Beranda, tombol "?" di kanan atas, lalu ketuk beberapa fitur.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

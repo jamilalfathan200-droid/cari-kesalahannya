@@ -5,6 +5,7 @@ import {
   ExamIcon,
   GearSixIcon,
   NotebookIcon,
+  QuestionIcon,
 } from '@phosphor-icons/react'
 import { Link } from 'react-router'
 import type { Attempt } from '@/types/domain'
@@ -43,13 +44,29 @@ export default function Beranda() {
         subtitle={gradeLabel(profile)}
         stats={stats}
         action={
-          <Link
-            to="/pengaturan"
-            aria-label="Pengaturan"
-            className="bg-ink-foreground/15 hover:bg-ink-foreground/25 focus-visible:ring-marker grid size-11 shrink-0 place-items-center rounded-full outline-none focus-visible:ring-[3px]"
-          >
-            <GearSixIcon aria-hidden="true" className="size-6" />
-          </Link>
+          <div className="flex shrink-0 items-start gap-2 self-start">
+            <Link
+              to="/panduan"
+              aria-label="Panduan semua fitur"
+              className="group flex flex-col items-center gap-1 text-xs font-medium outline-none"
+            >
+              <span className="bg-marker text-marker-foreground group-focus-visible:ring-ink-foreground grid size-11 place-items-center rounded-full transition-transform group-focus-visible:ring-[3px] group-active:scale-95">
+                <QuestionIcon
+                  aria-hidden="true"
+                  weight="bold"
+                  className="size-6"
+                />
+              </span>
+              Panduan
+            </Link>
+            <Link
+              to="/pengaturan"
+              aria-label="Pengaturan"
+              className="bg-ink-foreground/15 hover:bg-ink-foreground/25 focus-visible:ring-marker grid size-11 shrink-0 place-items-center rounded-full outline-none focus-visible:ring-[3px]"
+            >
+              <GearSixIcon aria-hidden="true" className="size-6" />
+            </Link>
+          </div>
         }
       />
 

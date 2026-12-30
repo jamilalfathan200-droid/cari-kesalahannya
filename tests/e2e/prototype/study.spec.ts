@@ -44,6 +44,28 @@ test('Rangkuman, kartu hafalan, simulasi ujian, ulangan, lencana', async ({
   await audit(page, 'Beranda')
   await shot('beranda')
 
+  // The guide: every feature opens, and its links lead to real pages
+  await page.getByRole('link', { name: 'Panduan semua fitur' }).click()
+  await page.getByRole('heading', { name: 'Panduan fitur' }).waitFor()
+  await audit(page, 'Panduan')
+  await shot('panduan')
+  const cards = page.locator('details')
+  for (const card of await cards.all()) await card.locator('summary').click()
+  await expect(page.getByRole('heading', { name: 'Cara pakai' })).toHaveCount(
+    await cards.count(),
+  )
+  await audit(page, 'Panduan terbuka')
+  await shot('panduan-terbuka')
+  const targets = await page
+    .locator('details a')
+    .evaluateAll((all) => [...new Set(all.map((a) => a.getAttribute('href')))])
+  for (const to of targets) {
+    await page.goto(BASE + to)
+    await page.getByRole('heading', { level: 1 }).first().waitFor()
+    if (await page.getByText('Halaman tidak ditemukan').count())
+      problems.push(`Panduan: ${to} does not exist`)
+  }
+
   // Summary with formulas, then the cards
   await page.goto(BASE + '/mapel/matematika')
   await page
