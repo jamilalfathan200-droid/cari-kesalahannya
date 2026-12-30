@@ -133,6 +133,8 @@ test('Rangkum materi dan Tanya tutor terbuka untuk siswa', async ({ page }) => {
     .getByText('Pertanyaanmu dan jawaban AI ini ikut terkirim')
     .waitFor()
   await page.getByRole('button', { name: 'Batal' }).click()
+  // It shrinks while closing, which the tap-target check would count.
+  await page.getByRole('dialog').waitFor({ state: 'detached' })
   await audit(page, '/tanya jawaban')
   await shot('tanya-jawaban')
   await page.goto(BASE + '/tanya/tidak-ada')

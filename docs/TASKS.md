@@ -916,7 +916,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Do: drop the parent email from `/mulai` and Pengaturan, the retry banner, `/admin/kabar`, `notify-parent`, `announce-study-ai` and `_shared/email.ts`; remove the gate of T-68; `parent_email` becomes nullable (migration `20261230100000`); update `/privasi`.
 - Done when: a new student signs up without a parent email and can open both tools at once.
 - How to check (for the user): daftar dengan akun baru; tidak ada kolom email orang tua, dan "Rangkum materi" langsung ada di Beranda.
-- Notes: the consent checkbox stays. `/hapus-data` and `parent-delete-data` stay, so links in emails already sent still work. Addresses collected earlier are still in the database; deleting them (with `parent_notified_at` and `study_ai_notice_at`) waits for the owner's answer. After the first deploy, remove the one-time delete step in `functions.yml`.
+- Notes: the consent checkbox stays. `/hapus-data` and `parent-delete-data` stay, so links in emails already sent still work. Addresses collected earlier are still in the database; deleting them (with `parent_notified_at` and `study_ai_notice_at`) waits for the owner's answer. Both functions were deleted from Supabase on 30 Desember 2026.
 
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
