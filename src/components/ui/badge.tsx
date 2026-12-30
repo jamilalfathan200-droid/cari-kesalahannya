@@ -18,7 +18,7 @@ const badgeVariants = cva(
         ghost: '[a&]:hover:bg-accent [a&]:hover:text-accent-foreground',
         link: 'text-primary underline-offset-4 [a&]:hover:underline',
         // Data chips in list cards (DESIGN.md: pill chips, 12px medium).
-        muted: 'bg-muted text-foreground',
+        muted: 'bg-field text-foreground',
       },
     },
     defaultVariants: {

@@ -38,7 +38,7 @@ export function CardDeck({ cards }: { cards: Card[] }) {
       />
       {card ? (
         <>
-          <div className="mt-4 flex min-h-64 flex-col justify-center gap-4 rounded-[20px] border p-5 text-center break-words">
+          <div className="bg-card mt-4 flex min-h-64 flex-col justify-center gap-4 rounded-[20px] border p-5 text-center break-words">
             {card.ask && (
               <p className="text-muted-foreground -mb-2 text-sm">{card.ask}</p>
             )}

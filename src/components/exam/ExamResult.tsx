@@ -137,7 +137,7 @@ function ChapterScores({
       {list.map((c) => {
         const chapter = chapters.find((x) => x.id === c.chapter_id)
         return (
-          <li key={c.chapter_id} className="rounded-[20px] border p-4">
+          <li key={c.chapter_id} className="bg-card rounded-[20px] border p-4">
             <p className="leading-snug font-semibold">{chapter?.title}</p>
             <Progress
               aria-hidden="true"
@@ -206,7 +206,7 @@ function Explained({ item, n, exam }: { item: Item; n: number; exam: Exam }) {
   )
   return (
     <li>
-      <details className="group rounded-[20px] border px-4">
+      <details className="group bg-card rounded-[20px] border px-4">
         <summary className="focus-visible:ring-ring flex min-h-12 cursor-pointer items-center gap-2.5 rounded-md outline-none focus-visible:ring-[3px]">
           <mark.icon
             aria-hidden="true"

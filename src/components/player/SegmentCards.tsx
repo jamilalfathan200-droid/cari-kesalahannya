@@ -52,7 +52,7 @@ export function SegmentCards({
                 'grid size-7 shrink-0 place-items-center rounded-full text-sm font-semibold',
                 isMarked
                   ? 'bg-hint-soft text-hint-foreground'
-                  : 'bg-muted text-muted-foreground',
+                  : 'bg-field text-muted-foreground',
               )}
             >
               {i + 1}

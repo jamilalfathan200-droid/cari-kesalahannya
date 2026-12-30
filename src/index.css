@@ -8,37 +8,39 @@
 :root {
   color-scheme: only light;
   --radius: 1.25rem;
-  --background: #eff2fb;
+  --background: #e6f5f1; /* white with a little mint */
   --foreground: #0e1238;
-  --card: #ffffff;
+  --card: #d2e0ff; /* boxes: soft blue; white is for fields and choices only */
+  --card-coral: #ffd3cc; /* summaries and mistakes */
+  --field: #ffffff;
   --card-foreground: #0e1238;
   --popover: #ffffff;
   --popover-foreground: #0e1238;
   --primary: #2b45ff;
   --primary-foreground: #ffffff;
   --primary-edge: #1a2cb8; /* the pressable lower edge of a primary button */
-  --edge: #c3cae8; /* the same edge on light buttons */
+  --edge: #a9b6df; /* the same edge on light buttons */
   --ink: #0e1238;
   --ink-foreground: #ffffff;
   --marker: #d6ff3d; /* highlighter: on ink, or as a fill under ink text */
   --marker-foreground: #0e1238;
   --pen: #ff5c4d; /* red pen: marks and the logo dot; ink text on it */
   --pen-foreground: #0e1238;
-  --secondary: #e6eaf8;
+  --secondary: #cfe5de;
   --secondary-foreground: #0e1238;
-  --muted: #e6eaf8;
-  --muted-foreground: #585d7e;
-  --accent: #e6eaf8;
+  --muted: #cfe5de;
+  --muted-foreground: #474c6e;
+  --accent: #e4ecff;
   --accent-foreground: #2b45ff;
-  --destructive: #c2262b;
+  --destructive: #ad1c22;
   --destructive-soft: #fdecec;
-  --success: #137638;
+  --success: #0d6530;
   --success-soft: #ecfdf3;
   --hint: #b07800;
   --hint-soft: #fff6db;
   --hint-foreground: #7a4f00;
-  --border: #d9dff3;
-  --input: #7a80a3;
+  --border: rgb(14 18 56 / 0.12); /* works on every box color */
+  --input: #666c90;
   --ring: #2b45ff;
   /* Subject colors: icon chips and subject tiles, white on top (docs/DESIGN.md). */
   --subject-matematika: #2563eb;
@@ -66,6 +68,8 @@
   --color-foreground: var(--foreground);
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
+  --color-card-coral: var(--card-coral);
+  --color-field: var(--field);
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
@@ -144,6 +148,11 @@
     linear-gradient(rgb(255 255 255 / 0.055) 1px, transparent 1px),
     linear-gradient(90deg, rgb(255 255 255 / 0.055) 1px, transparent 1px);
   background-size: 24px 24px;
+}
+
+/* A box in the color of its subject; the box sets --tint. */
+@utility bg-subject {
+  background-color: color-mix(in srgb, var(--tint) 24%, var(--field));
 }
 
 /* Swipe rows: cards tilt in and out while the finger moves them. Browsers
@@ -318,6 +327,143 @@
   60%,
   to {
     transform: none;
+  }
+}
+
+/* The letter C on Beranda (Mascot.tsx). Every line it says plays its
+   gesture once; the numbers are SVG units. */
+.mascot * {
+  transform-box: view-box;
+}
+.mascot-ring {
+  stroke-dasharray: 262 98;
+  transform: rotate(49deg);
+  transform-origin: 60px 58px;
+  animation: mascot-talk 260ms ease-in-out 5;
+}
+.mascot-eyes {
+  transform-origin: 60px 29px;
+  animation: mascot-blink 200ms ease-in-out 1300ms;
+}
+.mascot-pupils {
+  transform: translate(var(--look-x, 1px), var(--look-y, 1px));
+  transition: transform 120ms ease-out;
+}
+.mascot-left {
+  transform-origin: 20px 74px;
+}
+.mascot-right {
+  transform-origin: 91px 84px;
+}
+.mascot-all,
+.mascot-body {
+  transform-origin: 60px 118px;
+}
+.mascot[data-pose='wave'] .mascot-right {
+  animation: mascot-wave 1500ms ease-in-out;
+}
+.mascot[data-pose='wave'] .mascot-body {
+  animation: mascot-lean 1500ms ease-in-out;
+}
+.mascot[data-pose='point'] .mascot-right {
+  animation: mascot-point 1500ms ease-in-out;
+}
+.mascot[data-pose='cheer'] .mascot-left {
+  animation: mascot-up-left 1300ms ease-in-out;
+}
+.mascot[data-pose='cheer'] .mascot-right {
+  animation: mascot-up-right 1300ms ease-in-out;
+}
+.mascot[data-pose='cheer'] .mascot-all {
+  animation: mascot-jump 1300ms ease-in-out;
+}
+.mascot[data-pose='think'] .mascot-pupils {
+  transform: translate(2px, -4px);
+}
+.mascot[data-pose='think'] .mascot-left {
+  animation: mascot-think 1700ms ease-in-out;
+}
+.mascot[data-pose='think'] .mascot-body {
+  animation: mascot-lean 1700ms ease-in-out reverse;
+}
+@keyframes mascot-talk {
+  50% {
+    stroke-dasharray: 284 76;
+    stroke-dashoffset: 11;
+  }
+}
+@keyframes mascot-blink {
+  50% {
+    transform: scaleY(0.1);
+  }
+}
+@keyframes mascot-wave {
+  20%,
+  45%,
+  70% {
+    transform: rotate(-90deg);
+  }
+  32%,
+  57%,
+  82% {
+    transform: rotate(-58deg);
+  }
+}
+@keyframes mascot-lean {
+  25%,
+  75% {
+    transform: rotate(-5deg);
+  }
+}
+@keyframes mascot-point {
+  20%,
+  45%,
+  70% {
+    transform: rotate(48deg);
+  }
+  32%,
+  57% {
+    transform: rotate(26deg);
+  }
+}
+@keyframes mascot-up-left {
+  20%,
+  80% {
+    transform: rotate(92deg);
+  }
+}
+@keyframes mascot-up-right {
+  20%,
+  80% {
+    transform: rotate(-88deg);
+  }
+}
+@keyframes mascot-jump {
+  0%,
+  40%,
+  80%,
+  to {
+    transform: none;
+  }
+  10%,
+  50% {
+    transform: scaleY(0.92);
+  }
+  25%,
+  65% {
+    transform: translateY(-9px);
+  }
+}
+@keyframes mascot-think {
+  15%,
+  40%,
+  65% {
+    transform: rotate(118deg);
+  }
+  28%,
+  53%,
+  80% {
+    transform: rotate(102deg);
   }
 }
 

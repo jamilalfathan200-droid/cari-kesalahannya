@@ -119,7 +119,7 @@ export function ExamRun({
         </Button>
       )}
 
-      <details className="group mt-4 rounded-[20px] border px-4">
+      <details className="group bg-card mt-4 rounded-[20px] border px-4">
         <summary className="focus-visible:ring-ring flex min-h-12 cursor-pointer items-center justify-between gap-3 rounded-md font-semibold outline-none focus-visible:ring-[3px]">
           Daftar soal
           <span className="text-muted-foreground ml-auto text-sm font-normal">

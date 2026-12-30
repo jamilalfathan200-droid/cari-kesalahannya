@@ -3,11 +3,19 @@ import { Link } from 'react-router'
 import { Button } from '@/components/ui/button'
 import { Progress } from '@/components/ui/progress'
 import { DAILY_TARGET, doneToday, streaks } from '@/lib/habits'
+import { mascotLines } from '@/lib/mascot'
+import { Mascot } from './Mascot'
 import type { HistoryAttempt } from '@/lib/queries'
 import { dueReviews, nextReviewLabel, reviewPlan } from '@/lib/review'
 
 /** Beranda: today's target, the study streak and the questions due for review (PRD F-12, F-14). */
-export function TodayCard({ attempts }: { attempts: HistoryAttempt[] }) {
+export function TodayCard({
+  attempts,
+  nickname,
+}: {
+  attempts: HistoryAttempt[]
+  nickname: string
+}) {
   const done = doneToday(attempts)
   const { current } = streaks(attempts)
   const plan = reviewPlan(attempts)
@@ -17,7 +25,7 @@ export function TodayCard({ attempts }: { attempts: HistoryAttempt[] }) {
   return (
     <section
       aria-labelledby="hari-ini"
-      className="bg-card mt-4 rounded-[20px] border p-5"
+      className="bg-marker text-marker-foreground mt-4 rounded-[20px] border p-5"
     >
       <div className="flex items-start justify-between gap-3">
         <h2 id="hari-ini" className="text-lg leading-snug font-semibold">
@@ -25,15 +33,20 @@ export function TodayCard({ attempts }: { attempts: HistoryAttempt[] }) {
         </h2>
         {current > 0 && (
           <p className="flex shrink-0 items-center gap-1 text-sm font-semibold">
-            <FlameIcon
-              aria-hidden="true"
-              weight="fill"
-              className="text-pen size-5"
-            />
+            <FlameIcon aria-hidden="true" weight="fill" className="size-5" />
             {current} hari beruntun
           </p>
         )}
       </div>
+      <Mascot
+        lines={mascotLines({
+          nickname,
+          done,
+          target: DAILY_TARGET,
+          due,
+          streak: current,
+        })}
+      />
       <Progress
         aria-hidden="true"
         value={Math.min(done / DAILY_TARGET, 1) * 100}

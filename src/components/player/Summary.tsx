@@ -68,7 +68,7 @@ export function Summary({
       </ul>
 
       {mistake && (
-        <div className="border-border rounded-[20px] border p-4">
+        <div className="border-border bg-card rounded-[20px] border p-4">
           <p className="text-muted-foreground text-sm">Jenis kesalahan</p>
           <p className="mt-0.5 text-lg font-semibold">{mistake.label_id}</p>
           <p className="mt-2">{mistake.hint_rule}</p>

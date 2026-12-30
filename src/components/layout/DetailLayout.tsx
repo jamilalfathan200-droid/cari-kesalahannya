@@ -13,7 +13,7 @@ type DetailLayoutProps = {
   reserveFooter?: boolean
 }
 
-/** DESIGN.md "detail with sheet": ink top, white sheet overlapping it. For Latihan, Foto and Tangga. */
+/** DESIGN.md "detail with sheet": ink top, a sheet in the page color overlapping it. For Latihan, Foto and Tangga. */
 export function DetailLayout({
   title,
   back = '/',
@@ -37,7 +37,7 @@ export function DetailLayout({
       </header>
       <main
         className={cn(
-          'bg-card relative -mt-6 flex-1 rounded-t-[20px] px-5 pt-6',
+          'bg-background relative -mt-6 flex-1 rounded-t-[20px] px-5 pt-6',
           footer || reserveFooter
             ? 'pb-[calc(8rem+env(safe-area-inset-bottom))]'
             : 'pb-[max(2.5rem,env(safe-area-inset-bottom))]',

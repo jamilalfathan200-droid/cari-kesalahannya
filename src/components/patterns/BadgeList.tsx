@@ -37,7 +37,7 @@ export function BadgeList({ attempts }: { attempts: Attempt[] }) {
                 'grid size-11 place-items-center rounded-full',
                 b.earned
                   ? 'bg-marker text-marker-foreground'
-                  : 'bg-card text-muted-foreground',
+                  : 'bg-field text-muted-foreground',
               )}
             >
               <Glyph

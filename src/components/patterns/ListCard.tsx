@@ -2,6 +2,7 @@ import { CaretRightIcon } from '@phosphor-icons/react'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { slide } from '@/lib/slide'
+import { subjectTint } from './subject-icons'
 import { Badge } from '@/components/ui/badge'
 
 type ListCardProps = {
@@ -13,17 +14,20 @@ type ListCardProps = {
   leading?: ReactNode
   /** Short facts from real data, e.g. "Kelas 8", "1 soal". */
   chips?: string[]
+  /** A color of its own: the subject token, or coral for summaries. Soft blue without it. */
+  tone?: string
   /** Extra content under the chips, e.g. a progress bar. */
   children?: ReactNode
 }
 
-/** White card that opens a page. The whole card is one link; the caret says so. */
+/** Colored card that opens a page. The whole card is one link; the caret says so. */
 export function ListCard({
   to,
   title,
   subtitle,
   leading,
   chips,
+  tone,
   children,
 }: ListCardProps) {
   const body = (
@@ -37,8 +41,7 @@ export function ListCard({
         {chips && chips.length > 0 && (
           <div className="mt-2 flex flex-wrap gap-1.5">
             {chips.map((c) => (
-              // On the muted card a muted chip would lose its outline.
-              <Badge key={c} variant="muted" className={to ? '' : 'bg-card'}>
+              <Badge key={c} variant="muted">
                 {c}
               </Badge>
             ))}
@@ -60,7 +63,8 @@ export function ListCard({
       to={to}
       viewTransition
       onClick={() => slide(1)}
-      className="group bg-card hover:border-primary/40 focus-visible:ring-ring focus-visible:ring-offset-background flex items-center gap-4 rounded-[20px] border p-4 transition outline-none focus-visible:ring-[3px] focus-visible:ring-offset-2 active:scale-[0.97]"
+      style={subjectTint(tone)}
+      className={`group ${tone === 'coral' ? 'bg-card-coral' : tone ? 'bg-subject' : 'bg-card'} hover:border-primary/40 focus-visible:ring-ring focus-visible:ring-offset-background flex items-center gap-4 rounded-[20px] border p-4 transition outline-none focus-visible:ring-[3px] focus-visible:ring-offset-2 active:scale-[0.97]`}
     >
       {body}
       <CaretRightIcon

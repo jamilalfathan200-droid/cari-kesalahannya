@@ -135,6 +135,7 @@ export default function Mapel() {
                   subtitle={subtitle}
                   leading={leading}
                   chips={chips}
+                  tone={subject.color}
                 >
                   <Progress
                     aria-hidden="true"

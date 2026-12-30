@@ -1,12 +1,13 @@
 import back from '@/assets/sounds/back.mp3?no-inline'
 import correct from '@/assets/sounds/correct.mp3?no-inline'
 import done from '@/assets/sounds/done.mp3?no-inline'
+import hello from '@/assets/sounds/hello.mp3?no-inline'
 import press from '@/assets/sounds/press.mp3?no-inline'
 
-// All four are the owner's files (docs/DESIGN.md "Suara"). Imported, so the
+// The owner's files, except hello: made for the letter C (docs/DESIGN.md "Suara"). Imported, so the
 // build puts a hash in each name: a phone cannot replay an old cached sound.
 // Levels are baked in because iOS ignores HTMLAudioElement.volume.
-const files = { press, back, correct, done }
+const files = { press, back, correct, done, hello }
 export type Cue = keyof typeof files
 
 const KEY = 'carikes.suara'
@@ -34,6 +35,7 @@ const load = () =>
     back: new Audio(files.back),
     correct: new Audio(files.correct),
     done: new Audio(files.done),
+    hello: new Audio(files.hello),
   })
 
 export function play(cue: Cue) {

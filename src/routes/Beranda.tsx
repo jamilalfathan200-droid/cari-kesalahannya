@@ -95,7 +95,9 @@ export default function Beranda() {
         />
       </section>
 
-      {history.state === 'ready' && <TodayCard attempts={history.data} />}
+      {history.state === 'ready' && (
+        <TodayCard attempts={history.data} nickname={profile.nickname} />
+      )}
 
       <section aria-labelledby="mapel" className="mt-6">
         <h2 id="mapel" className="text-xl leading-snug font-bold">
@@ -132,7 +134,7 @@ export default function Beranda() {
 
       <section
         aria-labelledby="kesalahan"
-        className="bg-card mt-6 rounded-[20px] border p-5"
+        className="bg-card-coral mt-6 rounded-[20px] border p-5"
       >
         <h2 id="kesalahan" className="text-lg leading-snug font-semibold">
           Kesalahan yang sering kamu lewatkan

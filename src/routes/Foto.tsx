@@ -86,6 +86,7 @@ export default function Foto() {
         <ListCard
           to="/halaman"
           title="Rangkum materi"
+          tone="coral"
           subtitle="Foto buku atau unggah PDF, dapat rangkuman dan soal."
         />
       </div>

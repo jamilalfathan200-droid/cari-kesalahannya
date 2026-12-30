@@ -271,7 +271,7 @@ function GradeChapters({
   const toggle = (some: string[], on: boolean) =>
     onChange([...picked.filter((p) => !some.includes(p)), ...(on ? some : [])])
   return (
-    <details open={open} className="group rounded-[20px] border px-4">
+    <details open={open} className="group bg-card rounded-[20px] border px-4">
       <summary className="focus-visible:ring-ring flex min-h-12 cursor-pointer items-center justify-between gap-3 rounded-md font-semibold outline-none focus-visible:ring-[3px]">
         Kelas {grade}
         <span className="text-muted-foreground ml-auto text-sm font-normal">

@@ -1263,7 +1263,7 @@ function Confirm({
                 rows={4}
                 aria-invalid={error === 'question' || undefined}
                 aria-describedby={`${id}-qh${error === 'question' ? ` ${id}-qe` : ''}`}
-                className="border-input bg-card focus-visible:border-ring focus-visible:ring-ring aria-invalid:border-destructive mt-2 w-full rounded-[14px] border px-4 py-3 text-base outline-none focus-visible:ring-[3px]"
+                className="border-input bg-field focus-visible:border-ring focus-visible:ring-ring aria-invalid:border-destructive mt-2 w-full rounded-[14px] border px-4 py-3 text-base outline-none focus-visible:ring-[3px]"
               />
               <p id={`${id}-qh`} className="text-muted-foreground text-sm">
                 Pangkat pakai ^, misalnya 2^(x+3). Akar: akar(9).

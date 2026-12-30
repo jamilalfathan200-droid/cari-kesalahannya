@@ -918,6 +918,14 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): daftar dengan akun baru; tidak ada kolom email orang tua, dan "Rangkum materi" langsung ada di Beranda.
 - Notes: the consent checkbox stays. `/hapus-data` and `parent-delete-data` stay, so links in emails already sent still work. Addresses collected earlier are still in the database; deleting them (with `parent_notified_at` and `study_ai_notice_at`) waits for the owner's answer. Both functions were deleted from Supabase on 30 Desember 2026.
 
+### T-73 Kotak berwarna, latar mint, dan karakter C
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-45, T-63 · Feature: F-14
+- Goal: no plain white boxes, and a character that invites the student to reach today's target (owner's request, 30 Desember 2026).
+- Do: tokens `background`, `card`, `card-coral`, `field`; `bg-subject`; `Mascot` with `src/lib/mascot.ts`; sound `hello`.
+- Done when: every text pair is at least 4.5:1, the box color says what it is about, and the letter C changes its line and gesture on a tap.
+- How to check (for the user): Beranda, kartu "Target hari ini", ketuk si C beberapa kali. Lalu buka Foto, Buku, dan Profil.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

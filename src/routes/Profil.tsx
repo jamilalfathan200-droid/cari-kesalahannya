@@ -26,6 +26,7 @@ import {
   type DummyProfileKey,
 } from '@/data/profiles'
 import { subjects } from '@/data/subjects'
+import { subjectTint } from '@/components/patterns/subject-icons'
 import { gradeLabel } from '@/lib/labels'
 import { setPrototype, usePrototype, type DataView } from '@/lib/prototype'
 import { useHistory } from '@/lib/queries'
@@ -102,7 +103,8 @@ function SubjectStats() {
         {sorted.map((r) => (
           <li
             key={r.subject_id}
-            className="bg-card flex items-center gap-3 rounded-[20px] border p-4"
+            style={subjectTint(r.subject?.color)}
+            className="bg-subject flex items-center gap-3 rounded-[20px] border p-4"
           >
             {r.subject && (
               <SubjectIcon color={r.subject.color} icon={r.subject.icon} />

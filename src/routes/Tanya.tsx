@@ -192,7 +192,7 @@ function Talk({ chapter }: { chapter: Chapter }) {
             rows={2}
             aria-invalid={Boolean(error) && !unanswered}
             aria-describedby={error ? `${id}-error` : undefined}
-            className="border-input bg-card focus-visible:border-ring focus-visible:ring-ring min-w-0 flex-1 rounded-[14px] border px-4 py-3 text-base outline-none focus-visible:ring-[3px]"
+            className="border-input bg-field focus-visible:border-ring focus-visible:ring-ring min-w-0 flex-1 rounded-[14px] border px-4 py-3 text-base outline-none focus-visible:ring-[3px]"
           />
           <Button
             type="submit"

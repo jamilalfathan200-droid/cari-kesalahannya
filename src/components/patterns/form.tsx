@@ -66,7 +66,7 @@ export function ChoiceGroup<T extends string | number>({
                 'has-focus-visible:ring-ring has-focus-visible:ring-offset-background inline-flex h-11 cursor-pointer items-center gap-1.5 rounded-full border px-4 text-sm transition-colors has-focus-visible:ring-[3px] has-focus-visible:ring-offset-2',
                 checked
                   ? 'bg-primary border-primary text-primary-foreground font-semibold'
-                  : 'bg-card border-input text-foreground hover:bg-accent font-medium',
+                  : 'bg-field border-input text-foreground hover:bg-accent font-medium',
               )}
             >
               <input

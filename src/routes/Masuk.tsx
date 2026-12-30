@@ -90,7 +90,7 @@ export default function Masuk() {
         </p>
       </header>
 
-      <main className="after-splash animate-in slide-in-from-bottom-24 fade-in bg-card relative -mt-6 flex-1 rounded-t-[28px] px-6 pt-6 pb-4 duration-500 ease-out">
+      <main className="after-splash animate-in slide-in-from-bottom-24 fade-in bg-background relative -mt-6 flex-1 rounded-t-[28px] px-6 pt-6 pb-4 duration-500 ease-out">
         {sentTo ? (
           <section aria-live="polite">
             <span
@@ -214,7 +214,7 @@ export default function Masuk() {
         )}
       </main>
 
-      <footer className="bg-card text-muted-foreground px-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-sm">
+      <footer className="bg-background text-muted-foreground px-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-sm">
         Dibuat oleh{' '}
         <span className="text-foreground font-semibold">alfadev</span>
       </footer>

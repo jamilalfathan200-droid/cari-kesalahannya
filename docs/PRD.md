@@ -95,7 +95,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | F-22 | Tanya tutor AI | Siswa bertanya tentang satu bab; AI menjelaskan dan memberi langkah awal, bukan jawaban akhir | MVP |
 | F-23 | Rangkuman & soal dari link YouTube | - | v2 |
 | F-12 | Ulangan Pintar | Soal bank yang pernah salah muncul lagi setelah 1, 3, 7, dan 14 hari, paling banyak 10 sekali duduk | MVP |
-| F-14 | Target harian & lencana "Detektif" | Target 5 soal per hari, hitungan hari beruntun, 8 lencana di Profil. Tanpa poin, level, atau papan peringkat | MVP |
+| F-14 | Target harian & lencana "Detektif" | Target 5 soal per hari, karakter huruf C yang mengajak belajar, hitungan hari beruntun, 8 lencana di Profil. Tanpa poin, level, atau papan peringkat | MVP |
 | F-15 | Simulasi Ujian | Pilih mapel, bab, dan 10/20/30 soal; ada batas waktu, nilai, bab yang masih lemah, dan pembahasan | MVP |
 | F-21 | Rangkuman Bab & kartu hafalan | Penjelasan lengkap tiap bab dengan bahasa santai, rumus, satu contoh soal, dan kesalahan yang sering terjadi, lalu 15 sampai 30 kartu hafalan | MVP |
 | F-13 | Mode kelas untuk guru & kuis kelas | - | v2 |
@@ -216,6 +216,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Satu kali ulangan paling banyak 10 soal. Soal yang sudah ditarik admin tidak ikut.
 
 **F-14 Target harian & lencana**
+- Karakter C di kartu Target menyapa siswa, bergerak sesuai kalimatnya, dan mengganti kalimat saat diketuk. Angkanya diambil dari latihan siswa sendiri. Bunyinya ikut sakelar "Efek suara".
 - Beranda menampilkan jumlah soal hari ini dari target 5, dan jumlah hari beruntun.
 - Hari beruntun tidak putus selama siswa belajar kemarin atau hari ini.
 - Lencana yang belum didapat menampilkan kemajuannya ("11 dari 25"). Tidak ada perbandingan dengan siswa lain.

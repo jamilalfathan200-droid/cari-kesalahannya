@@ -5,6 +5,7 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { ALL, FilterSelect } from '@/components/patterns/FilterSelect'
 import { FilterTabs } from '@/components/patterns/FilterTabs'
 import { SubjectIcon } from '@/components/patterns/SubjectIcon'
+import { subjectTint } from '@/components/patterns/subject-icons'
 import {
   EmptyState,
   LoadFailed,
@@ -174,7 +175,10 @@ function Entry({ attempt: a }: { attempt: HistoryAttempt }) {
   const title =
     a.prompt ?? `${sourceLabels[a.source]} ${subject?.name ?? ''}`.trim()
   return (
-    <li className="bg-card rounded-[20px] border p-4">
+    <li
+      style={subjectTint(subject?.color)}
+      className="bg-subject rounded-[20px] border p-4"
+    >
       <div className="flex gap-3">
         {subject && <SubjectIcon color={subject.color} icon={subject.icon} />}
         <div className="min-w-0 flex-1">

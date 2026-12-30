@@ -190,7 +190,7 @@ export function StaticOrder({
         <li key={seg} className={cn(cardClass, 'py-3')}>
           <span
             aria-hidden="true"
-            className="bg-muted text-muted-foreground grid size-7 shrink-0 place-items-center rounded-full text-sm font-semibold"
+            className="bg-field text-muted-foreground grid size-7 shrink-0 place-items-center rounded-full text-sm font-semibold"
           >
             {position + 1}
           </span>

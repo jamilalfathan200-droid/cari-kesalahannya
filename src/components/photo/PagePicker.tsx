@@ -256,7 +256,7 @@ function PdfRange({
     <form
       noValidate
       onSubmit={submit}
-      className="mt-3 flex flex-col gap-3 rounded-[20px] border p-4"
+      className="bg-card mt-3 flex flex-col gap-3 rounded-[20px] border p-4"
     >
       <p>
         PDF ini punya <strong className="font-semibold">{total}</strong>{' '}

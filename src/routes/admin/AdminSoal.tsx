@@ -107,7 +107,7 @@ const fieldId = (f: ItemField) =>
   f === 'wrong_options' ? 'field-wrong_options-0' : `field-${f}`
 
 const textareaClass =
-  'border-input bg-card placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring aria-invalid:border-destructive mt-2 w-full rounded-[14px] border px-4 py-3 text-base outline-none focus-visible:ring-[3px]'
+  'border-input bg-field placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring aria-invalid:border-destructive mt-2 w-full rounded-[14px] border px-4 py-3 text-base outline-none focus-visible:ring-[3px]'
 
 type Errors = Partial<Record<ItemField, string>>
 

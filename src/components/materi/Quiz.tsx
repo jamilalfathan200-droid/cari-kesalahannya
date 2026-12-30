@@ -38,7 +38,7 @@ export function QuizQuestion({
   }
 
   return (
-    <li className="rounded-[20px] border p-4">
+    <li className="bg-card rounded-[20px] border p-4">
       <fieldset aria-describedby={empty ? `${id}-empty` : undefined}>
         <legend className="mb-3 font-semibold">
           {n}. <MathText text={question.question} pretty />

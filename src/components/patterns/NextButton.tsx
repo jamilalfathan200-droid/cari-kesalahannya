@@ -32,7 +32,7 @@ export function NextButton({
     </>
   )
   return (
-    <div className="bg-card fixed inset-x-0 bottom-0 z-10 mx-auto max-w-[480px] px-5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
+    <div className="bg-background fixed inset-x-0 bottom-0 z-10 mx-auto max-w-[480px] px-5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
       {note && (
         <p className="text-muted-foreground mb-2 text-center text-sm">{note}</p>
       )}

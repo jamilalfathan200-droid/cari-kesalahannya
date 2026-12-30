@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import {
   AtomIcon,
   CodeIcon,
@@ -30,3 +31,7 @@ export const subjectIcons: Record<string, Icon> = {
   microscope: MicroscopeIcon,
   map: MapTrifoldIcon,
 }
+
+/** Goes with `bg-subject`: a light box in the subject's own color. */
+export const subjectTint = (color?: string) =>
+  ({ '--tint': `var(--${color ?? 'primary'})` }) as CSSProperties

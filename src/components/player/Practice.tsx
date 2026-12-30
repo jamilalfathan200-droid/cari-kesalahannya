@@ -107,7 +107,7 @@ export function Practice({
             ].map(([label, n]) => (
               <div
                 key={label}
-                className="border-border flex flex-col-reverse rounded-[20px] border p-4"
+                className="border-border bg-card flex flex-col-reverse rounded-[20px] border p-4"
               >
                 <dt className="text-muted-foreground text-sm">{label}</dt>
                 <dd className="text-xl font-bold">
