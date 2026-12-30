@@ -31,10 +31,7 @@ const profile = {
   grade: 8,
   elective_subject_ids: [],
   role: 'student',
-  parent_email: 'wali@example.com',
-  parent_token: '00000000-0000-0000-0000-000000000000',
   consent_at: '2026-12-17T00:00:00+07:00',
-  parent_notified_at: null,
   created_at: '2026-12-17T00:00:00+07:00',
 }
 const setState = (page, s) =>
@@ -202,14 +199,8 @@ test('Profil, buku kesalahan, pengaturan, hapus data, admin', async ({
   )
   expectEq(
     'saved profile',
-    [
-      saved.nickname,
-      saved.level,
-      saved.grade,
-      saved.elective_subject_ids,
-      saved.parent_email,
-    ],
-    ['Dian Baru', 'SMA', 11, ['sub-fisika'], 'wali@example.com'],
+    [saved.nickname, saved.level, saved.grade, saved.elective_subject_ids],
+    ['Dian Baru', 'SMA', 11, ['sub-fisika']],
   )
 
   // Keluar.

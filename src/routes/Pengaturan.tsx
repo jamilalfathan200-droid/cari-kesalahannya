@@ -1,6 +1,5 @@
 import { CheckIcon, SignOutIcon, TrashIcon } from '@phosphor-icons/react'
 import { useId, useState, type FormEvent } from 'react'
-import { Link } from 'react-router'
 import { PageHeader } from '@/components/layout/PageHeader'
 import { FieldError } from '@/components/patterns/form'
 import { ProfileFields } from '@/components/patterns/ProfileFields'
@@ -44,8 +43,7 @@ export default function Pengaturan() {
     level: profile.level,
     grade: profile.grade,
     elective_subject_ids: profile.elective_subject_ids,
-    // Not editable here; passed along so the shared rules still apply.
-    parent_email: profile.parent_email,
+    // Given at onboarding; passed along so the shared rules still apply.
     consent: true,
   }))
   const [errors, setErrors] = useState<
@@ -96,22 +94,6 @@ export default function Pengaturan() {
         </h2>
         <form noValidate onSubmit={submit} className="mt-4 space-y-7">
           <ProfileFields values={values} errors={errors} set={set} />
-
-          <div>
-            <p className="font-medium">Email orang tua atau wali</p>
-            <p className="mt-1 break-all">{profile.parent_email}</p>
-            <p className="text-muted-foreground mt-1 text-sm">
-              Tidak bisa diubah sendiri, supaya pemberitahuan tetap sampai ke
-              orang tuamu. Cara mengubahnya ada di{' '}
-              <Link
-                to="/privasi"
-                className="text-primary font-medium underline underline-offset-4"
-              >
-                halaman privasi
-              </Link>
-              .
-            </p>
-          </div>
 
           <div>
             <Button type="submit" className="w-full" disabled={saving}>

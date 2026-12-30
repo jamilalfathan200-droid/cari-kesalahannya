@@ -8,7 +8,7 @@ import { PhotoField } from '@/components/photo/PhotoField'
 import { subjects } from '@/data/subjects'
 import { AiError, startPhotoSession, type PhotoMode, wake } from '@/lib/ai'
 import { photoSessionKey } from '@/lib/prototype'
-import { useProfile, useStudyAi } from '@/lib/session'
+import { useProfile } from '@/lib/session'
 import { live } from '@/lib/supabase'
 import { allowedSubjects } from '@/lib/visibility'
 import type { SubjectSlug } from '@/types/domain'
@@ -27,7 +27,6 @@ const tips = [
 export default function Foto() {
   const profile = useProfile()
   const navigate = useNavigate()
-  const mayReadPages = useStudyAi()
   const options = allowedSubjects(profile, subjects).map((s) => ({
     value: s.slug,
     label: s.name,
@@ -83,15 +82,13 @@ export default function Foto() {
           : 'Potret soal dan jawabanmu. Kamu dapat petunjuk dulu, bukan langsung jawabannya.'}
       </p>
 
-      {mayReadPages && (
-        <div className="mt-5">
-          <ListCard
-            to="/halaman"
-            title="Rangkum materi"
-            subtitle="Foto buku atau unggah PDF, dapat rangkuman dan soal."
-          />
-        </div>
-      )}
+      <div className="mt-5">
+        <ListCard
+          to="/halaman"
+          title="Rangkum materi"
+          subtitle="Foto buku atau unggah PDF, dapat rangkuman dan soal."
+        />
+      </div>
 
       <div className="bg-card mt-5 flex flex-col gap-6 rounded-[20px] border p-5">
         <ChoiceGroup

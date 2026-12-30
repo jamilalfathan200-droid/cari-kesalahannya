@@ -909,13 +909,22 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - How to check (for the user): buka satu bab, "Baca rangkuman", lalu tab "Kartu hafalan".
 - Notes: written with AI from general knowledge and not reviewed by a teacher.
 
+### T-72 Tanpa email orang tua, dua alat AI terbuka untuk semua siswa
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-68, T-70 · Feature: F-02, F-11, F-22
+- Goal: the app never asks for or writes to a parent; the owner decided this on 30 Desember 2026.
+- Do: drop the parent email from `/mulai` and Pengaturan, the retry banner, `/admin/kabar`, `notify-parent`, `announce-study-ai` and `_shared/email.ts`; remove the gate of T-68; `parent_email` becomes nullable (migration `20261230100000`); update `/privasi`.
+- Done when: a new student signs up without a parent email and can open both tools at once.
+- How to check (for the user): daftar dengan akun baru; tidak ada kolom email orang tua, dan "Rangkum materi" langsung ada di Beranda.
+- Notes: the consent checkbox stays. `/hapus-data` and `parent-delete-data` stay, so links in emails already sent still work. Addresses collected earlier are still in the database; deleting them (with `parent_notified_at` and `study_ai_notice_at`) waits for the owner's answer. After the first deploy, remove the one-time delete step in `functions.yml`.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**
 - Goal: Launch the trial with 10-20 students.
 - Do:
-  1. Jalankan daftar cek akhir bersama Claude Code (`Bantu saya cek akhir sebelum uji coba`): halaman privasi, email orang tua, hapus data, batas bulanan AI, bab tanpa soal tampil "Soal sedang disiapkan".
-  2. Bagikan alamat app ke 10–20 siswa SMP dan SMA beserta orang tuanya.
+  1. Jalankan daftar cek akhir bersama Claude Code (`Bantu saya cek akhir sebelum uji coba`): halaman privasi, hapus data, batas bulanan AI, bab tanpa soal tampil "Soal sedang disiapkan".
+  2. Bagikan alamat app ke 10–20 siswa SMP dan SMA yang sudah diizinkan orang tuanya.
   3. Setelah 2 minggu, periksa tujuan di PRD bagian 2 (10 soal/minggu, akurasi foto, biaya). Tulis hasilnya untuk memutuskan fitur v2.
 - Done when: trial running; results noted.
 - How to check (for the user): siswa uji coba bisa masuk dan mengerjakan soal, dan jatah AI harian cukup.

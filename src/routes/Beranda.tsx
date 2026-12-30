@@ -2,7 +2,6 @@ import {
   CameraIcon,
   BookOpenTextIcon,
   ChartBarIcon,
-  EnvelopeSimpleIcon,
   ExamIcon,
   GearSixIcon,
   NotebookIcon,
@@ -17,21 +16,19 @@ import { TodayCard } from '@/components/patterns/TodayCard'
 import { SubjectTile } from '@/components/patterns/SubjectTile'
 import { LoadFailed, LoadingState } from '@/components/patterns/states'
 import { Button } from '@/components/ui/button'
-import { Dots } from '@/components/ui/dots'
 import { chapters } from '@/data/chapters'
 import { mistakeTypes } from '@/data/mistake-types'
 import { subjects } from '@/data/subjects'
 import { greeting } from '@/lib/greeting'
 import { gradeLabel } from '@/lib/labels'
 import { useApprovedCounts, useHistory } from '@/lib/queries'
-import { notifyParent, useProfile, useSession, useStudyAi } from '@/lib/session'
+import { useProfile } from '@/lib/session'
 import { mistakeProfile, summarizeAttempts } from '@/lib/stats'
 import { live } from '@/lib/supabase'
 import { visibleSubjectTiles } from '@/lib/visibility'
 
 export default function Beranda() {
   const profile = useProfile()
-  const maySummarize = useStudyAi()
   const history = useHistory()
   const counts = useApprovedCounts()
   const attempts = history.state === 'ready' ? history.data : []
@@ -56,33 +53,16 @@ export default function Beranda() {
         }
       />
 
-      {live && !profile.parent_notified_at && <ParentEmailRetry />}
-      {!maySummarize && profile.parent_notified_at && (
-        <p className="bg-card mt-6 rounded-[20px] border p-4">
-          Rangkum materi dan Tanya tutor AI segera dibuka untukmu.{' '}
-          <Link
-            to="/privasi"
-            className="text-primary focus-visible:ring-ring rounded-sm font-semibold underline underline-offset-4 outline-none focus-visible:ring-[3px]"
-          >
-            Baca aturan pakai dan privasi yang baru
-          </Link>
-        </p>
-      )}
-
       <section aria-label="Menu cepat" className="mt-4">
         <SwipeCards
           cards={[
-            ...(maySummarize
-              ? [
-                  {
-                    to: '/halaman',
-                    title: 'Rangkum materi',
-                    text: 'Foto buku atau unggah PDF, dapat rangkuman lengkap, lalu buat soalnya.',
-                    icon: BookOpenTextIcon,
-                    tone: 'pen' as const,
-                  },
-                ]
-              : []),
+            {
+              to: '/halaman',
+              title: 'Rangkum materi',
+              text: 'Foto buku atau unggah PDF, dapat rangkuman lengkap, lalu buat soalnya.',
+              icon: BookOpenTextIcon,
+              tone: 'pen',
+            },
             {
               to: '/foto',
               title: 'Foto PR-ku',
@@ -169,36 +149,6 @@ export default function Beranda() {
         )}
       </section>
     </>
-  )
-}
-
-/** Shown until the parent notice is sent (T-28); the profile is already saved. */
-function ParentEmailRetry() {
-  const { notifying } = useSession()
-  return (
-    <section
-      aria-live="polite"
-      className="bg-card mt-6 flex items-start gap-3 rounded-[20px] border p-4"
-    >
-      <EnvelopeSimpleIcon
-        aria-hidden="true"
-        className="text-primary mt-0.5 size-6 shrink-0"
-      />
-      <div className="min-w-0 flex-1">
-        <p className="font-semibold">Email ke orang tuamu belum terkirim</p>
-        <p className="text-muted-foreground mt-0.5 text-sm">
-          Orang tuamu perlu tahu kamu mendaftar di carikes.
-        </p>
-        <Button
-          variant="outline"
-          className="mt-3"
-          disabled={notifying}
-          onClick={() => void notifyParent()}
-        >
-          {notifying ? <Dots>Mengirim</Dots> : 'Kirim lagi'}
-        </Button>
-      </div>
-    </section>
   )
 }
 

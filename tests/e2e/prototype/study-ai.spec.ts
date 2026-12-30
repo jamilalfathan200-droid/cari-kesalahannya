@@ -9,16 +9,11 @@ const profile = {
   grade: 8,
   elective_subject_ids: [],
   role: 'student',
-  parent_email: 'wali@example.com',
-  parent_token: 'x',
   consent_at: '2026-12-17',
-  parent_notified_at: '2026-12-17',
   created_at: '2026-12-17',
 }
 
-test('Rangkum materi dan Tanya tutor: tertutup sebelum orang tua diberi kabar, lalu terbuka', async ({
-  page,
-}) => {
+test('Rangkum materi dan Tanya tutor terbuka untuk siswa', async ({ page }) => {
   page.on('pageerror', (e) => problems.push('pageerror: ' + e.message))
   page.on(
     'console',
@@ -26,46 +21,23 @@ test('Rangkum materi dan Tanya tutor: tertutup sebelum orang tua diberi kabar, l
   )
   const shot = (name: string) =>
     page.screenshot({ path: `${OUT}/study-ai-${name}.png`, fullPage: true })
-  const as = (told: boolean, admin = false) =>
-    page.evaluate(
-      ([pr, told, admin]) =>
-        localStorage.setItem(
-          'carikes.prototype',
-          JSON.stringify({
-            entered: true,
-            profile: { ...pr, study_ai_notice_at: told ? '2026-12-30' : null },
-            admin,
-            view: 'sample',
-          }),
-        ),
-      [profile, told, admin] as const,
-    )
   await page.goto(BASE + '/masuk')
 
-  // Before the notice: no link to either, and a typed address stays closed.
-  await as(false)
-  await page.goto(BASE + '/')
-  await page
-    .getByRole('link', { name: 'Baca aturan pakai dan privasi yang baru' })
-    .waitFor()
-  await audit(page, 'beranda sebelum kabar')
-  await page.goto(BASE + '/foto')
-  await page.getByRole('heading', { name: 'Foto PR' }).waitFor()
-  await expect(page.getByRole('link', { name: /^Rangkum/ })).toHaveCount(0)
-  await page.goto(BASE + '/materi/ch-matematika-8-4')
-  await page.getByRole('heading', { name: 'Ringkasnya' }).waitFor()
-  await expect(page.getByRole('link', { name: 'Tanya tutor AI' })).toHaveCount(
-    0,
+  await page.evaluate(
+    (profile) =>
+      localStorage.setItem(
+        'carikes.prototype',
+        JSON.stringify({
+          entered: true,
+          profile,
+          admin: false,
+          view: 'sample',
+        }),
+      ),
+    profile,
   )
-  for (const path of ['/halaman', '/tanya/ch-matematika-8-4']) {
-    await page.goto(BASE + path)
-    await page.getByText('Fitur ini belum dibuka').waitFor()
-    await audit(page, `${path} siswa`)
-  }
-  await shot('tertutup')
-
-  // After it: the first card on Beranda leads to the tool.
-  await as(true)
+  await page.goto(BASE + '/foto')
+  await page.getByRole('link', { name: /^Rangkum/ }).waitFor()
   await page.goto(BASE + '/')
   await page.getByRole('link', { name: /Rangkum materi/ }).click()
   await page.getByRole('heading', { name: 'Rangkum materi' }).waitFor()
@@ -165,14 +137,5 @@ test('Rangkum materi dan Tanya tutor: tertutup sebelum orang tua diberi kabar, l
   await shot('tanya-jawaban')
   await page.goto(BASE + '/tanya/tidak-ada')
   await page.getByText('Bab tidak ditemukan').waitFor()
-
-  // The owner tells the parents.
-  await as(true, true)
-  await page.goto(BASE + '/admin/kabar')
-  await page.getByText('3 orang tua belum diberi kabar.').waitFor()
-  await audit(page, '/admin/kabar')
-  await shot('kabar')
-  await page.getByRole('button', { name: /^Kirim email/ }).click()
-  await page.getByText('Semua orang tua sudah diberi kabar.').waitFor()
   expect(problems).toEqual([])
 })

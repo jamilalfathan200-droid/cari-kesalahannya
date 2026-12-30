@@ -1,15 +1,13 @@
-// Stand-in for Workers AI (chat completions) and Resend (/emails) in the live e2e
-// specs. The Edge Functions reach it through CLOUDFLARE_BASE_URL and
-// RESEND_BASE_URL (tests/e2e/functions.env). Replies are picked by the start of
+// Stand-in for Workers AI (chat completions) in the live e2e
+// specs. The Edge Functions reach it through CLOUDFLARE_BASE_URL
+// (tests/e2e/functions.env). Replies are picked by the start of
 // the system prompt. Test controls: POST /mode {mode: 'school'|'cat'} for
 // read-photo
-// and read-page, POST /stones {mode: 'good'|'onebad'|'bad'}, POST /email-fail
-// {fail}, POST /split {leaks}, GET /emails, GET /calls.
+// and read-page, POST /stones {mode: 'good'|'onebad'|'bad'},
+// POST /split {leaks}, GET /calls.
 import http from 'node:http'
 let mode = 'school'
 const calls = []
-const emails = []
-let emailFail = false
 let stonesMode = 'good'
 let splitLeaks = false
 let stonesCalls = 0
@@ -84,25 +82,6 @@ http
       }
       if (req.url === '/mode') {
         mode = JSON.parse(body).mode
-        res.end('ok')
-        return
-      }
-      if (req.url === '/emails') {
-        if (req.method === 'GET') {
-          res.end(JSON.stringify(emails))
-          return
-        }
-        if (emailFail) {
-          res.writeHead(500)
-          res.end('{"message":"down"}')
-          return
-        }
-        emails.push({ auth: req.headers.authorization, ...JSON.parse(body) })
-        res.end('{"id":"e1"}')
-        return
-      }
-      if (req.url === '/email-fail') {
-        emailFail = JSON.parse(body).fail
         res.end('ok')
         return
       }

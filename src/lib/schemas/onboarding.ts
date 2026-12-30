@@ -11,7 +11,6 @@ export type OnboardingValues = {
   level: Level | null
   grade: number | null
   elective_subject_ids: string[]
-  parent_email: string
   consent: boolean
 }
 
@@ -27,15 +26,13 @@ const fields = z.object({
   level: z.enum(['SMP', 'SMA'], 'Pilih jenjangmu.'),
   grade: z.number('Pilih kelasmu.'),
   elective_subject_ids: z.array(z.string()),
-  parent_email: z.email('Email orang tua belum benar. Contoh: nama@gmail.com'),
-  consent: z.literal(true, 'Centang izin orang tua dulu.'),
+  consent: z.literal(true, 'Centang dulu untuk lanjut.'),
 })
 
 export function validateOnboarding(values: OnboardingValues) {
   const v = {
     ...values,
     nickname: values.nickname.trim(),
-    parent_email: values.parent_email.trim(),
   }
   const errors: Partial<Record<OnboardingField, string>> = {}
   const result = z.safeParse(fields, v)
@@ -64,7 +61,6 @@ export function validateOnboarding(values: OnboardingValues) {
       elective_subject_ids: needsElective
         ? result.data.elective_subject_ids
         : [],
-      parent_email: result.data.parent_email,
     },
   }
 }

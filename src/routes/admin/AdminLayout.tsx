@@ -6,7 +6,6 @@ const tabs: [string, string][] = [
   ['/admin', 'Antrean'],
   ['/admin/soal/baru', 'Soal baru'],
   ['/admin/laporan', 'Laporan'],
-  ['/admin/kabar', 'Kabar ortu'],
   ['/admin/cadangan', 'Cadangan'],
 ]
 

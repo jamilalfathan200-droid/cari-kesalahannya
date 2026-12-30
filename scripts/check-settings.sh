@@ -14,7 +14,4 @@ need CLOUDFLARE_ACCOUNT_ID 'Foto PR dan petunjuk AI tidak jalan (LANGKAH-PEMILIK
 need CLOUDFLARE_API_TOKEN 'Foto PR dan petunjuk AI tidak jalan (LANGKAH-PEMILIK langkah 5).'
 need AI_ENABLED 'Tombol darurat AI belum dibuat (langkah 5).'
 need CRON_SECRET 'Foto PR lama TIDAK terhapus otomatis (langkah 6E).'
-need RESEND_API_KEY 'Email ke orang tua tidak terkirim (langkah 6D).'
-need EMAIL_FROM 'Email ke orang tua tidak terkirim (langkah 6D).'
-need SITE_URL 'Link di email orang tua tidak bisa dibuat (langkah 6D).'
-echo "$missing dari 7 pengaturan belum ada."
+echo "$missing dari 4 pengaturan belum ada."

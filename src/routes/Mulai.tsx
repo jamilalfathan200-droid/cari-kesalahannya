@@ -6,10 +6,8 @@ import { ProfileFields } from '@/components/patterns/ProfileFields'
 import { Button } from '@/components/ui/button'
 import { Dots } from '@/components/ui/dots'
 import { Checkbox } from '@/components/ui/checkbox'
-import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { createProfile, useSession } from '@/lib/session'
-import { live } from '@/lib/supabase'
 import {
   validateOnboarding,
   type OnboardingField,
@@ -22,7 +20,6 @@ const order: OnboardingField[] = [
   'level',
   'grade',
   'elective_subject_ids',
-  'parent_email',
   'consent',
 ]
 
@@ -31,7 +28,6 @@ const empty: OnboardingValues = {
   level: null,
   grade: null,
   elective_subject_ids: [],
-  parent_email: '',
   consent: false,
 }
 
@@ -77,10 +73,6 @@ export default function Mulai() {
     }
   }
 
-  const describe = (field: OnboardingField, hint?: string) =>
-    [hint, errors[field] && `${field}-error`].filter(Boolean).join(' ') ||
-    undefined
-
   return (
     <>
       <PageHeader title="Data awal" />
@@ -93,33 +85,6 @@ export default function Mulai() {
         <ProfileFields values={values} errors={errors} set={set} />
 
         <div>
-          <Label htmlFor="field-parent_email" className="text-base">
-            Email orang tua atau wali
-          </Label>
-          <p id="parent_email-hint" className="text-muted-foreground text-sm">
-            Orang tua menerima email pemberitahuan dan link untuk menghapus
-            data.{!live && ' Prototipe: belum ada email yang dikirim.'}
-          </p>
-          <Input
-            id="field-parent_email"
-            type="email"
-            inputMode="email"
-            autoComplete="off"
-            placeholder="nama@email.com"
-            className="mt-2"
-            value={values.parent_email}
-            onChange={(e) => set({ parent_email: e.target.value })}
-            aria-invalid={errors.parent_email ? true : undefined}
-            aria-describedby={describe('parent_email', 'parent_email-hint')}
-          />
-          {errors.parent_email && (
-            <FieldError id="parent_email-error">
-              {errors.parent_email}
-            </FieldError>
-          )}
-        </div>
-
-        <div>
           <div className="flex gap-3">
             <Checkbox
               id="field-consent"
@@ -127,11 +92,11 @@ export default function Mulai() {
               checked={values.consent}
               onCheckedChange={(v) => set({ consent: v === true })}
               aria-invalid={errors.consent ? true : undefined}
-              aria-describedby={describe('consent')}
+              aria-describedby={errors.consent && 'consent-error'}
             />
             <Label htmlFor="field-consent" className="text-base leading-snug">
-              Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini, dan
-              aku mengikuti aturan pakainya.
+              Aku sudah 18 tahun atau diizinkan orang tua/waliku memakai
+              carikes, dan aku mengikuti aturan pakainya.
             </Label>
           </div>
           {errors.consent && (

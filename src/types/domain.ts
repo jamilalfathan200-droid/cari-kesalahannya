@@ -125,11 +125,6 @@ export type Profile = {
   grade: number
   elective_subject_ids: string[]
   role: 'student' | 'admin'
-  parent_email: string
-  parent_token: string
   consent_at: string
-  parent_notified_at: string | null
-  /** When the parent was told about the study tools; without it they stay closed. */
-  study_ai_notice_at: string | null
   created_at: string
 }

@@ -32,7 +32,6 @@ const profile = {
   level: 'SMP',
   grade: 8,
   elective_subject_ids: [],
-  parent_email: 'wali@example.com',
   parent_consent_at: '2026-12-17T00:00:00+07:00',
   is_admin: false,
   created_at: '2026-12-17T00:00:00+07:00',

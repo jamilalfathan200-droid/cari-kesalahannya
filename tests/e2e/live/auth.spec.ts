@@ -62,10 +62,7 @@ test('Masuk dengan link email, data awal, ubah data, keluar, admin', async ({
   await page.getByLabel('Nama panggilan').fill('Dita')
   await page.getByText('SMP (kelas 7-9)').click()
   await page.getByText('Kelas 8', { exact: true }).click()
-  await page.getByLabel('Email orang tua atau wali').fill('ortu@example.com')
-  await page
-    .getByLabel('Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini')
-    .click()
+  await page.getByLabel('Aku sudah 18 tahun atau diizinkan').click()
   await page.getByRole('button', { name: 'Simpan dan mulai' }).click()
   await page.waitForURL((u) => new URL(u).pathname === '/')
   expectEq(

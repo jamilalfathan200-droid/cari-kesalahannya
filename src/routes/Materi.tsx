@@ -23,7 +23,6 @@ import { loadSummary, type Summary } from '@/data/materi'
 import { subjects } from '@/data/subjects'
 import { cardsFor } from '@/lib/cards'
 import { useQuery } from '@/lib/queries'
-import { useStudyAi } from '@/lib/session'
 import type { Chapter } from '@/types/domain'
 
 /** PRD F-21: read the core of a chapter, then test your memory with cards. */
@@ -106,7 +105,6 @@ function ChapterSummary({ chapter }: { chapter: Chapter }) {
 }
 
 function Reading({ summary, chapter }: { summary: Summary; chapter: Chapter }) {
-  const mayAsk = useStudyAi()
   return (
     <div className="flex flex-col gap-7 pt-2 break-words">
       <Sections sections={summary.sections} />
@@ -152,22 +150,20 @@ function Reading({ summary, chapter }: { summary: Summary; chapter: Chapter }) {
 
       <KeyPoints points={summary.points} />
 
-      {mayAsk && (
-        <div className="flex flex-col gap-3">
-          <Button asChild variant="outline">
-            <Link to={`/tanya/${chapter.id}`}>
-              <ChatCircleTextIcon aria-hidden="true" />
-              Tanya tutor AI
-            </Link>
-          </Button>
-          <Button asChild variant="outline">
-            <Link to={`/halaman?mapel=${chapter.subject_id.slice(4)}`}>
-              <FileArrowUpIcon aria-hidden="true" />
-              Rangkum dari buku atau filemu
-            </Link>
-          </Button>
-        </div>
-      )}
+      <div className="flex flex-col gap-3">
+        <Button asChild variant="outline">
+          <Link to={`/tanya/${chapter.id}`}>
+            <ChatCircleTextIcon aria-hidden="true" />
+            Tanya tutor AI
+          </Link>
+        </Button>
+        <Button asChild variant="outline">
+          <Link to={`/halaman?mapel=${chapter.subject_id.slice(4)}`}>
+            <FileArrowUpIcon aria-hidden="true" />
+            Rangkum dari buku atau filemu
+          </Link>
+        </Button>
+      </div>
 
       <p className="text-muted-foreground text-sm">
         Rangkuman ini dibuat dengan bantuan AI dan belum diperiksa guru. Kalau

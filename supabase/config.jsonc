@@ -508,7 +508,6 @@
     "next-hint": { "verify_jwt": false },
     "check-step": { "verify_jwt": false },
     "draft-items": { "verify_jwt": false },
-    "notify-parent": { "verify_jwt": false },
     "delete-my-data": { "verify_jwt": false },
     "parent-delete-data": { "verify_jwt": false },
     "cleanup-photos": { "verify_jwt": false },
@@ -517,6 +516,5 @@
     "read-page": { "verify_jwt": false },
     "make-quiz": { "verify_jwt": false },
     "ask-tutor": { "verify_jwt": false },
-    "announce-study-ai": { "verify_jwt": false },
   },
 }

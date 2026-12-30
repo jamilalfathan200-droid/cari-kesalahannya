@@ -1,4 +1,3 @@
-import { mayUseStudyAi } from './features'
 import { useSyncExternalStore } from 'react'
 import type { Tables } from '@/types/database'
 import type { Level, Profile } from '@/types/domain'
@@ -23,14 +22,11 @@ export type Session = {
   entered: boolean
   profile: Profile | null
   admin: boolean
-  /** Live only: the parent email is being sent right now. */
-  notifying: boolean
 }
 
 type LiveState = {
   ready: boolean
   failed: boolean
-  notifying: boolean
   userId: string | null
   profile: Profile | null
 }
@@ -38,7 +34,6 @@ type LiveState = {
 let state: LiveState = {
   ready: false,
   failed: false,
-  notifying: false,
   userId: null,
   profile: null,
 }
@@ -112,7 +107,6 @@ export function useSession(): Session {
       entered: proto.entered,
       profile: proto.profile,
       admin: proto.admin,
-      notifying: false,
     }
   }
   return {
@@ -121,7 +115,6 @@ export function useSession(): Session {
     entered: s.userId !== null,
     profile: s.profile,
     admin: s.profile?.role === 'admin',
-    notifying: s.notifying,
   }
 }
 
@@ -186,7 +179,7 @@ export async function signOut() {
 
 export type ProfileInput = Pick<
   Profile,
-  'nickname' | 'level' | 'grade' | 'elective_subject_ids' | 'parent_email'
+  'nickname' | 'level' | 'grade' | 'elective_subject_ids'
 >
 
 /** Onboarding (/mulai): creates the profile with consent given now. */
@@ -198,10 +191,7 @@ export async function createProfile(input: ProfileInput) {
         ...input,
         id: 'user-prototype',
         role: 'student',
-        parent_token: '00000000-0000-0000-0000-000000000000',
         consent_at: now,
-        parent_notified_at: null,
-        study_ai_notice_at: now,
         created_at: now,
       },
     })
@@ -221,44 +211,10 @@ export async function createProfile(input: ProfileInput) {
     .single()
   if (error) throw error
   setState({ profile: toProfile(data) })
-  void notifyParent()
 }
 
-/**
- * Emails the parent (Edge Function notify-parent). Never throws: on failure
- * parent_notified_at stays empty and Beranda offers "Kirim lagi".
- */
-export async function notifyParent() {
-  if (!live || state.notifying) return
-  setState({ notifying: true })
-  try {
-    const db = await supabase()
-    const { data, error } = await db.functions.invoke<{ ok: boolean }>(
-      'notify-parent',
-      { method: 'POST' },
-    )
-    if (!error && data?.ok && state.profile) {
-      const now = new Date().toISOString()
-      setState({
-        profile: {
-          ...state.profile,
-          parent_notified_at: now,
-          study_ai_notice_at: now,
-        },
-      })
-    }
-  } catch {
-    // Banner on Beranda covers it.
-  } finally {
-    setState({ notifying: false })
-  }
-}
-
-/** Pengaturan: name, grade and electives. The parent email stays as it is. */
-export async function updateProfile(
-  profile: Profile,
-  input: Omit<ProfileInput, 'parent_email'>,
-) {
+/** Pengaturan: name, grade and electives. */
+export async function updateProfile(profile: Profile, input: ProfileInput) {
   if (!live) {
     setPrototype({ profile: { ...profile, ...input } })
     return
@@ -292,10 +248,4 @@ export async function deleteMyData() {
   if (error) throw error
   forgetLocalData()
   await db.auth.signOut({ scope: 'local' })
-}
-
-/** Whether this account may open "Rangkum materi" and "Tanya tutor" (src/lib/features.ts). */
-export function useStudyAi(): boolean {
-  const { admin, profile } = useSession()
-  return admin || (profile !== null && mayUseStudyAi(profile))
 }

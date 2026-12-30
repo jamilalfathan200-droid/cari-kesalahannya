@@ -17,7 +17,7 @@ Read with `docs/PRD.md`. Feature IDs (F-xx) refer to the PRD. UI text is Indones
 | Validation | zod | Same schemas for forms and AI output |
 | Backend | Supabase: Postgres + Row Level Security, Auth (magic link + Google), Storage, Edge Functions (Deno), Cron | One managed service, free tier, RLS protects children's data |
 | AI | Cloudflare Workers AI, free plan, model Gemma 4 26B (`@cf/google/gemma-4-26b-a4b-it`), called only from Edge Functions | Free (owner's choice, T-52), reads photos and handwriting, inputs are not kept or used for training, JSON output |
-| Email | Resend (SMTP for Supabase Auth + API for parent emails) | Supabase's built-in SMTP only reaches project team addresses |
+| Email | Resend (SMTP for Supabase Auth) | Supabase's built-in SMTP only reaches project team addresses |
 | Hosting | Vercel (static SPA) | Free, deploys on every push |
 | Tests | Vitest (unit), Playwright (e2e, mobile viewport 360x740) | Vitest fits Vite; Playwright is pre-installed in Claude Code cloud |
 | Backups | GitHub Actions weekly `supabase db dump` → encrypted with `age` → artifact, 14-day retention | Free tier has no downloadable backups; repo is public, so dumps must be encrypted |
@@ -162,11 +162,11 @@ Helper: `is_admin()` SQL function, `security definer`, `stable`, returns `exists
 | grade | int not null | check 7-12; SMP 7-9, SMA 10-12 (check constraint) |
 | elective_subject_ids | uuid[] not null default '{}' | used only for grade 11-12 |
 | role | text not null default 'student' | check in ('student','admin') |
-| parent_email | text not null | |
-| parent_token | uuid not null default gen_random_uuid() unique | used in the parent delete link |
+| parent_email | text null | no longer collected or shown (T-72); old rows keep it |
+| parent_token | uuid not null default gen_random_uuid() unique | used in the delete link of emails sent before T-72 |
 | consent_at | timestamptz not null | when the student ticked consent |
-| parent_notified_at | timestamptz | set by `notify-parent` |
-| study_ai_notice_at | timestamptz | when the parent was told about F-11 and F-22; opens both tools; set by `notify-parent` and `announce-study-ai` |
+| parent_notified_at | timestamptz | unused since T-72 |
+| study_ai_notice_at | timestamptz | unused since T-72 |
 | created_at | timestamptz | |
 
 RLS: select/update own row (`id = auth.uid()`); insert own row only as `role = 'student'` with `parent_notified_at` and `study_ai_notice_at` null; admin select all. Trigger `protect_profile_columns` (before update): if the caller is the `authenticated` role and not `is_admin()`, reject changes to `role`, `parent_token`, `parent_notified_at`, `study_ai_notice_at`, `consent_at` (the SQL editor and Edge Functions run as other roles). Admins are promoted by SQL in the Supabase dashboard only.
@@ -256,8 +256,8 @@ Bucket `homework-photos`, private. Path `{user_id}/{photo_session_id}.jpg`. Poli
 | `/mapel/:slug` | student | Chapters (`slug` may be `ipa` / `ips` for SMP groups) |
 | `/latihan/:chapterId` | student | Bank practice, easy to hard (difficulty asc, then created_at), unanswered first |
 | `/materi/:chapterId` | student | Chapter explanation and flashcards |
-| `/halaman` | student, after the notice to parents | "Rangkum materi": up to 10 pages, then sections, formulas and self-made questions (F-11) |
-| `/tanya/:chapterId` | student, after the notice to parents | Tutor for one chapter (F-22) |
+| `/halaman` | student | "Rangkum materi": up to 10 pages, then sections, formulas and self-made questions (F-11) |
+| `/tanya/:chapterId` | student | Tutor for one chapter (F-22) |
 | `/ulangan` | student | Bank items due for review today, max 10 |
 | `/ujian` | student | Mock exam: setup, run, result (one route; state in `sessionStorage`) |
 | `/latih/:mistakeTypeId` | student | 5 approved items of that mistake type for the student's level |
@@ -270,7 +270,6 @@ Bucket `homework-photos`, private. Path `{user_id}/{photo_session_id}.jpg`. Poli
 | `/admin` | admin | Review queue |
 | `/admin/soal/baru`, `/admin/soal/:id` | admin | Item form + live preview + AI draft |
 | `/admin/laporan` | admin | AI reports |
-| `/admin/kabar` | admin | Email parents about F-11 and F-22 and open both for existing students |
 
 Route guards in `src/routes/guards.tsx`: `RequireAuth`, `RequireProfile`, `RequireAdmin`. Guards are UX only; RLS is the real protection.
 
@@ -288,7 +287,7 @@ All in `supabase/functions/`. Shared code in `supabase/functions/_shared/`:
 - `tutor.ts`: imports the app's checker from `src/lib/check` (one copy; `math.test.ts` runs `tests/fixtures/math-cases.json` under Deno): `needsReview`, `fixIsCorrect` (local check before AI), `mistakeIdFor` (unknown code → `other`). `drafts.ts`: AI draft → `ItemDraft`, then `validateItem` from `src/lib/schemas/item.ts`.
 - Gateway `verify_jwt` is off for every function (`supabase/config.jsonc`): it does not understand the new asymmetric signing keys. Each function calls `requireUser` itself.
 - `CLOUDFLARE_BASE_URL` (optional) points `ai.ts` at a fake server in local tests; never set it in production.
-- Safeguards for minors (T-51): grade and parent consent at onboarding, content rules in `COMMON_RULES`, a distress rule in the coach prompt, AI labels, Laporkan → `/admin/laporan`, safe-use tips and the privacy law on `/privasi`.
+- Safeguards for minors (T-51): grade and the consent checkbox at onboarding, content rules in `COMMON_RULES`, a distress rule in the coach prompt, AI labels, Laporkan → `/admin/laporan`, safe-use tips and the privacy law on `/privasi`.
 - Deploy: `.github/workflows/functions.yml` (`supabase functions deploy`, same secrets as the Database workflow). Tests: `npm run test:functions` (Deno check + test); CI job `functions`.
 - `prompts.ts`: system prompts below.
 - `cors.ts`.
@@ -301,15 +300,13 @@ Limits (T-48): students have no daily, per-photo or per-session limits. `draft-i
 | `read-photo` (T-37/38) | Form data `photo` (JPEG, max 2 MB), `session_id` (new uuid), `subject_id`, `mode` (T-42); or the older `{ subject_id, image_path, mode? }`; or `{ session_id, reread: true }` | same | `mode` `'guide'` reads only the question. A re-read needs status `confirming` and the photo; counted in `revealed.rereads` and as `read-photo-retry` (monthly cap only); sends the previous reading as "may be wrong" and thinks longer (effort `careful`). The first read uses the fast model; gaps (`unreadable_parts`, no question, not schoolwork) get a second look by the stronger one, counted as `read-photo-retry` |
 | `guide-step` (T-38) | `{ session_id, action: 'prepare', question }` · `{ session_id, action: 'start', question, overview: boolean }` · `{ session_id, action: 'formula' \| 'overview' \| 'clue' \| 'show' }` · `{ session_id, action: 'split' \| 'coach' }` (T-50) · `{ session_id, action: 'prepare-split' }` (T-53) · `{ session_id, action: 'rest' }` (T-54) · `{ session_id, action: 'answer', answer }` | `{ ok, status, revealed }`; `prepare`: `{ ok }`; `coach`: `{ ok, coach }` | `prepare` (T-42) plans in advance while `confirming` and stores the plan with its question in `ai_result` (service-only); a slower plan for an older question never replaces a newer one. `start` reuses the plan when the question matches. `start` claims `confirming` → `tutoring` (double tap pays once) and calls the AI once (`guide-plan`). `answer`: local check (`fixIsCorrect`) first, then two different whole numbers are simply wrong (`surelyWrong`), else AI (`judge.ts`: fast model, an unsure "no" is judged again by the stronger one); the reply carries `status` and `revealed`, so the page needs no second request; 20 checks per session (`check_step_count`). `clue` (no AI call, stored in the plan) and `show` from the first wrong try; on the last step `show` needs the formula open and `tries >= 3` |
 | `check-work` | `{ session_id, confirmed_segments[], question, prepare? }` | The new state: `{ status, confirmed_segments, hint_level, needs_review, revealed }`; `prepare`: `{ ok }` | `prepare: true` (T-48) checks the reading while the student still compares it with the photo and keeps the reply in `ai_result` with a hash of the text (`for`); confirming the same text uses it at once. Claims the session (`confirming` → `tutoring`) so a double tap pays once. Stores the full AI result in `ai_result` (not readable by students: column grants); `revealed` holds only hint_1. Inserts the `attempts` row (`source='photo'`, `found_mistake = fix_correct = all_correct`) |
-| `read-page` (T-66, T-70) | Form data `photo` (JPEG, max 2 MB), `subject_id`, `before` (title of the previous page, optional) | `{ title, sections[], formulas[] }` | One page per call; the browser asks for the pages one by one. Stores nothing but the `ai_usage` row. 422 `not_a_page`; 403 `not_open` without `study_ai_notice_at` |
-| `make-quiz` (T-70) | `{ subject_id, notes, n, avoid }`: the summary text, how many questions, questions already asked | `{ quiz[] }` | Questions from the summary the student is looking at. Questions without exactly one right option are dropped (`usableQuiz`). Same gate; stores nothing but the `ai_usage` row |
-| `ask-tutor` (T-67) | `{ chapter_id, talk: [{ from: 'student' \| 'tutor', text }] }` (last 7 lines used, the last one from the student) | `{ reply, ask }` | Stores nothing but the `ai_usage` row. The model also writes the exercise's `answer`; a reply that holds it is refused (`leaks`) and asked again once; `answer` never leaves the server. 403 `not_open` as above |
+| `read-page` (T-66, T-70) | Form data `photo` (JPEG, max 2 MB), `subject_id`, `before` (title of the previous page, optional) | `{ title, sections[], formulas[] }` | One page per call; the browser asks for the pages one by one. Stores nothing but the `ai_usage` row. 422 `not_a_page` |
+| `make-quiz` (T-70) | `{ subject_id, notes, n, avoid }`: the summary text, how many questions, questions already asked | `{ quiz[] }` | Questions from the summary the student is looking at. Questions without exactly one right option are dropped (`usableQuiz`). Stores nothing but the `ai_usage` row |
+| `ask-tutor` (T-67) | `{ chapter_id, talk: [{ from: 'student' \| 'tutor', text }] }` (last 7 lines used, the last one from the student) | `{ reply, ask }` | Stores nothing but the `ai_usage` row. The model also writes the exercise's `answer`; a reply that holds it is refused (`leaks`) and asked again once; `answer` never leaves the server. |
 | `next-hint` | `{ session_id }` | `{ hint_level, revealed }` | No AI call; reads stored `hint_2`/`hint_3` |
 | `check-step` | `{ session_id, answer }` | `{ is_correct, status, revealed }` | Local check first (`localVerdict`), AI only when it cannot decide. A wrong fix gets only "Belum tepat."; `final_answer` only when correct (then the attempt gets `fix_correct = true`). |
 | `stepping-stones` | `{ source: 'photo'\|'bank', session_id?, item_id?, attempt_id? }` | `{ set_id }` | Verifies math steps with mathjs, regenerates once if wrong, drops steps still wrong |
 | `draft-items` | `{ chapter_id, item_type, n (1-10) }` | `{ created: number }` | Admin only; inserts `status='draft', created_by='ai'` after zod validation |
-| `notify-parent` | none (uses caller's profile) | `{ ok }` | Called after onboarding; sends Resend email; sets `parent_notified_at` and `study_ai_notice_at`; once per profile |
-| `announce-study-ai` (T-68) | none | `{ sent, left }` | Admin only. Emails the parents of existing students who had the first email but not this one, 40 per call with a pause between them, and sets `study_ai_notice_at` for each email that went out |
 | `delete-my-data` | none | `{ ok }` | Deletes storage folder then `auth.admin.deleteUser` (cascade) |
 | `parent-delete-data` | `{ token }` | `{ ok }` | Public; looks up `parent_token`; same deletion; rate-limited by IP (10/hour) |
 | `cleanup-photos` | header `x-cron-secret` | `{ deleted }` | Daily via Supabase Cron + pg_net; removes photos older than 7 days via Storage API and sets `image_path = null` |
@@ -318,8 +315,7 @@ T-28 notes (migration `20261217000300_cleanup_and_limits.sql`):
 - `request_log (id, key, created_at)`: RLS on, no policies, so only the service role reads or writes it. `parent-delete-data` logs `parent-delete:<sha256 of IP>` (no raw IP) and refuses with 429 after 10 tries in an hour; `cleanup-photos` drops rows older than a day.
 - `old_photo_paths(days)`: security definer, executable by `service_role` only; lists `homework-photos` objects older than `days` (1000 per run).
 - Cron job `cleanup-photos` at `0 20 * * *` UTC (03:00 WIB) calls the function with `net.http_post`, reading the URL and secret from Vault (`project_url`, `cron_secret`), so no secret sits in a migration.
-- `notify-parent` runs once right after onboarding without blocking it. If it fails, `parent_notified_at` stays null and Beranda shows "Kirim lagi". `RESEND_BASE_URL` exists only so local tests can point at a fake Resend.
-- `verify_jwt = false` for all four (the functions check the caller themselves); `parent-delete-data` and `cleanup-photos` need no login.
+- `verify_jwt = false` for all of them (the functions check the caller themselves); `parent-delete-data` and `cleanup-photos` need no login.
 
 Why `check-work` hides hints 2/3 and the final answer from the client: the "never reveal before trying" rule must hold even if a student reads network responses.
 
@@ -393,9 +389,7 @@ Never commit real values. `.env.example` lists the frontend ones.
 | `CLOUDFLARE_MODEL` | Supabase function secrets | no | Another Workers AI model that reads images (default `@cf/google/gemma-4-26b-a4b-it`) |
 | `AI_ENABLED` | Supabase function secrets | no | `true`/`false` kill switch |
 | `AI_MONTHLY_CALL_LIMIT` | Supabase function secrets | no | Default 5000; the free daily allocation usually stops the AI first |
-| `RESEND_API_KEY` | Supabase function secrets + Auth SMTP settings | **yes** | Email |
-| `EMAIL_FROM` | Supabase function secrets | no | e.g. `carikes <halo@domain.my.id>` |
-| `SITE_URL` | Supabase function secrets | no | Links in emails |
+| Resend API key | Supabase Auth SMTP settings only | **yes** | Sign-in email |
 | `CRON_SECRET` | Supabase function secrets + Vault `cron_secret` | **yes** | Protects `cleanup-photos` |
 | `VITE_CONTACT_EMAIL` | Vercel, `.env.local` | no | Contact shown on `/privasi` |
 | `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | auto-provided in Edge Functions | **yes** (service role) | Never in frontend code |
@@ -450,7 +444,7 @@ cari-kesalahannya/
 
 - PDF upload (T-69, T-70): `src/lib/pdf.ts` opens the file in the browser with `pdfjs-dist` (legacy build for older phones; about 2 MB, loaded only when a PDF is chosen) and draws each chosen page as a JPEG of at most 1600 px, so the PDF never leaves the phone. Decoders for scanned pages and missing fonts are served as hashed assets; Asian character maps are left out.
 - The last summary stays in `sessionStorage` (`carikes.rangkum`), so a reload does not spend the AI quota again.
-- Gate (T-68): `mayUseStudyAi` in `src/lib/features.ts` (admin, or `study_ai_notice_at` set), used by the pages (`useStudyAi`) and by the Edge Functions (`requireStudyAi`).
+- Open to every signed-in student (T-72 removed the gate of T-68).
 - The questions are made for one summary and live in the page only, so their answers do reach the browser; it is a self-test, not homework.
 - The answer check catches the answer as the model wrote it, not the same answer in other words; the prompt forbids that. When the model leaves `answer` empty for an exercise, nothing is checked.
 
@@ -487,6 +481,6 @@ cari-kesalahannya/
 
 - `prototype` (`npm run e2e`): built with empty Supabase keys, served on port 4173. Onboarding (SMP 8, SMA 10, SMA 11 electives), every item type, checker equivalences in the UI, the sample photo flow and staircase, profile, mistake book filters, settings, delete, admin screens, decoration and sounds.
 - `live` (`npm run e2e:live`, after `npx supabase start -x edge-runtime`, since the specs serve the functions with their own env): built against the local stack, served on 4174, one worker because specs share the database. Magic link via Mailpit, onboarding, admin guard, drafts hidden from students, practice saving attempts, mistake book, "Latih ini", admin review, photo tutoring, limits, AI drafts, stepping stones, parent email, both deletion paths, photo cleanup.
-- AI and email are mocked without a production code path: `tests/e2e/functions.env` points `CLOUDFLARE_BASE_URL` and `RESEND_BASE_URL` at `tests/e2e/support/fake-services.mjs` (reached from the edge runtime as `host.docker.internal`). This replaces the `AI_MOCK` flag first planned in T-30. Machine-only settings for `functions serve` (a proxy CA) go in the gitignored `supabase/functions/.local/extra.env`.
+- AI is mocked without a production code path: `tests/e2e/functions.env` points `CLOUDFLARE_BASE_URL` at `tests/e2e/support/fake-services.mjs` (reached from the edge runtime as `host.docker.internal`). This replaces the `AI_MOCK` flag first planned in T-30. Machine-only settings for `functions serve` (a proxy CA) go in the gitignored `supabase/functions/.local/extra.env`.
 - Users are created through the real sign-in (Mailpit) with unique emails; admin rights and test rows are set with `psql` on the local database only. Keys come from `npx supabase status`, never from a hosted project.
 - Each spec gathers problems (including the `audit` checks: one h1 and main, no sideways scroll, 44px targets, named controls, no em dash) and fails once at the end with the full list. CI runs both projects (`e2e-prototype`, `e2e-live`).

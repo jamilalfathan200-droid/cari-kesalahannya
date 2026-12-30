@@ -4,7 +4,6 @@ import { Link, useParams } from 'react-router'
 import { DetailLayout } from '@/components/layout/DetailLayout'
 import { AiBadge, AiTiming, ReportButton } from '@/components/patterns/ai'
 import { FieldError } from '@/components/patterns/form'
-import { NotOpenYet } from '@/components/patterns/NotOpenYet'
 import { EmptyState } from '@/components/patterns/states'
 import { MathText } from '@/components/player/MathText'
 import { Button } from '@/components/ui/button'
@@ -13,7 +12,6 @@ import { chapters } from '@/data/chapters'
 import { sampleTutorReply } from '@/data/study-ai'
 import { AiError, askTutor, wake, type TalkLine } from '@/lib/ai'
 import { dbId } from '@/lib/ids'
-import { useStudyAi } from '@/lib/session'
 import { live } from '@/lib/supabase'
 import type { Chapter } from '@/types/domain'
 
@@ -28,9 +26,7 @@ const starters = [
 /** PRD F-22: ask about one chapter. The tutor explains and asks back; the talk is not stored. */
 export default function Tanya() {
   const { chapterId } = useParams()
-  const allowed = useStudyAi()
   const chapter = chapters.find((c) => c.id === chapterId)
-  if (!allowed) return <NotOpenYet title={title} />
   if (!chapter)
     return (
       <DetailLayout title={title}>

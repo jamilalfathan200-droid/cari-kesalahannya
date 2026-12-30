@@ -1,18 +1,7 @@
 import { assertEquals } from '@std/assert'
-import { mayUseStudyAi } from '../../../src/lib/features.ts'
 import { readTalk, safeTutorReply, talkText, usableQuiz } from './study.ts'
 
 const ask = (text: string) => [{ from: 'student' as const, text }]
-
-Deno.test('the study tools open once the parent was told', () => {
-  const at = '2026-12-30T00:00:00Z'
-  assertEquals(mayUseStudyAi({ role: 'admin' }), true)
-  assertEquals(
-    mayUseStudyAi({ role: 'student', study_ai_notice_at: null }),
-    false,
-  )
-  assertEquals(mayUseStudyAi({ role: 'student', study_ai_notice_at: at }), true)
-})
 
 Deno.test('a tutor reply with the answer in it is refused', () => {
   const schema = safeTutorReply(ask('Berapa x kalau 2x + 5 = 13?'))

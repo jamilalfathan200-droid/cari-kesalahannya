@@ -465,7 +465,7 @@ export type Database = {
           id: string
           level: string
           nickname: string
-          parent_email: string
+          parent_email: string | null
           parent_notified_at: string | null
           parent_token: string
           role: string
@@ -480,7 +480,7 @@ export type Database = {
           id: string
           level: string
           nickname: string
-          parent_email: string
+          parent_email?: string | null
           parent_notified_at?: string | null
           parent_token?: string
           role?: string
@@ -494,7 +494,7 @@ export type Database = {
           id?: string
           level?: string
           nickname?: string
-          parent_email?: string
+          parent_email?: string | null
           parent_notified_at?: string | null
           parent_token?: string
           role?: string

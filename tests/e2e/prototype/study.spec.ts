@@ -9,10 +9,7 @@ const profile = {
   grade: 8,
   elective_subject_ids: [],
   role: 'student',
-  parent_email: 'wali@example.com',
-  parent_token: 'x',
   consent_at: '2026-12-17',
-  parent_notified_at: null,
   created_at: '2026-12-17',
 }
 

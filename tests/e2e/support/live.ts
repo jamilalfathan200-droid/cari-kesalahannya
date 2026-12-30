@@ -65,10 +65,7 @@ export async function onboard(
     .getByText(level === 'SMP' ? 'SMP (kelas 7-9)' : 'SMA (kelas 10-12)')
     .click()
   await page.getByText(`Kelas ${grade}`, { exact: true }).click()
-  await page.getByLabel('Email orang tua atau wali').fill('ortu@example.com')
-  await page
-    .getByLabel('Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini')
-    .click()
+  await page.getByLabel('Aku sudah 18 tahun atau diizinkan').click()
   await page.getByRole('button', { name: 'Simpan dan mulai' }).click()
   await page.waitForURL((u) => new URL(u).pathname === '/')
 }

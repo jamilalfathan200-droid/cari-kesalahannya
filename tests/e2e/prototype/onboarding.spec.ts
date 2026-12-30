@@ -73,11 +73,7 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
   await audit(page, '/mulai empty')
   await page.getByRole('button', { name: 'Simpan dan mulai' }).click()
   await page.getByText('Nama panggilan minimal 2 huruf.').waitFor()
-  for (const t of [
-    'Pilih jenjangmu.',
-    'Email orang tua belum benar',
-    'Centang izin orang tua dulu.',
-  ])
+  for (const t of ['Pilih jenjangmu.', 'Centang dulu untuk lanjut.'])
     if (!(await page.innerText('main')).includes(t))
       problems.push('mulai missing error ' + t)
   expectEq(
@@ -96,10 +92,7 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
   await page.keyboard.press('Space')
   expectEq('Space picks SMP', await page.isChecked('#field-level'), true)
   await page.getByText('Kelas 8', { exact: true }).click()
-  await page.getByLabel('Email orang tua atau wali').fill('ortu@example.com')
-  await page
-    .getByLabel('Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini')
-    .click()
+  await page.getByLabel('Aku sudah 18 tahun atau diizinkan').click()
   await page.getByRole('button', { name: 'Simpan dan mulai' }).click()
   await page.waitForURL((u) => new URL(u).pathname === '/')
   await page.getByText('Ayo cari kesalahannya').waitFor()
@@ -194,10 +187,7 @@ test('Masuk, data awal SMP 8 dan SMA 11, Beranda, mapel, rute lain', async ({
   await page.getByLabel('Nama panggilan').fill('Bima')
   await page.getByText('SMA (kelas 10-12)').click()
   await page.getByText('Kelas 11', { exact: true }).click()
-  await page.getByLabel('Email orang tua atau wali').fill('wali@example.com')
-  await page
-    .getByLabel('Orang tua/waliku sudah mengizinkan aku memakai aplikasi ini')
-    .click()
+  await page.getByLabel('Aku sudah 18 tahun atau diizinkan').click()
   await page.getByRole('button', { name: 'Simpan dan mulai' }).click()
   await page.getByText('Pilih minimal 1 mapel pilihan.').waitFor()
   expectEq(

@@ -1,5 +1,4 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
-import { mayUseStudyAi } from '../../../src/lib/features.ts'
 import { HttpError } from './cors.ts'
 
 // Service role: bypasses RLS, so every query in the functions filters by the caller's id.
@@ -16,7 +15,6 @@ export type Caller = {
   level: 'SMP' | 'SMA'
   grade: number
   role: 'student' | 'admin'
-  study_ai_notice_at: string | null
 }
 
 /** The signed-in caller's id, profile or not (a half-finished sign-up can still delete itself). */
@@ -55,7 +53,7 @@ export async function requireUser(
     requireAuthId(req, db),
     db
       .from('profiles')
-      .select('id, level, grade, role, study_ai_notice_at')
+      .select('id, level, grade, role')
       .eq('id', claimed)
       .maybeSingle(),
   ])
@@ -63,15 +61,4 @@ export async function requireUser(
     throw new HttpError(403, 'no_profile', 'Lengkapi profilmu dulu, ya.')
   }
   return profile as Caller
-}
-
-/** The study tools open once the parent was told about them (src/lib/features.ts). */
-export function requireStudyAi(user: Caller) {
-  if (!mayUseStudyAi(user)) {
-    throw new HttpError(
-      403,
-      'not_open',
-      'Fitur ini dibuka setelah orang tuamu mendapat kabar lewat email.',
-    )
-  }
 }

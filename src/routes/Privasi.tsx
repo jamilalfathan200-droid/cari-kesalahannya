@@ -1,9 +1,10 @@
 import type { ReactNode } from 'react'
 import { PageHeader } from '@/components/layout/PageHeader'
 
-// Text for PRD F-10, approved by the owner on 2026-12-25; the study tools were added on
-// 2026-12-30 at the owner's request (T-68). The contact email comes from
-// VITE_CONTACT_EMAIL. Plain words: students and parents both read it.
+// Text for PRD F-10, approved by the owner on 2026-12-25. At the owner's request the
+// study tools were added (T-68) and the parent email dropped (T-72) on 2026-12-30.
+// The contact email comes from VITE_CONTACT_EMAIL. Plain words: students and parents
+// both read it.
 
 function Part({
   id,
@@ -35,8 +36,8 @@ export default function Privasi() {
     <>
       <PageHeader title="Aturan pakai dan privasi" back="/" />
       <p className="text-muted-foreground mt-3 text-sm">
-        Terakhir diubah 30 Desember 2026. Yang baru: Rangkum materi dan Tanya
-        tutor AI.
+        Terakhir diubah 30 Desember 2026. Yang baru: Rangkum materi, Tanya tutor
+        AI, dan email orang tua tidak diminta lagi.
       </p>
       <p className="mt-4">
         carikes (Cari Kesalahannya) dipakai siswa SMP dan SMA, jadi kami hanya
@@ -50,7 +51,10 @@ export default function Privasi() {
             Email untuk masuk, atau akun Google kalau masuk dengan Google.
           </li>
           <li>Nama panggilan, jenjang, kelas, dan mapel pilihan.</li>
-          <li>Email orang tua atau wali, dan kapan izin diberikan.</li>
+          <li>
+            Kapan kamu mencentang izin. Email orang tua tidak diminta lagi; yang
+            dulu sudah diisi masih tersimpan sampai akunnya dihapus.
+          </li>
           <li>
             Riwayat latihan: soal yang dikerjakan, benar atau salah, dan jenis
             kesalahannya.
@@ -69,8 +73,9 @@ export default function Privasi() {
 
       <Part id="tidak-diminta" title="Yang tidak kami minta">
         <p>
-          Nomor HP, alamat, nama sekolah, dan foto wajah. Data lokasi di dalam
-          foto dihapus di HP-mu sebelum foto dikirim. Fotolah kertas PR saja.
+          Nomor HP, alamat, nama sekolah, email orang tua, dan foto wajah. Data
+          lokasi di dalam foto dihapus di HP-mu sebelum foto dikirim. Fotolah
+          kertas PR saja.
         </p>
       </Part>
 
@@ -87,7 +92,6 @@ export default function Privasi() {
             Supaya AI bisa merangkum materi, membuat soal, dan menjawab
             pertanyaan pelajaranmu.
           </li>
-          <li>Supaya orang tua tahu kamu memakai carikes.</li>
         </ul>
         <p>Data tidak dijual dan tidak dipakai untuk iklan.</p>
       </Part>
@@ -134,7 +138,7 @@ export default function Privasi() {
             GitHub: menyimpan salinan cadangan yang terkunci. Hanya tim carikes
             yang punya kuncinya.
           </li>
-          <li>Resend: mengirim email masuk dan email ke orang tua.</li>
+          <li>Resend: mengirim email masuk.</li>
         </ul>
       </Part>
 
@@ -193,14 +197,14 @@ export default function Privasi() {
         </p>
         <ul>
           <li>tahu data apa yang disimpan dan meminta salinannya;</li>
-          <li>meminta data diperbaiki, termasuk mengganti email orang tua;</li>
+          <li>meminta data diperbaiki;</li>
           <li>menarik izin dan meminta semua data anak dihapus.</li>
         </ul>
         <p>
-          Cara paling cepat untuk menghapus: buka link hapus data di email
-          pemberitahuan dari carikes. Untuk permintaan lain, kirim email ke{' '}
-          <span className="font-semibold">{contact}</span> dari alamat email
-          orang tua yang terdaftar.
+          Cara paling cepat untuk menghapus: buka Pengaturan di akun anak, lalu
+          Hapus semua dataku. Link hapus data di email lama dari carikes juga
+          masih berlaku. Untuk permintaan lain, kirim email ke{' '}
+          <span className="font-semibold">{contact}</span>.
         </p>
       </Part>
 
@@ -213,8 +217,7 @@ export default function Privasi() {
 
       <Part id="perubahan" title="Kalau kebijakan ini berubah">
         <p>
-          Kami memberi tahu lewat aplikasi dan email ke orang tua sebelum
-          perubahan berlaku.
+          Tanggal dan isi perubahannya kami tulis di bagian atas halaman ini.
         </p>
       </Part>
 

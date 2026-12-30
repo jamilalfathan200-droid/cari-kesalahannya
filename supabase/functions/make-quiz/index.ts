@@ -1,5 +1,5 @@
 import { callAi } from '../_shared/ai.ts'
-import { requireStudyAi, requireUser, serviceClient } from '../_shared/auth.ts'
+import { requireUser, serviceClient } from '../_shared/auth.ts'
 import { badRequest, handler } from '../_shared/cors.ts'
 import { aiConfig, assertAiAllowed, usageStore } from '../_shared/limits.ts'
 import { makeQuizPrompt, makeQuizReply } from '../_shared/prompts.ts'
@@ -14,7 +14,6 @@ Deno.serve(
   handler(async (body, req) => {
     const db = serviceClient()
     const user = await requireUser(req, db)
-    requireStudyAi(user)
     const { subject_id, notes, n, avoid } = (body ?? {}) as Record<
       string,
       unknown

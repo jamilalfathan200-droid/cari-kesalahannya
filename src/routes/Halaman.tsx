@@ -7,7 +7,6 @@ import { Formulas, Sections } from '@/components/materi/Notes'
 import type { Section } from '@/components/materi/sections'
 import { AiBadge, AiTiming, ReportButton } from '@/components/patterns/ai'
 import { ChoiceGroup } from '@/components/patterns/form'
-import { NotOpenYet } from '@/components/patterns/NotOpenYet'
 import { PagePicker, type Page } from '@/components/photo/PagePicker'
 import { Button } from '@/components/ui/button'
 import { Dots } from '@/components/ui/dots'
@@ -15,7 +14,7 @@ import { samplePage } from '@/data/study-ai'
 import { subjects } from '@/data/subjects'
 import { AiError, readPage, wake, type BookPage } from '@/lib/ai'
 import { dbId } from '@/lib/ids'
-import { useProfile, useStudyAi } from '@/lib/session'
+import { useProfile } from '@/lib/session'
 import { live } from '@/lib/supabase'
 import { allowedSubjects } from '@/lib/visibility'
 import type { SubjectSlug } from '@/types/domain'
@@ -30,11 +29,6 @@ const tips = [
   'Kalau difoto: buku dibuka rata, potret tegak lurus dari atas.',
   'Cahaya cukup terang dan tulisan tidak buram.',
 ]
-
-/** PRD F-11: photos or a file of book pages become a complete summary, then questions. Nothing is stored on the server. */
-export default function Halaman() {
-  return useStudyAi() ? <Summarizer /> : <NotOpenYet title={title} />
-}
 
 /** The last summary stays in this tab, so a wrong tap on "back" does not lose it. */
 const KEY = 'carikes.rangkum'
@@ -59,7 +53,8 @@ function save(saved: Saved | null) {
 
 type Failed = { page: Page; n: number; message: string }
 
-function Summarizer() {
+/** PRD F-11: photos or a file of book pages become a complete summary, then questions. Nothing is stored on the server. */
+export default function Halaman() {
   const profile = useProfile()
   const [params] = useSearchParams()
   const options = allowedSubjects(profile, subjects)

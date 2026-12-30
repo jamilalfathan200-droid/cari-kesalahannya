@@ -6,7 +6,6 @@ const valid: OnboardingValues = {
   level: 'SMP',
   grade: 8,
   elective_subject_ids: ['sub-fisika'],
-  parent_email: ' ibu@example.com ',
   consent: true,
 }
 
@@ -20,7 +19,6 @@ describe('validateOnboarding', () => {
         level: 'SMP',
         grade: 8,
         elective_subject_ids: [],
-        parent_email: 'ibu@example.com',
       },
     })
   })
@@ -31,7 +29,6 @@ describe('validateOnboarding', () => {
       level: null,
       grade: null,
       elective_subject_ids: [],
-      parent_email: 'bukan-email',
       consent: false,
     })
     expect(r.ok).toBe(false)
@@ -39,8 +36,7 @@ describe('validateOnboarding', () => {
       nickname: 'Nama panggilan minimal 2 huruf.',
       level: 'Pilih jenjangmu.',
       grade: 'Pilih kelasmu.',
-      parent_email: 'Email orang tua belum benar. Contoh: nama@gmail.com',
-      consent: 'Centang izin orang tua dulu.',
+      consent: 'Centang dulu untuk lanjut.',
     })
   })
 

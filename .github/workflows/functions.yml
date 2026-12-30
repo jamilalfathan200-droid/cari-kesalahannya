@@ -12,7 +12,6 @@ on:
       - 'supabase/functions/**'
       - 'supabase/config.jsonc'
       - 'src/lib/check/**'
-      - 'src/lib/features.ts'
       - 'src/lib/schemas/item.ts'
       - 'src/types/domain.ts'
   workflow_dispatch:
@@ -52,3 +51,9 @@ jobs:
         run: supabase link --project-ref "$SUPABASE_PROJECT_REF"
       - if: steps.ready.outputs.ok == 'true'
         run: supabase functions deploy --yes
+      # T-72: these two are gone from the repo; remove this step after one run.
+      - if: steps.ready.outputs.ok == 'true'
+        run: |
+          for f in notify-parent announce-study-ai; do
+            supabase functions delete "$f" --yes || echo "::warning::$f was not deleted"
+          done

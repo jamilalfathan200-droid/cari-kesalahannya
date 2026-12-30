@@ -5,11 +5,7 @@ import type { Profile } from '@/types/domain'
 const base = {
   nickname: 'Siswa Contoh',
   role: 'student',
-  parent_email: 'orang.tua@example.com',
-  parent_token: '00000000-0000-0000-0000-000000000000',
   consent_at: '2026-12-17T00:00:00+07:00',
-  parent_notified_at: null,
-  study_ai_notice_at: '2026-12-30T00:00:00+07:00',
   created_at: '2026-12-17T00:00:00+07:00',
 } as const
 

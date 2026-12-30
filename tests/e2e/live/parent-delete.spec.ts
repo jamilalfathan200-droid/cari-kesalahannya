@@ -2,7 +2,6 @@ import { expect, test } from '@playwright/test'
 import { OUT, harness } from '../support/harness.ts'
 import {
   API,
-  FAKE,
   LIVE as BASE,
   localKeys,
   onboard,
@@ -16,8 +15,6 @@ const check = (ok, msg) => {
   log((ok ? 'ok   ' : 'FAIL ') + msg)
   if (!ok) problems.push(msg)
 }
-const post = (url, body) =>
-  fetch(url, { method: 'POST', body: JSON.stringify(body) })
 const upload = (path) =>
   fetch(`${API}/storage/v1/object/homework-photos/${path}`, {
     method: 'POST',
@@ -34,14 +31,12 @@ const objects = (uid) =>
   )
 const uidOf = (email) => sql(`select id from auth.users where email='${email}'`)
 
-test('Email orang tua, hapus data, hapus foto otomatis', async ({
+test('Hapus data lewat link lama dan Pengaturan, hapus foto otomatis', async ({
   browser,
 }) => {
   const stamp = Date.now()
-  const before = (await (await fetch(FAKE + '/emails')).json()).length
 
-  // 1. Email down at onboarding: banner, then "Kirim lagi" works.
-  await post(FAKE + '/email-fail', { fail: true })
+  // 1. A new student gives no parent email.
   const a = `ortu-a-${stamp}@example.com`
   const ctxA = await browser.newContext({
     viewport: { width: 360, height: 780 },
@@ -49,61 +44,14 @@ test('Email orang tua, hapus data, hapus foto otomatis', async ({
   const pa = await ctxA.newPage()
   await signIn(pa, a)
   await onboard(pa)
-  const banner = pa.getByText('Email ke orang tuamu belum terkirim')
-  await banner.waitFor({ timeout: 10000 })
-  await pa
-    .getByRole('button', { name: 'Kirim lagi' })
-    .waitFor({ timeout: 10000 })
   const uidA = uidOf(a)
   check(
-    sql(
-      `select parent_notified_at is null from profiles where id='${uidA}'`,
-    ) === 't',
-    'failed send leaves parent_notified_at empty',
+    sql(`select parent_email is null from profiles where id='${uidA}'`) === 't',
+    'no parent email stored',
   )
-  await pa.screenshot({ path: OUT + '/t28-banner.png' })
-  await post(FAKE + '/email-fail', { fail: false })
-  await pa.getByRole('button', { name: 'Kirim lagi' }).click()
-  await banner.waitFor({ state: 'detached', timeout: 10000 })
-  check(
-    sql(
-      `select parent_notified_at is not null from profiles where id='${uidA}'`,
-    ) === 't',
-    'retry sets parent_notified_at',
-  )
-  let emails = (await (await fetch(FAKE + '/emails')).json()).slice(before)
-  check(emails.length === 1, `one email sent (got ${emails.length})`)
-  const mail = emails[0]
   const token = sql(`select parent_token from profiles where id='${uidA}'`)
-  check(mail?.to?.[0] === 'ortu@example.com', 'email goes to the parent')
-  check(mail?.auth === 'Bearer fake-resend-key', 'Resend key in header')
-  check(
-    mail?.text?.includes(`http://localhost:4174/hapus-data?token=${token}`),
-    'email has the delete link',
-  )
-  check(mail?.text?.includes('/privasi'), 'email links the privacy page')
-  await pa.reload()
-  await pa.getByText('Ayo cari').waitFor()
-  check(!(await banner.isVisible()), 'no banner after reload')
-  // Retry again server-side: no second email.
-  const jwtA = await pa.evaluate(() => {
-    for (const k of Object.keys(localStorage))
-      if (k.includes('auth-token'))
-        return JSON.parse(localStorage[k]).access_token
-  })
-  const again = await (
-    await fetch(`${API}/functions/v1/notify-parent`, {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${jwtA}`, apikey: PUB },
-    })
-  ).json()
-  emails = (await (await fetch(FAKE + '/emails')).json()).slice(before)
-  check(
-    again.ok === true && emails.length === 1,
-    'already notified: no second email',
-  )
 
-  // 2. Parent link deletes the account, files included; reused link refuses.
+  // 2. The link in an email sent before T-72 deletes the account, files included; reused link refuses.
   check((await upload(`${uidA}/p1.jpg`)).ok, 'photo uploaded for A')
   const parent = await browser.newContext({
     viewport: { width: 360, height: 780 },
@@ -142,25 +90,6 @@ test('Email orang tua, hapus data, hapus foto otomatis', async ({
   await signIn(pb, b)
   await onboard(pb, { nickname: 'Bima' })
   const uidB = uidOf(b)
-  for (
-    let i = 0;
-    i < 20 &&
-    sql(
-      `select parent_notified_at is not null from profiles where id='${uidB}'`,
-    ) !== 't';
-    i++
-  )
-    await pb.waitForTimeout(300)
-  check(
-    sql(
-      `select parent_notified_at is not null from profiles where id='${uidB}'`,
-    ) === 't',
-    'onboarding sends the email right away',
-  )
-  check(
-    !(await pb.getByText('Email ke orang tuamu belum terkirim').isVisible()),
-    'no banner when the email went out',
-  )
   check(
     (await upload(`${uidB}/p1.jpg`)).ok && (await upload(`${uidB}/p2.jpg`)).ok,
     'photos uploaded for B',

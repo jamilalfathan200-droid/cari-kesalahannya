@@ -12,7 +12,7 @@ Kodenya sudah siap. Yang tersisa adalah pengaturan di akun-akun Anda, yang hanya
 
 Selama langkah 3 belum selesai, app di Vercel tetap berjalan sebagai prototipe dengan data contoh. Jadi Anda tidak merusak apa pun dengan mengerjakan langkah 1–2 pelan-pelan.
 
-**Urutan:** 1 Supabase → 2 Login Google → 3 Nyalakan app → 4 Jadi admin → 5 AI gratis → 6 Domain dan email → 7 Periksa soal dan uji foto → 8 Kunci cadangan. Setelah langkah 4, app sudah bisa dipakai dengan login Google. Langkah 5 menyalakan fitur foto. Langkah 6 menyalakan login lewat email dan email ke orang tua.
+**Urutan:** 1 Supabase → 2 Login Google → 3 Nyalakan app → 4 Jadi admin → 5 AI gratis → 6 Domain dan email → 7 Periksa soal dan uji foto → 8 Kunci cadangan. Setelah langkah 4, app sudah bisa dipakai dengan login Google. Langkah 5 menyalakan fitur foto. Langkah 6 menyalakan login lewat email.
 
 ---
 
@@ -74,7 +74,7 @@ Nama harus persis sama, huruf besar semua, dengan garis bawah. Simpan di tab **S
 
 **Cek:**
 - Buka https://supabase.com/dashboard/project/_/editor. Di daftar kiri, tekan `chapters`: di bawah tabel tertulis 309 baris (records). Tekan `items`: 95 baris.
-- Buka https://supabase.com/dashboard/project/_/functions. Ada daftar fungsi, antara lain `read-photo`, `next-hint`, `draft-items`, `notify-parent`.
+- Buka https://supabase.com/dashboard/project/_/functions. Ada daftar fungsi, antara lain `read-photo`, `next-hint`, `draft-items`, `delete-my-data`.
 
 Setelah ini, setiap perubahan database atau fungsi yang di-push ke GitHub terpasang otomatis.
 
@@ -186,8 +186,7 @@ Dua isian ini menyalakan Foto PR, petunjuk AI, batu loncatan, dan "Buat draf den
 ## 6. Domain dan email
 
 Tanpa langkah ini:
-- login lewat email tidak sampai ke siswa (Supabase hanya mengirim ke anggota tim project), dan
-- email pemberitahuan ke orang tua tidak terkirim.
+- login lewat email tidak sampai ke siswa (Supabase hanya mengirim ke anggota tim project).
 
 Login Google tetap jalan. Langkah ini butuh biaya domain dan waktu tunggu, jadi boleh dikerjakan belakangan, tapi harus selesai sebelum uji coba ke siswa (T-34).
 
@@ -223,15 +222,9 @@ Login Google tetap jalan. Langkah ini butuh biaya domain dan waktu tunggu, jadi 
 3. Tekan **Save changes**.
 4. Buka https://supabase.com/dashboard/project/_/auth/rate-limits. Di baris batas email per jam, ubah menjadi `100` → **Save changes**.
 
-### 6D. Email ke orang tua
+### 6D. Email ke orang tua (tidak dipakai lagi)
 
-**Sudah selesai dan diuji pada 24 Des 2026.** Alamat pengirim `halo@carikes.my.id` tidak bisa menerima email; kontak di halaman Privasi memakai Gmail khusus carikes.
-
-1. Buka https://supabase.com/dashboard/project/_/functions/secrets. Tambahkan tiga baris (pakai **Add another**), lalu **Save**:
-   - `RESEND_API_KEY` = kunci API Resend dari 6B
-   - `EMAIL_FROM` = `carikes <halo@domain-anda>`
-   - `SITE_URL` = `https://cari-kesalahannya.vercel.app`
-2. Kalau di langkah 3 Anda mengisi `VITE_CONTACT_EMAIL` dengan email pribadi, ganti sekarang di Vercel menjadi `halo@domain-anda`, lalu **Redeploy** lagi.
+Sejak 30 Des 2026 carikes tidak mengirim email ke orang tua. Lewati langkah ini.
 
 ### 6E. Penghapus foto otomatis
 
@@ -253,8 +246,7 @@ Setiap hari pukul 03.00 WIB, Supabase menghapus foto PR yang sudah lebih dari 7 
 **Cek langkah 6:**
 - Status domain di https://resend.com/domains **Verified**.
 - Di HP, keluar dari app → masuk lewat link email memakai alamat lain (misalnya email keluarga): emailnya sampai (cek juga folder Spam).
-- Buat akun uji dengan link email dan isi **Email orang tua atau wali** dengan email Anda sendiri. Email "Anak Anda mendaftar di carikes" masuk. Klik **hapus data** di email itu → centang → **Hapus semua data** → muncul "Data sudah dihapus". Masuk lagi dengan email akun uji: app meminta data awal dari nol.
-- Kalau email orang tua gagal, Beranda siswa menampilkan kotak "Email ke orang tuamu belum terkirim" dengan tombol **Kirim lagi**. Biasanya artinya secret di 6D belum lengkap.
+- Buat akun uji dengan link email. Buka **Pengaturan** → **Hapus semua dataku** → ketik HAPUS. Masuk lagi dengan email akun uji: app meminta data awal dari nol.
 - Penghapus foto: jalankan SQL ini **dua kali** dengan jeda 10 detik di https://supabase.com/dashboard/project/_/sql/new. Kolom `hasil` harus **BERHASIL**. (Status "succeeded" di halaman Cron tidak cukup: itu hanya berarti panggilannya terkirim.)
   ```sql
   select net.http_post(

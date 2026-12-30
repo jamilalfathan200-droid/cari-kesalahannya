@@ -44,7 +44,7 @@ const pages: [string, string][] = [
   ['/foto', 'Foto PR'],
   ['/foto/contoh', 'Sesi foto'],
   ['/tangga/contoh', 'Batu loncatan'],
-  ['/hapus-data?token=contoh', 'Hapus data (link dari email orang tua)'],
+  ['/hapus-data?token=contoh', 'Hapus data (link di email lama)'],
   ['/buku-kesalahan', 'Buku Kesalahan'],
   ['/pengaturan', 'Pengaturan'],
   ['/privasi', 'Privasi'],

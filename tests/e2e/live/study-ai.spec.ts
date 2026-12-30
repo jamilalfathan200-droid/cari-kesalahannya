@@ -1,30 +1,15 @@
 import { expect, test } from '@playwright/test'
 import { OUT, harness } from '../support/harness.ts'
-import {
-  API,
-  fake,
-  LIVE as BASE,
-  onboard,
-  signIn,
-  sql,
-} from '../support/live.ts'
+import { fake, LIVE as BASE, onboard, signIn, sql } from '../support/live.ts'
 
 const { problems, audit } = harness()
 const EMAIL = `study-ai-${Date.now()}@example.com`
 
-test('Rangkum materi dan Tanya tutor: server menunggu kabar ke orang tua, lalu terbuka tanpa menyimpan isinya', async ({
+test('Rangkum materi dan Tanya tutor: terbuka untuk siswa baru, tanpa menyimpan isinya', async ({
   page,
 }) => {
   page.on('pageerror', (e) => problems.push('pageerror: ' + e.message))
-  let headers: Record<string, string> = {}
   const received: string[] = []
-  page.on('request', (r) => {
-    if (r.url().startsWith(API) && r.headers().authorization)
-      headers = {
-        authorization: r.headers().authorization,
-        apikey: r.headers().apikey,
-      }
-  })
   page.on('response', async (r) => {
     if (r.url().includes('/functions/v1/'))
       received.push(await r.text().catch(() => ''))
@@ -36,50 +21,6 @@ test('Rangkum materi dan Tanya tutor: server menunggu kabar ke orang tua, lalu t
   const uid = sql(`select id from auth.users where email='${EMAIL}'`)
   const used = () =>
     Number(sql(`select count(*) from ai_usage where user_id='${uid}'`))
-
-  // The first email to the parent names both tools, so a new student has them.
-  await expect
-    .poll(() =>
-      sql(
-        `select study_ai_notice_at is not null from profiles where id='${uid}'`,
-      ),
-    )
-    .toBe('t')
-  // An account from before that email: the server refuses, before any AI call.
-  sql(`update profiles set study_ai_notice_at=null where id='${uid}'`)
-  await page.goto(BASE + '/tanya/ch-matematika-8-3')
-  await page.getByText('Fitur ini belum dibuka').waitFor()
-  for (const name of ['read-page', 'make-quiz', 'ask-tutor']) {
-    const r = await fetch(`${API}/functions/v1/${name}`, {
-      method: 'POST',
-      headers: { ...headers, 'Content-Type': 'application/json' },
-      body: '{}',
-    })
-    expect(r.status, name).toBe(403)
-    expect((await r.json()).code).toBe('not_open')
-  }
-  expect(used()).toBe(0)
-  const announce = async () => {
-    const r = await fetch(`${API}/functions/v1/announce-study-ai`, {
-      method: 'POST',
-      headers: { ...headers, 'Content-Type': 'application/json' },
-      body: '{}',
-    })
-    return { status: r.status, body: await r.json() }
-  }
-  expect((await announce()).status).toBe(403)
-
-  // The owner sends the email from the admin page; that opens the tools.
-  sql(
-    `update profiles set study_ai_notice_at=now() where study_ai_notice_at is null and id<>'${uid}'`,
-  )
-  sql(`update profiles set role='admin' where id='${uid}'`)
-  await page.goto(BASE + '/admin/kabar')
-  await page.getByText('1 orang tua belum diberi kabar.').waitFor()
-  await page.getByRole('button', { name: /^Kirim email/ }).click()
-  await page.getByText('Semua orang tua sudah diberi kabar.').waitFor()
-  expect((await announce()).body).toEqual({ sent: 0, left: 0 })
-  sql(`update profiles set role='student' where id='${uid}'`)
 
   // Tutor: a reply that holds the answer is thrown away and asked again.
   await page.goto(BASE + '/tanya/ch-matematika-8-3')
