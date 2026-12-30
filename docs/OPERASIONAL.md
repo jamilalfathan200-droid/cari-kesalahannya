@@ -71,6 +71,7 @@ Data dipulihkan ke proyek Supabase **baru**, bukan ke proyek yang masih berisi a
    ```bash
    scripts/restore-backup.sh carikes.sql
    ```
-4. Ulangi LANGKAH-PEMILIK langkah 2, 3, 5, dan 6 untuk proyek baru, lalu hapus `carikes.sql` dan `kunci.txt` dari komputer.
+4. Kalau cadangannya dibuat sebelum 30 Desember 2026, hapus lagi email orang tua di dalamnya lewat SQL Editor: `update public.profiles set parent_email = null;`
+5. Ulangi LANGKAH-PEMILIK langkah 2, 3, 5, dan 6 untuk proyek baru, lalu hapus `carikes.sql` dan `kunci.txt` dari komputer.
 
 Pemulihan ini sudah diuji di database lokal pada 24 Des 2026: akun, riwayat, dan 5.452 soal kembali sama persis. Belum pernah diuji ke proyek Supabase sungguhan.

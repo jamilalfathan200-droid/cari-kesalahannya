@@ -916,7 +916,7 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Do: drop the parent email from `/mulai` and Pengaturan, the retry banner, `/admin/kabar`, `notify-parent`, `announce-study-ai` and `_shared/email.ts`; remove the gate of T-68; `parent_email` becomes nullable (migration `20261230100000`); update `/privasi`.
 - Done when: a new student signs up without a parent email and can open both tools at once.
 - How to check (for the user): daftar dengan akun baru; tidak ada kolom email orang tua, dan "Rangkum materi" langsung ada di Beranda.
-- Notes: the consent checkbox stays. `/hapus-data` and `parent-delete-data` stay, so links in emails already sent still work. Addresses collected earlier are still in the database; deleting them (with `parent_notified_at` and `study_ai_notice_at`) waits for the owner's answer. Both functions were deleted from Supabase on 30 Desember 2026.
+- Notes: the consent checkbox stays. `/hapus-data` and `parent-delete-data` stay, so links in emails already sent still work. Addresses collected earlier were erased in T-74. Both functions were deleted from Supabase on 30 Desember 2026.
 
 ### T-73 Kotak berwarna, latar mint, dan karakter C
 - [x] status
@@ -925,6 +925,14 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Do: tokens `background`, `card`, `card-coral`, `field`; `bg-subject`; `Mascot` with `src/lib/mascot.ts`; sound `hello`.
 - Done when: every text pair is at least 4.5:1, the box color says what it is about, and the letter C changes its line and gesture on a tap.
 - How to check (for the user): Beranda, kartu "Target hari ini", ketuk si C beberapa kali. Lalu buka Foto, Buku, dan Profil.
+
+### T-74 Hapus email orang tua yang lama
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-72 · Feature: F-01
+- Goal: no parent address is left in the database (owner's decision, 30 Desember 2026).
+- Do: migration `20261230200000` empties `profiles.parent_email` and fails if one is left. The column stays so older backups can be restored.
+- Done when: the Database workflow is green; the accounts and their answers are unchanged.
+- Notes: locked weekly backups made before this day still hold the addresses until GitHub deletes them (14 days). After restoring one, run the update of this migration again.
 
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status

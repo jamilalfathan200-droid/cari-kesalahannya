@@ -162,7 +162,7 @@ Helper: `is_admin()` SQL function, `security definer`, `stable`, returns `exists
 | grade | int not null | check 7-12; SMP 7-9, SMA 10-12 (check constraint) |
 | elective_subject_ids | uuid[] not null default '{}' | used only for grade 11-12 |
 | role | text not null default 'student' | check in ('student','admin') |
-| parent_email | text null | no longer collected or shown (T-72); old rows keep it |
+| parent_email | text null | always empty: no longer collected (T-72), old addresses erased (T-74). Kept so backups made before 30 Desember 2026 can be restored |
 | parent_token | uuid not null default gen_random_uuid() unique | used in the delete link of emails sent before T-72 |
 | consent_at | timestamptz not null | when the student ticked consent |
 | parent_notified_at | timestamptz | unused since T-72 |
