@@ -95,7 +95,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | F-22 | Tanya tutor AI | Siswa bertanya tentang satu bab; AI menjelaskan dan memberi langkah awal, bukan jawaban akhir | MVP |
 | F-23 | Rangkuman & soal dari link YouTube | - | v2 |
 | F-12 | Ulangan Pintar | Soal bank yang pernah salah muncul lagi setelah 1, 3, 7, dan 14 hari, paling banyak 10 sekali duduk | MVP |
-| F-14 | Target harian & lencana "Detektif" | Target 5 soal per hari, karakter huruf C yang mengajak belajar, hitungan hari beruntun, 8 lencana di Profil. Tanpa poin, level, atau papan peringkat | MVP |
+| F-14 | Target harian & lencana "Detektif" | Target 5 soal per hari sebagai 5 bulatan yang dicap, karakter huruf C yang mengajak belajar, hitungan hari beruntun, 8 lencana di Profil. Tiap lencana membuka satu barang untuk mendandani si C. Tanpa poin, level, atau papan peringkat | MVP |
 | F-15 | Simulasi Ujian | Pilih mapel, bab, dan 10/20/30 soal; ada batas waktu, nilai, bab yang masih lemah, dan pembahasan | MVP |
 | F-21 | Rangkuman Bab & kartu hafalan | Penjelasan lengkap tiap bab dengan bahasa santai, rumus, satu contoh soal, dan kesalahan yang sering terjadi, lalu 15 sampai 30 kartu hafalan | MVP |
 | F-13 | Mode kelas untuk guru & kuis kelas | - | v2 |
@@ -130,6 +130,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 - Setiap bab yang punya soal menampilkan progres, misalnya "3 dari 8 soal".
 
 **F-04 Latihan bank soal**
+- Si C menanggapi jawaban siswa: melompat saat benar, berpikir saat keliru, menunjuk saat ada petunjuk. Kalimatnya tidak pernah memuat jawaban.
 - Kelima jenis soal bisa dimainkan sampai selesai di layar 360px.
 - Kartu urutan bisa diseret dengan jari di HP.
 - Untuk soal yang jawabannya 8, "13 - 5", "13−5", dan "8" semuanya diterima.
@@ -218,9 +219,12 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 
 **F-14 Target harian & lencana**
 - Karakter C di kartu Target menyapa siswa, bergerak sesuai kalimatnya, dan mengganti kalimat saat diketuk. Angkanya diambil dari latihan siswa sendiri. Bunyinya ikut sakelar "Efek suara".
-- Beranda menampilkan jumlah soal hari ini dari target 5, dan jumlah hari beruntun.
+- Beranda menampilkan 5 bulatan target (satu dicap untuk tiap soal yang selesai hari ini), tulisan jumlahnya, dan jumlah hari beruntun.
 - Hari beruntun tidak putus selama siswa belajar kemarin atau hari ini.
 - Lencana yang belum didapat menampilkan kemajuannya ("11 dari 25"). Tidak ada perbandingan dengan siswa lain.
+- Lencana yang baru didapat dirayakan sekali, setelah latihan selesai atau saat membuka Beranda, tidak di tengah soal. Di HP yang baru dipakai, lencana lama tidak dirayakan ulang.
+- "Dandani si C": tiap lencana membuka satu barang (topi, kacamata, tas, dan lainnya). Barang yang masih terkunci menampilkan syarat dan kemajuannya. Pilihan tersimpan di HP itu, tidak dikirim ke server, dan ikut terhapus oleh "Hapus semua dataku".
+- Barang yang dipakai terlihat di Beranda dan saat latihan.
 
 **F-15 Simulasi Ujian**
 - Siswa bisa menambah bab dari kelas sebelumnya di jenjang yang sama. Waktunya 1,5 menit per soal.
@@ -230,7 +234,8 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 
 **F-21 Rangkuman Bab & kartu hafalan**
 - Semua 309 bab punya penjelasan lengkap: paling sedikit 4 bagian dan 250 kata, dengan bahasa santai, contoh sehari-hari, lalu "Ringkasnya". Setiap rangkuman menulis bahwa isinya dibuat dengan bantuan AI dan belum diperiksa guru.
-- Setiap bab punya 15 sampai 30 kartu yang berbeda (target 20, tergantung banyaknya hafalan di bab itu), diambil dari istilah, rumus, dan pertanyaan di rangkumannya. Siswa mencoba mengingat dulu, baru menekan "Lihat jawaban".
+- Setiap bab punya 15 sampai 30 kartu yang berbeda (target 20, tergantung banyaknya hafalan di bab itu), diambil dari istilah, rumus, dan pertanyaan di rangkumannya. Siswa mencoba mengingat dulu, baru mengetuk kartu (atau "Lihat jawaban") sampai kartunya berbalik.
+- Setelah terbalik, geser ke kanan berarti hafal dan ke kiri belum. Tombol "Sudah hafal" dan "Belum hafal" melakukan hal yang sama.
 - Kartu yang "Belum hafal" muncul lagi di akhir. Hasil kartu tidak disimpan.
 
 **F-11 Rangkum materi**
@@ -259,6 +264,7 @@ Versi dokumen: 1.2 · 17 Desember 2026 · Pembuat: alfadev · Sumber: rencana fi
 | Data awal | Nama panggilan, jenjang, kelas, mapel pilihan (11–12), centang izin |
 | Beranda | Sapaan, target hari ini dan Ulangan Pintar, kotak mapel berwarna, tombol "Foto PR-ku", "Rangkum materi", dan "Simulasi Ujian", kartu "Kesalahan yang sering kamu lewatkan" |
 | Panduan | Semua fitur dalam 4 kelompok; ketuk satu fitur untuk membuka cara pakai dan hasilnya |
+| Dandani si C | Si C dengan barang yang dipakai, lalu 8 barang beserta lencana yang membukanya |
 | Rangkuman | Tab "Rangkuman" dan "Kartu hafalan" untuk satu bab, tombol ke latihan bab itu |
 | Rangkum materi | Pilih mapel, foto atau unggah sampai 10 halaman, lalu rangkuman per bagian, rumus, dan pilihan membuat soal |
 | Tanya tutor | Percakapan tentang satu bab, contoh pertanyaan, kolom tulis, tombol lapor |

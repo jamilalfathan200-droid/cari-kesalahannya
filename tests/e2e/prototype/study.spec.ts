@@ -44,6 +44,32 @@ test('Rangkuman, kartu hafalan, simulasi ujian, ulangan, lencana', async ({
   await audit(page, 'Beranda')
   await shot('beranda')
 
+  // A badge this phone has not celebrated: stamped once, its item is worn
+  await page.evaluate(() =>
+    localStorage.setItem(
+      'carikes.si-c.user-prototype',
+      '{"seen":["pemula","penjelajah"]}',
+    ),
+  )
+  await page.reload()
+  const news = page.getByRole('dialog', { name: 'Lencana baru: Mulai Tekun' })
+  await news.waitFor()
+  await audit(page, 'Lencana baru')
+  await shot('lencana-baru', false)
+  await page.getByRole('button', { name: 'Pakaikan sekarang' }).click()
+  await news.waitFor({ state: 'detached' })
+  await page.reload()
+  await page.getByRole('link', { name: 'Dandani si C' }).click()
+  const glasses = page.getByRole('button', { name: /^Kacamata/ })
+  await expect(glasses).toHaveAttribute('aria-pressed', 'true')
+  await audit(page, 'Dandani si C')
+  await shot('dandani')
+  await glasses.click()
+  await expect(glasses).toHaveAttribute('aria-pressed', 'false')
+  await page.getByText('Topi wisuda (terkunci)').waitFor()
+  await expect(news, 'celebrated once').toHaveCount(0)
+  await page.goto(BASE + '/')
+
   // The guide: every feature opens, and its links lead to real pages
   await page.getByRole('link', { name: 'Panduan semua fitur' }).click()
   await page.getByRole('heading', { name: 'Panduan fitur' }).waitFor()
@@ -91,8 +117,32 @@ test('Rangkuman, kartu hafalan, simulasi ujian, ulangan, lencana', async ({
   await page.getByRole('button', { name: 'Lihat jawaban' }).click()
   await shot('kartu-jawaban', false)
   await page.getByRole('button', { name: 'Belum hafal' }).click()
+  await page.getByRole('button', { name: 'Lihat jawaban' }).waitFor()
   await page.getByText(`0 dari ${total} kartu hafal`).waitFor()
-  for (let i = 0; i < total; i++) {
+  // The same by hand: a tap turns the card, a swipe answers it.
+  const box = (await page.locator('[data-kartu]').boundingBox())!
+  const [x, y] = [box.x + box.width / 2, box.y + box.height / 2]
+  const swipe = async (dx: number) => {
+    await page.mouse.move(x, y)
+    await page.mouse.down()
+    await page.mouse.move(x + dx, y, { steps: 6 })
+    await page.mouse.up()
+  }
+  const answered = page.getByRole('button', { name: 'Sudah hafal' })
+  await swipe(160)
+  await expect(answered, 'no answer before the card is open').toBeHidden()
+  await page.mouse.click(x, y)
+  await answered.waitFor()
+  await swipe(40)
+  await expect(answered, 'a short pull lets go').toBeVisible()
+  await swipe(160)
+  await page.getByText(`1 dari ${total} kartu hafal`).waitFor()
+  await page.mouse.click(x, y)
+  await answered.waitFor()
+  await swipe(-160)
+  await page.getByRole('button', { name: 'Lihat jawaban' }).waitFor()
+  await page.getByText(`1 dari ${total} kartu hafal`).waitFor()
+  for (let i = 1; i < total; i++) {
     await page.getByRole('button', { name: 'Lihat jawaban' }).click()
     await page.getByRole('button', { name: 'Sudah hafal' }).click()
   }

@@ -1,28 +1,15 @@
-import {
-  ArrowCounterClockwiseIcon,
-  CheckCircleIcon,
-  CompassIcon,
-  FlameIcon,
-  MagnifyingGlassIcon,
-  type Icon,
-} from '@phosphor-icons/react'
-import { badges, type BadgeKind } from '@/lib/habits'
+import { CheckCircleIcon } from '@phosphor-icons/react'
+import { badges } from '@/lib/habits'
 import { cn } from '@/lib/utils'
 import type { Attempt } from '@/types/domain'
-
-const icons: Record<BadgeKind, Icon> = {
-  found: MagnifyingGlassIcon,
-  streak: FlameIcon,
-  repaired: ArrowCounterClockwiseIcon,
-  subjects: CompassIcon,
-}
+import { badgeIcons } from './badge-icons'
 
 /** Profil: "Detektif" badges, earned or with the progress so far (PRD F-14). */
 export function BadgeList({ attempts }: { attempts: Attempt[] }) {
   return (
     <ul className="mt-3 grid grid-cols-2 gap-2.5">
       {badges(attempts).map((b) => {
-        const Glyph = icons[b.kind]
+        const Glyph = badgeIcons[b.kind]
         return (
           <li
             key={b.id}

@@ -942,6 +942,14 @@ Phases: 0 Setup · 1 Prototype · 2 Backend · 3 Frontend wiring · 4 Integratio
 - Done when: every student feature is listed and every button in the guide opens a real page.
 - How to check (for the user): Beranda, tombol "?" di kanan atas, lalu ketuk beberapa fitur.
 
+### T-76 Lima tambahan desain interaktif
+- [x] status
+- Phase: 5 Testing & polish · Depends on: T-73, T-75 · Feature: F-04, F-14, F-21
+- Goal: practising feels livelier without distracting (owner chose all five).
+- Do: the letter C reacts in the player; flashcards turn over and can be swiped; a new badge is celebrated once; the daily target is five stamps; badges open clothes for the letter C on `/dandani`.
+- Done when: all five work at 360px, by keyboard and with reduced motion; the old card buttons still work.
+- How to check (for the user): jawab satu soal, buka Kartu hafalan lalu ketuk dan geser, lalu tekan "Dandani si C" di Beranda.
+
 ### T-34 Pemeriksaan akhir dan uji coba ke siswa
 - [ ] status
 - Phase: 6 Deploy · Depends on: T-31, T-32, T-33 · Feature: all MVP · **Owner: user**

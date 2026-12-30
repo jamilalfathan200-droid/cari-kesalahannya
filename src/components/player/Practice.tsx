@@ -5,6 +5,7 @@ import {
 import { useState } from 'react'
 import { useLocation, useSearchParams } from 'react-router'
 import { DetailLayout } from '@/components/layout/DetailLayout'
+import { NewBadge } from '@/components/patterns/NewBadge'
 import { NextButton } from '@/components/patterns/NextButton'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -135,6 +136,7 @@ export function Practice({
           </Button>
         </div>
         <NextButton to={back}>{backLabel}</NextButton>
+        <NewBadge />
       </DetailLayout>
     )
   }

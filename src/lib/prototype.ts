@@ -93,11 +93,14 @@ export function wipePrototype() {
   setPrototype(initial)
 }
 
-/** Clears this browser's carikes session data and leaves a notice for Masuk. */
+/** Clears this browser's carikes session data and the letter C's clothes (wardrobe.ts) and leaves a notice for Masuk. */
 export function forgetLocalData() {
   try {
     for (const k of Object.keys(sessionStorage)) {
       if (k.startsWith('carikes.')) sessionStorage.removeItem(k)
+    }
+    for (const k of Object.keys(localStorage)) {
+      if (k.startsWith('carikes.si-c.')) localStorage.removeItem(k)
     }
     // The sign-in guard does the redirect; Masuk reads this to confirm.
     sessionStorage.setItem(DELETED_KEY, '1')

@@ -6,6 +6,7 @@ import {
   ChartBarIcon,
   ChatCircleTextIcon,
   ClockCounterClockwiseIcon,
+  CoatHangerIcon,
   CrosshairIcon,
   ExamIcon,
   FlameIcon,
@@ -133,8 +134,8 @@ const groups: { id: string; title: string; tone: string; items: Feature[] }[] =
           use: 'Menghafal istilah dan rumus satu bab.',
           steps: [
             'Buka rangkuman bab, lalu pilih "Kartu hafalan".',
-            'Ingat dulu jawabannya, baru tekan "Lihat jawaban".',
-            'Pilih "Sudah hafal" atau "Belum hafal".',
+            'Ingat dulu jawabannya, lalu ketuk kartunya supaya berbalik.',
+            'Geser ke kanan kalau hafal, ke kiri kalau belum. Tombol di bawahnya sama saja.',
           ],
           result: '15 sampai 30 kartu. Yang belum hafal muncul lagi.',
           open: beranda,
@@ -174,7 +175,7 @@ const groups: { id: string; title: string; tone: string; items: Feature[] }[] =
           icon: FlameIcon,
           use: 'Mengajak kamu belajar sedikit setiap hari.',
           steps: [
-            'Kerjakan 5 soal sehari.',
+            'Kerjakan 5 soal sehari. Tiap soal selesai, satu bulatan dicap.',
             'Ketuk si C di Beranda untuk membaca ajakannya.',
           ],
           result: 'Jumlah soal hari ini dan berapa hari kamu beruntun.',
@@ -220,6 +221,19 @@ const groups: { id: string; title: string; tone: string; items: Feature[] }[] =
           steps: ['Buka menu Profil.'],
           result: 'Akurasi tiap mapel dan 8 lencana yang bisa kamu kumpulkan.',
           open: { to: '/profil', label: 'Buka Profil' },
+        },
+        {
+          name: 'Dandani si C',
+          icon: CoatHangerIcon,
+          use: 'Memakaikan topi, kacamata, tas, dan lainnya ke si C.',
+          steps: [
+            'Kumpulkan lencana. Setiap lencana membuka satu barang.',
+            'Tekan "Dandani si C" di kartu Target hari ini.',
+            'Ketuk barangnya untuk memakai atau melepas.',
+          ],
+          result:
+            'Si C tampil dengan barang pilihanmu di Beranda dan saat latihan. Pilihannya tersimpan di HP itu saja.',
+          open: { to: '/dandani', label: 'Buka Dandani si C' },
         },
       ],
     },

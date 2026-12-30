@@ -1,12 +1,15 @@
-import { FlameIcon } from '@phosphor-icons/react'
+import { CheckFatIcon, CoatHangerIcon, FlameIcon } from '@phosphor-icons/react'
 import { Link } from 'react-router'
 import { Button } from '@/components/ui/button'
-import { Progress } from '@/components/ui/progress'
 import { DAILY_TARGET, doneToday, streaks } from '@/lib/habits'
 import { mascotLines } from '@/lib/mascot'
 import { Mascot } from './Mascot'
+import { Reveal } from './Reveal'
 import type { HistoryAttempt } from '@/lib/queries'
 import { dueReviews, nextReviewLabel, reviewPlan } from '@/lib/review'
+
+/** Stamps are never quite straight. */
+const tilt = [-9, 6, -4, 10, -7]
 
 /** Beranda: today's target, the study streak and the questions due for review (PRD F-12, F-14). */
 export function TodayCard({
@@ -47,18 +50,46 @@ export function TodayCard({
           streak: current,
         })}
       />
-      <Progress
-        aria-hidden="true"
-        value={Math.min(done / DAILY_TARGET, 1) * 100}
-        className="mt-3"
-      />
-      <p className="text-muted-foreground mt-1.5 text-sm">
-        {done >= DAILY_TARGET
-          ? `Tercapai! ${done} soal sudah kamu kerjakan hari ini.`
-          : `${done} dari ${DAILY_TARGET} soal`}
-      </p>
+      <ul aria-hidden="true" className="mt-4 flex justify-between gap-2">
+        {Array.from({ length: DAILY_TARGET }, (_, i) =>
+          i < done ? (
+            <Reveal as="li" key={i} effect="fade">
+              <span
+                className="stamp bg-ink text-marker grid size-11 place-items-center rounded-full"
+                style={{
+                  rotate: `${tilt[i]}deg`,
+                  animationDelay: `${150 + i * 130}ms`,
+                }}
+              >
+                <CheckFatIcon weight="fill" className="size-6" />
+              </span>
+            </Reveal>
+          ) : (
+            <li
+              key={i}
+              className="border-ink/50 grid size-11 place-items-center rounded-full border-2 border-dashed font-semibold"
+            >
+              {i + 1}
+            </li>
+          ),
+        )}
+      </ul>
+      <div className="mt-1.5 flex min-h-11 items-center justify-between gap-3 text-sm">
+        <p className="text-muted-foreground">
+          {done >= DAILY_TARGET
+            ? `Tercapai! ${done} soal hari ini.`
+            : `${done} dari ${DAILY_TARGET} soal`}
+        </p>
+        <Link
+          to="/dandani"
+          className="focus-visible:ring-ring inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-md font-semibold underline underline-offset-4 outline-none focus-visible:ring-[3px]"
+        >
+          <CoatHangerIcon aria-hidden="true" className="size-5" />
+          Dandani si C
+        </Link>
+      </div>
       {plan.length > 0 && (
-        <div className="mt-4 flex items-center gap-3 border-t pt-4">
+        <div className="mt-2.5 flex items-center gap-3 border-t pt-4">
           <div className="min-w-0 flex-1">
             <p className="font-semibold">Ulangan Pintar</p>
             <p className="text-muted-foreground text-sm">

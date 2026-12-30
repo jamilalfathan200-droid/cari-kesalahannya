@@ -141,6 +141,14 @@ test('Bab dari database, latihan tersimpan, buku kesalahan, Latih ini, admin', a
     'bank|true|1|false|true|sign_change|Persamaan dan Pertidaksamaan Linear Satu Variabel',
   )
 
+  // The first found mistake is also the first badge; its hat goes on.
+  await page
+    .getByRole('dialog', { name: 'Lencana baru: Detektif Pemula' })
+    .waitFor()
+  await page.getByRole('button', { name: 'Pakaikan sekarang' }).click()
+  await page.getByRole('dialog').waitFor({ state: 'detached' })
+  log('ok   first badge celebrated')
+
   // Progress and stats follow.
   await page.getByRole('link', { name: 'Pilih bab lain' }).click()
   await page.waitForURL('**/mapel/matematika')

@@ -256,6 +256,7 @@ Bucket `homework-photos`, private. Path `{user_id}/{photo_session_id}.jpg`. Poli
 | `/mapel/:slug` | student | Chapters (`slug` may be `ipa` / `ips` for SMP groups) |
 | `/latihan/:chapterId` | student | Bank practice, easy to hard (difficulty asc, then created_at), unanswered first |
 | `/materi/:chapterId` | student | Chapter explanation and flashcards |
+| `/dandani` | student | Dress the letter C with what the badges opened (F-14); choice in localStorage |
 | `/panduan` | student | What every feature does, how to use it, what it gives (F-24); static text in the route file |
 | `/halaman` | student | "Rangkum materi": up to 10 pages, then sections, formulas and self-made questions (F-11) |
 | `/tanya/:chapterId` | student | Tutor for one chapter (F-22) |
@@ -436,6 +437,7 @@ cari-kesalahannya/
 ### Study tools (T-63, T-64, T-65)
 
 - No new tables. Reviews (`src/lib/review.ts`), the daily target, streaks and badges (`src/lib/habits.ts`) are computed from `attempts` on the phone, in the phone's own time zone. `useHistory` therefore loads every attempt, 1,000 rows at a time.
+- The clothes of the letter C and the badges already celebrated live in localStorage only (`carikes.si-c.<user id>`, `src/lib/wardrobe.ts`); "Hapus semua dataku" clears them.
 - Review plan: per bank item, the first wrong answer starts at 1 day; a right answer on or after its due day moves to 3, 7, 14 days and then out; a wrong answer goes back to 1 day. Withdrawn items (no readable prompt) are skipped.
 - Exam (`src/lib/exam.ts`): items spread evenly over the chosen chapters, 90 s each, kept in `sessionStorage` as ids and answers, so a reload keeps the exam and the end time. Answered items are saved as normal `bank` attempts once per exam. Like all bank practice, answers are checked in the browser, so a determined student can read them in the network tab; the exam is a self-test, not a graded one.
 - Summaries: `src/data/materi/<subject>-<level>.txt`, one block per chapter; the format is described in `index.ts`. Each file is its own chunk, loaded when a student opens a summary. `materi.test.ts` checks that every chapter has at least 4 parts, 250 words and 15 to 30 different cards, and that all TeX renders. Written with AI, not reviewed by a teacher.

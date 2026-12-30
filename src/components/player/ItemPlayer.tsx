@@ -4,7 +4,9 @@ import { Link } from 'react-router'
 import { NextButton } from '@/components/patterns/NextButton'
 import { Button } from '@/components/ui/button'
 import type { PlayableItem, SubjectSlug } from '@/types/domain'
+import { CharacterSays } from '@/components/patterns/Character'
 import { Sound } from '@/components/patterns/Sound'
+import { coachLine } from './coach'
 import { HintBox, ResultNote } from './Feedback'
 import { AnswerForm, FixPanel } from './FixPanel'
 import {
@@ -144,6 +146,8 @@ export function ItemPlayer({
   }
 
   const looking = state.phase === 'find'
+  const says = coachLine(state, withFix)
+  const coach = says && <CharacterSays line={says} />
   const marked =
     state.found === null
       ? null
@@ -216,6 +220,7 @@ export function ItemPlayer({
           aria-live="polite"
           className="flex flex-col gap-2.5 pt-3 empty:pt-0"
         >
+          {looking && coach}
           {looking && isOrder && state.wrongTaps >= 1 && (
             <ResultNote correct={false}>
               Urutannya belum benar. Coba susun lagi.
@@ -233,6 +238,7 @@ export function ItemPlayer({
       {state.found === false && (
         <section aria-labelledby={`${id}-reveal`}>
           {heading('reveal', 'Ini pembahasannya')}
+          {!state.fix && state.phase !== 'final' && coach}
           <p className="mt-1">
             <MathText text={item.explanation} />
           </p>
@@ -261,6 +267,7 @@ export function ItemPlayer({
           <ResultNote correct last={lastIsNow}>
             {isOrder ? 'Urutannya sudah benar.' : 'Pilihanmu tepat.'}
           </ResultNote>
+          {state.phase === 'review' && coach}
         </div>
       )}
 
@@ -268,6 +275,7 @@ export function ItemPlayer({
         <section aria-labelledby={`${id}-fix`}>
           {state.found && <Sound cue="correct" />}
           {heading('fix', 'Perbaiki bagian ini')}
+          {state.found && !state.fix && coach}
           <div className="mt-3">
             <FixPanel
               item={item}
@@ -276,6 +284,7 @@ export function ItemPlayer({
               onCheck={(answer) => dispatch({ type: 'checkFix', answer })}
             />
           </div>
+          {state.phase === 'fix' && state.fix && coach}
         </section>
       )}
 
@@ -299,6 +308,7 @@ export function ItemPlayer({
                   </>
                 )}
               </ResultNote>
+              {coach}
             </div>
           ) : (
             <AnswerForm

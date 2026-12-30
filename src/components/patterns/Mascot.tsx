@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { MascotLine } from '@/lib/mascot'
 import { play } from '@/lib/sound'
+import { Character } from './Character'
 
 const READ_MS = 5000
 /** It says hello aloud once per visit, not on every return to Beranda. */
@@ -75,20 +76,15 @@ export function Mascot({ lines }: { lines: MascotLine[] }) {
         className="focus-visible:ring-ring focus-visible:ring-offset-background w-28 shrink-0 rounded-[20px] transition-transform outline-none focus-visible:ring-[3px] focus-visible:ring-offset-2 active:scale-95"
       >
         {/* The key restarts the gesture for every line. */}
-        <svg
+        <Character
           key={seen ? turn : 'waiting'}
-          viewBox="0 0 124 126"
-          aria-hidden="true"
-          focusable="false"
-          className="mascot w-full overflow-visible"
-          data-pose={seen ? line.pose : undefined}
-        >
-          <Figure happy={line.pose === 'cheer'} />
-        </svg>
+          pose={seen ? line.pose : undefined}
+          className="w-full"
+        />
       </button>
       <p
         aria-live={tapped ? 'polite' : 'off'}
-        className="bg-field text-foreground before:bg-field relative grid min-w-0 flex-1 rounded-[16px] px-4 py-3 leading-snug font-medium wrap-anywhere before:absolute before:top-1/2 before:-left-1.5 before:size-4 before:-translate-y-1/2 before:rotate-45 before:rounded-[3px]"
+        className="bubble bg-field text-foreground before:bg-field grid min-w-0 flex-1 rounded-[16px] px-4 py-3 leading-snug font-medium wrap-anywhere"
       >
         {/* Every line takes the same cell, so the box never changes height. */}
         {lines.map((l, i) => (
@@ -106,62 +102,5 @@ export function Mascot({ lines }: { lines: MascotLine[] }) {
         ))}
       </p>
     </div>
-  )
-}
-
-/** Drawn from the logo: the ring is the body, its gap the mouth, the red dot the mistake it found. */
-function Figure({ happy }: { happy: boolean }) {
-  const limb = {
-    fill: 'none',
-    stroke: 'var(--ink)',
-    strokeWidth: 5,
-    strokeLinecap: 'round' as const,
-    strokeLinejoin: 'round' as const,
-  }
-  return (
-    <g className="mascot-all">
-      <path d="M50 98V118H42M72 98V118H80" {...limb} />
-      <g className="mascot-body">
-        <g className="mascot-left">
-          <path d="M20 74L5 91" {...limb} />
-          <circle cx="4" cy="92" r="5.5" fill="var(--ink)" />
-        </g>
-        <g className="mascot-right">
-          <path d="M91 84L109 101" {...limb} />
-          <circle cx="110" cy="102" r="5.5" fill="var(--ink)" />
-        </g>
-        <circle
-          className="mascot-ring"
-          cx="60"
-          cy="58"
-          r="32"
-          pathLength="360"
-          fill="none"
-          stroke="var(--primary)"
-          strokeWidth="22"
-          strokeLinecap="round"
-        />
-        <circle cx="94" cy="58" r="7.5" fill="var(--pen)" />
-        <g className="mascot-eyes">
-          {[45, 70].map((x) => (
-            <g key={x}>
-              <circle cx={x} cy="29" r="10.5" fill="var(--field)" />
-              {happy ? (
-                <path
-                  d={`M${x - 5} 31Q${x} 23 ${x + 5} 31`}
-                  {...limb}
-                  strokeWidth={3.5}
-                />
-              ) : (
-                <g className="mascot-pupils">
-                  <circle cx={x} cy="29" r="5.5" fill="var(--ink)" />
-                  <circle cx={x + 2} cy="27" r="1.8" fill="var(--field)" />
-                </g>
-              )}
-            </g>
-          ))}
-        </g>
-      </g>
-    </g>
   )
 }

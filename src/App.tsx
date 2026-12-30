@@ -91,6 +91,10 @@ const router = createBrowserRouter([
                 lazy: page(() => import('@/routes/Tanya')),
               },
               {
+                path: 'dandani',
+                lazy: page(() => import('@/routes/Dandani')),
+              },
+              {
                 path: 'panduan',
                 lazy: page(() => import('@/routes/Panduan')),
               },

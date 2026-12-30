@@ -151,6 +151,20 @@
 }
 
 /* A box in the color of its subject; the box sets --tint. */
+/* A speech bubble: the box plus its corner on the left; give both a color. */
+@utility bubble {
+  position: relative;
+  &::before {
+    content: '';
+    position: absolute;
+    top: calc(50% - 8px);
+    left: -6px;
+    width: 16px;
+    height: 16px;
+    rotate: 45deg;
+    border-radius: 3px;
+  }
+}
 @utility bg-subject {
   background-color: color-mix(in srgb, var(--tint) 24%, var(--field));
 }
@@ -285,6 +299,10 @@
 .party-stamp {
   animation: party-stamp 320ms cubic-bezier(0.3, 0, 0.2, 1) both;
 }
+/* A question stamped on the daily target, once the card is in view (TodayCard.tsx). */
+.sal-animate > .stamp {
+  animation: party-stamp 320ms cubic-bezier(0.3, 0, 0.2, 1) both;
+}
 @keyframes party-open {
   from {
     clip-path: circle(0 at 50% 85%);
@@ -334,6 +352,9 @@
    gesture once; the numbers are SVG units. */
 .mascot * {
   transform-box: view-box;
+}
+.mascot:not([data-pose]) * {
+  animation: none !important;
 }
 .mascot-ring {
   stroke-dasharray: 262 98;

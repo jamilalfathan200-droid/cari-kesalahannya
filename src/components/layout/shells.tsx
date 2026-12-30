@@ -1,6 +1,7 @@
 import { useEffect, type ReactNode } from 'react'
 import { HourglassMediumIcon } from '@phosphor-icons/react'
 import { Outlet, ScrollRestoration, useNavigation } from 'react-router'
+import { NewBadge } from '@/components/patterns/NewBadge'
 import { Splash } from '@/components/brand/Splash'
 import { soundOnPress } from '@/lib/sound'
 import { BottomNav } from './BottomNav'
@@ -42,6 +43,7 @@ export function AppShell() {
         <Outlet />
       </main>
       <BottomNav />
+      <NewBadge />
     </div>
   )
 }
